@@ -1,0 +1,26 @@
+line,number_of_proposals,number_of_repositories
+none no existing specs,4,4
+explicitly out of scope,5,4
+no new dependencies required,3,3
+none this extends an existing capability,3,3
+no production code changes,2,2
+none no existing specs change,2,2
+database no schema changes,2,2
+affected code none documentation only,21,2
+none this extends existing capabilities,2,2
+no new npm dependencies,2,2
+affected specs web ui,5,2
+no code changes documentation only,2,2
+out of scope explicit,2,2
+no new external dependencies required,2,2
+none this is additive functionality,2,2
+estimated effort 4 6 hours,2,2
+_ none this is a documentation only change _,2,2
+extend spec kit backlog extension awareness prevents duplicate issue,2,2
+no existing capabilities are modified,2,2
+none no existing specs to modify,2,2
+no external dependency changes,2,2
+out of scope explicitly,2,2
+none no existing capability s requirements change,2,2
+none no existing spec requirements change,2,2
+no new runtime dependencies,2,2

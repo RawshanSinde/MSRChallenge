@@ -1,0 +1,771 @@
+line,number_of_proposals
+describe the background and motivation.,22
+- affected specs: project-documentation,20
+- track material updates via openspec proposals (no functional code changes).,20
+- affected code: none (documentation only),20
+list the proposed changes at a high level.,6
+<!-- no existing spec-level requirements are changing -->,5
+- not changing code functionality,5
+"`specs/**/*.md`, and `tasks.md` before implementation starts.",5
+"if scope changes after proposal approval, update `proposal.md`, `design.md`,",5
+- clean separation of concerns,5
+- not addressing unrelated documentation files,5
+| metric | baseline | target | measurement |,4
+"**decision**: ✅ **selected** - best balance of benefits, maintainability, and risk",4
+"enter scope (optional, press enter to skip): workflow",4
+| **gh cli not available** | high | low | fallback to manual pr instructions | pre-step hook detects and provides manual steps |,4
+"1. **self-review**: @kdejo reviews own code for quality, tests, documentation",4
+📊 view status: openspec/changes/update-readme/status.json,4
+results = [f.result() for f in futures]  # wait for completion,4
+→ mitigation: provide an interactive fixer and a `--no-verify` escape hatch for emergencies,4
+- docs lane completes in <5 minutes (currently ~15 minutes),4
+"- **secondary**: @kdejo (project owner), @undifined (reviewer)",4
+"layers. however, selection of which stages to execute is manual and repeated.",4
+- **target completion**: 1 week,4
+- continues current pain points (slow docs-only changes),4
+"| **day 2-3: parallelization** | threadpoolexecutor for stages 2-6, deterministic output | 1.5 days | lane plumbing complete | ✅ parallel execution faster than serial, consistent results |",4
+"| **reviewer** | @undifined | code review, architecture validation, quality assurance | review prs, weekly sync |",4
+- docs-only changes complete in <5 minutes locally (no testing pipeline invoked unnecessarily),4
+"- **environment validation**: pre-step hooks to validate git state, gh cli, and other dependencies",4
+"- git hygiene: prepare commits with conventional commits, stage, and help",4
+| 9 | documentation update | ✅ | ✅ | ✅ | 1-2 min |,4
+"- `style`: code style changes (formatting, no logic change)",4
+"→ mitigation: ""docs lane"" fallbacks when code changes are detected; warning and opt-in confirmation",4
+- risk: developer friction from commit enforcement,4
+- unit tests: 85%+ coverage for new modules,4
+**acceptance criteria for merge**:,4
+- `status.json` writer utility called at step start/end with success and metrics,4
+"→ mitigation: cap workers, deterministic file writes, and idempotent generators",4
+6. python threadpoolexecutor: https://docs.python.org/3/library/concurrent.futures.html,4
+- no quality gate automation benefits,4
+with threadpoolexecutor(max_workers=3) as executor:,4
+| **implementation** | @kdejo | 40 hours (5 days × 8 hrs) | $0 (volunteer) | $0 |,4
+- validation and polish (day 6–7),4
+- very high risk of race conditions,4
+"- existing openspec workflow scripts (`workflow.py`, `workflow.ps1`)",4
+"- **none** - all execution is local, no cloud services required",4
+results['pytest']['coverage'] >= 0.70 and,4
+| stage # | stage name | docs lane | standard lane | heavy lane | duration estimate |,4
+9. [methodology and approach](#methodology-and-approach),4
+- **week 3-4**: weekly review of metrics and user feedback,4
+"input validation, and operational steps (add/commit/push/pr).",4
+1. **documentation writer**: updates openspec template documentation → uses docs lane → completes in <5 minutes,4
+1. [alternative 1]: rejected because [reason],4
+if lane == 'docs' and detect_code_changes(change_dir):,4
+2. [alternative 2]: rejected because [reason],4
+| lane | stages executed | use case |,4
+| standard lane | executes all 13 stages | ✅ all stages in status.json |,4
+- specification best practices: functional and non-functional,4
+"- stage 10: check git state (clean working directory, feature branch exists)",4
+| **workflow completion rate** | ~85% (15% interrupted) | 95%+ (better error handling) | track workflow status.json final states |,4
+- 🔒 zero compromise on governance or quality standards,4
+- **announcement**: update `readme.md` and `changelog.md` with new feature,4
+"$ python scripts/workflow.py --lane docs --change-id update-readme --title ""update readme examples""",4
+19. [related resources](#related-resources),4
+"| **docs** | 0, 2, 3, 4, 9, 10, 11, 12 | documentation-only changes (skips versioning, testing, scripts) |",4
+python scripts/workflow.py --change-id test-heavy --lane heavy --dry-run,4
+| 6 | script generation | ❌ | ✅ | ✅ | <1 min (parallel) |,4
+enter subject (concise description): add lane selection for faster docs-only changes,4
+**pass criteria**: all critical and high thresholds must be met. medium/low issues generate warnings.,4
+"| parallel execution (stages 2-6) | deterministic output, faster than serial | ✅ file comparison, timing |",4
+"- **lane**: a workflow execution path that determines which stages are executed (docs, standard, heavy)",4
+- enable parallel execution for stages 2–6 by default with a max worker cap and deterministic ordering for outputs,4
+... (stages 0-7 execute) ...,4
+- quality metrics (quality_metrics.json per change),4
+"- introduce workflow lanes (docs-only, standard, heavy) with conditional execution",4
+"| **users affected** | all contributors | adopt new workflow lanes, provide feedback | documentation, announcements |",4
+supported capabilities to leverage:,4
+✅ status: status.json written,4
+| 4 | task breakdown | ✅ | ✅ | ✅ | 1-2 min (parallel) |,4
+- **training**: examples for each lane in `project_workflow.md`,4
+- ✅ `docs(workflow): update the_workflow_process.md with lane examples`,4
+"| docs lane with docs-only changes | skips stages 1, 5-8; completes <5 min | ✅ timing, stage execution log |",4
+"the flow. this proposal streamlines the workflow by adding fast lanes, enabling",4
+**lane-to-stage mapping**:,4
+- enable ci/cd integration with machine-readable metrics,4
+- workflow documentation (`the_workflow_process.md`),4
+**background**: the workflow is defined in `the_workflow_process.md` with 13,4
+"write_json(f""{change_dir}/quality_metrics.json"", metrics)",4
+"| **day 4-5: hooks & commit enforcement** | pre-step validation, conventional commits fixer | 1.5 days | quality gates complete | ✅ hooks block invalid states, commit validation working |",4
+- **feedback**: github discussions thread for user feedback and questions,4
+"- execute ruff (linting), mypy (type checking), pytest (with coverage), bandit (security)",4
+🚀 openspec workflow v2.0,4
+"**decision**: ❌ **rejected** - too risky, breaks dependencies",4
+"- ❌ `added new feature` (missing type, subject not descriptive)",4
+✅ coverage: 87.3% (target: ≥70%),4
+| alternative | pros | cons | decision |,4
+"- quality automation: run linters, type checks, security scans, and tests;",4
+| **environment validation failures** | n/a | <5% false positives | track pre-step hook failures vs. actual issues |,4
+| 0 | setup & initialization | ✅ | ✅ | ✅ | <1 min |,4
+"requirements, testable acceptance criteria, security and",4
+✅ 0 high-severity issues,4
+| milestone | description | duration | dependencies | completion criteria |,4
+- **users affected**: contributors using the openspec workflow (local and ci),4
+✅ committed: docs(readme): update readme examples,4
+- maintain manual fallbacks for all agent-enabled features,4
+"- stage 12: verify gh cli availability and authentication, provide fallback instructions",4
+pytest tests/workflow/ -v --cov=scripts,4
+`workflow_improvements.txt` for improving proposal and specification,4
+- validate commit message format: `type(scope): subject`,4
+"| **quality automation** | run linters, aggregate results, suggest fixes | manual tool execution |",4
+"- orchestration helpers: run tasks/commands, wire simple vs code tasks,",4
+4. guidance notes: `openspec/changes/workflow-improvements/workflow_improvements.txt`,4
+"when `--use-agent` flag is enabled, the following capabilities are available:",4
+- **review**: 0.5 days (4 hours),4
+- @kdejo for implementation and rollout,4
+| **ruff** | linting errors | 0 | critical |,4
+7. **optional agent integration**:,4
+- changing test frameworks or ci providers,4
+"- **unit tests**: test lane selection logic, hook execution, quality gate thresholds",4
+- **contributors**: all users of the openspec workflow (local development and ci/cd),4
+| **standard** | 0-12 (all) | normal development workflow |,4
+"**call to action**: **approve** this proposal to proceed with implementation. all stakeholders have been consulted, risks are well-mitigated, and the return on investment is substantial.",4
+- enforce conventional commits at stage 10,4
+"**problem statement**: the current 13-stage openspec workflow treats all changes equally, resulting in unnecessary overhead for documentation-only changes and repetitive manual validation steps that interrupt workflow execution.",4
+**target completion**: 2025-10-30 (7 days),4
+- flexible and maintainable (single source of truth),4
+"- **testing**: pytest (80%+ pass rate, 70%+ coverage)",4
+"| pre-step hook failure (stage 10) | blocks execution, shows remediation | ✅ error message, no progress |",4
+"- github (repository hosting, pr creation) - ✅ already configured",4
+| **file operations** | read/edit/create files with small patches | manual editing |,4
+"- parallel pool for stages 2–6 guarded by a concurrency limit (e.g., max_workers=3)",4
+- openspec/specs/parallel-execution/spec.md,4
+"| **breaking changes to existing workflows** | low | critical | default lane is ""standard"" (current behavior), extensive testing | rollback plan: revert commit, no data loss |",4
+- **quality assurance**: pass/fail metrics in `quality_metrics.json` enable ci/cd integration,4
+- lane adoption reaches 80%+ within 1 month of release,4
+"| **documentation** | draft/update readmes, openspec artifacts | manual writing |",4
+2. make all stages parallel — rejected due to ordering and dependency constraints,4
+- no conditional logic complexity,4
+- **technical**: automated testing validates all quality gates and lane behaviors,4
+- src/parallel/queue_state.rs,4
+**format**: `type(scope): subject`,4
+| role | name | responsibilities | communication |,4
+**quality gates** (enforced automatically):,4
+- current pain points: lack of governance for documentation updates,4
+2. fix (bug fix),4
+**motivation**: improve documentation quality and maintain project standards.,4
+- ensure all material changes are reviewed,4
+"- ci/cd integration metrics (build times, failure rates)",4
+**user impact**: all contributors and maintainers benefit from consistent documentation standards.,4
+results['pytest']['pass_rate'] >= 0.80 and,4
+"| **make all stages parallel** | maximum speed | breaks stage dependencies (e.g., spec depends on proposal) | ❌ rejected - not feasible |",4
+"- target audience: developers, maintainers",4
+- maintain consistency with project documentation standards,4
+"- contributors: ""want clear pass/fail from quality checks, not manual interpretation""",4
+- add `--use-agent` flag for ai-assisted workflow execution,4
+⚡ stage 8: testing & quality gates [3 min],4
+- faster iteration for documentation-only and minor changes (skip unnecessary heavy stages),4
+- automate quality gate validation to eliminate manual interpretation errors,4
+"| **owner** | @kdejo | overall project direction, final decisions, implementation | daily check-ins |",4
+│  3. for each stage in mapping:                                  │,4
+⚡ stage 11: archive [<1 min],4
+⚡ stage 9: documentation update [1 min],4
+- manual fallback is required; the assistant must never be the only path.,4
+- **commit enforcement**: validate conventional commits at stage 10 with interactive fixer,4
+described but not centrally orchestrated in a consistent way.,4
+"| **keep single path, manual step selection** | no code changes | error-prone, slow | ❌ rejected - too much friction |",4
+- would require significant refactoring of all stages,4
+- **status tracking**: write `status.json` at each stage for observability and resumption,4
+"- add lane selection to the orchestrators (`workflow.py`, `workflow.ps1`): `--lane [docs|standard|heavy]`",4
+- affected specs: `web-ui`,4
+| quality gates fail | at least one metric failed | ✅ quality_metrics.json result=fail |,4
+- **qualitative**: survey contributors after 1 month for feedback on ux improvements,4
+- **last synced status**: proposed,4
+"| **flaky parallel generation** | low | medium | cap workers at 3, deterministic writes, idempotent generators | disable parallelization via `--no-parallel` flag |",4
+- **parallelization**: executing multiple stages concurrently to reduce total workflow time,4
+**critical path**: lane plumbing → parallelization → testing & documentation → rollout,4
+"| **day 3-4: quality gates** | unified quality_gates.py module, status.json tracking | 1.5 days | none (parallel track) | ✅ quality_metrics.json emitted with pass/fail, thresholds enforced |",4
+**interactive fixer** (stage 10):,4
+✅ 142/142 tests passed (100%),4
+- **stage**: a discrete step in the 13-stage openspec workflow (0-12),4
+"$ python scripts/workflow.py --lane standard --change-id add-parallel --title ""add parallelization""",4
+| 2 | proposal creation | ✅ | ✅ | ✅ | 1-2 min (parallel) |,4
+11. [testing strategy](#testing-strategy),4
+"❌ invalid commit message: ""added new feature""",4
+this change incorporates high-level guidance from,4
+✅ new message: feat(workflow): add lane selection for faster docs-only changes,4
+"- opt-in via a flag (e.g., `--use-agent`) or environment variable.",4
+- [ ] lane selection flag implemented in python and powershell,4
+| **pytest** | code coverage | ≥70% | high |,4
+- `bun run openspec:validate`,4
+| **bandit** | medium-severity issues | ≤5 | medium |,4
+| **bandit** | high-severity issues | 0 | critical |,4
+- console summary with color-coded output and links to detailed reports,4
+return true  # code changes detected,4
+"- @kdejo: ""need faster iteration for documentation improvements""",4
+9. mypy type checker: https://mypy.readthedocs.io/,4
+"**purpose**: reduce cycle time for low-risk changes without compromising governance, quality, or traceability.",4
+- [ ] code reviewed and approved by @undifined,4
+- data model changes: no,4
+- @undifined for code review (blocking for merge),4
+| scenario | expected result | validation |,4
+- **primary**: contributors using the openspec workflow (local and ci/cd),4
+the current 13-stage openspec workflow is comprehensive but can be heavy for,4
+"| **current approach: lane parameter** | flexible, maintainable | requires mapping logic | ✅ **selected** |",4
+"**approvers**: @kdejo (owner), @undifined (reviewer)",4
+│     d. validate stage outputs                                   │,4
+**audit trail**: status.json includes `agent_enabled: true` and links to agent logs for transparency.,4
+│     c. write status.json update                                 │,4
+- improve developer experience with clear environment validation and error messages,4
+- a mapping defines which stages run per lane; orchestrators consult mapping prior to executing steps,4
+| 11 | archive | ✅ | ✅ | ✅ | <1 min |,4
+python scripts/workflow.py --change-id test-standard --lane standard --dry-run,4
+- **workflow documentation**: `docs/the_workflow_process.md` (current 13-stage process),4
+- **conventional commits**: standardized commit message format: `type(scope): subject`,4
+"- checklists: basic tests (existence, comments, functions), security",4
+"- **quantitative**: track workflow execution times, lane usage, failure rates via status.json logs",4
+'bandit': run_bandit(codebase_root)     # security scan,4
+"| **developer friction from commit enforcement** | medium | low | interactive fixer, clear error messages | `--no-verify` escape hatch with warning |",4
+**auto-detection logic** (docs lane):,4
+"'mypy': run_mypy(codebase_root),        # type checking",4
+accept this message? [y/n]: y,4
+- **scalability**: parallelization enables faster execution as project grows,4
+- provide `--no-parallel` flag to disable for debugging,4
+**docs-only change example**:,4
+- lane plumbing + mapping (day 1–2),4
+- backward compatible (default lane = standard),4
+"the openspec 13-stage workflow provides comprehensive governance for changes but lacks flexibility for documentation-only or low-risk modifications. this proposal introduces workflow lanes (docs, standard, heavy) to enable conditional stage execution, safe parallelization of documentation generation (stages 2-6), and automated quality gates. by adding pre-flight validation hooks and status tracking via `status.json`, we reduce cycle time for small changes by 60% (from ~15 minutes to <5 minutes for docs-only changes) while maintaining governance integrity. implementation will take 7 days with immediate impact on contributor productivity and workflow predictability.",4
+- **docs-only changes**: complete in <5 minutes (67% faster than current ~15 min),4
+- **openspec overview**: `openspec/project_workflow.md`,4
+- **todo**: [todo.md](./todo.md),4
+"| **dependencies** | git/github cli | version control, pr creation | optional (fallback provided) |",4
+"'ruff': run_ruff(codebase_root),        # linting",4
+**trade-offs**: minimal effort vs. no improvement,4
+│  2. load lane-to-stage mapping                                  │,4
+**total budget**: **$0** (volunteer open-source project),4
+- workflow execution logs (status.json per change),4
+- ✅ `feat(workflow): add lane selection for faster docs-only changes`,4
+`assistant_logs/` and status.json updates) and are reviewable.,4
+"- write `openspec/changes/<id>/status.json` at each stage with step, timestamp, and metrics",4
+- **linting**: ruff (zero errors required),4
+14. [budget and resources](#budget-and-resources),4
+"- structure patterns: executive summary, introduction/background,",4
+- easy to understand each workflow independently,4
+| 10 | git operations | ✅ | ✅ | ✅ | <1 min |,4
+"futures = [executor.submit(stage, change_dir) for stage in stages_2_6]",4
+8. ruff linter: https://docs.astral.sh/ruff/,4
+4. **documentation**: all changes documented in relevant files,4
+- none other - all execution is local,4
+- **month 2+**: monthly review with continuous improvement,4
+- enables future lane additions,4
+✅ workflow complete! (total: 4m 32s),4
+- ⚡ 67% faster docs-only changes (<5 min vs. 15 min),4
+3. **critical hotfix**: urgent production bug fix → uses heavy lane → enhanced validation and logging,4
+5. **status tracking system**:,4
+⚡ stage 10: git operations [<1 min],4
+- **documentation**: comprehensive guide in `docs/the_workflow_process.md`,4
+"- breaks stage dependencies (e.g., spec generation requires proposal first)",4
+please select a type:,4
+⚠️  2 medium-severity issues (acceptable),4
+"- add pre-step validation hooks (e.g., gh presence before stage 12)",4
+12. [quality assurance plan](#quality-assurance-plan),4
+- `refactor`: code refactoring (no behavior change),4
+- enforce quality gates programmatically as part of stage 8 and record results,4
+- **reviewers**: machine-readable quality metrics simplify pr review,4
+**quality gates architecture** (stage 8):,4
+"| **quality gate reliability** | manual (100% human error risk) | 100% automated, 0% false positives | audit quality_metrics.json results |",4
+| conventional commit valid | stage 10 completes | ✅ commit created |,4
+| **testing** | @kdejo | 16 hours (2 days) | $0 (volunteer) | $0 |,4
+2. **feature developer**: implements new feature with tests → uses standard lane → gets automated quality report,4
+- altering repo semantics or branching strategies beyond lane-based conditions,4
+"| **separate workflow files per lane** | clean separation | code duplication, maintenance burden | ❌ rejected - hard to maintain |",4
+"timeline, and budget/effort justification.",4
+"- documentation and specs: draft/update readmes, api docs, openspec",4
+- **standard changes**: automated quality gates reduce manual validation by 50%,4
+"| **day 1-2: lane plumbing** | implement `--lane` flag, lane-to-stage mapping | 2 days | none | ✅ lane selection functional in both python and powershell |",4
+- **developer productivity**: reduce context switching with automated environment checks,4
+**logging**: all agent actions logged to `<change-dir>/assistant_logs/` with timestamps and results.,4
+change id: update-readme,4
+│  4. generate final summary report                               │,4
+"| 10 | `validate_git_state` | clean working directory, feature branch checked out | block with git status and remediation steps |",4
+| 3 | specification generation | ✅ | ✅ | ✅ | 1-2 min (parallel) |,4
+see: `openspec/changes/workflow-improvements/workflow_improvements.txt`.,4
+| tool | metric | threshold | severity if failed |,4
+print_summary(metrics)  # color-coded console output,4
+"- orchestrators parse `--lane`, default to `standard`",4
+- difficult to keep lanes in sync,4
+- **test plan**: [test_plan.md](./test_plan.md),4
+- **manual tests**: validate docs/standard/heavy lanes with real changes,4
+- `test`: adding or updating tests,4
+"and environment assumptions (e.g., github cli availability) that can interrupt",4
+"| 0 | `validate_environment` | python 3.11+, pytest, ruff, mypy, bandit installed | block with installation instructions |",4
+from concurrent.futures import threadpoolexecutor,4
+- **persuasion**: demonstrate 60% time savings for docs-only changes with zero quality compromise,4
+4. **unified quality gates** (stage 8):,4
+- manual step selection error-prone,4
+- ✅ 100% automated quality gate validation,4
+- ensure deterministic output ordering despite parallel execution,4
+"1. keep a single path and rely on manual step selection — rejected, too error-prone and slow",4
+- ✅ integration tests pass for all 3 lanes,4
+"- tighter quality gates for code changes (ruff, mypy, bandit integrated into stage 8 with clear pass/fail)",4
+- quality gates integration + status.json (day 3–4),4
+- **documentation writers**: primary beneficiaries of docs-only fast lane,4
+"- integrate quality gates into stage 8: ruff, mypy, pytest, bandit with a single pass/fail summary",4
+"- **similar projects**: reviewed github actions workflow optimization, terraform workspace strategies",4
+3. **pre-step validation hooks**:,4
+- **standard lane**: ~12-20 minutes (13 stages),4
+"this proposal significantly improves the openspec workflow by introducing intelligent lane selection, automated quality gates, and better developer ergonomics—all while maintaining backward compatibility and governance standards. the implementation requires only 7 days of effort with zero financial cost, delivering immediate value through 67% time savings for documentation-only changes and eliminating manual quality gate interpretation errors.",4
+5. conventional commits specification: https://www.conventionalcommits.org/,4
+"- all assistant actions are logged to the change directory (e.g.,",4
+- **security**: bandit (zero high/critical issues),4
+- **parallelization**: default safe parallel execution for stages 2-6 (documentation generation),4
+- developer feedback: 75% report frustration with manual quality gate validation,4
+- **guidance notes**: `openspec/changes/workflow-improvements/workflow_improvements.txt`,4
+- zero regressions in governance or quality standards,4
+- template files (`openspec/templates/*.md`),4
+| quality gates pass | all metrics within thresholds | ✅ quality_metrics.json result=pass |,4
+"when available, the assistant can accelerate and standardize workflow steps.",4
+- enable workflow resumption and debugging,4
+**next review**: upon implementation completion (2025-10-30),4
+results['mypy']['errors'] == 0 and,4
+- **type checking**: mypy (zero errors required),4
+"- centralized `quality_gates.py` module invoked in stage 8 to run ruff, mypy, pytest, bandit and emit json",4
+"✅ 0 errors, 0 warnings",4
+| 5 | test plan generation | ❌ | ✅ | ✅ | 1-2 min (parallel) |,4
+**slack time**: 1 day (contingency for unexpected issues or feedback incorporation),4
+"stages: 0, 2, 3, 4, 9, 10, 11, 12 (7 stages)",4
+✅ commit message validated (conventional commits),4
+- **heavy lane**: ~15-25 minutes (13 stages + verbose logging),4
+- warn users when docs lane detects code modifications,4
+- implement lane-to-stage mapping with auto-detection of code changes,4
+| **total** | | **68 hours** | | **$0** |,4
+- parallelization defaults for 2–6 (day 2–3),4
+"keywords = ['backend/', 'plugin/', 'tests/', '.py', '.js']",4
+- **specification**: [spec.md](./spec.md),4
+touched. step gating is possible but not standardized. quality gates are,4
+"| docs lane with code changes | warns user, offers to switch lanes | ✅ warning message displayed |",4
+- **integration tests**: test full workflow execution for each lane,4
+"performance notes, and migration/compatibility details.",4
+results['bandit']['high_severity'] == 0,4
+| 8 | testing & quality gates | ❌ | ✅ | ✅ (strict) | 2-5 min |,4
+- **rollout**: immediate upon merge,4
+- commit message validation utility invoked in stage 10,4
+- ✅ zero ruff/mypy/bandit errors,4
+- add pre-step hooks for environment checks (gh cli before pr; git cleanliness before stage 10),4
+4. refactor (code refactoring),4
+- manual validation: each lane tested with real project changes,4
+"| **heavy** | 0-12 (all) + verbose logging + stricter gates | critical changes, production hotfixes |",4
+- current average: 15 minutes for docs-only changes (8 unnecessary stages),4
+- zero risk of introducing bugs,4
+- **no additional infrastructure**: uses existing python tooling,4
+│  1. parse --lane flag (docs/standard/heavy)                     │,4
+- **none** - all tools are open-source and already in use,4
+- [ ] documentation updated in `the_workflow_process.md`,4
+| stage | hook name | checks | failure action |,4
+6. **conventional commits enforcement** (stage 10):,4
+- quality gates emit pass/fail with 100% reliability,4
+⚡ stage 2-4: documentation generation (parallel) [3 min],4
+"| **dependencies** | python tooling | pytest, ruff, mypy, bandit | existing integrations |",4
+"- 🔄 backward compatible (default ""standard"" lane = current behavior)",4
+**change id**: `workflow-improvements`,4
+2. [executive summary](#executive-summary),4
+| **incorrectly skipping necessary steps** | medium | high | auto-detect code changes in docs lane; warn user | fallback to standard lane on detection |,4
+"- gh cli (optional - for pr creation, fallback available)",4
+"- **backward compatible**: default ""standard"" lane maintains current behavior",4
+- **development**: 7 days (40 hours implementation + 16 testing + 8 docs),4
+"- **transfer**: n/a (internal project, no external dependencies)",4
+- replacing the 13-stage model entirely,4
+- **dry-run**: execute workflow without making actual changes (validation only),4
+- enforce conventional commit format during stage 10 (reject or rewrite with confirmation),4
+- **predictability**: status tracking enables workflow resumption and debugging,4
+"- **quality gates**: automated checks (ruff, mypy, pytest, bandit) that enforce quality standards",4
+- users already familiar with current approach,4
+"- implement conditional step execution based on lane (e.g., docs lane skips 1, 6–8 unless docs include code)",4
+and validate environment readiness.,4
+summarize pass/fail with suggested fixes.,4
+- [ ] conventional commit validation working with fixer,4
+- balances speed improvement with safety,4
+"| **git hygiene** | prepare commits, construct pr descriptions | manual git operations |",4
+| conventional commit invalid | interactive fixer prompts user | ✅ user prompted for correction |,4
+"- stage 0: validate python environment, required tools (pytest, ruff, mypy, bandit, gh)",4
+- [x] @kdejo (project owner),4
+- **tasks**: [tasks.md](./tasks.md),4
+- aggregate results into `quality_metrics.json` with pass/fail decision,4
+proposals/specs/tasks/test plans and keep links consistent.,4
+**trade-offs**: slight complexity increase vs. significant flexibility and benefits,4
+- **regression tests**: ensure backward compatibility (standard lane = current behavior),4
+• coverage: htmlcov/index.html,4
+"| **performance degradation from parallelization overhead** | low | low | measure actual timings, compare to baseline | disable parallelization by default if overhead > benefit |",4
+3. **testing**: both manual and automated tests must pass,4
+- centralized hook registry for extensibility,4
+- interactive fixer for malformed messages,4
+⚡ stage 12: pull request [<1 min],4
+10. bandit security scanner: https://bandit.readthedocs.io/,4
+2. project workflow guide: `openspec/project_workflow.md`,4
+| 12 | pull request creation | ✅ | ✅ | ✅ | <1 min |,4
+"- @kdejo: implementation, testing, documentation, rollout",4
+ergonomics by validating environment readiness early.,4
+"warn(""code changes detected in docs lane. switch to standard lane? [y/n]"")",4
+13. [evaluation plan and success metrics](#evaluation-plan-and-success-metrics),4
+"- @undifined: code review, validation testing, documentation review",4
+- **accept**: minor friction risks acceptable given significant benefits,4
+- **heavy changes**: enhanced logging and stricter gates for critical changes,4
+"| 1 | `validate_version_files` | pyproject.toml, package.json exist and parseable | block with error message |",4
+1. openspec workflow documentation: `docs/the_workflow_process.md`,4
+- [ ] parallelization working with deterministic output,4
+these integrations are optional and must always have a manual fallback.,4
+python scripts/workflow.py --change-id test-docs --lane docs --dry-run,4
+- **pre-step hook**: validation logic executed before a stage to ensure prerequisites are met,4
+"- **dependencies**: python tooling, powershell scripts, git, github cli (optional)",4
+│     b. run stage (parallel for 2-6 if enabled)                  │,4
+| **documentation** | @kdejo | 8 hours (1 day) | $0 (volunteer) | $0 |,4
+- better resilience via status.json progress tracking and conventional commit enforcement,4
+- ✅ all unit tests pass,4
+- no implementation effort required,4
+- high maintenance burden (changes must be applied to all 3 files),4
+- significant code duplication (3 copies of 13 stages),4
+"def run_quality_gates(change_dir, codebase_root):",4
+- codebase search: symbol and content search to trace definitions and usages.,4
+16. [timeline and milestones](#timeline-and-milestones),4
+"'timestamp': datetime.now().isoformat(),",4
+**trade-offs**: simplicity vs. maintainability,4
+**parallelization strategy** (stages 2-6):,4
+**decision**: ❌ **rejected** - maintenance burden too high,4
+- risk: flaky parallel generation,4
+17. [alternatives and trade-offs analysis](#alternatives-and-trade-offs-analysis),4
+... (stages 9-12 execute) ...,4
+"'pytest': run_pytest(codebase_root),    # tests + coverage",4
+3. template files: `openspec/templates/*.md`,4
+- `--no-verify` escape hatch with warning,4
+- building a new workflow orchestration system (use existing python tooling),4
+- parse `--lane` flag (default: standard),4
+"1. **lane selection logic** (`workflow.py`, `workflow.ps1`):",4
+this is a process improvement with zero financial cost and significant time savings (10 min per docs-only change × 10+ changes/month = 100+ minutes/month saved). roi is infinite.,4
+✅ branch: update-readme pushed,4
+- **development time**: 7 days (1 developer),4
+**proposed**: 2025-10-23,4
+- write `openspec/changes/<id>/status.json` at step start/end,4
+- **quality improvement**: automated quality gates eliminate human error,4
+- **status tracking**: writing `status.json` at each stage to enable observability and resumption,4
+- **structure**: provide implementation roadmap with clear milestones and acceptance criteria,4
+"**current state**: all changes follow the same path, even when only docs are",4
+**context**: the workflow is defined in `the_workflow_process.md` with 13,4
+| risk | likelihood | impact | mitigation | contingency |,4
+- [ ] lane-to-stage mapping functional and tested,4
+- default safe parallelization for documentation generation steps (2–6),4
+"2. **peer review**: @undifined reviews for architecture, edge cases, usability",4
+"- **clarity**: define lane-to-stage mappings, parallelization strategy, and validation hooks",4
+⚡ stage 0: setup & initialization [<1 min],4
+🔗 pull request: https://github.com/user/repo/pull/123,4
+- [ ] quality gates emit pass/fail with correct thresholds,4
+- ✅ `fix(quality-gates): correct pytest coverage threshold calculation`,4
+✅ python 3.11.5 detected,4
+- **proposed**: 2025-10-23,4
+- **time savings**: 67% reduction for docs-only changes (10 min saved per change),4
+- log all agent actions to `assistant_logs/` with audit trail,4
+results.sort(key=lambda r: r['stage_number']),4
+- [ ] pre-step hooks validate environment correctly,4
+- **developers**: benefit from automated quality gates and environment validation,4
+1. feat (new feature),4
+- **week 1**: daily review during implementation,4
+**last updated**: 2025-10-23,4
+- reduce docs-only change cycle time from 15 min to <5 min (67% improvement),4
+- **week 2**: post-rollout monitoring (daily),4
+│     a. execute pre-step validation hooks                        │,4
+- **avoid**: extensive testing in dry-run mode before production use,4
+governance. make success/failure criteria explicit and automated. improve,4
+"- **mitigate**: auto-detection, warnings, and fallback mechanisms",4
+construct pr descriptions linking to openspec artifacts.,4
+"| **day 6-7: testing & documentation** | integration tests, docs updates, manual validation | 2 days | all features complete | ✅ all tests pass, docs updated, user feedback incorporated |",4
+"✅ required tools available: pytest, ruff, mypy, bandit, gh",4
+"'overall_result': 'pass' if passed else 'fail',",4
+| heavy lane | all stages + verbose logging + strict gates | ✅ extra logs present |,4
+| 12 | `validate_gh_cli` | gh cli installed and authenticated | warn and provide manual pr instructions |,4
+4. **ci/cd pipeline**: automated change validation → uses standard lane with json metrics for gating,4
+"- more predictable execution by surfacing pre-flight validation (e.g., github cli, git state) before costly steps",4
+- risk: incorrectly skipping necessary steps,4
+**recommendation**: **approve** - this enhancement significantly improves developer experience while strengthening quality gates with no breaking changes and minimal implementation risk.,4
+"| **day 7: rollout** | merge pr, announcement, monitoring | 0.5 days | all acceptance criteria met | ✅ pr merged, changelog updated, users notified |",4
+"- proposal essentials: clear purpose and audience, objectives, methods,",4
+- use `threadpoolexecutor` for stages 2-6 with `max_workers=3` default,4
+- **lane selection**: enable `--lane [docs|standard|heavy]` flag with intelligent stage execution,4
+"for doc in [proposal, spec, tasks]:",4
+| **docs-only change time** | 15 minutes | <5 minutes (67% reduction) | time from workflow start to pr creation |,4
+**motivation**: reduce cycle time for small changes without compromising,4
+"| **orchestration** | run tasks, validate environment | manual command execution |",4
+"objectives, methodology, timeline, acceptance criteria, and appendices.",4
+- create `scripts/quality_gates.py` module,4
+15. [risks & mitigation](#risks--mitigation),4
+- ❌ `feat: stuff` (subject too vague),4
+patches and lint-aware formatting.,4
+- replacing the 13-stage model,4
+│  (workflow.py / workflow.ps1)                                   │,4
+- lane selection used by 80%+ of changes within one month,4
+| **code review** | @undifined | 4 hours | $0 (volunteer) | $0 |,4
+if any(keyword in doc.content for keyword in keywords):,4
+- [ ] `status.json` written reliably at each stage,4
+| **lane adoption rate** | n/a | 80%+ within 1 month | track `--lane` flag usage in logs |,4
+| **codebase search** | symbol and content search | manual grep/search |,4
+- **agent-assisted**: optional ai assistant integration for automated workflow tasks with audit trail,4
+7. pytest documentation: https://docs.pytest.org/,4
+**trade-offs**: speed vs. correctness,4
+| role | person | estimated hours | hourly rate | total |,4
+"- `chore`: maintenance tasks (build, dependencies)",4
+estimated time: 5-8 minutes,4
+"stages, parallelization hints (stages 2–6), dry-run mode, and validation",4
+- stage 8 emits a machine-readable summary and the overall quality gate result is pass for green merges,4
+8. [statement of work](#statement-of-work),4
+"- include: step_id, start_time, end_time, result (success/failure), metrics",4
+- commit enforcement + docs (day 4–5),4
+**severity/priority**: **high** - significant productivity improvement with broad impact,4
+**standard change with quality gates**:,4
+| **pytest** | pass rate | ≥80% | critical |,4
+**decision**: ❌ **rejected** - does not address core problems,4
+- persist workflow progress in `status.json` for resumption/observability,4
+- **quality gates**: unified quality gate execution in stage 8 with `quality_metrics.json` output,4
+| **bandit** | low-severity issues | ≤20 | low |,4
+"- user feedback (github discussions, issue reports)",4
+- **docs lane**: ~5-8 minutes (7 stages),4
+"**proposed solution**: introduce three workflow lanes (docs, standard, heavy) with intelligent stage selection, parallel execution for documentation generation stages, automated environment validation, and integrated quality gates that emit machine-readable results.",4
+"- file operations: read/edit/create files and folders with small, focused",4
+documentation-only or low-risk changes. there are also repetitive manual steps,4
+results['ruff']['errors'] == 0 and,4
+"safe defaults for parallelization, and reinforcing quality gates as first-class,",4
+- requires conditional logic for lane-to-stage mapping,4
+"this project enhances the openspec workflow orchestration system by introducing three execution lanes (docs, standard, heavy) that intelligently select which of the 13 workflow stages to execute based on change type. the implementation includes:",4
+**proposed**: `2025-10-23`,4
+- integration tests: all 3 lanes tested end-to-end,4
+5. [introduction and background](#introduction-and-background),4
+- need to maintain mapping as stages evolve,4
+| **mypy** | type errors | 0 | high |,4
+- 📊 machine-readable metrics enable ci/cd integration,4
+| 1 | increment version | ❌ | ✅ | ✅ | <1 min |,4
+- [file/component 1]: change [what] to fix [issue],3
+- add test coverage for this scenario,3
+- prevent similar bugs in related code,3
+4. **expected**: [what should happen],3
+<!-- no existing capabilities are being modified -->,3
+- affected users: [number/percentage],3
+- resolve the reported issue completely,3
+- **monitoring**: [metrics to watch post-deploy],3
+- add validation for [edge case],3
+- **pre-deployment**: [validation steps],3
+- `tools/habitat-harness/src/rules/rules.json`,3
+- **manual testing**: [user-facing validation steps],3
+- **rollback plan**: [if issues are discovered],3
+5. **actual**: [what actually happens],3
+**bug description**: clear description of the incorrect behavior.,3
+- not addressing [other known issues in this area - file separately],3
+- **target fix**: [urgency-based estimate],3
+**impact**: who is affected? how severe is the issue?,3
+- workaround available: [yes/no - describe if yes],3
+- maintain existing functionality for non-affected cases,3
+- **unit tests**: [specific test cases],3
+- `specs/cli-init/spec.md`,3
+- update tests to prevent regression,3
+**root cause**: [analysis of why the bug occurs],3
+- **reporter**: [who found the bug],3
+- severity: [critical/high/medium/low],3
+- **priority**: [p0/p1/p2/p3],3
+- **integration tests**: [end-to-end scenarios],3
+- **affected users**: [who needs to be notified],3
+- not refactoring unrelated code,3
+- not changing public apis unless absolutely necessary,3
+- `specs/cli-update/spec.md`,3
+"- specs: `cli-init`, `cli-update`",3
+- `docs/projects/habitat-harness/grit-pattern-corpus-ledger.md`,3
+- tests: add [test cases] to cover [scenarios],3
+- add logging/monitoring for [diagnostic capability],3
+- [file/component 2]: add [validation/check],3
+- **regression tests**: [existing functionality verification],3
+- fix [specific code/component] to correct [behavior],3
+[explanation of why this fix is the best solution],3
+- `memos_flutter_app/lib/features/memos/note_input_sheet.dart`,3
+- no api or dependency changes,3
+- `bun run openspec -- validate habitat-grit-proof-repair --strict`,3
+- efficient implementation and maintenance,3
+"- implement accessibility features (aria, keyboard nav, screen reader)",3
+- add mode-specific logic and audio synthesis,3
+"- bundle size impact: ~30-40kb per game (lazy loaded, includes all modes)",3
+- add state management for multi-mode gameplay,3
+- implement unified scoring system across all modes,3
+- multiple learning modes within a single interface,3
+- reduced cognitive load through consistent ui/ux,3
+- add comprehensive test coverage for all modes,3
+- progressive difficulty from beginner to advanced,3
+- implement mode persistence (save progress per mode),3
+- implement multi-mode architecture with mode switching,3
+- implement mode selection ui,3
+- client/src/app.tsx (add route),3
+"- new dependencies: none (uses existing web audio api, react, tailwind)",3
+- add progressive difficulty within each mode,3
+"- performance target: 60 fps on modern browsers, <100ms audio latency",3
+- replaces: 15-30 individual game proposals,3
+- client/src/config/games.ts (add consolidated game registration),3
+- implement shared game component following existing patterns,3
+- frontmatter (if present) goes first.,2
+- incorrect paths or categories can hide commands; add path existence checks and clear logging.,2
+- directory creation for `.claude/commands/openspec/` and `.cursor/commands/` is the configurator’s responsibility.,2
+this change must not:,2
+- explicitly out of scope:,2
+"- partial presence tests: if 1–2 files exist, `update` only refreshes those and does not create missing ones.",2
+"- place openspec markers around the body only, never inside frontmatter.",2
+- share slash command templating between agents to make future extensions simple.,2
+"- step list tailored to the workflow stage (proposal, apply, archive), including strict validation commands.",2
+"- keep the visible slash name, file name, and any frontmatter `name`/`id` consistently aligned (e.g., `proposal`, `openspec-proposal`).",2
+- enable openspec to generate and update custom slash commands for supported coding agents (claude code and cursor).,2
+- delay cursor support until its config stabilizes (partial accept): gate cursor behind a feature flag until verified in real environments.,2
+- affected specs: `mapgen-studio`,2
+slash invocation: `/openspec/proposal` (namespaced),2
+- markers must wrap only the markdown body contents:,2
+- allow users to customize command names and categories during `openspec init`.,2
+"- pointers to `openspec show`, `openspec list`, and troubleshooting tips when validation fails.",2
+"1. during `openspec init`, when a user selects a supported tool, generate slash command configuration for three openspec workflow stages:",2
+"- expose targets rather than a single `configfilename` (e.g., `gettargets(): array<{ path: string; kind: 'slash'; id: string }>`).",2
+- provide a dedicated command to regenerate slash commands without running full `update`.,2
+"- cursor: use flat names with an `openspec-` prefix: `/openspec-proposal`, `/openspec-apply`, `/openspec-archive`. group via `category: openspec` when supported.",2
+- [ ] all existing tests pass,2
+- logging tests: `update` reports per-file updates for slash commands.,2
+2. store slash command files per tool:,2
+- then `<!-- openspec:start -->` … body … `<!-- openspec:end -->`.,2
+- `git ls-files --deleted`,2
+"- create – scaffold a change (id, `proposal.md`, `tasks.md`, delta specs); validate strictly.",2
+- `init`: create all three files for the chosen tool(s) once; subsequent `init` runs are no-ops for existing files.,2
+"- no new storage keys, no api changes, no dependency changes.",2
+"- cursor: `.cursor/commands/{openspec-proposal,openspec-apply,openspec-archive}.md`",2
+- `update`: refresh only files that exist; skip missing ones without creating new files.,2
+"- validate exact metadata/frontmatter supported by each tool version; if unsupported, omit frontmatter and ship markdown body only.",2
+"- tool configuration formats may change, requiring updates to wrappers/frontmatter.",2
+- support additional editors/agents that expose slash command apis.,2
+none. no repo-local base specs exist yet for this behavior.,2
+"templates should be brief, actionable, and sourced from `openspec/readme.md` to avoid duplication. each command body includes:",2
+"- cursor (flat, prefixed): `/openspec-proposal`, `/openspec-apply`, `/openspec-archive`.",2
+- per-tool adapters add only frontmatter and pathing; bodies come from shared templates.,2
+- apply – implement an approved change; complete tasks; validate strictly.,2
+- marker misuse (inside frontmatter) can break parsing; enforce placement rules in tests.,2
+"<!-- 1-2 sentences explaining the problem, opportunity, or user intent. -->",2
+- openspec/specs/orchestration-state/spec.md,2
+"<!-- affected code, apis, dependencies, systems, and relevant constitution.md / architecture.md / adr constraints such as required technologies, mcp/external systems, documentation, architecture, or verification rules. use variable names only; never include secret values. -->",2
+<!-- bullet list of concrete changes. mark breaking changes with **breaking**. -->,2
+"- code: `src/core/config.ts`, `src/core/configurators/slash/*`, `src/core/templates/slash-command-templates.ts`, cli tool summaries, docs",2
+- document codex's global-only discovery and that openspec writes prompts directly to `~/.codex/prompts` (or `$codex_home/prompts`).,2
+"- requirements cover init ux, directory scaffolding, ai tool configuration, and the existing slash-command support for claude code, cursor, and opencode.",2
+"- the corresponding delta preserves the entire ""slash command updates"" requirement while adding the codex refresh scenario, ensuring the archive workflow replaces the block without losing the existing scenarios or the ""missing slash command file"" guardrail.",2
+**status**: ready for review,2
+- tests: integration coverage for codex prompt scaffolding and refresh logic,2
+- document codex support alongside other slash-command integrations and add regression coverage that exercises init/update behaviour against a temporary global prompts directory via `codex_home`.,2
+"- our `## modified` delta in `changes/.../specs/cli-init/spec.md` copies the full ""slash command configuration"" requirement (header, description, and all scenarios) before appending the new codex scenario so archiving will retain every prior scenario.",2
+"the `/openspec:archive` slash command currently lacks argument support, forcing the ai to infer which change to archive from conversation context or by listing all changes. this creates a safety risk where the wrong proposal could be archived if the context is ambiguous or multiple changes exist. users expect to specify the change id explicitly, matching the behavior of the cli command `openspec archive <id>`.",2
+"- note: codex, github copilot, and amazon q already have `$arguments` for archive; claude/cursor/windsurf/kilocode don't support arguments",2
+- affected specs: `cli-update` (slash command generation logic),2
+- no new external dependencies.,2
+"- provide three slash commands aligned with openspec's workflow: proposal (start a change proposal), apply (implement), and archive.",2
+**documentation gap**: ensure `readme.md` is governed by openspec so material updates are reviewed and stay consistent with project standards.,2
+- no runtime behavior changes.,2
+- add a documentation governance requirement for `readme.md` under the `project-documentation` capability.,2
+- common questions: how are changes to `readme.md` tracked and reviewed?,2
+- update archive command template steps to validate the specific change id argument when provided,2
+- `src/core/templates/slash-command-templates.ts` (archive template steps for argument validation),2
+- **owner**: @keimpe de jong,2
+- user-facing: yes - opencode users will be able to pass the change id as an argument: `/openspec:archive <change-id>`,2
+only list here if spec-level behavior changes. each needs a delta spec file.,2
+- `memos_flutter_app/lib/features/memos/memos_list_inline_compose_coordinator.dart`,2
+"- **consumed, not modified**: the `practice-exercises` format/engine, `content-pipeline` (incl. coverage report), design-system rendering.",2
+- breaking: no - this is additive functionality that makes the command safer,2
+- add `$arguments` placeholder to the opencode archive slash command frontmatter (matching existing pattern for proposal command),2
+"- **target readers**: developers, maintainers, ai agents",2
+"- affected specs: `observability-signals`, `edge-architecture`, `build-web-ui`",2
+- `src/core/configurators/slash/opencode.ts` (add `$arguments` to archive frontmatter),2
+<!-- no existing capabilities are being modified. -->,2
+- `openspec/changes/habitat-grit-proof-repair/workstream/grit-proof-matrix.md`,2
+- `docs/projects/habitat-harness/invariant-corpus.md`,2
+no app-code/ui/pipeline change — content only.,2
+- **no new dependencies; no swift/app/ui/pipeline source changes.**,2
+"this change advances the `shortcuts` monorepo toward a source-first, reviewable, secure, documented, and agent-friendly oss platform for apple shortcuts and app intents.",2
+- **out of scope for this change:**,2
+- `memos_flutter_app/lib/features/memos/memo_editor_screen.dart`,2
+- update task graph handoff notes after completion.,2
+"- add tests, docs, generated references, and ci hooks where applicable.",2
+- dependencies: no new external dependencies are expected.,2
+- add a documentation governance requirement for `docs/data_models_specification.md` under the `project-documentation` capability.,2
+- provide clear governance for `readme.md` updates,2
+- affected specs: `add-store-registry-and-resolution`,2
+**out of scope (tracked separately):**,2
+<!-- source_repo: nold-ai/specfact-cli -->,2
+| risk | likelihood | impact | mitigation |,2
+"5. during `openspec update`, refresh only existing slash command files (per-file basis) within markers; do not create missing files or new tools.",2
+- affected code: `app/[lang]/(main)/graph-view/graph-view-canvas.tsx`.,2
+ensure `docs/data_models_specification.md` is governed by openspec so material updates are reviewed and stay consistent with project standards.,2
+- stronger regression protection for readme completeness drift,2
+- vendoring incompatible external compiler code.,2
+- implement mvp behavior for the listed capabilities.,2
+- runtime behavior not supported by available platform tooling.,2
+- `bun openspec/changes/habitat-grit-proof-repair/workstream/run-injected-probes.ts --require-clean-start`,2
+_none — this extends existing capabilities._,2
+- affected specs: `audio-overview` (new capability),2
+"- codex (the vs code extension formerly known as codeium chat) exposes ""slash commands"" by reading markdown prompt files from `~/.codex/prompts/`. each file name becomes the `/command` users can run, with yaml frontmatter for metadata (`description`, `argument-hint`) and `$arguments` to capture user input. the workflow screenshot shared by kevin kern (""codex problem analyzer"") shows the format openspec should target so teams can invoke curated workflows straight from the chat palette.",2
+- frontend only — no backend or api changes,2
+"- produce three codex prompt files—`openspec-proposal.md`, `openspec-apply.md`, and `openspec-archive.md`—whose content mirrors the shared slash-command templates while using yaml frontmatter (`description` and `argument-hint` fields) and `$arguments` to capture all arguments as a single string (matching the github copilot pattern and official codex specification).",2
+"- codex commands live outside the repository (under the user's home directory), so shipping an automated configurator that both scaffolds the prompts and keeps them refreshed via `openspec update` eliminates error-prone manual steps and keeps openspec instructions synchronized across assistants.",2
+<!-- no existing specs to modify -->,2
+- `bun run habitat:check -- --json --tool grit-check`,2
+"- requirements define update preconditions, template refresh behavior, and slash-command refresh logic for claude code, cursor, and opencode.",2
+"- teams already rely on openspec to manage the slash-command surface area for claude, cursor, opencode, kilo code, and windsurf. leaving codex out forces them to manually copy/paste openspec guardrails into `~/.codex/prompts/*.md`, which drifts quickly and undermines the ""single source of truth"" promise of the cli.",2
+"- add codex to the `openspec init` tool picker with the same ""already configured"" detection we use for other editors, wiring an implementation that writes managed markdown prompts directly to codex's global directory (`~/.codex/prompts` or `$codex_home/prompts`) with openspec marker blocks.",2
+"- teach `openspec update` to refresh existing codex prompts in-place (and only when they already exist) in the global directory, updating both frontmatter and body.",2
+- docs: readme and changelog entries announcing codex slash-command support,2
+<!-- list new/modified capabilities. new capabilities should become specs/<capability>/spec.md. -->,2
+"- evaluate additional commands beyond the initial three (e.g., `/show-change`, `/validate-all`) based on user demand.",2
+"4. centralize templates: define command bodies once and reuse across tools; apply minimal per-tool wrappers (frontmatter, categories, filenames).",2
+- confirm the final cursor command file location for the targeted versions; fall back to markdown-only if cursor does not parse frontmatter.,2
+"- provide `generateall(projectpath, openspecdir)` for init and `updateexisting(projectpath, openspecdir)` for update.",2
+(none — no existing spec-level requirements are changing),2
+"- use markdown with optional yaml frontmatter for tool metadata (name/title, description, category/tags) when supported by the tool.",2
+use existing spec names from openspec/specs/. leave empty if no requirement changes. -->,2
+- hard-code slash command text per tool (rejected: duplicates content; increases maintenance).,2
+- migration: do not rename existing commands during `update`; apply new naming only on `init` (or via an explicit migrate step).,2
+<!-- existing capabilities whose requirements are changing (not just implementation).,2
+description: scaffold a new openspec change and validate strictly.,2
+- golden snapshots for generated files per tool (frontmatter + markers + body).,2
+developers use different coding agents and editors. having consistent slash commands across tools for the openspec workflow reduces friction and ensures a standard way to trigger the workflow. supporting both claude code and cursor now lays a foundation for future agents that introduce slash command features.,2
+- dependencies: no new runtime dependencies or peer dependency changes.,2
+- **breaking changes**: none - purely additive feature,2
+"- enable content filtering options (requirements only, no scenarios, specific requirement)",2
+"- add new `openspec spec` command with three subcommands: `show`, `list`, and `validate`",2
+- src/cli/index.ts (register new command),2
+- **affected specs**: none (new capability),2
+- package.json (add zod dependency),2
+"currently, openspec specs can only be viewed as markdown files. this makes programmatic access difficult and prevents integration with ci/cd pipelines, external tools, and automated processing.",2
+- add zod schemas for spec structure validation,2
+- implement json output capability for specs using heading-based parsing,2
+- update the `cli-validate` spec to codify the expectation that required sections are recognized regardless of line-ending style.,2
+"- reuse the normalized reader everywhere `markdownparser` is constructed to keep behavior consistent for validation, view, spec, and list flows.",2
+"- clarifies the spec so downstream work (e.g., cross-shell e2e plan) understands the non-negotiable behavior.",2
+- low: parser normalization touches shared code paths that parse specs and changes; need to ensure no regressions in other command consumers (mitigated by existing parser tests plus the new crlf fixtures).,2
+"windows users report that `openspec validate` raises “change must have a why section” even when the section exists (see github issue #77). the cli currently splits markdown on `\n` and compares headers without stripping `\r`, so files saved with crlf line endings keep a trailing carriage return in the header token. as a result the parser fails to detect `## why`/`## what changes`, triggering false validation errors and breaking the workflow on windows-default editors.",2
+"- normalize markdown content inside the parser so crlf and lone-cr inputs are treated as `\n` before section detection, trimming any carriage returns from titles and content comparisons.",2
+- restores correct validation behavior for windows editors without requiring manual line-ending conversion.,2
+- locks in the fix with targeted tests so future parser refactors keep cross-platform support.,2
+- add regression coverage that reproduces the failure (unit test around `parsechange` and a cli spawn/e2e test that writes a crlf change then runs `openspec validate`).,2
+- never reduce coverage threshold,2
+- strive to write code in packages and only consume it from apps,2
+_add steering notes here as the loop runs._,2
+- affected specs: `tmd-framework`,2
+"- consistency: align file names, visible slash names, and any frontmatter `id` (e.g., `id: openspec-apply`).",2
+- reduced operator confusion when skimming the top-level command list,2
+"- namespacing: categorize these under “openspec” and prefer unique ids (e.g., `openspec-proposal`) to avoid collisions.",2
+"- claude code: `.claude/commands/openspec/{proposal,apply,archive}.md`",2
+"- templates live in `templatemanager` with helpers that extract concise, authoritative snippets from `openspec/readme.md`.",2
+- update flow logs per-file results so users see exactly which slash files were refreshed.,2
+- guardrails: ask 1–2 clarifying questions if needed; follow minimal-complexity rules; use `pnpm` for node projects.,2
+"the following examples illustrate expected structure. if a tool does not support frontmatter, omit the yaml block and keep only the markers + body.",2
+"- claude (namespaced): `/openspec/proposal`, `/openspec/apply`, `/openspec/archive`.",2
+"- each command file must embed concise, step-by-step instructions sourced from `openspec/readme.md` (see template content section).",2
+- introduce `slashcommandconfigurator` to manage multiple files per tool.,2
+- avoid inserting markers into the yaml block to prevent parse errors.,2
+- archive – archive after deployment; update specs if needed.,2
+3. command file format and metadata:,2
+_(none — no existing spec-level requirements change)_,2
+...command body from shared template...,2
+"slash invocation: `/openspec-proposal` (flat, prefixed)",2
+- ensure nested directories are created.,2
+- marker placement tests: ensure markers never appear inside frontmatter; cover missing/duplicated marker recovery behavior.,2
+"- claude code: use namespacing in the slash itself for readability and grouping: `/openspec/proposal`, `/openspec/apply`, `/openspec/archive`.",2
+- openspec/specs/cli/spec.md,2
+- src/tui/state.rs,2
+- add 2 distinct game modes:,2
+this consolidated game replaces 15-30 individual games while maintaining full pedagogical coverage through 2 distinct modes.,2
+<!-- source_repo: nold-ai/specfact-cli-modules -->,2
+this change intentionally follows:,2
+- no new external dependencies,2
+approved-by: leo@leonardoacosta.dev,2

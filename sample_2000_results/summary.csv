@@ -1,0 +1,10 @@
+metric,value
+Total English proposals,70681.0
+Sample size,2000.0
+Repositories in sample,1213.0
+Duplicate proposals,13.0
+Unique proposal contents,1987.0
+Repeated lines,770.0
+Repeated lines across repositories,135.0
+Normalized repeated lines across repositories,159.0
+Average heading percentage,4.29

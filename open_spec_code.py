@@ -331,65 +331,22 @@ print(normalized_df.head(30))
 print("\nNumber of normalized cross-repository repeated lines:",
       len(normalized_df))
 
-# Identify potential boilerplate lines shared across repositories
+# Automatically identify potential textual boilerplate across repositories
 minimum_repos = 2
 
-potential_boilerplate_df = repo_df[
-    repo_df["number_of_repositories"] >= minimum_repos
+potential_boilerplate_df = normalized_df[
+    normalized_df["number_of_repositories"] >= minimum_repos
 ].copy()
 
-print("\nPotential textual boilerplate candidates:")
-print(potential_boilerplate_df.head(30))
+normalized_boilerplate_lines = set(potential_boilerplate_df["line"])
 
-# Save candidates for manual review
+print("\nPotential normalized textual boilerplate lines:",
+      len(normalized_boilerplate_lines))
+
 potential_boilerplate_df.to_csv(
     "sample_2000_results/potential_boilerplate_lines.csv",
     index=False
 )
-
-# Create a file for reviewing potential boilerplate lines
-review_file = Path("sample_2000_results/boilerplate_review.csv")
-
-if not review_file.exists():
-    review_df = potential_boilerplate_df.copy()
-    review_df["classification"] = "unreviewed"
-    review_df.to_csv(review_file, index=False)
-
-# Load manually reviewed boilerplate classifications
-review_df = pd.read_csv(review_file)
-
-# Keep classifications for lines in the updated analysis
-review_df = review_df[
-    review_df["line"].isin(repo_df["line"])
-].copy()
-
-print("\nReviewed candidates in updated analysis:", len(review_df))
-
-# Keep lines classified as template formatting or instructions
-reviewed_boilerplate = review_df[
-    review_df["classification"].isin([
-        "template_formatting",
-        "template_instruction"
-    ])
-]
-
-reviewed_lines = set(reviewed_boilerplate["line"])
-
-print("\nNumber of reviewed boilerplate lines:", len(reviewed_lines))
-
-# Count the number of lines in each classification
-classification_counts = review_df["classification"].value_counts()
-
-print("\nManual classification breakdown:")
-print(classification_counts)
-
-# Calculate percentage of candidates in each category
-classification_percentages = (
-    classification_counts / len(review_df)
-) * 100
-
-print("\nClassification percentages:")
-print(classification_percentages.round(2))
 
 # Structural boilerplate part:
 # Identify headings appearing in at least 50% of proposals (percentage can be tweaked)
@@ -401,15 +358,6 @@ for index, row in heading_df.iterrows():
 
 print("\nPotential structural boilerplate headings:")
 print(common_headings)
-
-# Textual boilerplate part:
-# Known template instructions and placeholders
-template_lines = [
-    "describe the background and motivation.",
-    "list the proposed changes at a high level.",
-    "- goal 1: ...",
-    "- goal 2: ..."
-]
 
 # Save analysis sample_2000_results to CSV files:
 # Bag-of-Words sample_2000_results
@@ -456,16 +404,6 @@ sample[["id", "repo_name", "file_path", "content_sha"]].to_csv(
     index=False
 )
 
-# Save manual classification breakdown
-classification_df = pd.DataFrame({
-    "count": classification_counts,
-    "percentage": classification_percentages.round(2)
-})
-
-classification_df.to_csv(
-    "sample_2000_results/classification_breakdown.csv"
-)
-
 # Compare normalized results with original exact-matching results
 original_normalized_lines = set()
 
@@ -493,55 +431,7 @@ new_normalized_df.to_csv(
     index=False
 )
 
-# Create a file for manually reviewing new normalized candidates
-normalized_review_file = Path(
-    "sample_2000_results/normalized_boilerplate_review.csv"
-)
-
-if not normalized_review_file.exists():
-    normalized_review_df = new_normalized_df.copy()
-    normalized_review_df["classification"] = "unreviewed"
-
-    normalized_review_df.to_csv(
-        normalized_review_file,
-        index=False
-    )
-
-# Load manually reviewed normalized candidates
-normalized_review_df = pd.read_csv(normalized_review_file)
-
-# Keep only candidates from the updated analysis
-normalized_review_df = normalized_review_df[
-    normalized_review_df["line"].isin(new_normalized_df["line"])
-].copy()
-
-print("\nNormalized classification breakdown:")
-print(normalized_review_df["classification"].value_counts())
-
-# Get normalized lines classified as boilerplate
-normalized_boilerplate_df = normalized_review_df[
-    normalized_review_df["classification"].isin([
-        "template_formatting",
-        "template_instruction"
-    ])
-]
-
-normalized_boilerplate_lines = set(normalized_boilerplate_df["line"])
-
-# Include normalized versions of reviewed boilerplate lines
-for line in reviewed_lines:
-    normalized_boilerplate_lines.add(normalize_line(line))
-
-for line in template_lines:
-    normalized_boilerplate_lines.add(normalize_line(line))
-
-# Combine known template lines and reviewed boilerplate lines
-textual_boilerplate_lines = set(template_lines)
-
-for line in reviewed_lines:
-    textual_boilerplate_lines.add(line)
-
-# Calculate combined boilerplate percentages
+# Calculate structural and textual boilerplate percentages
 final_results = []
 
 for index, row in sample.iterrows():
@@ -555,7 +445,6 @@ for index, row in sample.iterrows():
 
     for line in text.split("\n"):
         line = line.strip()
-        lower_line = line.lower()
 
         if line.startswith("#"):
             heading = line.lstrip("#").strip().lower()
@@ -563,9 +452,7 @@ for index, row in sample.iterrows():
             if heading in common_headings:
                 structural_words += len(tokenizer.tokenize(heading))
 
-        elif (lower_line in textual_boilerplate_lines or
-              normalize_line(line) in normalized_boilerplate_lines):
-
+        elif normalize_line(line) in normalized_boilerplate_lines:
             textual_words += len(tokenizer.tokenize(line))
 
     boilerplate_words = structural_words + textual_words

@@ -1,0 +1,10 @@
+metric,value
+Mean boilerplate percentage,3.292739808659184
+Median boilerplate percentage,2.4657534246575343
+Minimum boilerplate percentage,0.0
+Maximum boilerplate percentage,100.0
+Proposals with no detected boilerplate,122.0
+Proposals with 0–5% boilerplate,1789.0
+Proposals with >5–10% boilerplate,170.0
+Proposals with >10–20% boilerplate,28.0
+Proposals with >20% boilerplate,13.0

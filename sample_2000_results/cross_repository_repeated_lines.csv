@@ -1,0 +1,136 @@
+line,number_of_repositories
+<!-- no existing spec-level requirements are changing -->,4
+- `specs/cli-update/spec.md`,3
+<!-- no existing capabilities are being modified -->,3
+"- specs: `cli-init`, `cli-update`",3
+- `specs/cli-init/spec.md`,3
+this change must not:,2
+<!-- existing capabilities whose requirements are changing (not just implementation).,2
+- [ ] all existing tests pass,2
+(none — no existing spec-level requirements are changing),2
+use existing spec names from openspec/specs/. leave empty if no requirement changes. -->,2
+only list here if spec-level behavior changes. each needs a delta spec file.,2
+"if scope changes after proposal approval, update `proposal.md`, `design.md`,",2
+"`specs/**/*.md`, and `tasks.md` before implementation starts.",2
+_(none — no existing spec-level requirements change)_,2
+- enable openspec to generate and update custom slash commands for supported coding agents (claude code and cursor).,2
+"- claude (namespaced): `/openspec/proposal`, `/openspec/apply`, `/openspec/archive`.",2
+"- cursor (flat, prefixed): `/openspec-proposal`, `/openspec-apply`, `/openspec-archive`.",2
+"- create – scaffold a change (id, `proposal.md`, `tasks.md`, delta specs); validate strictly.",2
+- apply – implement an approved change; complete tasks; validate strictly.,2
+"- provide three slash commands aligned with openspec's workflow: proposal (start a change proposal), apply (implement), and archive.",2
+- share slash command templating between agents to make future extensions simple.,2
+developers use different coding agents and editors. having consistent slash commands across tools for the openspec workflow reduces friction and ensures a standard way to trigger the workflow. supporting both claude code and cursor now lays a foundation for future agents that introduce slash command features.,2
+"1. during `openspec init`, when a user selects a supported tool, generate slash command configuration for three openspec workflow stages:",2
+"- cursor: `.cursor/commands/{openspec-proposal,openspec-apply,openspec-archive}.md`",2
+- ensure nested directories are created.,2
+3. command file format and metadata:,2
+"- use markdown with optional yaml frontmatter for tool metadata (name/title, description, category/tags) when supported by the tool.",2
+"- place openspec markers around the body only, never inside frontmatter.",2
+"- keep the visible slash name, file name, and any frontmatter `name`/`id` consistently aligned (e.g., `proposal`, `openspec-proposal`).",2
+"- namespacing: categorize these under “openspec” and prefer unique ids (e.g., `openspec-proposal`) to avoid collisions.",2
+"4. centralize templates: define command bodies once and reuse across tools; apply minimal per-tool wrappers (frontmatter, categories, filenames).",2
+"5. during `openspec update`, refresh only existing slash command files (per-file basis) within markers; do not create missing files or new tools.",2
+- introduce `slashcommandconfigurator` to manage multiple files per tool.,2
+"- expose targets rather than a single `configfilename` (e.g., `gettargets(): array<{ path: string; kind: 'slash'; id: string }>`).",2
+"- provide `generateall(projectpath, openspecdir)` for init and `updateexisting(projectpath, openspecdir)` for update.",2
+- archive – archive after deployment; update specs if needed.,2
+"- each command file must embed concise, step-by-step instructions sourced from `openspec/readme.md` (see template content section).",2
+2. store slash command files per tool:,2
+"- claude code: `.claude/commands/openspec/{proposal,apply,archive}.md`",2
+- frontmatter (if present) goes first.,2
+- then `<!-- openspec:start -->` … body … `<!-- openspec:end -->`.,2
+- avoid inserting markers into the yaml block to prevent parse errors.,2
+- `init`: create all three files for the chosen tool(s) once; subsequent `init` runs are no-ops for existing files.,2
+- `update`: refresh only files that exist; skip missing ones without creating new files.,2
+- directory creation for `.claude/commands/openspec/` and `.cursor/commands/` is the configurator’s responsibility.,2
+"- claude code: use namespacing in the slash itself for readability and grouping: `/openspec/proposal`, `/openspec/apply`, `/openspec/archive`.",2
+"- cursor: use flat names with an `openspec-` prefix: `/openspec-proposal`, `/openspec-apply`, `/openspec-archive`. group via `category: openspec` when supported.",2
+"- consistency: align file names, visible slash names, and any frontmatter `id` (e.g., `id: openspec-apply`).",2
+- migration: do not rename existing commands during `update`; apply new naming only on `init` (or via an explicit migrate step).,2
+"- validate exact metadata/frontmatter supported by each tool version; if unsupported, omit frontmatter and ship markdown body only.",2
+- confirm the final cursor command file location for the targeted versions; fall back to markdown-only if cursor does not parse frontmatter.,2
+"- evaluate additional commands beyond the initial three (e.g., `/show-change`, `/validate-all`) based on user demand.",2
+- hard-code slash command text per tool (rejected: duplicates content; increases maintenance).,2
+- delay cursor support until its config stabilizes (partial accept): gate cursor behind a feature flag until verified in real environments.,2
+"- tool configuration formats may change, requiring updates to wrappers/frontmatter.",2
+- incorrect paths or categories can hide commands; add path existence checks and clear logging.,2
+- marker misuse (inside frontmatter) can break parsing; enforce placement rules in tests.,2
+- support additional editors/agents that expose slash command apis.,2
+- allow users to customize command names and categories during `openspec init`.,2
+- provide a dedicated command to regenerate slash commands without running full `update`.,2
+"the following examples illustrate expected structure. if a tool does not support frontmatter, omit the yaml block and keep only the markers + body.",2
+description: scaffold a new openspec change and validate strictly.,2
+...command body from shared template...,2
+slash invocation: `/openspec/proposal` (namespaced),2
+"slash invocation: `/openspec-proposal` (flat, prefixed)",2
+"templates should be brief, actionable, and sourced from `openspec/readme.md` to avoid duplication. each command body includes:",2
+- guardrails: ask 1–2 clarifying questions if needed; follow minimal-complexity rules; use `pnpm` for node projects.,2
+- per-tool adapters add only frontmatter and pathing; bodies come from shared templates.,2
+"- templates live in `templatemanager` with helpers that extract concise, authoritative snippets from `openspec/readme.md`.",2
+- update flow logs per-file results so users see exactly which slash files were refreshed.,2
+- markers must wrap only the markdown body contents:,2
+"- partial presence tests: if 1–2 files exist, `update` only refreshes those and does not create missing ones.",2
+- golden snapshots for generated files per tool (frontmatter + markers + body).,2
+"- pointers to `openspec show`, `openspec list`, and troubleshooting tips when validation fails.",2
+"- step list tailored to the workflow stage (proposal, apply, archive), including strict validation commands.",2
+_none — this extends existing capabilities._,2
+- logging tests: `update` reports per-file updates for slash commands.,2
+| risk | likelihood | impact | mitigation |,2
+- marker placement tests: ensure markers never appear inside frontmatter; cover missing/duplicated marker recovery behavior.,2
+"<!-- 1-2 sentences explaining the problem, opportunity, or user intent. -->",2
+<!-- bullet list of concrete changes. mark breaking changes with **breaking**. -->,2
+<!-- list new/modified capabilities. new capabilities should become specs/<capability>/spec.md. -->,2
+"<!-- affected code, apis, dependencies, systems, and relevant constitution.md / architecture.md / adr constraints such as required technologies, mcp/external systems, documentation, architecture, or verification rules. use variable names only; never include secret values. -->",2
+<!-- no existing specs to modify -->,2
+**status**: ready for review,2
+- clean separation of concerns,2
+- no new external dependencies.,2
+"- codex commands live outside the repository (under the user's home directory), so shipping an automated configurator that both scaffolds the prompts and keeps them refreshed via `openspec update` eliminates error-prone manual steps and keeps openspec instructions synchronized across assistants.",2
+"- teams already rely on openspec to manage the slash-command surface area for claude, cursor, opencode, kilo code, and windsurf. leaving codex out forces them to manually copy/paste openspec guardrails into `~/.codex/prompts/*.md`, which drifts quickly and undermines the ""single source of truth"" promise of the cli.",2
+"- codex (the vs code extension formerly known as codeium chat) exposes ""slash commands"" by reading markdown prompt files from `~/.codex/prompts/`. each file name becomes the `/command` users can run, with yaml frontmatter for metadata (`description`, `argument-hint`) and `$arguments` to capture user input. the workflow screenshot shared by kevin kern (""codex problem analyzer"") shows the format openspec should target so teams can invoke curated workflows straight from the chat palette.",2
+"- add codex to the `openspec init` tool picker with the same ""already configured"" detection we use for other editors, wiring an implementation that writes managed markdown prompts directly to codex's global directory (`~/.codex/prompts` or `$codex_home/prompts`) with openspec marker blocks.",2
+"- teach `openspec update` to refresh existing codex prompts in-place (and only when they already exist) in the global directory, updating both frontmatter and body.",2
+- document codex support alongside other slash-command integrations and add regression coverage that exercises init/update behaviour against a temporary global prompts directory via `codex_home`.,2
+- document codex's global-only discovery and that openspec writes prompts directly to `~/.codex/prompts` (or `$codex_home/prompts`).,2
+"- produce three codex prompt files—`openspec-proposal.md`, `openspec-apply.md`, and `openspec-archive.md`—whose content mirrors the shared slash-command templates while using yaml frontmatter (`description` and `argument-hint` fields) and `$arguments` to capture all arguments as a single string (matching the github copilot pattern and official codex specification).",2
+- tests: integration coverage for codex prompt scaffolding and refresh logic,2
+"- code: `src/core/config.ts`, `src/core/configurators/slash/*`, `src/core/templates/slash-command-templates.ts`, cli tool summaries, docs",2
+"- requirements cover init ux, directory scaffolding, ai tool configuration, and the existing slash-command support for claude code, cursor, and opencode.",2
+- docs: readme and changelog entries announcing codex slash-command support,2
+"- our `## modified` delta in `changes/.../specs/cli-init/spec.md` copies the full ""slash command configuration"" requirement (header, description, and all scenarios) before appending the new codex scenario so archiving will retain every prior scenario.",2
+"- requirements define update preconditions, template refresh behavior, and slash-command refresh logic for claude code, cursor, and opencode.",2
+"- the corresponding delta preserves the entire ""slash command updates"" requirement while adding the codex refresh scenario, ensuring the archive workflow replaces the block without losing the existing scenarios or the ""missing slash command file"" guardrail.",2
+- no runtime behavior changes.,2
+"the `/openspec:archive` slash command currently lacks argument support, forcing the ai to infer which change to archive from conversation context or by listing all changes. this creates a safety risk where the wrong proposal could be archived if the context is ambiguous or multiple changes exist. users expect to specify the change id explicitly, matching the behavior of the cli command `openspec archive <id>`.",2
+- add `$arguments` placeholder to the opencode archive slash command frontmatter (matching existing pattern for proposal command),2
+"- note: codex, github copilot, and amazon q already have `$arguments` for archive; claude/cursor/windsurf/kilocode don't support arguments",2
+- update archive command template steps to validate the specific change id argument when provided,2
+- `src/core/configurators/slash/opencode.ts` (add `$arguments` to archive frontmatter),2
+- `src/core/templates/slash-command-templates.ts` (archive template steps for argument validation),2
+- breaking: no - this is additive functionality that makes the command safer,2
+- affected specs: `cli-update` (slash command generation logic),2
+- user-facing: yes - opencode users will be able to pass the change id as an argument: `/openspec:archive <change-id>`,2
+- affected specs: `audio-overview` (new capability),2
+- no api or dependency changes,2
+**out of scope (tracked separately):**,2
+- **last synced status**: proposed,2
+- **breaking changes**: none - purely additive feature,2
+"currently, openspec specs can only be viewed as markdown files. this makes programmatic access difficult and prevents integration with ci/cd pipelines, external tools, and automated processing.",2
+"- add new `openspec spec` command with three subcommands: `show`, `list`, and `validate`",2
+- implement json output capability for specs using heading-based parsing,2
+- add zod schemas for spec structure validation,2
+"- enable content filtering options (requirements only, no scenarios, specific requirement)",2
+- **affected specs**: none (new capability),2
+- src/cli/index.ts (register new command),2
+- package.json (add zod dependency),2
+"windows users report that `openspec validate` raises “change must have a why section” even when the section exists (see github issue #77). the cli currently splits markdown on `\n` and compares headers without stripping `\r`, so files saved with crlf line endings keep a trailing carriage return in the header token. as a result the parser fails to detect `## why`/`## what changes`, triggering false validation errors and breaking the workflow on windows-default editors.",2
+"- normalize markdown content inside the parser so crlf and lone-cr inputs are treated as `\n` before section detection, trimming any carriage returns from titles and content comparisons.",2
+"- reuse the normalized reader everywhere `markdownparser` is constructed to keep behavior consistent for validation, view, spec, and list flows.",2
+- add regression coverage that reproduces the failure (unit test around `parsechange` and a cli spawn/e2e test that writes a crlf change then runs `openspec validate`).,2
+- update the `cli-validate` spec to codify the expectation that required sections are recognized regardless of line-ending style.,2
+- restores correct validation behavior for windows editors without requiring manual line-ending conversion.,2
+- locks in the fix with targeted tests so future parser refactors keep cross-platform support.,2
+"- clarifies the spec so downstream work (e.g., cross-shell e2e plan) understands the non-negotiable behavior.",2
+- low: parser normalization touches shared code paths that parse specs and changes; need to ensure no regressions in other command consumers (mitigated by existing parser tests plus the new crlf fixtures).,2
+- no new external dependencies,2
