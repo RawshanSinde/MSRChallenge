@@ -119,7 +119,10 @@ python scripts/tfidf_spec_files.py \
 ```
 
 TF-IDF removes English stopwords plus common specification boilerplate and
-file-format tokens such as `shall`, `must`, `md`, `ts`, and `json`.
+file-format tokens such as `shall`, `must`, `md`, `ts`, and `json`. With
+`--language en`, it also requires a minimum 0.85 Latin-letter ratio and limits
+TF-IDF terms to ASCII/Latin tokens to prevent non-English terms from leaking
+into the result.
 
 To compare the saved row-range runs:
 
@@ -129,6 +132,25 @@ python scripts/compare_tfidf_runs.py \
   tfidf_spec_files_english_rows_150_300.csv \
   tfidf_spec_files_english_rows_300_600.csv \
   --output tfidf_range_comparison.csv
+```
+
+For Parquet files that already contain a `content` column:
+
+```bash
+python scripts/tfidf_content_parquet.py \
+  --input english_proposals-2.parquet \
+  --sample-size 600 \
+  --sample-mode random \
+  --language en \
+  --output tfidf_english_proposals_2.csv
+
+python scripts/tfidf_content_parquet.py \
+  --input openspec_artifact_files.parquet \
+  --sample-size 600 \
+  --sample-mode stratified \
+  --group-column kind \
+  --language en \
+  --output tfidf_openspec_artifacts.csv
 ```
 
 To keep only confidently detected English documents in the sample:

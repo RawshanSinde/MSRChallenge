@@ -8,6 +8,7 @@ from collections import Counter
 import gzip
 import json
 import random
+import unicodedata
 from pathlib import Path
 
 import pandas as pd
@@ -54,6 +55,19 @@ DOMAIN_STOPWORDS = {
     "css",
     "sql",
 }
+
+
+def latin_letter_ratio(text: str) -> float:
+    normalized_text = unicodedata.normalize("NFKD", text)
+    letters = [character for character in normalized_text if character.isalpha()]
+    if not letters:
+        return 0.0
+    latin_letters = [
+        character
+        for character in letters
+        if character.isascii() and character.isalpha()
+    ]
+    return len(latin_letters) / len(letters)
 
 
 def load_rows(path: Path, start_row: int, end_row: int) -> pd.DataFrame:
@@ -370,6 +384,27 @@ def detect_languages(
     return detections
 
 
+def filter_english_documents(
+    texts: list[str],
+    target_language: str,
+    minimum_characters: int,
+    minimum_probability: float,
+    minimum_latin_ratio: float,
+) -> tuple[list[bool], list[tuple[str, float]], list[float]]:
+    detections = detect_languages(texts, minimum_characters)
+    latin_ratios = [latin_letter_ratio(text) for text in texts]
+    keep_rows = [
+        language == target_language
+        and probability >= minimum_probability
+        and latin_ratio >= minimum_latin_ratio
+        for (language, probability), latin_ratio in zip(
+            detections,
+            latin_ratios,
+        )
+    ]
+    return keep_rows, detections, latin_ratios
+
+
 def build_output(
     metadata: pd.DataFrame,
     texts: list[str],
@@ -380,6 +415,7 @@ def build_output(
         lowercase=True,
         strip_accents="unicode",
         stop_words=sorted(set(ENGLISH_STOP_WORDS) | DOMAIN_STOPWORDS),
+        token_pattern=r"(?u)\b[a-zA-Z][a-zA-Z0-9_]+\b",
         ngram_range=(1, 2),
         max_features=max_features,
     )
@@ -417,6 +453,9 @@ def build_output(
                 ]
                 output_row["language_probability"] = document_metadata[
                     "language_probability"
+                ]
+                output_row["latin_letter_ratio"] = document_metadata[
+                    "latin_letter_ratio"
                 ]
             output_rows.append(output_row)
 
@@ -503,6 +542,12 @@ def parse_args() -> argparse.Namespace:
         help="minimum non-whitespace characters required for detection",
     )
     parser.add_argument(
+        "--min-latin-ratio",
+        type=float,
+        default=0.85,
+        help="minimum ratio of Latin letters required for English documents",
+    )
+    parser.add_argument(
         "--max-features",
         type=int,
         default=None,
@@ -539,6 +584,8 @@ def parse_args() -> argparse.Namespace:
         parser.error("--min-language-probability must be between 0 and 1")
     if arguments.min_language_chars < 1:
         parser.error("--min-language-chars must be at least 1")
+    if not 0 <= arguments.min_latin_ratio <= 1:
+        parser.error("--min-latin-ratio must be between 0 and 1")
     if arguments.max_features is not None and arguments.max_features < 1:
         parser.error("--max-features must be at least 1")
 
@@ -581,7 +628,13 @@ def main() -> None:
     texts = [text_by_id.get(str(file_id), "") for file_id in metadata["file_url_sha16"]]
 
     if arguments.language is not None:
-        detections = detect_languages(texts, arguments.min_language_chars)
+        keep_rows, detections, latin_ratios = filter_english_documents(
+            texts,
+            arguments.language,
+            arguments.min_language_chars,
+            arguments.min_language_probability,
+            arguments.min_latin_ratio,
+        )
         metadata = metadata.copy()
         metadata["detected_language"] = [
             language for language, _ in detections
@@ -589,11 +642,7 @@ def main() -> None:
         metadata["language_probability"] = [
             probability for _, probability in detections
         ]
-        keep_rows = [
-            language == arguments.language
-            and probability >= arguments.min_language_probability
-            for language, probability in detections
-        ]
+        metadata["latin_letter_ratio"] = latin_ratios
         metadata = metadata.loc[keep_rows].reset_index(drop=True)
         texts = [text for text, keep in zip(texts, keep_rows) if keep]
         print(

@@ -10,18 +10,29 @@ import pandas as pd
 
 
 def summarize_run(path: Path, top_n: int) -> pd.DataFrame:
-    columns = ["file_url_sha16", "term", "tfidf_score"]
-    data = pd.read_csv(path, usecols=columns)
-    document_count = data["file_url_sha16"].nunique()
-    language_filter = "en" if "detected_language" in pd.read_csv(
+    header = pd.read_csv(path, nrows=0)
+    id_column = next(
+        (
+            column
+            for column in ["file_url_sha16", "id", "source_row_number"]
+            if column in header.columns
+        ),
+        None,
+    )
+    if id_column is None:
+        raise ValueError(f"No document identifier found in {path}")
+
+    data = pd.read_csv(
         path,
-        nrows=0,
-    ).columns else "none"
+        usecols=[id_column, "term", "tfidf_score"],
+    )
+    document_count = data[id_column].nunique()
+    language_filter = "en" if "detected_language" in header.columns else "none"
 
     summary = (
         data.groupby("term", as_index=False)
         .agg(
-            document_frequency=("file_url_sha16", "nunique"),
+            document_frequency=(id_column, "nunique"),
             mean_tfidf_score=("tfidf_score", "mean"),
             max_tfidf_score=("tfidf_score", "max"),
         )
