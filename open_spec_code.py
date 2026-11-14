@@ -8,12 +8,13 @@ from pathlib import Path
 proposal_df = pd.read_parquet("english_proposals.parquet")
 print("Number of English proposals:", len(proposal_df))
 
-# Folder to store analysis results
 Path("sample_2000_results").mkdir(exist_ok=True)
 
 # Get English stop words for text preprocessing
 nltk.download("stopwords")
 stop_words = stopwords.words("english")
+
+tokenizer = RegexpTokenizer(r'\w+')
 
 def process_text(text):
     # Convert text to lowercase and tokenize it
@@ -33,6 +34,13 @@ def process_text(text):
     ]
 
     return words
+
+# Normalize lines to compare text with minor formatting differences
+def normalize_line(line):
+    tokenizer = RegexpTokenizer(r'\w+')
+    words = tokenizer.tokenize(line.lower())
+
+    return " ".join(words)
 
 # Randomly select a sample of proposals
 sample = proposal_df.sample(n=2000, random_state=42)
@@ -145,7 +153,7 @@ print(heading_df.head(30))
 heading_percentages = []
 
 for text in sample["content"]:
-    total_words = len(text.split())
+    total_words = len(tokenizer.tokenize(text))
     heading_words = 0
 
     for line in text.split("\n"):
@@ -153,7 +161,7 @@ for text in sample["content"]:
 
         if line.startswith("#"):
             heading = line.lstrip("#").strip()
-            heading_words += len(heading.split())
+            heading_words += len(tokenizer.tokenize(heading))
 
     if total_words > 0:
         percentage = (heading_words / total_words) * 100
@@ -175,7 +183,7 @@ for text in sample["content"]:
         line = line.strip().lower()
 
         # Ignore headings and lines with fewer than 4 words
-        if len(line.split()) >= 4 and not line.startswith("#"):
+        if len(normalize_line(line).split()) >= 4 and not line.startswith("#"):
             lines.append(line)
 
     # Count each line once per proposal
@@ -216,7 +224,7 @@ for index, row in sample.iterrows():
         line = line.strip().lower()
 
         # Ignore headings and lines with fewer than 4 words
-        if len(line.split()) >= 4 and not line.startswith("#"):
+        if len(normalize_line(line).split()) >= 4 and not line.startswith("#"):
 
             if line not in line_repos:
                 line_repos[line] = set()
@@ -266,6 +274,63 @@ print("\nRepeated line breakdown:")
 print("Lines repeated only within repositories:", within_repo_lines)
 print("Lines repeated across repositories:", across_repo_lines)
 
+# Normalized repeated line analysis:
+normalized_line_repos = {}
+normalized_line_proposals = {}
+
+for index, row in sample.iterrows():
+    repo = row["repo_name"]
+    proposal_id = row["id"]
+    text = row["content"]
+
+    for line in text.split("\n"):
+        line = line.strip()
+
+        # Ignore Markdown headings
+        if line.startswith("#"):
+            continue
+
+        normalized_line = normalize_line(line)
+
+        # Ignore lines with fewer than 4 words
+        if len(normalized_line.split()) >= 4:
+
+            if normalized_line not in normalized_line_repos:
+                normalized_line_repos[normalized_line] = set()
+                normalized_line_proposals[normalized_line] = set()
+
+            normalized_line_repos[normalized_line].add(repo)
+            normalized_line_proposals[normalized_line].add(proposal_id)
+
+# Store normalized lines appearing across repositories
+normalized_counts = []
+
+for line in normalized_line_repos:
+    repo_count = len(normalized_line_repos[line])
+
+    if repo_count >= 2:
+        normalized_counts.append([
+            line,
+            len(normalized_line_proposals[line]),
+            repo_count
+        ])
+
+normalized_df = pd.DataFrame(
+    normalized_counts,
+    columns=["line", "number_of_proposals", "number_of_repositories"]
+)
+
+normalized_df = normalized_df.sort_values(
+    by="number_of_repositories",
+    ascending=False
+)
+
+print("\nNormalized lines repeated across repositories:")
+print(normalized_df.head(30))
+
+print("\nNumber of normalized cross-repository repeated lines:",
+      len(normalized_df))
+
 # Identify potential boilerplate lines shared across repositories
 minimum_repos = 2
 
@@ -292,6 +357,13 @@ if not review_file.exists():
 
 # Load manually reviewed boilerplate classifications
 review_df = pd.read_csv(review_file)
+
+# Keep classifications for lines in the updated analysis
+review_df = review_df[
+    review_df["line"].isin(repo_df["line"])
+].copy()
+
+print("\nReviewed candidates in updated analysis:", len(review_df))
 
 # Keep lines classified as template formatting or instructions
 reviewed_boilerplate = review_df[
@@ -330,53 +402,6 @@ for index, row in heading_df.iterrows():
 print("\nPotential structural boilerplate headings:")
 print(common_headings)
 
-# Calculate percentage of words in common template headings
-structural_percentages = []
-
-for text in sample["content"]:
-    total_words = len(text.split())
-    structural_words = 0
-
-    for line in text.split("\n"):
-        line = line.strip()
-
-        if line.startswith("#"):
-            heading = line.lstrip("#").strip().lower()
-
-            if heading in common_headings:
-                structural_words += len(heading.split())
-
-    if total_words > 0:
-        percentage = (structural_words / total_words) * 100
-        structural_percentages.append(percentage)
-
-average_structural = sum(structural_percentages) / len(structural_percentages)
-
-print("\nAverage potential structural boilerplate:",
-      round(average_structural, 2), "%")
-
-# Calculate percentage of words matching reviewed boilerplate lines
-reviewed_percentages = []
-
-for text in sample["content"]:
-    total_words = len(text.split())
-    boilerplate_words = 0
-
-    for line in text.split("\n"):
-        line = line.strip().lower()
-
-        if line in reviewed_lines:
-            boilerplate_words += len(line.split())
-
-    if total_words > 0:
-        percentage = (boilerplate_words / total_words) * 100
-        reviewed_percentages.append(percentage)
-
-average_reviewed = sum(reviewed_percentages) / len(reviewed_percentages)
-
-print("\nAverage reviewed boilerplate percentage:",
-      round(average_reviewed, 2), "%")
-
 # Textual boilerplate part:
 # Known template instructions and placeholders
 template_lines = [
@@ -385,36 +410,6 @@ template_lines = [
     "- goal 1: ...",
     "- goal 2: ..."
 ]
-
-# Calculate percentage of words in known template lines
-textual_percentages = []
-
-for text in sample["content"]:
-    total_words = len(text.split())
-    textual_words = 0
-
-    for line in text.split("\n"):
-        line = line.strip().lower()
-
-        if line in template_lines:
-            textual_words += len(line.split())
-
-    if total_words > 0:
-        percentage = (textual_words / total_words) * 100
-        textual_percentages.append(percentage)
-
-average_textual = sum(textual_percentages) / len(textual_percentages)
-
-print("\nAverage potential textual boilerplate:",
-      round(average_textual, 2), "%")
-
-# Calculate percentage not classified as boilerplate
-remaining_percentage = 100 - average_structural - average_textual
-
-print("\nPreliminary content breakdown:")
-print("Structural boilerplate:", round(average_structural, 2), "%")
-print("Textual boilerplate:", round(average_textual, 2), "%")
-print("Unclassified content:", round(remaining_percentage, 2), "%")
 
 # Save analysis sample_2000_results to CSV files:
 # Bag-of-Words sample_2000_results
@@ -428,7 +423,7 @@ heading_df.to_csv("sample_2000_results/heading_frequencies.csv", index=False)
 repeated_df.to_csv("sample_2000_results/repeated_lines.csv", index=False)
 repo_df.to_csv("sample_2000_results/cross_repository_repeated_lines.csv", index=False)
 
-# Store summary statistics
+# Save general dataset and repeated-line statistics
 summary_df = pd.DataFrame([
     ["Total English proposals", len(proposal_df)],
     ["Sample size", len(sample)],
@@ -437,16 +432,14 @@ summary_df = pd.DataFrame([
     ["Unique proposal contents", unique_count],
     ["Repeated lines", repeated_df.shape[0]],
     ["Repeated lines across repositories", repo_df.shape[0]],
-    ["Average heading percentage", round(average_percentage, 2)],
-    ["Structural boilerplate percentage", round(average_structural, 2)],
-    ["Textual boilerplate percentage", round(average_textual, 2)],
-    ["Reviewed boilerplate percentage", round(average_reviewed, 2)],
-    ["Unclassified content percentage", round(remaining_percentage, 2)]
+    ["Normalized repeated lines across repositories", len(normalized_df)],
+    ["Average heading percentage", round(average_percentage, 2)]
 ], columns=["metric", "value"])
 
-# Save summary statistics
-summary_df.to_csv("sample_2000_results/summary.csv", index=False)
-
+summary_df.to_csv(
+    "sample_2000_results/summary.csv",
+    index=False
+)
 # Save potential structural boilerplate headings
 common_headings_df = heading_df[
     heading_df["heading"].isin(common_headings)
@@ -472,3 +465,238 @@ classification_df = pd.DataFrame({
 classification_df.to_csv(
     "sample_2000_results/classification_breakdown.csv"
 )
+
+# Compare normalized results with original exact-matching results
+original_normalized_lines = set()
+
+for line in repo_df["line"]:
+    original_normalized_lines.add(normalize_line(line))
+
+new_normalized_df = normalized_df[
+    ~normalized_df["line"].isin(original_normalized_lines)
+].copy()
+
+print("\nNew repeated lines found after normalization:")
+print(new_normalized_df.head(30))
+
+print("\nNumber of newly identified normalized lines:",
+      len(new_normalized_df))
+
+# Save normalized repeated line results
+normalized_df.to_csv(
+    "sample_2000_results/normalized_repeated_lines.csv",
+    index=False
+)
+
+new_normalized_df.to_csv(
+    "sample_2000_results/new_normalized_candidates.csv",
+    index=False
+)
+
+# Create a file for manually reviewing new normalized candidates
+normalized_review_file = Path(
+    "sample_2000_results/normalized_boilerplate_review.csv"
+)
+
+if not normalized_review_file.exists():
+    normalized_review_df = new_normalized_df.copy()
+    normalized_review_df["classification"] = "unreviewed"
+
+    normalized_review_df.to_csv(
+        normalized_review_file,
+        index=False
+    )
+
+# Load manually reviewed normalized candidates
+normalized_review_df = pd.read_csv(normalized_review_file)
+
+# Keep only candidates from the updated analysis
+normalized_review_df = normalized_review_df[
+    normalized_review_df["line"].isin(new_normalized_df["line"])
+].copy()
+
+print("\nNormalized classification breakdown:")
+print(normalized_review_df["classification"].value_counts())
+
+# Get normalized lines classified as boilerplate
+normalized_boilerplate_df = normalized_review_df[
+    normalized_review_df["classification"].isin([
+        "template_formatting",
+        "template_instruction"
+    ])
+]
+
+normalized_boilerplate_lines = set(normalized_boilerplate_df["line"])
+
+# Include normalized versions of reviewed boilerplate lines
+for line in reviewed_lines:
+    normalized_boilerplate_lines.add(normalize_line(line))
+
+for line in template_lines:
+    normalized_boilerplate_lines.add(normalize_line(line))
+
+# Combine known template lines and reviewed boilerplate lines
+textual_boilerplate_lines = set(template_lines)
+
+for line in reviewed_lines:
+    textual_boilerplate_lines.add(line)
+
+# Calculate combined boilerplate percentages
+final_results = []
+
+for index, row in sample.iterrows():
+    proposal_id = row["id"]
+    repo = row["repo_name"]
+    text = row["content"]
+
+    total_words = len(tokenizer.tokenize(text))
+    structural_words = 0
+    textual_words = 0
+
+    for line in text.split("\n"):
+        line = line.strip()
+        lower_line = line.lower()
+
+        if line.startswith("#"):
+            heading = line.lstrip("#").strip().lower()
+
+            if heading in common_headings:
+                structural_words += len(tokenizer.tokenize(heading))
+
+        elif (lower_line in textual_boilerplate_lines or
+              normalize_line(line) in normalized_boilerplate_lines):
+
+            textual_words += len(tokenizer.tokenize(line))
+
+    boilerplate_words = structural_words + textual_words
+
+    if total_words > 0:
+        structural_percentage = (structural_words / total_words) * 100
+        textual_percentage = (textual_words / total_words) * 100
+        boilerplate_percentage = (boilerplate_words / total_words) * 100
+        unclassified_percentage = 100 - boilerplate_percentage
+
+        final_results.append([
+            proposal_id,
+            repo,
+            structural_percentage,
+            textual_percentage,
+            boilerplate_percentage,
+            unclassified_percentage
+        ])
+
+# Store final results in a DataFrame
+final_df = pd.DataFrame(
+    final_results,
+    columns=[
+        "proposal_id",
+        "repo_name",
+        "structural_percentage",
+        "textual_percentage",
+        "boilerplate_percentage",
+        "unclassified_percentage"
+    ]
+)
+
+print("\nFinal boilerplate results:")
+print(final_df.head(10))
+
+# Calculate average percentages across all proposals
+final_structural = final_df["structural_percentage"].mean()
+final_textual = final_df["textual_percentage"].mean()
+final_boilerplate = final_df["boilerplate_percentage"].mean()
+final_unclassified = final_df["unclassified_percentage"].mean()
+
+print("\nFinal average content breakdown:")
+print("Structural boilerplate:", round(final_structural, 2), "%")
+print("Textual boilerplate:", round(final_textual, 2), "%")
+print("Total detected boilerplate:", round(final_boilerplate, 2), "%")
+print("Unclassified content:", round(final_unclassified, 2), "%")
+
+# Save individual proposal results
+final_df.to_csv(
+    "sample_2000_results/final_boilerplate_percentages.csv",
+    index=False
+)
+
+# Save overall summary
+final_summary_df = pd.DataFrame([
+    ["Average structural boilerplate", final_structural],
+    ["Average textual boilerplate", final_textual],
+    ["Average total boilerplate", final_boilerplate],
+    ["Average unclassified content", final_unclassified]
+], columns=["metric", "percentage"])
+
+final_summary_df.to_csv(
+    "sample_2000_results/final_boilerplate_summary.csv",
+    index=False
+)
+
+# Analyze the distribution of boilerplate percentages
+median_boilerplate = final_df["boilerplate_percentage"].median()
+minimum_boilerplate = final_df["boilerplate_percentage"].min()
+maximum_boilerplate = final_df["boilerplate_percentage"].max()
+
+print("\nBoilerplate percentage distribution:")
+print("Mean:", round(final_boilerplate, 2), "%")
+print("Median:", round(median_boilerplate, 2), "%")
+print("Minimum:", round(minimum_boilerplate, 2), "%")
+print("Maximum:", round(maximum_boilerplate, 2), "%")
+
+# Count proposals with no detected boilerplate
+no_boilerplate = final_df[
+    final_df["boilerplate_percentage"] == 0
+]
+
+print("\nProposals with no detected boilerplate:", len(no_boilerplate))
+print("Percentage of sample:",
+      round((len(no_boilerplate) / len(final_df)) * 100, 2), "%")
+
+# Count proposals in different boilerplate percentage ranges
+range_0_to_5 = 0
+range_5_to_10 = 0
+range_10_to_20 = 0
+range_over_20 = 0
+
+for percentage in final_df["boilerplate_percentage"]:
+    if percentage <= 5:
+        range_0_to_5 += 1
+    elif percentage <= 10:
+        range_5_to_10 += 1
+    elif percentage <= 20:
+        range_10_to_20 += 1
+    else:
+        range_over_20 += 1
+
+print("\nBoilerplate percentage ranges:")
+print("0–5%:", range_0_to_5)
+print(">5–10%:", range_5_to_10)
+print(">10–20%:", range_10_to_20)
+print(">20%:", range_over_20)
+
+# Save distribution statistics
+distribution_df = pd.DataFrame([
+    ["Mean boilerplate percentage", final_boilerplate],
+    ["Median boilerplate percentage", median_boilerplate],
+    ["Minimum boilerplate percentage", minimum_boilerplate],
+    ["Maximum boilerplate percentage", maximum_boilerplate],
+    ["Proposals with no detected boilerplate", len(no_boilerplate)],
+    ["Proposals with 0–5% boilerplate", range_0_to_5],
+    ["Proposals with >5–10% boilerplate", range_5_to_10],
+    ["Proposals with >10–20% boilerplate", range_10_to_20],
+    ["Proposals with >20% boilerplate", range_over_20]
+], columns=["metric", "value"])
+
+distribution_df.to_csv(
+    "sample_2000_results/boilerplate_distribution.csv",
+    index=False
+)
+
+# Find proposals with the highest detected boilerplate percentages
+highest_boilerplate = final_df.sort_values(
+    by="boilerplate_percentage",
+    ascending=False
+)
+
+print("\nTop 10 proposals with highest detected boilerplate:")
+print(highest_boilerplate.head(10).to_string(index=False))
