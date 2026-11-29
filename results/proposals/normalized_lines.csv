@@ -1,0 +1,2874 @@
+line,number_of_files,number_of_repositories
+no existing specs to modify,187,132
+no existing spec level requirements are changing,125,92
+none no existing specs,88,81
+no new external dependencies,113,74
+no existing capabilities are being modified,100,72
+none no existing specs to modify,88,71
+no new dependencies required,78,65
+none no existing specs in openspec specs,70,65
+risk likelihood impact mitigation,96,59
+none no existing spec level behavior changes,64,57
+use existing spec names from openspec specs leave empty if no requirement changes,65,51
+existing capabilities whose requirements are changing not just implementation,66,51
+only list here if spec level behavior changes each needs a delta spec file,62,48
+no new external dependencies required,50,47
+_ none no existing spec level requirements change _,51,46
+none this is a greenfield project,45,45
+no existing spec level behavior changes,58,44
+none no existing spec level requirements change,51,44
+dependencies no new dependencies,55,43
+no breaking changes to existing functionality,59,42
+affected specs none new capability,54,40
+no backend changes required,49,39
+no new runtime dependencies,54,38
+_ none no existing spec level requirements are changing _,45,36
+_ none no existing specs _,40,36
+no api or dependency changes,40,35
+no existing spec level requirements change,47,35
+no new external dependencies are expected,41,34
+all existing tests pass,34,33
+none no existing spec level requirements are changing,36,32
+no new runtime dependencies are expected,50,31
+no database schema changes,41,31
+no existing capabilities to modify,35,29
+out of scope for this change,54,28
+_ none no existing spec level behavior changes _,30,28
+no production code changes,40,28
+no existing spec level requirement changes,29,27
+no new npm dependencies,40,27
+none no existing spec s requirements change,34,26
+none this is a new capability,29,26
+none greenfield project no existing specs,26,26
+none no existing spec requirements change,29,25
+_ none greenfield project _,25,25
+_ none no existing spec requirements change _,29,24
+no breaking changes purely additive,30,23
+dependencies none added or removed,30,22
+none this is a new project,22,22
+no breaking changes to existing apis,33,21
+out of scope deferred,29,20
+none no spec level behavior changes,24,20
+capabilities being introduced replace name with kebab case identifier e g user auth data export api rate limiting each creates specs name spec md,27,20
+dependencies no new external dependencies,24,20
+no new runtime dependency is expected,26,20
+breaking changes none additive only,35,20
+_ none no existing specs to modify _,24,19
+none this extends an existing capability,27,19
+no code changes documentation only,21,19
+none all changes modify existing capabilities,23,19
+explicitly out of scope,48,18
+existing name what requirement is changing,20,17
+none this is purely additive,21,17
+github workflows ci yml,17,17
+no breaking api changes,21,17
+no backend api changes,29,16
+no existing capabilities to modify this is a greenfield project,15,15
+none this is a greenfield project with no existing specs,15,15
+no existing capabilities are modified,17,15
+affected code none documentation only,125,15
+no api contract changes,17,14
+no external dependencies added,14,14
+no database schema changes required,16,14
+_ none no existing spec requirements are changing _,14,14
+no runtime behavior changes,43,14
+new file github workflows ci yml,14,14
+this section is the contract between proposal and specs phases,21,13
+1 review and approve this proposal,17,13
+_ none no existing specs are affected _,16,13
+none this extends existing capabilities,20,13
+github workflows release yml,14,13
+no changes to production code,18,13
+no breaking changes to existing code,13,13
+no existing specs are being modified,13,13
+no existing spec requirements are changing,22,13
+new project no existing code affected,12,12
+no application code changes,16,12
+no api changes no new dependencies no breaking changes,12,12
+none this is the first change no existing specs,12,12
+no code changes required,15,12
+no existing capabilities being modified,19,12
+risk impact likelihood mitigation,15,12
+dependencies no new dependencies required,14,12
+no database changes required,16,12
+database no schema changes,13,12
+none all changes extend existing capabilities,13,12
+none no spec level requirement changes,12,12
+no backend api changes required,12,11
+_none no existing spec level requirements are changing _,13,11
+no new third party dependencies,23,11
+no database migrations required,13,11
+_ none this extends an existing capability _,15,11
+none this is purely additive functionality,11,11
+name brief description of what this capability covers,11,11
+no api database or dependency changes,16,11
+no frontend changes required,13,11
+no breaking changes additive only,14,11
+none this is a new feature,12,11
+no backend changes no new dependencies,12,11
+no db schema changes,15,11
+dependencies no new packages,15,11
+non goals for this change,20,10
+no api changes no dependency changes no breaking changes,12,10
+affected specs documentation new capability,10,10
+dependencies no new runtime dependencies,14,10
+no api changes required,10,10
+risk probability impact mitigation,20,10
+none at this time,10,10
+_none greenfield project _,10,10
+_none no spec level behavior changes _,10,10
+none all capabilities are new,11,10
+no new npm dependencies required,14,10
+describe what will change be specific about new capabilities modifications or removals,10,10
+none no existing specs are changing,15,10
+no new dependencies no breaking changes,10,10
+none this change extends an existing capability,16,10
+no breaking changes to public api,13,10
+none this is the first change,10,10
+no api changes no new dependencies,14,10
+no existing code affected greenfield,9,9
+no external api or dependency changes,10,9
+none this is a bug fix,10,9
+none no existing spec requirements are changing,11,9
+this change introduces one new capability,9,9
+readme md full rewrite,9,9
+dependencies no new runtime dependencies expected,12,9
+explain the motivation for this change what problem does this solve why now,9,9
+no existing code affected greenfield project,9,9
+see tasks md for detailed implementation steps,12,9
+none no existing spec level behavior is changing,11,9
+no new npm packages required,14,9
+no existing spec level behavior is changing,9,9
+_none this extends existing capabilities _,11,9
+no code changes this is a documentation only change,9,9
+no new dependencies no api changes no breaking changes,15,9
+no new runtime dependencies expected,14,9
+affected code apis dependencies systems,10,9
+out of scope explicitly,15,9
+breaking changes none purely additive,10,9
+no code changes no api changes no dependency changes,12,9
+no new third party dependencies are expected,13,9
+no existing capability requirements are changing,10,9
+no existing specs in openspec specs nothing to modify,10,9
+_none no existing specs to modify _,12,9
+no code api or dependency changes,12,9
+none this is a bug fix not a new capability,11,8
+no new runtime dependency is required,14,8
+no breaking changes to existing commands,8,8
+no api or schema changes,10,8
+no api changes no breaking changes,9,8
+none no existing spec level behaviour changes,12,8
+all existing functionality preserved,8,8
+none this modifies an existing capability,8,8
+dependencies no new external dependencies expected,11,8
+out of scope deferred to follow up changes,12,8
+none this change extends existing capabilities,9,8
+implementation 2 3 days,9,8
+no api or data model changes,8,8
+_ none all changes modify existing capabilities _,11,8
+all existing tests continue to pass,9,8
+no new external dependencies expected,10,8
+no existing capabilities modified,11,8
+estimated effort 2 3 hours,8,8
+dependencies no new external dependencies required,9,8
+_ none this is a greenfield project _,8,8
+none extends existing capabilities,9,8
+assessed against the unbound force org constitution,16,7
+no existing specs in openspec specs,8,7
+unit and integration tests,9,7
+non goals explicitly out of scope,8,7
+no breaking changes are intended,7,7
+none this is the initial implementation,8,7
+none no existing specs are affected,12,7
+none no existing capability s requirements change,7,7
+no existing spec level capability requirements are changing,7,7
+clean separation of concerns,7,7
+none this is additive functionality,8,7
+no schema changes no new dependencies,11,7
+no new external dependencies are required,8,7
+no new runtime dependency,8,7
+no api or backend changes,9,7
+no backend or api changes,11,7
+none this is a new application,7,7
+npm run build passes,10,7
+none this change extends existing capabilities only,7,7
+breaking changes none new project,7,7
+no breaking changes to existing endpoints,9,7
+_ none this enhances an existing capability _,7,7
+no database migration required,8,7
+breaking none this is additive functionality,8,7
+none this change modifies existing capabilities only,7,7
+no existing spec level capabilities are changing,11,7
+_ no existing specs to modify _,9,7
+no new npm packages,7,7
+no existing specs are modified,8,7
+no breaking changes greenfield,7,7
+out of scope explicit non goals,13,7
+created 2025 11 10,14,6
+none this is greenfield,6,6
+none all changes are additive,6,6
+no new capabilities being introduced,9,6
+out of scope explicitly deferred,10,6
+no runtime code changes,22,6
+out of scope future work,9,6
+no source code changes,6,6
+apis no api changes,6,6
+no new dependencies or breaking changes,7,6
+risk impact probability mitigation,7,6
+no breaking changes purely additive feature,6,6
+no spec level requirement changes,6,6
+no breaking changes to existing api contracts,6,6
+affected code frontend only,7,6
+no new dependencies are expected,6,6
+implementation 2 3 hours,6,6
+none this is a purely additive change,6,6
+no new packages required,6,6
+dependencies no new dependencies expected,8,6
+all existing tests pass without modification,8,6
+no dependency changes are expected,6,6
+no existing specs are changing requirements,7,6
+6 all existing tests continue to pass,6,6
+estimated effort 4 6 hours,6,6
+no existing capabilities this is a greenfield project,6,6
+scope for this change,6,6
+no backend or api changes required,6,6
+no breaking changes to existing api,10,6
+no schema changes required,7,6
+no breaking changes greenfield project,6,6
+existing capabilities whose requirements are changing,6,6
+created 2026 01 21,13,6
+this creates several problems,6,6
+none no existing spec behavior changes,6,6
+no backend api or database changes,9,6
+dependencies no new npm packages required,6,6
+no new capabilities introduced,8,6
+no existing specs to modify openspec specs is empty,6,6
+this change is complete when,13,6
+none this is a net new feature,6,6
+created 2025 11 11,10,6
+no new dependencies expected,7,6
+affected specs none new capabilities,6,6
+no external dependencies required,6,6
+in scope out of scope,6,6
+_ none this extends existing capabilities _,7,6
+no spec level behavior changes,8,6
+_ none this change extends an existing capability _,7,6
+affected specs authentication new capability,6,6
+no breaking changes to the public api,7,6
+no existing specs require requirement level changes,7,6
+_none this change modifies existing capabilities only _,6,6
+capabilities being introduced replace name with kebab case identifier,5,5
+no backend api contract changes are expected,8,5
+total 4 5 days,5,5
+no api changes no dependency changes,8,5
+no existing specs change requirements,5,5
+none no existing specs to update,5,5
+_ none this change modifies existing capabilities _,5,5
+existing name what changes,5,5
+does this change produce machine parseable,5,5
+todo impacted packages apis external systems db migrations operations monitoring security performance,5,5
+no api or database changes,8,5
+this change does not,7,5
+scaffolded by uf vdev,5,5
+todo list existing spec units whose requirements change and describe what changes at requirement level in 1 2 lines,5,5
+affected docs readme md,8,5
+spec units must be lasting capability responsibility names not change names or task names,5,5
+no external api changes,6,5
+are components testable in isolation,5,5
+does this change verify observable side effects,5,5
+output does it maintain provenance metadata,5,5
+no external api or dependency changes are expected,7,5
+affected systems files or behaviors,5,5
+name reason for removal,5,5
+functionality does it avoid introducing mandatory,5,5
+no api changes no schema changes no new dependencies,5,5
+assessment pass n a,5,5
+communication does it maintain self describing,5,5
+how does this change affect artifact based,5,5
+none this is a new project with no existing specs,5,5
+does this change maintain standalone,5,5
+400 line budget risk high,6,5
+affected specs none existing new capability,5,5
+4 all existing tests pass,6,5
+total 4 5 hours,5,5
+none this change modifies existing capabilities,5,5
+none no existing specs to delta,5,5
+no application code changes required,5,5
+no existing capabilities are being modified at the spec level,5,5
+specific changes being proposed,5,5
+motivation for this change,5,5
+date 2026 05 24,8,5
+no existing openspec specs to modify,6,5
+breaking changes none additive feature,8,5
+no code changes required documentation only,5,5
+no public api changes,6,5
+none no existing specs in openspec specs yet,5,5
+no api routing or dependency changes,5,5
+no backend api or dependency changes,5,5
+dependencies no dependency changes,8,5
+_none no existing spec level requirements change _,5,5
+frontend no changes required,5,5
+none existing specs unchanged,5,5
+affected specs landing page new capability,6,5
+none this is a new feature addition,5,5
+none all changes modify existing specs,6,5
+none no existing specs yet,5,5
+no existing spec requirements change,5,5
+_none no existing specs are affected _,6,5
+none no existing specs to delta against,5,5
+no new external dependencies needed,5,5
+affected specs ci cd new capability,5,5
+affected specs deployment new capability,5,5
+no backend api changes expected,6,5
+no existing capabilities require requirement changes,6,5
+5 all existing tests pass,5,5
+responsive design for mobile and desktop,5,5
+this creates several issues,5,5
+no production code changes tests only,5,5
+no backend changes no api changes no new dependencies,5,5
+_none all changes modify existing capabilities _,6,5
+dependencies none no new packages,6,5
+out of scope here,5,5
+no api or frontend changes,7,5
+_ none no spec level behavior changes _,6,5
+none new capabilities only,6,5
+none no existing openspec capabilities are present,5,5
+_ none this modifies existing capabilities _,5,5
+contract between proposal and specs phases,5,5
+none this is a greenfield implementation,6,5
+this change depends on,15,5
+none all changes are modifications to existing capabilities,5,5
+none this is foundational,5,5
+the change is complete when,7,5
+_ none this is a bug fix _,6,5
+no breaking changes no new dependencies,5,5
+none extends an existing capability,6,5
+affected specs mcp server,18,5
+all changes are additive,7,5
+todo motivation describe the customer problem opportunity current pain and why now 1 2 short paragraphs,5,5
+must not describe implementation steps or task ordering here,5,5
+todo user operator facing changes list additions changes removals mark breaking changes with breaking,5,5
+no api changes no breaking changes no new dependencies,6,5
+breaking changes none purely additive feature,8,5
+this change is successful when,6,5
+none this change extends two existing capabilities,7,5
+_none this is a greenfield project _,5,5
+created 2026 01 19,5,5
+none no existing capability requirements are changing,5,5
+no breaking changes to existing tools,5,5
+no backend api or schema changes,6,5
+all unit tests pass,5,5
+affected specs cli interface,10,5
+no runtime behavior change,17,5
+this section lists impact areas only file by file implementation plans belong in design tasks,5,5
+_ none this change modifies an existing capability _,5,4
+affected code implementation stage,13,4
+no backend api database or dependency changes,4,4
+no requirement changes to existing capabilities,5,4
+breaking changes none this is additive functionality,4,4
+affected code none documentation only change,4,4
+no regression in existing functionality,4,4
+no breaking changes to existing commands or apis,5,4
+apis no external api changes,4,4
+none extending an existing capability,4,4
+breaking none additive changes only,6,4
+new requirements txt python dependencies,4,4
+in scope this change,4,4
+no api changes or breaking changes,4,4
+the change is successful when,4,4
+no other files affected,4,4
+out of scope deferred to follow ups,4,4
+no api schema or frontend changes,4,4
+npm run build succeeds,4,4
+no new dependencies or api changes,5,4
+no new nuget dependencies,5,4
+none no existing specs require changes,4,4
+this creates three problems,4,4
+no configuration changes required,4,4
+no api dependency or configuration changes,5,4
+retry logic with exponential backoff,4,4
+dependencies no new external dependencies are expected,7,4
+no existing capabilities to modify greenfield project,4,4
+no changes to application code,4,4
+none purely additive feature,5,4
+breaking changes none this is purely additive,4,4
+no breaking changes all existing functionality preserved,4,4
+no api dependency or behavioral changes,4,4
+none this change only modifies existing capabilities,5,4
+_ none this modifies an existing capability _,4,4
+out of scope deliberately deferred,5,4
+no external dependency changes,6,4
+created 2025 12 27,4,4
+none this is a documentation only change,5,4
+none this is a removal only change,4,4
+tailwind css for styling,4,4
+no breaking changes to existing components,4,4
+no api changes no backend changes no new dependencies,7,4
+breaking none additive change,10,4
+no existing specs have requirement level changes,4,4
+none no existing specs under openspec specs,4,4
+no new external dependency is expected,4,4
+new file github workflows release yml,4,4
+none this extends two existing capabilities,4,4
+no api changes no config changes no breaking changes,4,4
+no api or behavior changes,4,4
+_none no existing spec level behavior changes _,4,4
+none all changes refine existing capabilities,4,4
+existing tests continue to pass,4,4
+none no existing specs have requirement changes,4,4
+no api changes no database changes no breaking changes,4,4
+no existing capabilities are being modified at the requirements level,5,4
+out of scope for this change deferred to follow ups,4,4
+no code changes no dependency changes,4,4
+no code changes no dependency changes no api changes,4,4
+none no existing openspec specs,4,4
+none no existing specs exist yet,4,4
+no backend api contract changes,5,4
+affected specs project setup new capability,4,4
+no breaking changes to existing cli commands,4,4
+risk likelihood severity mitigation,4,4
+none no existing spec files,6,4
+out of scope deferred to later changes,6,4
+no new runtime dependency expected,4,4
+dependencies no new runtime dependency expected,4,4
+created 2025 11 06,4,4
+400 line budget risk medium,5,4
+user management new capability,4,4
+affected code and docs,10,4
+no existing spec level behavior changes required,4,4
+add test coverage for,4,4
+no new env vars,4,4
+out of scope deliberately,6,4
+real time collaboration features,4,4
+no existing capabilities are changing,4,4
+no code changes documentation only change,4,4
+no breaking changes additive feature only,4,4
+what does not change,4,4
+no new dependency is expected,5,4
+none all new capabilities,4,4
+affected specs cli new capability,5,4
+dependencies no new runtime or dev dependencies,8,4
+no existing capabilities have requirement changes,8,4
+new files github workflows release yml,4,4
+github workflows release yml new file,4,4
+created 2026 01 16,4,4
+breaking changes none documentation only,5,4
+none this is a standalone feature addition,4,4
+no new capabilities this is a bug fix,4,4
+none this is a bug fix not a requirement change,4,4
+this makes it difficult to,4,4
+none no existing specs in this repo,4,4
+_ none this change extends existing capabilities _,4,4
+none this refines an existing capability,4,4
+no new dependencies no api changes,6,4
+root package json scripts,5,4
+none no new capabilities introduced,4,4
+package json new dependency,4,4
+none no spec level requirements change,5,4
+readme md documentation updates,4,4
+none no existing specs change,6,4
+out of scope explicit,24,4
+no existing capabilities require specification changes,6,4
+this change does not affect,6,4
+no new capabilities are being introduced,4,4
+_ none existing specs are unaffected _,4,4
+none this is a refinement of an existing capability,4,4
+affected specs ui components new capability,6,4
+total 4 6 days,4,4
+none this is the first change openspec specs is empty,4,4
+gui or web interface,4,4
+no existing requirement changes,4,4
+backend app main py,9,4
+each creates specs name spec md,4,4
+the sdd spec agent reads this to know exactly which spec files to create or update,6,4
+none this extends an existing capability rather than introducing a new one,4,4
+dependencies no new runtime dependency is expected,5,4
+none no prior specs exist,4,4
+created 2025 11 02,8,4
+no existing code modified,4,4
+breaking changes none new capability,4,4
+no public api or dependency changes,5,4
+none this is the initial project setup,4,4
+no dependency changes expected,4,4
+todo list new spec units capability and a 1 line scope summary for each,4,4
+none no existing openspec specs to modify,4,4
+no database changes no new dependencies,5,4
+no backend api or data changes,3,3
+non goals out of scope for this change,3,3
+this proposal is complete when repository evidence shows,4,3
+none this is the first capability in the project,3,3
+none no existing spec files to delta,3,3
+none this is a greenfield app,3,3
+dependencies none uses existing infrastructure,4,3
+no new dependencies or external apis,3,3
+no database schema changes are required,4,3
+date 2026 06 08,4,3
+no changes to existing files,11,3
+no existing specs modified,4,3
+no new dependencies no breaking api changes,3,3
+no api dependency or architectural changes,3,3
+no breaking changes to user facing functionality,3,3
+delete local share gga bin gga ps1 or wherever installed the bash script remains untouched no code path changes on non windows systems revert resolver go changes and remove the embedded asset,3,3
+stale ps1 from a prior install low atomic write with content hash check existing pattern,3,3
+exit code not propagated low use lastexitcode and exit explicitly in shim,3,3
+arguments with spaces break invocation med use powershell args array expansion not string join,3,3
+git bash not installed on target machine med check at install time surface clear error message,3,3
+docs platforms md modified remove windows limitation note,3,3
+internal components gga install go modified maybe hook shim install into gga install flow,3,3
+internal installcmd resolver go modified add windows step write ps1 shim after install,3,3
+internal assets gga gga ps1 new powershell wrapper asset embedded,3,3
+modifying the upstream gga install script,3,3
+this proposal is complete when,6,3
+rewriting gga in a cross platform language,3,3
+adds a github actions workflow under github workflows,3,3
+_ none this change modifies existing capabilities only _,3,3
+supporting cmd batch bat deferred lower adoption,3,3
+propagate exit codes and pass all arguments verbatim to the underlying bash binary,3,3
+use atomic write with content equality check matching existing pattern to avoid stale wrapper issues,3,3
+detect windows in internal installcmd resolver go and install the ps1 wrapper alongside the bash script,3,3
+create internal assets gga gga ps1 a powershell shim that delegates to git bash,3,3
+see tasks md for detailed implementation checklist,3,3
+affected specs user management,3,3
+readme md update installation instructions,3,3
+no existing specs to modify this is a greenfield project,3,3
+database no schema change,4,3
+no existing specs need requirement changes,3,3
+date 2026 04 03,3,3
+no api backend or data model changes,3,3
+multi factor authentication mfa,3,3
+_none no existing specs _,3,3
+date 2026 05 16,3,3
+install is idempotent re running does not overwrite if content is unchanged,3,3
+date 2026 05 17,3,3
+exit codes from the underlying gga command are preserved,3,3
+all arguments including those with spaces are passed correctly,3,3
+database migrations for new tables,3,3
+gga runs from powershell on windows without manually invoking git bash,3,3
+no user facing behavior changes,3,3
+gga must have completed its own install before the shim is written,3,3
+no public api or dependency changes are expected,3,3
+gitbashpath must correctly resolve git bash on the target machine already implemented,3,3
+breaking changes none initial setup,3,3
+created 2025 11 14,3,3
+proposal review 1 day,3,3
+no rust code changes,5,3
+breaking changes none greenfield project,3,3
+none this is entirely new functionality,3,3
+no breaking changes all existing commands continue to work unchanged,3,3
+this is a greenfield project all capabilities are new,3,3
+all changes are additive and backward compatible,9,3
+no regressions in existing functionality,3,3
+not included in this change,3,3
+none this is a greenfield service,3,3
+error handling and validation,3,3
+readme md update documentation,3,3
+no new external packages,5,3
+this change must not,29,3
+no breaking changes purely additive functionality,3,3
+all existing tests continue to pass no regressions,3,3
+_ none all changes are modifications to existing capabilities _,3,3
+_ none no existing spec level behaviour changes _,3,3
+total 4 6 hours,3,3
+no breaking changes to existing packages,3,3
+adding new features or changing behavior,3,3
+breaking changes none additive,3,3
+error handling and retry logic,3,3
+separate follow up change,3,3
+chained prs recommended yes,3,3
+breaking changes none new functionality,8,3
+no schema migration changes,4,3
+none this is the first capability,3,3
+no go code changes,3,3
+changelog md unreleased entry,5,3
+affected specs specs cli spec md,8,3
+date 2026 07 03,4,3
+openspec validation passes for this change,4,3
+no api contract changes are expected,3,3
+_ none all changes extend existing capabilities _,4,3
+role based access control,3,3
+affected specs footer new capability,3,3
+none this change extends existing capabilities rather than introducing new ones,4,3
+affected specs release packaging,3,3
+none openspec specs is empty,3,3
+no backend api or data model changes,3,3
+easier onboarding for new contributors,4,3
+affected specs ui components,5,3
+no existing capabilities are modified by this change,4,3
+no database schema changes are expected,3,3
+none documentation only change,3,3
+created 2026 01 13,5,3
+_ none no existing specs are being modified _,3,3
+go vet reports no issues,4,3
+none extends existing capabilities only,5,3
+standardize artifact naming and architecture identifiers and generate sha 256 checksum files,3,3
+no existing spec level behaviour changes,3,3
+no api dependency or system changes,3,3
+none this hardens existing capabilities,3,3
+frontend src app tsx,3,3
+no existing specs have requirement changes,3,3
+affected specs none documentation only,3,3
+add windows msi artifacts in parallel with existing squirrel exe,3,3
+actions setup node v4 v6,3,3
+no runtime dependency changes are expected,4,3
+affected files readme md,3,3
+none internal refactoring only,4,3
+no breaking changes to public apis,3,3
+affected specs none internal refactoring only,3,3
+no runtime code api or dependency changes,3,3
+_ none this is a documentation only change _,3,3
+all tests passing unit integration e2e,3,3
+no existing specs to modify this is a greenfield openspec setup,3,3
+no business logic changes,3,3
+build system new capability,3,3
+none this is a bug fix within existing capabilities,3,3
+no database schema change,3,3
+breaking none purely additive,3,3
+no external library changes required,3,3
+out of scope v1,4,3
+this change introduces the following new capabilities,3,3
+new dependency supabase supabase js,3,3
+created 2026 01 22,4,3
+created 2026 01 24,3,3
+none no spec level behavior changes to existing capabilities,3,3
+no breaking changes to existing public api,3,3
+api endpoints for programmatic access,3,3
+add macos universal dmg while keeping x64 arm64 dmg outputs,3,3
+no manual intervention required,3,3
+add linux arm64 aarch64 builds producing deb rpm and appimage,3,3
+github workflows release please yml,4,3
+no api changes no database changes no frontend changes,4,3
+no behavioral changes no api changes no dependency changes,3,3
+github workflows test yml,3,3
+affected specs build system,8,3
+phase title this change,3,3
+date 2026 06 16,3,3
+this change introduces the following capabilities spec deltas,3,3
+none no prior specs exist in openspec specs,3,3
+none openspec specs is currently empty,3,3
+_none this is a bug fix not a new capability _,3,3
+_ none no existing specs change requirements _,3,3
+total 3 5 hours,3,3
+e project crack package json,3,3
+e project crack forge config ts,3,3
+_ none no existing spec level behavior is changing _,4,3
+capabilities being introduced each creates specs name spec md,3,3
+no api behavior changes,3,3
+affected specs vscode extension,3,3
+leave empty if no new capabilities,3,3
+dependencies no new external deps,3,3
+affected specs e2e testing new capability,3,3
+current release artifacts only cover part of the required architectures and formats this does not meet demand for linux arm64 macos universal and windows msi and it lacks consistent naming and sha 256 checksum outputs aligned with distribution requirements,3,3
+affected code documentation files only no code changes,3,3
+no changes to application source code,3,3
+research openspec specs before filling this in,3,3
+specs md and tasks md before implementation starts,119,3
+no db schema migration,3,3
+created 2025 11 24,3,3
+npm run lint passes,3,3
+npm run typecheck passes,5,3
+implement retry logic with exponential backoff,3,3
+created 2026 01 03,3,3
+apis no public api changes,3,3
+implementation 1 2 hours,4,3
+apis no public runtime api changes,3,3
+none this is additive,3,3
+none this is foundational infrastructure,3,3
+_none this is a greenfield project with no existing specs _,3,3
+scaffolded by uf vv0 6 1,3,3
+dependencies no new third party dependencies expected,4,3
+new github workflows ci yml,3,3
+none no spec level requirement changes to existing capabilities,3,3
+add a dockerignore to keep the image lean,3,3
+none there are no existing specs in openspec specs,4,3
+none no existing openspec capabilities are present in openspec specs,3,3
+no production code changes test only,3,3
+none this is a purely additive feature,3,3
+contract for sdd spec,3,3
+none there are no existing openspec capabilities in this repository yet,3,3
+none greenfield no existing specs,3,3
+no cli flag changes,3,3
+estimated 2 3 days,3,3
+no api or dependency changes required,3,3
+no breaking changes to existing interfaces,3,3
+if scope changes after proposal approval update proposal md design md,118,3
+schema or migration changes,3,3
+new dev dependency playwright test,3,3
+breaking changes none this is purely additive functionality,3,3
+affected specs mcp server new capability,3,3
+get health health check,3,3
+all tests pass with 90 coverage,3,3
+no existing code is affected greenfield,3,3
+affected specs logging new capability,3,3
+created 2025 11 09,3,3
+gga s bash script has no file extension making it unexecutable by powershell on windows users running powershell as their primary shell must manually invoke git bash to use gga this adds friction and breaks the install once works everywhere promise for windows users,3,3
+no api surface changes no new dependencies,3,3
+rate limiting on auth endpoints,3,3
+go test passes with zero failures,3,3
+files expected to change,3,3
+all existing tests must continue to pass,3,3
+project conventions openspec project md,3,3
+_none this change modifies existing capabilities _,3,3
+backend no changes required,3,3
+no console errors or warnings,4,3
+no backend changes required endpoint already exists,3,3
+no api dependency or breaking changes,3,3
+_ none no existing specs change _,3,3
+no backend api change,4,3
+testing validation 1 2 hours,3,3
+no db migration required,3,3
+this creates two problems,3,3
+no dependency changes no new packages required,4,3
+out of scope follow ups,3,3
+no existing spec level requirements change this is purely additive infrastructure,3,3
+date 2026 02 02,3,3
+users will be able to,3,3
+no api routing or data layer changes,3,3
+testing validation 1 hour,3,3
+total 6 8 hours,3,3
+date 2026 06 23,3,3
+specs openspec specs frontend architecture spec md,8,3
+tests tests integration test_proxy_websocket_responses py,3,3
+no api or database schema changes,3,3
+affected specs none tooling only change,4,3
+no existing specs require changes,6,3
+ci cd pipeline setup,3,3
+frontend only no backend changes,3,3
+existing tests pass without modification,3,3
+affected specs project management,5,3
+none no existing spec changes,3,3
+total 2 3 days,3,3
+no database schema changes needed,3,3
+no new crate dependencies required,7,3
+affected specs infrastructure new capability,3,3
+none no existing specs change their requirements,4,3
+none no existing openspec specs are present,8,3
+_ none no existing spec behavior changes _,3,3
+no external api dependencies,3,3
+no backend changes all changes are frontend only,3,3
+estimated effort 5 7 days,3,3
+no breaking changes this is purely additive,3,3
+none new capability only,3,3
+none this modifies existing capabilities,3,3
+apis no backend api changes,3,3
+no regression in functionality,3,3
+none existing capabilities unchanged,3,3
+component change required details,10,3
+no existing spec s requirements change,4,3
+no existing capability specs are changing,3,3
+status ready for spec,3,3
+ci cd pipeline configuration,3,3
+dependencies no new packages required,3,3
+all existing functionality remains intact,4,3
+see tasks md for detailed task breakdown,3,3
+no data migration required,3,3
+7 all existing tests pass,3,3
+no third party dependencies,5,3
+created 2025 11 16,5,3
+loading and error states,4,3
+docs reference cli md,5,3
+estimated effort 3 4 hours,3,3
+estimated effort 1 2 hours,3,3
+adds github actions workflow files under github workflows,3,3
+author claude ai assistant,4,3
+no database migration is expected,3,3
+no changes to existing code apis or dependencies,5,3
+two factor authentication 2fa,3,3
+created 2026 01 04,3,3
+non goals this change,7,3
+status ready for review,6,3
+date 2026 05 29,3,3
+no dependency changes no api changes,3,3
+dependencies no new package dependencies expected,4,3
+this change does not include,3,3
+documentation 0 5 day,4,3
+none this change is self contained,4,3
+tsc noemit passes with zero errors,3,3
+this change builds upon,3,3
+new file github workflows deploy yml,3,3
+old name new name,3,3
+affected specs chat ui new capability,5,3
+documentation 0 5 days,3,3
+out of scope tracked separately,3,3
+this makes it harder to,3,3
+affected specs web ui,76,3
+frontend only no backend or api changes,6,3
+this change aims to,3,3
+none this is a test only change,3,3
+no broad ui redesign,3,3
+no new external package dependencies,3,3
+lighthouse accessibility score 90,3,3
+testing 1 2 hours,3,3
+affected specs project structure,6,3
+frontend only no backend changes required,3,3
+no existing specs in openspec specs to modify,3,3
+no new dependencies introduced,3,3
+no api schema or backend changes,4,3
+see tasks md tasks md for detailed task breakdown,3,3
+no database api or dependency changes,3,3
+_ none no existing specs in openspec specs _,3,3
+none both touched capabilities already exist,3,3
+created 2026 01 09,4,3
+6 all existing tests pass,5,3
+modified files readme md,3,3
+readme md complete rewrite,3,3
+none additive change only,3,3
+no breaking changes to existing services,3,3
+_ none this is the initial implementation _,3,3
+implementation 1 2 days,3,3
+no new api endpoints,4,3
+no external dependencies affected,3,3
+created 2025 11 04,3,3
+todo confirm the capability prefix for scenario ids and requirement reference ids derived from each spec unit e g user mgmt s001 user mgmt r001,3,3
+existing capability todo which requirements change and how observable behavior api data constraints or response differences,3,3
+capability todo scope covering user facing behavior apis data constraints errors notifications and non functional concerns as relevant,3,3
+good architecture timeline account,3,3
+bad setup project migrate backend cleanup ui,3,3
+bad replace packages frontend public app with sveltekit,3,3
+good public frontend is served via sveltekit ssr,3,3
+none first change no existing specs,3,3
+no breaking changes to existing behavior,3,3
+breaking changes none new functionality only,3,3
+none all clarifications received from user,6,3
+no new go module dependencies,4,3
+affected code areas expected,3,3
+affected specs new capabilities,3,3
+none no spec level behaviour changes,3,3
+review budget 400 changed lines per pr,3,3
+_ no existing specs to modify openspec specs is empty _,3,3
+pre commit config yaml,4,3
+affected code github workflows ci yml,3,3
+src app app tsx,3,3
+no existing files modified,6,3
+no code changes no breaking changes,3,3
+no breaking changes to functionality,4,3
+this proposal requires approval before implementation begins,3,3
+affected code apply stage,9,3
+none no existing spec files to delta against,4,3
+dependencies no external dependency changes,3,3
+derive this proposal from the owner confirmed intent md do not reinterpret the request here,3,3
+src index ts or equivalent bootstrap path,2,2
+add tests that validate quoted environment variables from non env sources are handled consistently,2,2
+define bootstrap ordering requirements so sanitization runs after env loading and before application modules consume environment variables,2,2
+add a generic environment sanitization step during application bootstrap so runtime modules read normalized process env values,2,2
+quoted environment variables from docker compose shell exports and other host managed environments can reach the application with literal surrounding quotes this causes configuration values and directly read runtime environment variables to be misparsed silently disabled or rejected by downstream libraries github issue 353 is one concrete example but the failure mode is generic across startup and integration paths,2,2
+user config files existing document maxsize will be silently ignored breaking change,2,2
+test files for above,2,2
+src scraper pipelines documentpipeline ts update config access path,2,2
+src cli commands config ts add get set subcommands,2,2
+src utils config ts restructure defaults schema add generic env var mapping,2,2
+affected specs new configuration capability,2,2
+existing config command no subcommand continues to print the full config,2,2
+add config set path value cli subcommand to persist config changes to file,2,2
+chained prs recommended no,2,2
+no api or configuration changes,3,2
+src scraper strategies webscraperstrategy test ts tests for probe md fallback and content negotiation,2,2
+new src scraper utils llmstxtparser test ts tests,2,2
+new src scraper utils llmstxtparser ts parser,2,2
+src scraper fetchers accept header addition for content negotiation content type handling,2,2
+src scraper types ts queueitem extension,2,2
+src scraper strategies basescraperstrategy ts minor handle additional seed urls,2,2
+src scraper strategies webscraperstrategy ts probe logic md preference in processitem,2,2
+affected specs new capability llmstxt discovery no existing specs modified,2,2
+queueitem extension queueitem gains an optional fromllmstxt flag so processitem knows which pages to try md variants for,2,2
+separately cloudflare s markdown for agents https blog cloudflare com markdown for agents introduces server side content negotiation when a client sends accept text markdown supporting servers convert html to markdown on the fly this is complementary to the md url convention and benefits all web scraped pages not just those discovered via llms txt cloudflare reports 80 token reduction compared to raw html,2,2
+bfs crawling from a root url is noisy it discovers nav bars blog posts changelogs and marketing pages that aren t useful documentation the llms txt specification https llmstxt org is an emerging standard where websites provide a curated llms txt markdown file listing the most important pages for llm consumption by automatically detecting and using this file during scraping we can produce higher quality indexes with less user configuration additionally the spec proposes that pages offer clean markdown at url md which would bypass our html to markdown conversion and yield better chunks,2,2
+related issue github 353,2,2
+no api changes no server changes,2,2
+the following are explicitly not included in this change,3,2
+created 2026 02 03,2,2
+none this is a removal not a new capability,2,2
+is byte identical to today,2,2
+no backend changes no schema changes no new dependencies,3,2
+no backend or frontend changes,2,2
+github dependabot yml new,2,2
+affected specs documentation site,3,2
+github workflows ci yml new ci workflow,2,2
+out of scope intentionally,3,2
+repo wake name resume hibernated repo,2,2
+repo hibernate name pause all agents preserve state,2,2
+repo status name comprehensive status with agents prs messages health,2,2
+repo start name start all agents supervisor merge queue workspace,2,2
+add new repo subcommands for complete lifecycle management,2,2
+users must manually orchestrate these operations leading to inconsistent states,2,2
+5 clean orphaned resources for a specific repo,2,2
+4 refresh all worktrees atomically,2,2
+3 hibernate a repo pause agents without losing state,2,2
+2 get comprehensive status of all repo activity,2,2
+1 start a full repo session supervisor merge queue workspace,2,2
+there s no unified way to,2,2
+agents spawn for persistent agents,2,2
+worker create list rm for individual workers,2,2
+daemon start stop for the global daemon,2,2
+repo init list rm for basic repo tracking,2,2
+when available also leverage refresh_token token_expires_at to proactively refresh and rotate tokens inside the dashboard page context without persisting refresh tokens in extension storage,2,2
+implement sub2api account auto detect using sub2api dashboard localstorage keys auth_user auth_token to populate username userid and accesstoken jwt access token,2,2
+out of scope explicitly deferred to follow up changes,2,2
+affected code non exhaustive,2,2
+improve code readability and maintainability,2,2
+dependencies tui requires new dependency bubbletea or similar,2,2
+affected specs new capability repo lifecycle,2,2
+websocket stream to websocket server,2,2
+tui interactive terminal ui,2,2
+format yaml yaml output,2,2
+format json machine readable json,2,2
+format text default human readable,2,2
+add output format options to all commands,2,2
+repo clean name clean orphaned resources for repo,2,2
+repo refresh name sync all worktrees with main branch,2,2
+add a global balance history preference to control this capability disabled by default,2,2
+capture timestamp source refresh vs scheduled capture,2,2
+today outcome consumption today_quota_consumption from consume logs,2,2
+today income today_income from recharge system logs,2,2
+current remaining quota balance quota,2,2
+persist a lightweight daily snapshot per account in local storage capturing,2,2
+separately issue 369 shows that some balance changes may bypass the existing today income computation even if we do not solve that in this change having a daily history baseline is a necessary foundation for future accuracy improvements and troubleshooting,2,2
+external dependencies none expected reuse existing fetch temp window content script infrastructure to read localstorage in a site context,2,2
+affected areas site type constants detection account auto detect api service overrides account refresh health status handling docs i18n and unit tests,2,2
+sub2api jwt account support sub2api site type accounts using dashboard access tokens localstorage backed to fetch and refresh remaining balance via api v1 auth me with best effort token re sync and refresh token assisted access token refresh when available and no check in functionality,2,2
+add tests covering sub2api response parsing balance conversion token re sync retry flow and refresh token aware token refresh behavior,2,2
+add adjust user facing documentation and localized ui copy for sub2api setup expectations must be logged in to the dashboard,2,2
+improve refresh resilience by re syncing sub2api auth state from a matching origin tab or temp window context on http 401 retry once then surface a clear health warning when the user must log in again,2,2
+enforce dashboard access token auth behavior for sub2api accounts no api key only mode because the required balance endpoint is session authenticated,2,2
+date 2026 05 15,2,2
+date 2026 05 18,3,2
+none can be implemented independently,2,2
+add deployment scripts and documentation,2,2
+_ none greenfield _,2,2
+none pure refactor no behavior change,2,2
+no application code affected,2,2
+none no specs exist yet,2,2
+backend app config py,3,2
+ruff for linting and formatting,2,2
+no new python dependencies required,3,2
+skills invocable skills are directly invocable as commands,2,2
+adapter command files are generated through a command adapter,2,2
+add an optional field in tool metadata to describe how a tool exposes commands,2,2
+this is more than a prompt ux issue because non interactive and ci flows bypass interactive guidance we need a capability aware model in core generation logic,2,2
+tools without adapters skip command generation,2,2
+delivery commands can remove skills,2,2
+today this creates a behavior gap,2,2
+openspec currently assumes command delivery maps directly to command adapters that assumption does not hold for all tools,2,2
+command surface capability adapter skills invocable none,3,2
+delivery mode both skills commands,3,2
+install scope global project,3,2
+no spec level requirement changes to existing capabilities,2,2
+create github workflows release yml,2,2
+github workflows deploy yml,3,2
+date 2026 05 19,2,2
+non interactive flow fail with deterministic error listing incompatible tools and supported alternatives,2,2
+interactive flow show clear compatibility note before confirmation,2,2
+before writing removing artifacts validate selected configured tools against delivery mode,2,2
+none fail fast with clear error,2,2
+skills invocable generate or keep if up to date skills as command surface do not remove them,2,2
+adapter generate commands remove skills,2,2
+remove adapter generated command files,2,2
+none no artifact action may emit compatibility warning,2,2
+generate command files only for adapter tools,2,2
+generate skills for all tools with skillsdir including skills invocable,2,2
+tool command surface capability,2,2
+global delivery both skills commands,2,2
+update init and update to compute effective artifact actions per tool from,2,2
+capability values use kebab case string tokens for consistency with serialized metadata conventions,2,2
+field should be optional default behavior is inferred from adapter registry presence tools with a registered adapter resolve to adapter tools with no adapter registration and no explicit annotation resolve to none,2,2
+none no openspec command surface,2,2
+this change is intended to stack safely with simplify skill installation by introducing additive capability specific requirements for init update,2,2
+test core init test ts and test core update test ts add coverage for skills invocable behavior and mixed tool delivery scenarios,2,2
+docs supported tools md and docs cli md document delivery behavior and compatibility notes,2,2
+src core shared tool detection ts include capability aware detection so skills invocable tools remain detectable under delivery commands and none tools are excluded from command surface artifact detection,2,2
+src core update ts capability aware sync removal planning compatibility validation summary messaging,2,2
+src core init ts capability aware generation removal planning compatibility validation summary messaging,2,2
+src core command generation registry ts or shared helper capability inference from adapter presence,2,2
+supported tools docs documents command surface semantics for non adapter tools,2,2
+cli update delivery sync becomes tool capability aware with consistent compatibility validation and messaging,2,2
+cli init delivery handling becomes tool capability aware with preflight compatibility validation,2,2
+tool command surface capability model that classifies tools as adapter skills invocable or none to drive delivery behavior,2,2
+implementation tests should cover mixed tool matrices to ensure deterministic behavior when both changes are active,2,2
+when combined with add global install scope init update planning must compose,2,2
+explicit error path for tools with no command surface under delivery commands,2,2
+ensure cli docs and supported tools docs reflect effective behavior,2,2
+update summaries to show effective delivery outcomes per tool for example when commands mode still installs skills for skills invocable tools,2,2
+services read token inventories via existing per site apis and optionally create a default token for sites without tokens,2,2
+ui new modal dialog under components with entry points under key management token actions plus i18n strings in locales,2,2
+treat exported content as sensitive api keys in plaintext add ui warnings and avoid logging secrets,2,2
+readme md installation instructions,2,2
+modified files clinerules workflows openspec md moved from clinerules openspec md,2,2
+affected code src core configurators slash cline ts test files readme md,2,2
+breaking existing cline users will need to re run openspec init to get the corrected workflow files,2,2
+update readme md documentation to reflect workflows instead of rules,2,2
+update all tests to expect the correct workflow file locations,2,2
+update clineslashcommandconfigurator to use clinerules workflows paths instead of clinerules paths,2,2
+the cline implementation was architecturally incorrect according to cline s official documentation cline uses workflows for on demand automation and rules for behavioral guidelines the openspec slash commands are procedural workflows scaffold implement archive not behavioral rules so they should be placed in clinerules workflows instead of clinerules,2,2
+affected specs cli init new tool option,2,2
+if this change merges first add global install scope should be rebased to preserve section 5 composition rules install scope delivery mode command surface capability without overriding capability aware command surface outcomes,2,2
+if add global install scope merges first this change should be rebased to compose capability aware behavior on top of scope resolved path decisions from that change,2,2
+if this change merges first the simplify skill installation branch should be rebased to avoid re introducing a global commands only means no skills for all tools assumption,2,2
+if simplify skill installation merges first this change should be rebased and keep the capability aware rule as the source of truth for delivery commands behavior on skills invocable tools,2,2
+this approach has several limitations,2,2
+add a sub2api api implementation that fetches the current user and balance from get api v1 auth me using a jwt stored as the account accesstoken converting sub2api s usd balance into the extension s internal quota units,2,2
+add a new site type identifier sub2api that can be selected in the account dialog and can be auto detected where possible,2,2
+tests add update unit tests to ensure the toggle hides ui and prevents today cashflow network requests,2,2
+preferences storage new preference flag defaults migration,2,2
+services account refresh pipeline and api service implementations that currently fetch today usage income from logs,2,2
+ui popup balance summary and account list rows headers that show today consumption income any related totals sorting ui,2,2
+today cashflow disable users can turn off today cashflow consumption income display and the underlying data fetching logic while keeping check in related features usable,2,2
+backward compatibility existing users keep current behavior by default feature remains enabled unless the user turns it off,2,2
+any dependent aggregates sorts that rely on today consumption income adjust accordingly e g hidden disabled or treated as zero to avoid misleading stale values,2,2
+manual automatic refresh flows skip fetching today usage income data and only fetch what s still needed e g quota balance and check in related requests,2,2
+ui sections that show today consumption income are hidden or replaced with a minimal placeholder e g popup summary account list,2,2
+add a persisted user preference to disable today cashflow today consumption outcome today income display across the extension ui,2,2
+security exported files contain api keys in plaintext ux must clearly communicate risk and code must not log credentials,2,2
+no api contract changes request response shapes are unchanged,2,2
+none this is a bug fix to existing behavior,2,2
+no existing spec level requirements are changing this is a new capability,2,2
+new files dockerfile docker compose yml,2,2
+no backend api or database impact,2,2
+no api changes no database changes no new dependencies,3,2
+new file agents md at repo root,2,2
+no breaking changes new command only,2,2
+none all questions resolved,4,2
+none documentation only changes,2,2
+breaking changes for users,2,2
+no additional dependencies needed,2,2
+no infrastructure changes required,2,2
+no new runtime dependencies required,3,2
+this change does not modify,2,2
+created 2026 01 05,2,2
+download a full settings json file e g kilo code settings json containing providerprofiles,2,2
+copy a json snippet for providerprofiles apiconfigs paste into an existing settings file,2,2
+provide two output methods in the same flow,2,2
+default behavior for accounts with no api tokens skip them while offering a create default token action then allow selecting that newly created token for export,2,2
+select or enter a model id per selected api key recommended kilo code typically requires it,2,2
+select one or more api keys per site each selected api key is exported as a provider profile,2,2
+select one or more sites to load api keys tokens per site,2,2
+provide an export dialog that lets users,2,2
+add an export to kilo code action in key management token actions with contextual preselection when opened from a specific token,2,2
+new files dockerfile docker compose yml dockerignore,2,2
+affected specs cli init cli update,2,2
+criterion how to verify,2,2
+no authentication or user accounts,2,2
+date 2026 07 04,2,2
+_none this is a bug fix within existing capabilities _,2,2
+affected specs new capability configuration,2,2
+is a separate proposal,2,2
+the new entry point,2,2
+github workflows docs yml new,2,2
+the main gaps are,3,2
+confirmation dialog before deletion,2,2
+no runtime code changes no dependency changes,2,2
+no api routing or data changes,2,2
+add react pdf renderer as a production dependency,2,2
+name what this capability covers,2,2
+none no existing requirement changes,2,2
+no existing behavior changes,2,2
+affected specs tasks new capability,2,2
+each slice targets 400 changed lines,2,2
+conventional commits no co authored by no ai attribution,4,2
+agent management screen list edit delete custom agents,2,2
+multi line text input using charmbracelet textarea,2,2
+generation engine implementations claude code print opencode run gemini cli p codex exec,2,2
+sdd integration standalone phase support marker injection new phase pipeline update,2,2
+router extensions agent builder sub flow routes,2,2
+model extensions agentbuilderstate embedded in model new screen constants,2,2
+welcome screen add create your own agent menu option disabled when no agents installed,2,2
+internal agentbuilder package generationengine interface prompt composition output parsing skill installer custom agent registry sdd integration,2,2
+8 new tui screens for the builder flow engine prompt sdd generating preview installing complete plus sdd phase picker,2,2
+users who need specialized ai agents code reviewer doc generator migration validator must today write skill md files by hand understand each agent s config structure and copy files to multiple directories this friction blocks adoption of the skill ecosystem the agent builder removes that barrier describe what you want in plain language pick an installed ai agent to generate it preview the result and install it across all configured agents in one step,2,2
+internal tui screens welcome go modified add create your own agent menu option,2,2
+internal tui router go modified add agent builder sub flow routes,2,2
+internal tui model go modified add agentbuilderstate 8 screen constants message types,2,2
+internal agentbuilder new core package engine parser installer registry prompt sdd,2,2
+5 testing table driven unit tests for parser prompt composer registry tui tests via direct model update keypress simulation integration test for engine with mock binary,2,2
+4 installation skill installer walks agents registry writes skill md to each agent s skillsdir registry manager writes reads custom agents json sdd integrator injects marker sections into system prompts via existing strategymarkdownsections,2,2
+3 tui screens build screens in flow order engine selection list of detected agents prompt input textarea component sdd integration radio select generating spinner goroutine preview scrollable rendered output installing progress complete,2,2
+2 core engine implement engine adapters claude opencode gemini codex using exec commandcontext build prompt composer system prompt user input sdd context build output parser with section validation and metadata extraction,2,2
+1 infrastructure first define generationengine interface and agentbuilderstate struct add screen constants and router entries wire create your own agent into the welcome menu,2,2
+gga none spec unchanged,3,2
+skill installer cross agent skill md writer that installs to all configured agents atomically,2,2
+custom agent registry json registry tracking created agents with metadata and sdd config,2,2
+generation engine interface implementations wrapping installed ai agent clis for non interactive generation,2,2
+agent builder tui 8 screen bubbletea flow for creating custom agents from natural language,2,2
+version control for custom agents,2,2
+multi model generation pipeline,2,2
+existing model strategymarkdownsections marker based system prompt injection for sdd integration,2,2
+at least one ai agent binary installed on the user s system claude code opencode gemini cli or codex,2,2
+existing agents registry adapter interface detection skillsdir systempromptstrategy,2,2
+charmbracelet textarea multi line text input component for the prompt screen,2,2
+3 installed custom skills are standalone skill md files deleting the directory removes the agent,2,2
+1 revert the feature agent builder branch merge all changes are additive new package new screens new menu option,2,2
+generation timeout blocks tui low goroutine context withtimeout 120s default spinner stays responsive,2,2
+sdd system prompt injection corrupts existing content low reuse proven strategymarkdownsections marker approach add rollback for failed installs,2,2
+textarea dependency conflicts with existing bubbletea version low charmbracelet textarea is maintained by same org pin compatible version,2,2
+model go complexity explosion already 1500 lines med agentbuilderstate as separate struct screen handlers in dedicated files minimize update changes,2,2
+generated skill md quality varies wildly by engine high strict output parser with required section validation regenerate button user can edit before install,2,2
+ai engine cli interface changes break generation med version pin tested cli flags engine available validates before use,2,2
+go mod modified add charmbracelet textarea dependency,2,2
+internal model types go read only reuse agentid for engine selection,2,2
+internal agents interface go read only reuse adapter for detection and skillsdir,2,2
+internal tui screens agent_builder_ go new 6 screen render files engine prompt sdd generating preview complete,2,2
+sync integration detect all profiles update shared prompts preserve model assignments,2,2
+profile agent generation 1 orchestrator 10 sub agents per profile with suffix naming,2,2
+shared prompt files extract sub agent prompts to config opencode prompts sdd md with file refs,2,2
+profile delete flow confirmation remove agents from json sync,2,2
+profile edit flow modify models of existing profile sync,2,2
+profile creation flow name orchestrator model sub agent models confirm sync,2,2
+profile list screen view navigate edit delete actions,2,2
+users cannot switch between model configurations premium cheap experimental without manually editing opencode json this change adds profile crud from the tui each profile generates its own orchestrator suffixed sub agents selectable with tab in opencode,2,2
+tui remains responsive during generation spinner animates cancel works,2,2
+esc navigates back at every step empty prompt disables continue,2,2
+sdd phase support mode injects marker into system prompt without corrupting existing content,2,2
+custom agent registry persists across sessions,2,2
+generated skill md installs to all configured agents skill directories,2,2
+full 6 step flow completes end to end select engine describe choose sdd mode generate preview install,2,2
+go test passes with all new tests engine parser registry tui screens,2,2
+orchestrator prompts are inlined per profile profile specific model table sub agent refs,2,2
+6 polish testing e2e tests edge cases missing cache reserved names idempotent sync,2,2
+5 sync integration detect sdd orchestrator pattern update prompts regenerate orchestrator per profile add profile cli flag backup coverage for prompt files,2,2
+4 tui edit delete profile_delete go confirm screen edit reuses creation flow with pre populated values default profile editable not deletable,2,2
+3 tui profile list create new screens profiles go profile_create go reuse existing modelpicker wire into welcome screen router,2,2
+2 profile data model generation add profile struct to internal model types go new internal components sdd profiles go for crud generate detect delete agents in opencode json,2,2
+1 shared prompt refactor extract sub agent prompts from inline overlay to config opencode prompts sdd md update inject go to write files use file refs zero behavioral change,2,2
+six phase implementation following the prd,2,2
+gga welcome screen gains opencode sdd profiles option sync flow gains profile flag and multi profile awareness,2,2
+sdd profile sync sync time profile detection prompt file maintenance per profile orchestrator regeneration,2,2
+sdd profiles profile crud create list edit delete from tui cli agent generation with suffix naming shared prompt file management,2,2
+profile specific skill files prompts are shared only models differ,2,2
+export import profiles between machines future,2,2
+claude code profiles permanently depends on opencode json agent system,2,2
+welcome screen new opencode sdd profiles option with count badge,2,2
+cli profile flag for headless profile creation during sync,2,2
+internal assets opencode sdd overlay multi json modified refactor to file references,2,2
+internal cli sync go modified profile flag multi profile sync,2,2
+internal components sdd read_assignments go modified profile detection from opencode json,2,2
+internal components sdd prompts go new shared prompt file management,2,2
+internal components sdd profiles go new profile crud generate detect delete agents,2,2
+internal components sdd inject go modified extract prompts to files handle profile generation,2,2
+internal tui screens profile_delete go new delete confirmation screen,2,2
+internal tui screens profile_create go new profile creation edit flow,2,2
+internal tui screens profiles go new profile list screen,2,2
+internal tui screens welcome go modified add opencode sdd profiles option,2,2
+internal tui router go modified add routes for profile screens,2,2
+internal tui model go modified add profile screen constants state fields,2,2
+internal model selection go modified add profiles profile to selection and syncoverrides,2,2
+internal model types go modified add profile struct,2,2
+opencode json is the single source of truth no separate profile state file,2,2
+sub agent prompts are shared files identical across profiles only model field changes,2,2
+none no existing main specs to modify,2,2
+e2e tests cover create edit delete and sync flows,2,2
+default profile cannot be deleted can be edited,2,2
+sync is idempotent re sync with no changes produces fileschanged 0,2,2
+all profile orchestrators appear as selectable with tab in opencode,2,2
+users without profiles see zero behavioral change backward compatible,2,2
+sync with 3 profiles adds 5 seconds overhead,2,2
+profile creation from tui completes in 60 seconds,2,2
+opencode model cache at cache opencode models json existing dependency already handled,2,2
+opencode file path syntax for prompt references validate in phase 1,2,2
+2 phase 2 6 profiles remove profile agents from opencode json by running sync without profile support overlay merge only writes default agents delete prompt files manually or via next sync,2,2
+1 phase 1 prompt extraction revert to inline prompts by restoring sdd overlay multi json from backup prompt files in config opencode prompts sdd are harmless orphans,2,2
+name collisions with user defined agents in opencode json low prefix all profile agents with sdd deep merge preserves non sdd keys,2,2
+breaking change to overlay format during prompt extraction med phase 1 is zero behavioral change refactor e2e tests validate before after,2,2
+large profile count degrades sync performance low test with 10 profiles json merge is o agents already fast,2,2
+opencode file doesn t support expansion med expand to absolute path during generation validate early in phase 1,2,2
+6 existing tests continue to pass,2,2
+total 3 4 hours,2,2
+settings import export functionality,2,2
+dependencies systems no new runtime dependencies expected,2,2
+dependencies systems no new runtime dependencies,4,2
+no new capability is introduced,2,2
+this change is backward compatible,3,2
+none no existing specs are being modified,2,2
+no existing code modified greenfield project,2,2
+no backend api or infrastructure changes,3,2
+code no code changes documentation only,2,2
+no breaking changes to api endpoints,2,2
+estimated effort 1 2 days,2,2
+none self contained refactoring,3,2
+typescript compilation succeeds with no errors,2,2
+risk concurrent edits by multiple users,2,2
+none this is a new capability with no dependencies on other changes,2,2
+affected specs user auth,2,2
+affected specs project setup,2,2
+affected specs dashboard new capability,2,2
+no api database or dependency changes required,2,2
+_ no existing specs to modify this is the first spec driven change _,2,2
+no ui changes required,2,2
+write deployment documentation covering environment variables required iam roles and helmfile values,2,2
+register the catalog service url in annotationframeworkinfoservice s datastack configuration so caveclient can auto discover the endpoint,2,2
+not in scope deferred,2,2
+out of scope deferred to future changes,2,2
+user facing behaviour changes,4,2
+email verification on registration,2,2
+backward compatibility additive only no breaking changes,2,2
+breaking changes none purely additive fix,2,2
+add to pyproject toml,3,2
+the implementation is straightforward,2,2
+go mod new dependency,2,2
+no api changes no frontend changes,2,2
+400 line budget risk low,2,2
+schema no schema changes,2,2
+none pure ui refactor no spec level behavior changes,2,2
+no new external deps,3,2
+no production code changes this is a test only change,2,2
+network configuration for inter service communication,2,2
+leave empty if no requirement changes,4,2
+no new external dependency is required,5,2
+no migration needed purely additive feature,4,2
+the project currently has,5,2
+copy to clipboard functionality,2,2
+new frontend directory with react application,2,2
+none all changes are to existing capabilities,2,2
+submodules cave helm charts charts new catalog chart directory,2,2
+none deployment is infrastructure only,2,2
+catalog deployment helm chart terraform infrastructure afis integration and deployment documentation for production rollout of the catalog service,2,2
+design md design md,2,2
+_none no existing spec s requirements change _,2,2
+affected specs sidebar ui new capability,2,2
+new files github workflows ci yml github workflows release yml,2,2
+breaking changes none internal refactoring,2,2
+q ctrl c quit,2,2
+drag and drop reordering,2,2
+src tauri src lib rs modified register new commands,2,2
+backend api schema changes,3,2
+_none this change extends existing capabilities _,2,2
+date 2026 06 19,2,2
+decision rejected need both unit and integration tests,2,2
+none test only change,2,2
+contract with sdd spec,2,2
+affected specs packaging new capability,2,2
+strict tdd is required,2,2
+is out of scope,2,2
+created_at timestamptz not null default now,3,2
+affected code high level,2,2
+frontend src app vue,5,2
+frontend src main ts,5,2
+frontend vite config ts,3,2
+no backend changes purely frontend,2,2
+persist the user s theme preference across sessions,2,2
+_ none this is a removal only change _,2,2
+none all work modifies existing capabilities,2,2
+resolved in design md,2,2
+out of scope deliberate,2,2
+github repository secrets npm_token secret can be deleted after migration,2,2
+remove node_auth_token environment variable from the publish step,2,2
+user facing behavior change,2,2
+no breaking changes all additions,2,2
+_ none this is a bug fix within an existing capability _,2,2
+no api or protocol changes,3,2
+documentation only no code changes,2,2
+verify all tests pass,2,2
+none no existing capability specs in openspec specs,3,2
+none no existing capability spec changes its requirements,2,2
+new project no existing code is modified,2,2
+docker compose prod yml,2,2
+affected specs none documentation only change,2,2
+openspec project md update tech stack and conventions,2,2
+affected specs user interface,4,2
+codex skills openspec apply change skill md,2,2
+no external systems or secret values are needed,2,2
+date 2026 05 30,4,2
+_ none this is purely additive _,2,2
+none no existing specs in this repository,2,2
+none openspec specs currently has no existing capabilities,2,2
+no config schema changes,2,2
+date 2026 04 28,2,2
+github actions ci pipeline,2,2
+postgresql database with prisma orm,2,2
+none no existing specs affected,2,2
+no existing specs are changing at the requirement level,3,2
+no changes to existing crates,3,2
+dependencies no new dependency is expected,2,2
+apis no intended public api changes,2,2
+no breaking changes all additions are backward compatible,2,2
+no changes to production code tests only,2,2
+lucide react for icons,2,2
+no schema changes no new dependencies no breaking changes,2,2
+no code changes manifests only,2,2
+bcrypt for password hashing,2,2
+affected specs none all new capabilities,2,2
+affected specs hosting new,2,2
+aes 256 encryption at rest,2,2
+no breaking changes to existing systems,2,2
+github repository metadata managed through gh,2,2
+openspec specs testing spec md,6,2
+no breaking changes to external interfaces,3,2
+no new third party dependency is required,2,2
+no breaking changes this is purely additive functionality,2,2
+input validation and error handling,2,2
+_ none this is the first change _,2,2
+none this is additive functionality only,2,2
+no schema changes no new npm dependencies,2,2
+no new third party deps,2,2
+no production behavior changes,2,2
+none this is a new feature set,2,2
+none no existing specs change requirements,2,2
+leave empty if no spec level behavior changes,2,2
+no runtime dependencies added,2,2
+lib charms authentik_server v0 authentik_server_info py full rewrite,2,2
+src charm py 5 new initialisers in __init__ _resource_reqs _on_resource_patch_failed,2,2
+real alert rule content placeholder rules only,2,2
+add kubernetescomputeresourcespatch wired to cpu memory config options,2,2
+add tracingendpointrequirer tracingintegration envvarconvertible in integrations py,2,2
+the canonical identity platform pattern as seen in hydra operator and tenant service operator provides a well established set of libraries and integration points for exactly this use case,2,2
+https raw githubusercontent com packtpublishing hands on artificial intelligence for cybersecurity refs heads master chapter03 datasets sms_spam_no_header csv,2,2
+none this is a greenfield feature,2,2
+affected specs ci new capability,2,2
+bun run build succeeds,2,2
+rather than expanding scope,2,2
+simpler deployment single binary,2,2
+none this is a greenfield capability,2,2
+no database or migration changes,2,2
+new files dockerfile dockerignore,2,2
+affected specs logging new,2,2
+affected specs architecture new capability,2,2
+is in design md,2,2
+area file s change,2,2
+option pros cons decision,2,2
+date 2026 05 07,2,2
+npm run build passes with zero errors,2,2
+e2e or visual regression tests,2,2
+no css changes required,2,2
+none no existing specs are changing requirements,2,2
+no dependency changes required,2,2
+none the behavior extends an existing capability rather than introducing a new one,2,2
+no api backend or schema changes,2,2
+out of scope for this proposal,2,2
+none this is greenfield work,3,2
+python 3 11 required,2,2
+docs docs tools md docs architecture md docs schemas md,2,2
+_ none this is a behaviour fix within an existing capability _,2,2
+none every change refines an existing capability,2,2
+add regression tests covering,2,2
+captured in design md,2,2
+maintain backward compatibility during transition,2,2
+none all changes land in existing capabilities,4,2
+affected specs cli core,4,2
+none this is initial implementation,2,2
+in scope for this change,2,2
+no external dependencies or api changes,2,2
+none this is a bug fix to an existing capability,2,2
+none this is a new tool not modifying existing capabilities,2,2
+no breaking changes to data models or apis,2,2
+share one source of truth,2,2
+explicitly deferred to a follow up change,2,2
+no api schema or data model changes,2,2
+single source of truth,2,2
+this change adds one new capability,3,2
+5 all existing tests continue to pass,2,2
+none this is a fix to existing capabilities,2,2
+no changes to existing code or apis,2,2
+package json version bumps,2,2
+date 2026 04 08,2,2
+column type default purpose,3,2
+date 2026 04 04,4,2
+src app api chat route ts,3,2
+toast notifications for actions,2,2
+none no new capability is introduced,4,2
+test edge cases thoroughly,2,2
+a b testing or feature flags,2,2
+documented in readme md,2,2
+wired in this change,2,2
+in a follow up change,3,2
+decision rejected doesn t address core problems,2,2
+add comprehensive test coverage,2,2
+inconsistent error handling patterns,2,2
+no changes to existing commands or specs,2,2
+lighthouse performance score unchanged 2 points,2,2
+created 2025 01 15,2,2
+framer motion already installed,2,2
+no external api changes no new dependencies,2,2
+add retry logic with exponential backoff,2,2
+version 1 0 0,3,2
+dependencies no new npm dependencies,2,2
+openspec validate strict passes,2,2
+explicitly out of scope deferred,2,2
+out of scope tracked,4,2
+date 2026 05 10,4,2
+_ none no existing specs have requirement level changes _,2,2
+no existing specs to modify yet,2,2
+testing and validation 1 2 hours,2,2
+run full test suite before and after,2,2
+new features or functionality,2,2
+typescript compiles without errors,5,2
+no external packages required,2,2
+none this is purely additive infrastructure,2,2
+pnpm run typecheck passes with zero errors,2,2
+no new package dependencies,4,2
+6 no regression in existing functionality,2,2
+configure code coverage reporting,2,2
+real world use cases,2,2
+testing library react react component testing,2,2
+react testing library setup for component testing,2,2
+breaking changes none this is a bug fix that restores intended behavior,2,2
+no breaking user facing api changes are expected,5,2
+without a manual reload,2,2
+no new dependency is required,2,2
+created 2025 01 10,2,2
+no breaking api changes internal refactoring only,2,2
+as it does today,2,2
+use existing spec names from openspec specs leave empty if none,2,2
+only list here if spec level behavior changes each needs a delta spec,2,2
+use kebab case names e g user auth data export api rate limiting,2,2
+capabilities being introduced each becomes a new openspec specs name spec md,2,2
+keep runtime behavior unchanged,2,2
+no existing spec level changes,2,2
+affected code creates new project structure from scratch,2,2
+affected specs ui layout new capability,2,2
+affected specs template system new capability,2,2
+keyboard shortcuts for navigation,2,2
+phase 2 integration 1 2 days,2,2
+no api changes no new dependencies no cli flag changes,2,2
+readme md new file at repo root,2,2
+this change affects the following areas,2,2
+no existing specs in openspec specs this is the first spec driven change,2,2
+4 all existing tests continue to pass,2,2
+changes to other components,2,2
+testing and validation 30 minutes,3,2
+this change will add,2,2
+this change focuses on,2,2
+github actions ci workflow,2,2
+add pre commit config yaml configuration,2,2
+existing capability s requirements change,2,2
+new dependencies github com charmbracelet bubbletea github com charmbracelet lipgloss github com charmbracelet bubbles,2,2
+_ none this is additive no existing behavior changes _,2,2
+are not in scope,2,2
+non goals explicitly out of scope deferred,2,2
+affected specs exercise management new capability,3,2
+no data model changes,2,2
+no api data model or backend changes,2,2
+dependencies no new npm dependencies required,2,2
+no new crate dependencies,2,2
+no breaking api or database changes are intended,2,2
+no db schema changes no new dependencies,2,2
+ensure responsive design for mobile tablet and desktop viewports,2,2
+responsive design works on mobile and desktop,2,2
+no database schema or api changes required,2,2
+openspec project md update documentation,2,2
+date 2026 01 05,2,2
+error handling and logging,2,2
+per project policy prefer adapting proven code over reinventing after testing,2,2
+follows as separate openspec changes against this baseline,2,2
+_none greenfield project no existing specs _,2,2
+github workflows ci yml new file,2,2
+affected specs build tooling new capability,2,2
+tests for all new functionality,2,2
+testing 2 3 hours,2,2
+date 2026 06 29,2,2
+no backend or database changes,2,2
+unit tests for domain and application layers,2,2
+no api backend or data model changes required,2,2
+no changes to production code paths,2,2
+no breaking cli argument changes are expected,2,2
+none first capability for this project,2,2
+date 2026 06 24,2,2
+is a follow up,2,2
+date 2026 03 24,2,2
+cargo fmt all check passes,2,2
+id integer primary key autoincrement,2,2
+proposal status ready for review,5,2
+npm run build succeeds with zero errors,2,2
+model achieves 95 accuracy on test set,2,2
+no breaking changes to existing flows,2,2
+apps desktop src tauri src lib rs,2,2
+not a python extension module no cpython c api no pyobject optional,2,2
+this change closes that gap,2,2
+created 2025 12 04,2,2
+progress indicators for long running operations,2,2
+conflict resolution last write wins,2,2
+tanstack query for server state,2,2
+email password sign in,2,2
+impact breaking non breaking who s affected,2,2
+reason why this change is needed,2,2
+to future state requirement,2,2
+from current state requirement,2,2
+section or behavior name,2,2
+for behavior changes with a clear before after comparison use the from to format markdown has no inline diff,2,2
+affected specs homepage new capability,2,2
+no template changes required,2,2
+new service layer in app services,2,2
+no external api contract changes are expected,2,2
+no backend api or dependency changes are expected,3,2
+no product behavior changes,2,2
+no existing specs are changing,2,2
+none self contained change,2,2
+uv run pytest passes,3,2
+unaffected by this change,2,2
+no code changes no runtime impact,2,2
+no new files required,3,2
+_ none greenfield project no existing specs _,2,2
+readme md update documentation with new commands,3,2
+date 2026 03 23,2,2
+file change type details,2,2
+reduce vertical space consumption,2,2
+none pure bug fix,2,2
+yes major breaking change,2,2
+this is a breaking change requiring,2,2
+python bindings new capability,2,2
+zero breaking changes to existing api,2,2
+none this change refines existing capabilities,2,2
+_ none all new _,3,2
+no schema change no new dependency,2,2
+changelog md entry under unreleased,2,2
+_ none all changes are to existing capabilities _,2,2
+created 2026 01 15,3,2
+add release please config json and release please manifest json,2,2
+affected specs item management,2,2
+breaking changes none all additions are backward compatible,2,2
+changelog md document new features,2,2
+tests test_capabilities py new test file,2,2
+openspec project md update tech stack documentation,2,2
+better scalability for large datasets,2,2
+consistent error handling across all commands,2,2
+the same documented commands,2,2
+expand ci and contributor docs so both packages are installed and tested using,2,2
+align docker runtime and generated repo init next steps with the supported,2,2
+fallbacks do not depend on unpublished console scripts,2,2
+add explicit python module entrypoints for local source execution so cli,2,2
+replace unsupported ag engine ag hub references with supported,2,2
+code app core openai requests py app core openai v1_requests py app core openai chat_requests py,2,2
+cd frontend npm run lint,2,2
+web src styles css,4,2
+no changes to existing functionality,2,2
+5 all tests pass,2,2
+affected specs session management,4,2
+all existing functionality remains unchanged,2,2
+existing functionality remains unchanged,2,2
+add comprehensive unit and integration tests,2,2
+no breaking changes to existing endpoints or database schema,2,2
+none this is the initial baseline,2,2
+affected specs creates new testing capability,2,2
+none this is a bug fix with no new capabilities,2,2
+no existing spec changes,2,2
+tests tests unit test_openai_requests py tests unit test_chat_request_mapping py,2,2
+code app core openai requests py,2,2
+created 2025 12 08,3,2
+created 2025 12 05,2,2
+introducing release publish automation beyond ci parity,2,2
+reworking router worker prompt design,2,2
+refactoring hub module detection heuristics,2,2
+affected specs deployment modified knowledge hub added,2,2
+oauth consent flow the calling application errand handles this,2,2
+ci cd via github actions build image push to ghcr,2,2
+python with fastmcp streamable http mode,2,2
+move_file source destination move rename a file,2,2
+create_folder path create a folder including intermediate folders,2,2
+file_info path get metadata without content,2,2
+delete_file path delete a file,2,2
+write_file path content etag create or update a file with optional conflict detection,2,2
+read_file path read file content metadata etag mime_type size,2,2
+list_files path list contents of a folder,2,2
+text first binary aware text files returned as utf 8 strings binary files as base64 encoded content with mime_type metadata,2,2
+multi session concurrent access multiple agents can connect simultaneously with different tokens no shared state between sessions,2,2
+stateless auth bearer token per session no token storage no oauth flow in the server itself,2,2
+streamable http transport compatible with containerized mcp clients that cannot run stdio subprocesses,2,2
+the server is designed to be deployed as a standalone service alongside application backends like errand that manage oauth token lifecycle it receives a pre refreshed access token in the authorization header of each mcp session it never stores or refreshes tokens itself,2,2
+none this is a greenfield repo with no existing specs,2,2
+all existing unit tests pass no regressions,2,2
+no existing unit or e2e tests regress,2,2
+github actions for ci cd,2,2
+_ none this is a bug fix to existing behaviour _,2,2
+no backend api contract change,2,2
+no backend api changes are expected,2,2
+no backend api or data contract changes,3,2
+no new dependency expected,5,2
+add a new readme md at the repository root,2,2
+no new dependencies added,2,2
+no breaking changes greenfield repo,2,2
+real time file watching or change notifications,2,2
+file sharing permission management,2,2
+token refresh the calling application provides fresh tokens,2,2
+issue 9 sandbox environment dilemma,2,2
+roadmap phase 9a docs en roadmap md docs en roadmap md phase 9a sandbox environment,2,2
+original proposal docs en sandbox_code_exec_env_proposal md docs en sandbox_code_exec_env_proposal md,2,2
+5 begin phase 1 implementation,2,2
+4 get community feedback github discussion issue,2,2
+3 define spec scenarios in specs sandbox spec md,2,2
+2 create tasks md with implementation checklist,2,2
+1 formalize openspec change this proposal,2,2
+create changelog md following keep a changelog format,2,2
+none this is new infrastructure,2,2
+none this is the first change there are no existing specs to modify,2,2
+user authentication phase 2,2,2
+authentication or user management,2,2
+none no existing spec level requirement changes,2,2
+no changes to existing modules,2,2
+no application code or runtime behavior changes,2,2
+no unresolved ambiguity decisions confirmed during exploration,3,2
+no backend changes no api changes no routing changes,2,2
+if scope changes after approval proposal md design md specs and tasks md must be updated before opsx apply proceeds,2,2
+no unresolved ambiguity all design decisions were confirmed during exploration,7,2
+if scope changes after approval proposal design specs and tasks must be updated before apply,2,2
+define a canonical command contract for the split cli and engine,2,2
+for installation invocation and verification,2,2
+before deeper hub optimizations the project needs one authoritative contract,2,2
+not exercised in github actions,2,2
+ag hub this drift already hides real failures because the cli test suite is,2,2
+the cli package dockerfile and setup guidance still reference ag engine and,2,2
+surface is inconsistent across code docker scaffolded next steps ci and,2,2
+the repository currently ships two python packages but the supported command,2,2
+capabilities being introduced replace name with kebab case identifier e g user auth data export api rate limiting each creates specs name spec md with openspec delta headers and gherkin style scenarios,2,2
+package json add dnd kit core dnd kit sortable dnd kit utilities,2,2
+message editing or deletion,2,2
+run npm install to update package lock json,2,2
+adding new test coverage,2,2
+no api shape changes are expected,2,2
+no unresolved ambiguity all design decisions were made during exploration,4,2
+no unresolved ambiguity all design decisions were confirmed during the explore session,2,2
+no unresolved ambiguity all decisions confirmed during explore session,4,2
+no unresolved ambiguity all decisions were confirmed during the explore session,2,2
+needed from n a,7,2
+blocker for apply no,16,2
+add db lock retry and busy_timeout,2,2
+make the write flow atomic transaction wrapped,2,2
+stability diagnosability and maintainability must improve without changing business semantics,2,2
+account injection and detection across platforms are vulnerable to db locks version detection failures and os level differences,2,2
+e project crack github workflows publish yaml,2,2
+existing name what behaviour is changing,2,2
+only list here if spec level behaviour changes each needs a delta spec md file,2,2
+existing capabilities whose behaviour is changing not just implementation,2,2
+1 integrate language detection install and configure i18next browser languagedetector to auto detect user language,2,2
+to provide a better user experience the app should adapt to users preferred language environment automatically detecting system language reduces setup effort and improves first run experience,2,2
+change id localize app auto detect,2,2
+capability probing may conflict with version detection unless priority is clearly defined,2,2
+transaction and retry logic may change when errors surface,2,2
+this stage only covers the default runtime configuration path,4,2
+do not change existing business semantics only improve stability and structure,2,2
+src types db ts,2,2
+src utils paths ts this stage covers default runtime configuration path only,2,2
+src ipc database handler ts,4,2
+src ipc database cloudhandler ts,6,2
+affected specs ide auth compat,4,2
+add capability probing prefer new format when new format keys are detected,2,2
+introduce strategy based injection routing new legacy dual write,2,2
+add a more robust windows fallback for version detection read from package json,2,2
+add cache and lower noise logging for version detection,2,2
+incrementally migrate read write paths in cloudhandler and database handler,2,2
+introduce drizzle orm and define schema for the internal database,2,2
+current better sqlite3 usage relies heavily on any as lacks unified typing and runtime validation and increases long term maintenance cost introducing drizzle orm provides structured schema definitions and more consistent type constraints,2,2
+all visible strings home page settings page status bar popups render correctly in the selected language with no leftover hardcoded text,2,2
+after users manually change language app restart preserves the selected language instead of re detecting,2,2
+users can switch from english to chinese in settings and ui updates immediately without restart,2,2
+users can switch from chinese to english in settings and ui updates immediately without restart,2,2
+when os language is english or another non chinese language app defaults to english on first launch,2,2
+when os language is simplified chinese app defaults to chinese on first launch,2,2
+detection failure in certain environments for example some linux distros language detection may be inaccurate fallback behavior must remain reliable,2,2
+force default english rejected same reason,2,2
+force default chinese rejected to support a broader international user base and respect system settings,2,2
+5 ui updates ensure all ui components use translation keys instead of hardcoded text,2,2
+4 update language actions ensure src actions language ts correctly handles auto detection and manual override,2,2
+3 add chinese resources create zh cn translation resources covering all app strings,2,2
+2 update i18n config modify src localization i18n ts to enable language detection and define a fallback language english,2,2
+do not introduce token protobuf semantic changes unrelated to device fingerprinting,2,2
+do not promise any anti detection anti ban or risk control bypass outcome,2,2
+path scope this stage focuses on the default runtime configuration path,2,2
+versioned payload with boundary validation lenient compatibility strict failure for critical structure,2,2
+failure reason classification safe mode degradation strategy and diagnostics snapshots,2,2
+deterministic rollback before commit on failure,2,2
+two phase apply prepare verify commit,2,2
+generate and bind capture and bind restore revision delete revision restore baseline and open storage folder,2,2
+device fingerprint management dialog,2,2
+fingerprint apply orchestration during switch flows local cloud,2,2
+account level binding revision history and baseline restore,2,2
+fingerprint read write with synchronized updates to storage json and state vscdb,2,2
+affected behavior data access typing and runtime validation approach changes regression validation required,2,2
+affected code src ipc database cloudhandler ts src ipc database handler ts tests and db utility layer,2,2
+keep runtime validation and compatibility logic for the external ide db itemtable,2,2
+preserve existing wal busy_timeout and transaction behavior to avoid regressions,2,2
+add ide version detection and route injection by legacy new format,2,2
+the verified behavior needs to be fully migrated into the current code path to reduce regression risk,2,2
+the current js implementation only supports the legacy format causing account detection and switching failures,2,2
+the target ide changed oauth token persistence format starting from 1 16 5,2,2
+src tests unit cloudhandler sync test ts,2,2
+src tests unit account test ts,2,2
+src actions cloud ts,2,2
+src actions account ts,2,2
+src components devicefingerprintdialog tsx,2,2
+src ipc switchmetrics ts,2,2
+src ipc switchflow ts,2,2
+src ipc cloud handler ts,2,2
+src ipc account handler ts,2,2
+src ipc device handler ts,2,2
+affected specs device fingerprint hardening,2,2
+do not perform orm or large database refactors in this change,2,2
+no new dependencies or external systems,2,2
+dependencies no new runtime dependency,8,2
+add validation and error handling,2,2
+out of scope separate proposals,2,2
+no public api changes no breaking changes,3,2
+backend or api changes,2,2
+none extending existing capabilities,2,2
+db lock conflicts during injection may cause write failures,2,2
+version detection failure may route to the wrong injection path,2,2
+protobuf encoding decoding mismatch may break injection or parsing,2,2
+src utils paths ts,2,2
+src utils protobuf ts,2,2
+keep existing behavior semantics do not introduce new strategy layers or business fields,2,2
+extend backup restore logic to include new format keys,2,2
+apply dual write fallback legacy new when version detection fails,2,2
+support encoding decoding and account detection for the new oauth token format,2,2
+rejected breaks zero config high friction for newcomers,2,2
+future e2b cloud depends on community demand,2,2
+week 5 ci cd integration documentation,2,2
+week 4 dockersandbox implementation,2,2
+week 3 hardening ast blocking artifacts docs,2,2
+docker compose yml new,2,2
+no runtime dependency changes,2,2
+no breaking changes this is additive,2,2
+github workflows publish yml,2,2
+ci cd new capability,2,2
+multi user approval workflows,2,2
+no breaking changes to existing workflows,2,2
+uv run ruff check,3,2
+_ none new project _,2,2
+no api dependency or external system changes,2,2
+no existing capabilities are being modified at the requirement level,2,2
+no api shape changes,2,2
+no api or dependency changes are expected,2,2
+no new runtime dependencies or external apis are required,2,2
+no new dependencies no api or schema changes,2,2
+no existing capabilities to modify this is a new project,2,2
+recommendation on_error by default configurable via env,2,2
+4 artifact storage always on error or opt in,2,2
+recommendation no add via explicit allowlist later,2,2
+3 should we support languages beyond python in mvp,2,2
+recommendation document requirement to install in venv for local mode pre build docker image with common libs,2,2
+2 how to handle code that needs specific packages numpy pandas,2,2
+recommendation opt in with clear warning when disabled,2,2
+1 should ast import blocking be default on or opt in,2,2
+interesting future consideration for browser compatible execution,2,2
+rejected limited language support maintenance burden still not rce proof,2,2
+rejected blocks enterprise adoption no upgrade path,2,2
+implementation 2 4 hours,2,2
+dependencies no new npm dependencies uses native fetch,2,2
+add loading and error states,2,2
+no new dependencies or external services are required,2,2
+jwt token generation and validation,2,2
+no existing specs to modify specs directory is empty,2,2
+no existing specs to modify openspec specs is currently empty,2,2
+documentation new readme md at project root,2,2
+none this change modifies existing behavior only,2,2
+no existing openspec specs in openspec specs nothing to modify,2,2
+dependencies no new nuget packages,2,2
+no database changes no migrations needed,4,2
+none modifying existing capability,2,2
+_ none bug fix _,3,2
+right to left rtl language support,2,2
+no api dependency or backend changes,2,2
+affected specs tui architecture,2,2
+npx tsc noemit clean,2,2
+backend changes of any kind,2,2
+install tanstack react query,2,2
+pnpm run build succeeds with no errors,2,2
+pnpm build succeeds with no errors,2,2
+no database schema migration,2,2
+all internal links resolve correctly,2,2
+changelog md add breaking change entry,2,2
+dataset https github com packtpublishing hands on artificial intelligence for cybersecurity blob master chapter03 datasets sms_spam_no_header csv,2,2
+wcag 2 1 aa compliant,2,2
+time to interactive 3s,2,2
+first contentful paint 1 5s,2,2
+total estimated time 7 10 hours,2,2
+testing validation 2 3 hours,2,2
+add a settings shortcut link to the done hub profile page to help users locate admin credentials,2,2
+the root cause is two fold,2,2
+_ none no spec level requirement changes to existing capabilities _,2,2
+_none this change enhances existing capabilities _,2,2
+not in scope deliberately deferred,2,2
+implement a done hub specific api adapter and wire it into the existing management flow and ui,2,2
+new project no existing code is affected,2,2
+database schema or migration changes,2,2
+go build and go test pass,2,2
+no new test files required,2,2
+none self contained feature,2,2
+documentation updates separate task,2,2
+no new runtime dependency added to package json,2,2
+no other new dependencies required,3,2
+no external dependency changes are expected,2,2
+model redirection mapping configure redirect rules as supported,2,2
+created 2026 02 05,2,2
+none this change only modifies an existing capability,2,2
+no api changes no breaking changes no dependency changes,2,2
+_none this modifies existing behavior _,2,2
+no new dependencies uses existing tailwind utilities,2,2
+_ none documentation only _,2,2
+none this is a refactoring of existing behavior,3,2
+none no new user facing capabilities,2,2
+no api backend or infrastructure changes,2,2
+no api config or dependency changes,2,2
+model synchronization sync models from upstream refresh model list as supported,2,2
+frontend no changes needed,2,2
+none this is a fix to existing capability,2,2
+bun run typecheck passes,2,2
+channel management create update enable disable delete as supported by done hub,2,2
+no api changes purely client side,2,2
+any backend api changes,2,2
+add dashboard controls to pick a device enter a package name or tag filters and copy the generated command,2,2
+src components ui button tsx,2,2
+the current dashboard shows devices artifacts and logs but operators still have to remember the exact powershell command needed to start log forwarding that adds friction and makes the workflow harder to use consistently,2,2
+project context openspec project md,2,2
+alembic migration for new tables,2,2
+no existing capabilities are having their requirements changed,2,2
+no backend schema or dependency changes,2,2
+affected specs development environment,2,2
+github workflows release yml new,2,2
+github workflows ci yml new,2,2
+poetry for dependency management,2,2
+maintains all existing functionality,2,2
+affected specs memory system new capability,3,2
+no runtime code changes no api changes no dependency changes,2,2
+src app auth login page tsx,2,2
+no external api changes expected,2,2
+100ms overhead for local execution,2,2
+docker mode functional with hardening controls,2,2
+zero config preserved local mode works without extra deps,2,2
+agent generates multi step pipeline orchestrates execution,2,2
+agent generates simple script executes returns result,2,2
+memory persistence of execution results,2,2
+agent tool sandbox result flow,2,2
+ast blocking dangerous imports detection,2,2
+this proposal is complete when repository evidence shows all of the following,3,2
+dependencies no new nuget packages required,2,2
+backward compatible existing code continues to work,2,2
+new file readme md at repo root,2,2
+no existing specs are being modified at the requirement level,2,2
+none no data migration needed,2,2
+cargo fmt check passes,2,2
+the change is complete when repository evidence shows,20,2
+add test e2e script to package json,2,2
+date 2026 05 23,2,2
+none this is a documentation only change with no code modifications,2,2
+add new api endpoints,2,2
+this change is complete when repository evidence shows,13,2
+no existing spec level capability requirements change,2,2
+no existing specs change behavioral requirements,2,2
+affected specs code quality new capability,2,2
+week 1 2 mvp localsandbox tests tool integration,2,2
+performance regression execution too slow for iteration benchmark and optimize cache warm containers,2,2
+e2b cloud costs enterprise users face unexpected bills clear quota docs cost estimation tools,2,2
+docker adoption friction users skip sandbox entirely make local default good enough document docker benefits,2,2
+localsandbox not secure enough users run untrusted code unsafely clear docs ast blocking recommend docker for production,2,2
+documentation complete setup security model configuration,2,2
+test coverage 80 for sandbox module,2,2
+2s overhead for docker execution warm container,2,2
+strict openspec validation for this change passes,2,2
+no breaking changes all existing apis remain unchanged,3,2
+ui popup overview header layout and account action menus gain share export entry points,2,2
+code app modules proxy api py,2,2
+affected code and tests,2,2
+dependencies no new dependency,2,2
+no api surface changes no db migrations no frontend changes,2,2
+no db migrations required,2,2
+no api contract changes no frontend changes required,2,2
+test files only no production code changes,3,2
+no production code changes this change is test only,2,2
+no production code changes required,2,2
+no production code changes this is test only,2,2
+no backend schema changes,2,2
+no db changes no api changes no ui changes,2,2
+none openspec specs is empty this is the first set of specs for the project,2,2
+share snapshots create privacy safe localized share images captions for 1 an aggregate overview across enabled accounts and 2 a selected account with apple like mesh gradient styling and one click export,2,2
+gopkg in yaml v3,2,2
+provide one click copy share image caption with a download fallback if clipboard image copy is unsupported,2,2
+unit tests for all new modules,3,2
+non goals deferred to future changes,2,2
+frontend src locales en json,2,2
+exclude disabled accounts from aggregates and counts,2,2
+when showtodaycashflow false do not include numeric today cashflow values caption omits today line image renders placeholders,2,2
+frontend only all changes in frontend src,2,2
+respects prefers reduced motion,2,2
+dependencies no new npm packages,3,2
+tests tests integration test_v1_models py,2,2
+preserve the existing model_context_window_overrides escape hatch as the highest priority reported context override,2,2
+require a valid bearer api key for this endpoint even when the global api_key_auth_enabled switch is off,2,2
+add get v1 usage for api key authenticated self usage lookup,2,2
+codex lb api keys can authenticate v1 requests but there is no matching self service usage endpoint that a client can call with the same bearer key current usage surfaces either require chatgpt oauth plus chatgpt account id api codex usage or a dashboard session cookie api usage api api keys that makes api key only clients unable to introspect their own usage and limit state,2,2
+none every piece extends an existing capability,3,2
+_none this extends an existing capability _,2,2
+package json add anthropic ai claude agent sdk dependency,2,2
+respect existing behaviors settings,2,2
+cargo test workspace green,2,2
+none no existing capability changes,2,2
+none this change introduces no new capability,2,2
+none this is a removal,2,2
+affected code src cli index ts src commands docs,2,2
+affected specs specs cli scaffold,2,2
+manual setup for new changes leads to formatting mistakes in spec deltas and slows agents who must recreate the same file skeletons for every proposal a built in scaffold command will generate compliant templates so assistants can focus on the change content instead of structure,2,2
+add comprehensive error handling with custom exception hierarchy,2,2
+no new third party dependencies are introduced,3,2
+no api schema or database changes,7,2
+none no existing specs in openspec specs to modify,2,2
+none all changes are additive and backward compatible,2,2
+no logic changes no new dependencies,2,2
+prohibit secrets access tokens refresh tokens cookies authorization headers backup export blobs etc from ever being included,2,2
+components ui button tsx,2,2
+this causes two problems,2,2
+no external dependencies are added,2,2
+exclude personal information e g tags notes from share exports,2,2
+no api dependency or storage changes,2,2
+none this change reshapes an existing capability,2,2
+adding new features or capabilities,2,2
+configure vitest for unit testing,2,2
+security review if applicable,3,2
+allow public information site name and site url origin only,2,2
+testing 0 5 days,2,2
+this change is a prerequisite for,3,2
+enforce strict privacy rules for exported content,2,2
+none no new capabilities are introduced,2,2
+tool uses get_sandbox returns configured instance,2,2
+agent calls tool run_python_code code timeout,2,2
+configurable code storage policy privacy audit balance,2,2
+tool result stored in agent_memory json existing flow,2,2
+optional artifact artifacts executions timestamp _ hash json,2,2
+structured executionresult with meta runtime duration limits,2,2
+risk credential leaks quota abuse,2,2
+not rce proof documented limitation,2,2
+none this is the initial change,2,2
+none this is a new system,2,2
+affected specs markdown rendering new,2,2
+no new pages or routes,2,2
+no server changes required,2,2
+generate a localized caption and a share image png 1200 1200 using built in apple like mesh gradient backgrounds randomized per export via a seed,2,2
+date 2026 04 09,8,2
+persisting sort preference across sessions,2,2
+password reset forgot password flow,2,2
+new files github workflows ci yml github dependabot yml,2,2
+new file readme md at project root,2,2
+no api or dependency changes no breaking changes,2,2
+none these are all new capabilities,2,2
+packages web vite config ts,2,2
+affected specs auth new capability,2,2
+affected specs new pwa capability,2,2
+dockersandbox container lifecycle network isolation,2,2
+localsandbox timeout exit codes output truncation,2,2
+no changes to discovery mechanism,2,2
+new tool auto discovered from src tools execution_tool py,2,2
+no changes to memory py required,2,2
+optional separate artifact for audit,2,2
+execution metadata stored in tool message,2,2
+result returned as compact string existing tool pattern,2,2
+x all existing tests continue to pass,2,2
+affected code server directory new,2,2
+add an account level share action in each account s more menu to export a snapshot for that specific account,2,2
+_none this is the first change _,2,2
+add a popup overview share action top right on the same row as the accounts bookmarks switcher to export an aggregate snapshot across enabled accounts only without listing or revealing specific accounts,2,2
+options admin ui surfaces e g panel will require done hub enablement copy updates and tests,2,2
+package json add openai dependency,2,2
+services apiservice will need a done hub admin adapter and wiring in the service index for channels models redirect operations,2,2
+no new external services required,2,2
+constants sitetype ts and site type detection routing may need updates so done hub can participate in the managed site admin flow,2,2
+new models backend app models carrera py cohorte py materia py,2,2
+map sub2api key metadata needed by the ui including key value status quota usage limits expiration and group selection where available,2,2
+affected specs type system,4,2
+part of this change,2,2
+none this is the foundational change,2,2
+no new packages needed,2,2
+shell security governance new permission point system job shell system parameter cron shell enabled global switch and reuse of the host oper_log middleware for shell job create modify trigger cancel audit logging audit preserves shell_cmd work_dir timeout_seconds snapshots but does not record raw env values,2,2
+built in job read only governance fields like task_type handler_ref params scope concurrency group_id name are locked for built in jobs cron_expr timezone status timeout_seconds max_executions and log_retention_override remain modifiable by administrators manual trigger is available for executable built in jobs but blocked for paused_by_plugin or handler unavailable jobs,2,2
+built in job execution boundary built in jobs are registered directly from host code definitions or plugin declarations sys_job is_builtin 1 rows serve only as governance projections for display log linkage and audit snapshots the persistent scheduler startup loading scans and registers only user defined jobs where is_builtin 0 and status enabled delivery sql does not write initialization seed data for built in jobs into sys_job projections are upserted from code and plugin declarations at startup,2,2
+handler registry new host side handler registration and plugin handler subscription plugin disable uninstall automatically pauses associated jobs with paused_by_plugin and highlights them in ui,2,2
+scheduling semantics each job independently configures scope master only all node concurrency singleton parallel max_concurrency timezone cron_expr timeout_seconds max_executions and log_retention,2,2
+shell type executes user defined bin sh c multi line scripts with mandatory timeout working directory environment variables process group kill and stdout stderr truncation,2,2
+handler type calls a host or plugin registered named handler parameters validated against a json schema draft 07 restricted scalar subset,2,2
+task types two execution forms supported,2,2
+data model new sys_job_group sys_job sys_job_log tables for user defined scheduled jobs groups and execution logs,2,2
+this change introduces a complete user manageable scheduled job subsystem on top of the existing code embedded cron capability extends the handler registration mechanism to reuse host and plugin code capabilities and enforces a clear execution source boundary between built in and user defined jobs,2,2
+a critical architectural refinement clarifies the execution source boundary for built in jobs the startup path initially used sys_job as both the governance projection and the execution registration source for built in jobs which created duplicate registration paths and forced the scheduler to use an idempotency patch for same name gcron entries the refined boundary states built in jobs are executed from host code or plugin declarations sys_job is_builtin 1 only stores console display data log linkage audit snapshots and governance state user defined jobs continue to be executed from persistent sys_job is_builtin 0 records,2,2
+the apps lina core internal service cron component originally only hosted code embedded governance tasks session cleanup monitoring collection runtime parameter sync etc with no user facing entry point for scheduled job management in practice administrators need to create business specific scheduled jobs data cleanup data reconciliation external system health probes etc with capabilities including visual crud group management enable disable control execution logs execution count policies cluster scheduling scope selection concurrency policies manual trigger and cancellation and support for custom shell commands,2,2
+no new npm dependencies needed,2,2
+reuse the current sub2api session handling rules so key management requests can recover from expired jwts via re sync refresh where possible and show actionable login required errors when they cannot,2,2
+enable existing key workflows for sub2api accounts including key listing create edit delete copy and downstream export flows that depend on account key inventory,2,2
+none requirements are clear and straightforward,2,2
+service plugin enable disable uninstall paths synchronize handler availability through explicit lifecycle callbacks unregister plugin built in scheduler entries and project jobs as paused_by_plugin,2,2
+service cron cron go startup phase loads persistent jobs is_builtin 0 and status enabled and registers built in jobs from code plugin declarations via unified scheduler,2,2
+new internal controller job internal controller jobgroup internal controller joblog internal controller jobhandler controller skeletons with implementations,2,2
+new api job v1 go api jobgroup v1 go api joblog v1 go api jobhandler v1 go rest interfaces split by resource,2,2
+new internal service jobmgmt job group log domain service and internal service jobhandler handler registry organized with sub packages and main files per convention,2,2
+existing internal service cron service preserved and extended with registration capabilities built in job synchronization now registers runtime scheduler entries from code definitions and upserts sys_job projections,2,2
+database new manifest sql nnn scheduled job management sql with three new table ddls seed data default group system parameters permission points and menu items dictionaries and idempotent protection built in job rows are not seeded into sys_job they are upserted from code and plugin declarations at runtime,2,2
+cron jobs extends existing master only all node scheduling semantics to user manageable tasks built in jobs follow the same scope rules but their execution definition comes from code or plugin declarations rather than from sys_job records persistent scheduler startup loading is limited to user defined jobs,2,2
+cron shell execution security boundary for shell type tasks execution context process lifecycle output capture rules global switch independent permission and audit logging,2,2
+cron handler registry handler registry contract covering host registration plugin subscription json schema parameter declaration plugin lifecycle impact on job state dynamic plugin cron host service declaration and built in job projection synchronization,2,2
+cron job management user manageable scheduled job crud groups enable disable execution logs count policies manual trigger and cancellation log cleanup policies built in job read only governance navigation structure and explanatory copy,2,2
+e2e new playwright test cases for task crud groups manual trigger cancellation shell switch cluster scheduling scope and built in job execution boundary behavior,2,2
+frontend built on vben5 usevbenform usevbenmodal usevbenvxegrid ghostbutton popconfirm iconifyicon with task management group management and execution log pages handler parameter area dynamically renders forms from schema scheduled job navigation uses a scheduled jobs directory menu under system management,2,2
+log cleanup global default cleanup policy retention by count or days plus task level overrides executed by a built in system cron job,2,2
+execution count policy when max_executions 0 reaching the limit auto disables the job and records the reason in stop_reason manual reset re enables it,2,2
+human interaction ui provides manual trigger once trigger manual not counted in executed_count and manual termination of running instances ctx cancel process group kill manual trigger shows a confirmation modal before execution,2,2
+specs capability 2 spec md brief description,2,2
+specs capability 1 spec md brief description,2,2
+use the format specs capability name spec md,2,2
+list the spec files that will be created or modified,2,2
+openspec requires a what changes heading keep this name,2,2
+what capabilities are affected what is explicitly out of scope,2,2
+openspec requires a why heading keep this name,2,2
+be specific about the business or technical motivation,2,2
+why is this change needed what problem does it solve,2,2
+_ none greenfield build _,2,2
+add sub2api specific key management support that maps the upstream jwt authenticated user key apis to the extension s existing token management model,2,2
+dictionaries task status trigger type result status shell mode cleanup policy type and other enumerations unified into the dictionary module,2,2
+e2e new test cases under hack tests e2e system job and hack tests e2e scheduler job covering task group crud shell operations plugin cascade built in job boundary and navigation,2,2
+permissions menu permissions system job list system jobgroup list system joblog list button permissions system job add edit remove status trigger reset system jobgroup add edit remove system joblog remove cancel and shell additional permission system job shell,2,2
+frontend apps lina vben apps web antd adds routes views apis adapters menu items and button permissions follow module decoupling principles built in jobs display with read only actions scheduled jobs directory menu added under system management,2,2
+service config adds typed runtime read entries for cron shell enabled and cron log retention,2,2
+ring 5 mutation testing stryker4s on changed files threshold ____ 90 95 pure domain logic 80 90 adapters,2,2
+ring 4 wire persistence compatibility round trips old fixtures snapshots required if serialization persistence wire data is touched,2,2
+ring 2 architecture project specific layer dependencies sealed domain types effect discipline,2,2
+x ring 1 lint scalafix disablesyntax wartremover dangerous pattern scan,2,2
+x ring 0 compilation strict scalac flags refined types,3,2
+whose tooling is absent without adding a setup task,2,2
+ring 3 and ring 8 are mandatory for every code changing spec,2,2
+ring 0 and ring 1 always apply,2,2
+check which verification rings apply to this change,2,2
+risk low medium high justification,2,2
+money arithmetic persistence schema changes anything with,2,2
+high risk examples evaluators typecheckers desugarers mappers,2,2
+low medium high with one line justification,2,2
+that comes in design md just enough to evaluate feasibility,2,2
+high level approach to solving the problem not the full design,2,2
+explicitly state what this change does not include,2,2
+specs x spec md full introduces new adt,2,2
+spec typed contract full minimal waiver justification,3,2
+docs formatting test only waiver human approved,3,2
+pure internal refactor minimal signatures of touched code,3,2
+persistence serialization change messaging wiring full,3,2
+public api signature change error algebra change full,3,2
+evaluator desugarer typechecker logic full,3,2
+new idl operation structure full,3,2
+new service method actor command event state full,3,2
+new domain type adt gadt variant full,3,2
+change kind typed contract,3,2
+classify each affected spec a waiver requires explicit human approval,2,2
+the typed contract phase is mandatory for every code changing spec,2,2
+ring 9 telemetry span contracts temporal monitors only if telemetry stack detected,2,2
+ring 7 model checking tla apalache for distributed event driven invariants,2,2
+ring 6 formal verification stainless purescala modules only,2,2
+date 2025 10 14,4,2
+none openspec specs is empty this is the first capability,2,2
+date 2025 10 13,4,2
+security privacy must not leak secrets api keys tokens cookies to ldoh only use the account s site identifier e g origin for lookup deeplinks,2,2
+no existing specs to modify this is a new project,2,2
+services storage add persisted cache for ldoh directory data and lookup state ensure safe failure behavior when the user is not logged in or ldoh is unreachable,2,2
+the change is acceptable when,8,2
+change any existing requirement,2,2
+what could go wrong how will you detect and handle it,2,2
+e g transferresult e g case class e g holds from to balances,2,2
+spec and design phases this is a directional preview,2,2
+operations that this change will create these are refined in the,2,2
+preview of domain types service methods error variants or idl,2,2
+e g accountid e g opaque type e g domain e g reuse as is,2,2
+concept kind package notes,3,2
+if the inventory is empty new project write none new project,2,2
+ui account list item actions menus popup options and any other account list surfaces will gain a conditional view on ldoh action new i18n strings are required,2,2
+estimated effort 3 5 days,2,2
+configuration validation and error handling,2,2
+ldoh site lookup load and cache the authenticated ldoh site directory match accounts to ldoh site entries and expose a per account action to open the matched ldoh view,2,2
+created 2026 07 01,2,2
+clicking the button opens a new tab to ldoh with the discovered search query parameter e g https ldoh 105117 xyz q hostname so ldoh filters to the matched site,2,2
+created 2026 05 31,4,2
+no requirement changes to existing specs,2,2
+_ none no new user visible capabilities are introduced _,2,2
+no breaking changes to existing apis or data models,3,2
+none this is a refactoring change,2,2
+_none this is a greenfield setup _,2,2
+authentication or user accounts,2,2
+this change modifies one existing capability,2,2
+created 2025 10 30,3,2
+date 2025 10 19,5,2
+error handling is comprehensive,2,2
+in account list uis show a per account view on ldoh button only when the extension can find a matching site entry from the cached ldoh site list otherwise do not show the button,2,2
+no backend behavior changes,3,2
+cache the ldoh site list and or per account match results so account list rendering does not trigger repeated network fetches,2,2
+none no existing spec changes its requirements,2,2
+no frontend ui changes,2,2
+none no requirement changes,2,2
+add an integration that can load and search the ldoh site list from https ldoh 105117 xyz site requires login integration relies on the user s existing browser session,2,2
+tests add coverage for no secrets in payload origin only url formatting enabled only aggregation counting and showtodaycashflow driven omission,2,2
+no breaking changes this is greenfield setup,2,2
+i18n new localized strings for share labels and caption templates across supported languages,2,2
+_ none this is a greenfield module _,2,2
+platform apis clipboard and download behaviors may vary by browser chromium mv3 vs firefox mv2 and need graceful fallback,2,2
+add a github actions workflow that triggers on version tag pushes v,2,2
+openspec specs cli spec md,14,2
+none no existing spec files found,3,2
+single interface codesandbox protocol,2,2
+cloud mode future multi tenant support phase 9 vision,2,2
+local mode fast iteration acceptable for trusted local development,2,2
+no daemon requirements no image pulls by default,2,2
+the agent remains agnostic runtime selection happens via configuration sandbox_type,2,2
+future e2bsandbox cloud providers multi tenant enterprise,2,2
+pagination for large datasets,2,2
+dark mode theme switching,2,2
+services introduce a share snapshot export pipeline allowlisted payload builder origin url sanitization redaction guardrails image rendering caption generation,2,2
+delete package lock json,2,2
+no data migration is required,2,2
+react router already in use,2,2
+decision needed before apply yes,2,2
+package json modified add gsap dependency,2,2
+zero console log statements in production code,2,2
+note this change intentionally does not add a per profile defaultmodelid model selection remains per verification export flow,2,2
+out of scope future changes,3,2
+file change type description,2,2
+created 2025 12 09,2,2
+include profiles in backup import flows import export webdav with clear warnings that backups contain secrets,2,2
+optional web ai api check allow saving extracted credentials into profiles,2,2
+key management allow saving an existing account token baseurl key into profiles for reuse,2,2
+isolated temp working directory,2,2
+ast based import blocking os subprocess shutil socket,2,2
+strict timeout process kill,2,2
+risk code runs on host with agent s privileges,2,2
+tool src tools execution_tool py run_python_code,2,2
+basic ast import blocking optional,2,2
+output truncation prevent spam,2,2
+subprocess execution with timeout,2,2
+new runtimes don t require agent changes,2,2
+factory pattern get_sandbox resolves implementation,2,2
+created 2025 12 26,2,2
+what this change does not do,5,2
+semantic versioning https semver org,2,2
+can be implemented independently,3,2
+existing code continues to work without changes,2,2
+integrate with existing flows,2,2
+created 2026 02 11,2,2
+tailwind css dark mode configuration,2,2
+theme preference persists across browser sessions,2,2
+created 2026 01 30,3,2
+none pure refactor no new behavior,2,2
+new file install sh at repo root,2,2
+none this is a greenfield system,2,2
+no public api additions are required,2,2
+reuse existing verification primitives services aiapiverification to verify a profile directly no account required,2,2
+no api changes no behavioral changes no breaking changes,2,2
+application i need the uuid cve ghsa w5hq g745 h8pq remediated without breaking,2,2
+affected specs all new no existing specs,2,2
+add configuration via environment variables,2,2
+breaking changes none initial implementation,2,2
+created 2025 11 17,3,2
+preserve secret handling guarantees by keeping masked values as the default display form and avoiding plaintext key leakage in logs cached summaries and background diagnostics,2,2
+keep backward compatibility with older backends that still return full token keys directly without requiring a new configuration toggle,2,2
+no data loss or corruption,2,2
+tests continue to pass,2,2
+see design md for,2,2
+persist user s theme choice in localstorage,2,2
+preserve existing user facing token workflows across supported account and key management surfaces including copy export integration handoff and managed site comparison flows,2,2
+no existing spec level capabilities are changing requirements,2,2
+_ none no existing specs are changing _,4,2
+scaffold a new react vite project with typescript,2,2
+ensure secret dependent actions resolve the full token key on demand instead of treating masked inventory values as usable credentials,2,2
+no code changes the override is transparent to all application code,2,2
+function because izgateway uuid cjs exports a cjs compatible v4,2,2
+runtime next auth v4 jwt signing login logout token refresh continues to,2,2
+security clears ghsa w5hq g745 h8pq from npm audit in this application,2,2
+uuid override npm override wiring that satisfies the uuid cve without application,2,2
+package lock json regenerated after npm install,2,2
+resolve to izgateway uuid cjs instead of the vulnerable uuid 8 3 2,2,2
+so that all transitive require uuid calls including those inside next auth,2,2
+package json add overrides uuid npm izgateway uuid cjs 14 0 0,2,2
+npm overrides entry that routes all require uuid calls to that package,2,2
+izgateway uuid cjs repository see cr uuid cjs shim this cr applies the,2,2
+izgateway uuid cjs a cjs compatible full replacement published from the,2,2
+direct version override a runtime err_require_esm crash the solution is,2,2
+uuid v12 is esm only next auth v4 uses require uuid internally making a,2,2
+satisfied while the longer term migration to next auth v5 is planned,2,2
+authentication at runtime so that federal security compliance requirements are,2,2
+is a separate change,2,2
+this change adds it,2,2
+kanban drag and drop,2,2
+affected specs frontend new capability,2,2
+add authentication state management,2,2
+no breaking changes to existing configuration,5,2
+dark light theme toggle,2,2
+add compatibility for token management backends that return masked token keys in inventory responses while exposing full keys through a separate explicit fetch step,2,2
+created 2026 03 08,7,2
+breaking changes none internal refactoring only,2,2
+risk level low medium,3,2
+code coverage maintained or improved,2,2
+risk level medium high,2,2
+note see uuid cjs openspec cr proposal https github com izgateway uuid cjs blob main openspec changes uuid cjs shim proposal md,2,2
+packages cr uuid cjs shim in izgateway uuid cjs,2,2
+dependency requires izgateway uuid cjs 14 x to be published to github,2,2
+mvp is successful if,2,2
+no runtime cli behavior changes,2,2
+date 2026 03 10,3,2
+not part of this change,2,2
+date 2026 06 17,2,2
+error handling for api failures,2,2
+frontend unit tests for new components,2,2
+sorting by any column,2,2
+alembic versions new migration,2,2
+difficult to maintain backward compatibility,2,2
+out of scope deliberately not in this change,2,2
+created 2026 04 08,2,2
+__init__ py package exports,2,2
+created 2026 04 02,2,2
+no database changes needed,2,2
+dockerignore build context optimization,2,2
+_ none purely additive _,2,2
+no api changes no frontend changes no dependency changes,2,2
+dependencies no new package dependencies expected reuse existing account auth persistence temp window content script session recovery and token management ui patterns,2,2
+affected specs rename to media agents provider and media agents docs,2,2
+expose typed configs option validation and async task polling utilities get v1 tasks id as reusable components that other packages agents workflows examples can import,2,2
+the new evolink documentation site offline sora 2 html under home rex 下载 sora 2 视频生成 evolink html plus the gpt 4o image page at https docs evolink ai en api manual image series gpt 4o gpt 4o image generation exposes concrete requirements for video image and narrative agents instead of only providing an example cli we want evolink to be a first class provider inside the framework so that any agent or workflow can consume evolink video image text capabilities,2,2
+multi language support beyond english,2,2
+cloud sync across devices,2,2
+external apis sub2api user key endpoints such as get post put delete api v1 keys plus user available group endpoints used to populate key configuration choices,2,2
+error handling and user feedback,2,2
+affected areas src services apiservice sub2api key management hooks pages copy key and model key dialogs export integrations that consume fetchaccounttokens i18n resources and sub2api related tests,2,2
+none this is the foundational layer,2,2
+package json new dependencies and scripts,2,2
+none this is a new standalone application,2,2
+all existing tests still pass,2,2
+sub2api key management support querying and managing sub2api user api keys through the extension s existing key management copy key and export workflows using sub2api s authenticated api v1 keys and related group endpoints,2,2
+no code changes this is purely documentation,2,2
+affected specs slash commands,3,2
+affected specs model training,6,2
+created 2025 11 13,2,2
+affected specs ui new capability,2,2
+none this is a greenfield repository,2,2
+date 2026 03 17,5,2
+all existing tests continue passing,2,2
+remove the current unsupported site treatment for sub2api inside key management entry points and add localized strings and tests for the new behavior,2,2
+no backend api schema or endpoint changes,4,2
+effort 6 8 hours,2,2
+estimated effort 2 3 days,2,2
+openspec specs observability spec md,10,2
+no breaking changes existing behavior preserved,2,2
+no api changes no dependency changes no data model changes,2,2
+no breaking changes to any existing functionality,2,2
+backend prisma database schema and migrations,2,2
+created 2026 05 17,2,2
+requires targeted unit component coverage for masked token inventories on demand key resolution fallback compatibility with older backends and secret safe failure handling,2,2
+no api or system changes,3,2
+a b testing infrastructure,2,2
+no breaking changes to existing features,2,2
+breaking changes none visual enhancement only,2,2
+relationship to other changes,2,2
+clig dev command line interface guidelines,2,2
+no runtime behavior change in this change itself,2,2
+out of scope separate changes,4,2
+none there are no existing specs in openspec specs yet,2,2
+apps web src styles css,3,2
+apps web src app app tsx,8,2
+no new external runtime dependency is expected,2,2
+may affect managed site channel matching and provider helpers under src services managedsites where exact token key comparison is required,2,2
+date 2026 01 09,2,2
+affected code all engine source files import rename all engine tests cli dockerfile ci workflow install scripts all docs en zh es,2,2
+affected specs knowledge hub added new capability,2,2
+affected specs deployment modified package install replaces requirements txt,2,2
+update all documentation en zh es to reflect new package structure,2,2
+add ide config templates claude md agents md windsurfrules clinerules github copilot instructions md,2,2
+add knowledge hub agents openai agent sdk scanner refresh pipeline ask pipeline,2,2
+human in the loop,2,2
+dependencies no new third party dependencies,4,2
+no new third party dependencies are required,2,2
+_none _ this change extends existing capabilities,3,2
+db no schema change,4,2
+none openspec specs is empty this change introduces the first specs,2,2
+the following are explicitly out of scope for this change,2,2
+1 approve this proposal,4,2
+total 2 5 hours,2,2
+adding animations or transitions,2,2
+if critical issues arise,2,2
+api endpoint reference with examples,2,2
+no changes to production code or apis,2,2
+affects key management account token dialogs and token driven export integration flows under src features and src components that copy compare or embed token secrets,2,2
+no existing spec requirements are changing only implementation details,2,2
+updates token fetching and token detail handling under src services apiservice common and site specific adapters that currently assume inventory apis always return usable full keys,2,2
+default localsandbox subprocess preserves zero config,2,2
+introduce an execution environment abstraction using the strategy pattern,2,2
+blocks enterprise adoption for security sensitive use cases,2,2
+risk of filesystem network resource abuse,2,2
+no isolation for potentially untrusted operations,2,2
+agent generated code runs directly on the host with full privileges,2,2
+the project currently lacks safe code execution capabilities,2,2
+phase 9a enterprise core sandbox,2,2
+related issue 9 sandbox environment dilemma,2,2
+affected specs project structure new capability,2,2
+affected specs main ui new capability,2,2
+affected specs main ui,3,2
+per component theme overrides,2,2
+behavior changes are intended,2,2
+no breaking cli changes are expected,2,2
+gradle libs versions toml,2,2
+masked token key compatibility the extension can operate correctly when a site masks token keys in inventory apis and requires an explicit per token request to obtain the full key for user initiated secret actions,2,2
+support done hub admin operations including,2,2
+testing 0 5 day,2,2
+implementation 0 5 day,2,2
+add done hub to the extension s unified management experience similar to existing new api management,2,2
+none this is the first change in the project,2,2
+run npm run build,2,2
+tests unit tests for storage and import export merge behavior component tests for crud verify flows where practical,2,2
+consistent spacing and typography,2,2
+security stricter secret handling masking redaction for persisted api keys,2,2
+services new profile storage service verification wiring uses existing aiapiverification,2,2
+no external dependency additions,2,2
+created 2025 12 10,2,2
+options ui new menu entry page and i18n resources,2,2
+dependencies requires add mcp server core to be implemented first,6,2
+affected specs mcp server core new capability,2,2
+initialize node js project with typescript configuration,2,2
+affected specs notebook management new capability,2,2
+affected specs source management new capability,2,2
+affected specs audio overview new capability,2,2
+total 2 5 days,2,2
+storage new storage keys merge import logic for backups,2,2
+affected specs testing new capability,2,2
+configure test coverage reporting,2,2
+dependencies none this is the foundation,2,2
+npm run build succeeds without errors,2,2
+no backend api contract changes expected,2,2
+this proposal depends on,2,2
+no new backend endpoints,8,2
+no breaking changes no dependency additions,2,2
+_ none this is a bug fix not a new capability _,2,2
+no api dependency or config changes,2,2
+no api changes no breaking changes no dependency additions,2,2
+add dist to gitignore,2,2
+docker compose setup for local development,2,2
+import export backups may include api credential profiles,2,2
+affected code entire project greenfield,2,2
+comprehensive test coverage for all scenarios,2,2
+1 review and approve proposal,2,2
+src pages blog index astro,2,2
+none no existing specs in this project,2,2
+none this is a standalone refactoring,2,2
+1 all existing tests pass,2,2
+two concrete pains today,2,2
+estimated effort 30 minutes,3,2
+spec creation 1 day,2,2
+new flask application structure,2,2
+web interface new capability,2,2
+out of scope for v1,3,2
+no api or dependency changes expected,2,2
+next steps after approval,3,2
+that creates two bad outcomes,2,2
+dependencies none pure python,2,2
+key management surface save to api profiles actions for existing account tokens,2,2
+api credential profiles manage standalone api credential bundles apitype baseurl apikey independent of site accounts,2,2
+affected specs data model,3,2
+no external api or dependency changes expected,2,2
+created 2025 12 12,3,2
+effort 2 3 days,2,2
+user accounts and authentication,2,2
+no backend api or dependency changes required,2,2
+none this is a bug fix within an existing capability,2,2
+none this is the foundation change,2,2
+affected runtime behavior none,12,2
+commander cli argument parsing,2,2
+affected specs new observability capability,2,2
+database schema or migrations,2,2
+all existing unit tests pass,2,2
+no spec level behavior changes this is a pure implementation migration,2,2
+apis no runtime api changes,3,2
+mode hybrid engram openspec,2,2
+protected routes redirect unauthenticated users to login,2,2
+none bug fix only,3,2
+extend dispatch task command contracts with cwd and timeoutms,2,2
+extend bash with workspace scoped cwd and configurable timeout support,2,2
+add a bounded child task harness loop that retries continues the same task when completion evidence is missing,2,2
+the result is not claude code like execution the system can identify gaps but it does not keep driving the same task until completion or a real blocker,2,2
+long running multi agent work can still stop while the user goal is visibly incomplete a child agent may end a run without report_task_result omit required files or skip dependency installation build commands agentrunner currently treats that child attempt as failed allows at most one replan round and then aggregates even when the work is recoverable,2,2
+does not add a db table external workflow engine or new dependency,2,2
+uses the existing in memory pending queue pattern from pending writes questions,2,2
+affects orchestrator execution streamevent payloads zustand dispatch state and the dispatch plan card ui,2,2
+keep dispatch execution and aggregation unchanged after approval,2,2
+allow rejecting a pending plan ending the orchestrator run without child tasks,2,2
+re compile and validate the edited plan on the server before launching child agent runs,2,2
+let the ui edit task instructions agent assignment dependencies expected outputs inputs and acceptance criteria before approval,2,2
+publish pending plan review events over sse and expose rest endpoints to list and resolve pending plans,2,2
+add a pending dispatch plan review state between stage 1 plan and stage 2 execute,2,2
+the orchestrator currently executes a generated dispatch plan as soon as it passes deterministic validation that is fast but it gives users no chance to correct a poor task split fix agent assignment adjust dependencies or tighten artifact handoff contracts before child agents start doing work,2,2
+post auth reset password,2,2
+guaranteeing function tool call compatibility for providers that claim openai compatibility but omit tools streaming support,2,2
+supporting anthropic messages api through customagentadapter,2,2
+supporting codex responses through customagentadapter,2,2
+adding global settings for arbitrary custom providers,2,2
+adding a provider preset manager,2,2
+update specs and docs for the new provider boundary,2,2
+update the agent creation edit ui so custom agents can enter a base url when openai compatible is selected,2,2
+keep existing named providers and their current global key fallbacks,2,2
+use the existing openai sdk chat completions path with baseurl agent apibaseurl,2,2
+require per agent apibaseurl for openai compatible agents,2,2
+add an openai compatible model provider for custom agents,2,2
+customagentadapter currently supports openai deepseek and volcano ark through hardcoded provider base urls users cannot add minimax qwen zhipu moonshot openrouter siliconflow or another openai chat completions compatible service without code changes,2,2
+no automatic arbitrary package installation unless declared by a task command or inferred as a safe local project prepare command,2,2
+database schema sql modified,2,2
+no existing specs all new,2,2
+keep the loop bounded and abortable do not create an infinite uninterruptible process,2,2
+affects orchestrator planning dispatch validation child prompt construction and artifact creation,2,2
+show task contracts in the dispatch plan card,2,2
+treat unresolved required inputs as scheduling skips task completion itself is reported through report_task_result,2,2
+inject required inputs expected outputs and acceptance criteria into child prompts,2,2
+let write_artifact accept an optional outputkey that binds a produced artifact to an expected output id,2,2
+compile inputs into dependson and validate that input references match upstream expected outputs,2,2
+extend plan_tasks so orchestrator can declare artifact handoff contracts in structured form,2,2
+extend dispatch plans with task level inputs expectedoutputs and acceptancecriteria,2,2
+group orchestration currently treats each sub task mostly as free form text plus dependson that is enough for basic dag scheduling but it leaves artifact handoff implicit downstream agents must infer which upstream artifacts to read and the executor only knows that some artifact was created not whether the task delivered the promised output,2,2
+persistent deployment database rows deployment metadata is file backed for this change,2,2
+external hosting providers such as vercel netlify docker registries or cloud object storage,2,2
+enrich the chat deployment card so users can open copy the deployment url and download packages,2,2
+add source zip and container zip downloads for deployed web apps,2,2
+extend deployment status records with local deployment metadata and source container download paths,2,2
+serve deployments through stable deployments depid paths,2,2
+deploy_artifact currently returns the live artifact preview route that is enough for quick viewing but it is not a real deployment artifact it has no stable deployment id no materialized files and no downloadable source container package for handoff,2,2
+affects orchestrator planning task validation child prompts tool registry task result evaluation and focused tests,2,2
+strengthen replan and aggregation prompts so retry plans cannot silently narrow the original goal and final summaries must call out incomplete work,2,2
+extend report_task_result with structured files commands and tests evidence,2,2
+extend dispatch task contracts with task kind target paths expected workspace changes required commands and required evidence,2,2
+restrict orchestrator plan stage tools to planning and read only reconnaissance,2,2
+recent group chat runs show that the orchestration loop can appear complete while the real user task remains unfinished child agents wrote partial files skipped report_task_result or narrowed a failed implementation task into a static review artifact the final aggregate summary then reported progress without a reliable evidence trail,2,2
+no background process that serves files the user is responsible for pointing nginx caddy tailscale serve github pages sync etc at the configured directory,2,2
+no token storage for vercel cloudflare netlify,2,2
+no hosted provider api integration in this change,2,2
+add focused tests for publishing files url generation and safe path handling,2,2
+update deployment cards to show external publish status and local fallback,2,2
+return the external public url as the primary previewpath while keeping a local preview fallback and download package actions,2,2
+when configured deploy_artifact materializes the web app locally and publishes public files to publishdir deploymentid,2,2
+add app settings for an external static publish target,2,2
+does not introduce a workflow framework or persist dag state in this change,2,2
+keeps the existing three stage orchestrator model plan execute dag aggregate,2,2
+run the node abi ensure step before dev test test watch and e2e commands,2,2
+add separate node and electron abi ensure scripts,2,2
+verify better sqlite3 by opening an in memory database not by importing the package,2,2
+developers should not need to remember when to run pnpm rebuild better sqlite3 or pnpm electron rebuild,2,2
+new persistence tables for artifact compare results,2,2
+pending edit proposal approval flows for artifact changes,2,2
+applying legacy diff artifacts to target artifacts,2,2
+removing diff from artifacttype or migrating old database rows,2,2
+update openspec and numbered specs so diff is legacy only and version compare is the primary artifact diff experience,2,2
+show unsupported compare cases explicitly instead of asking an agent to invent a patch,2,2
+generate text diffs from stored artifact versions for supported content types,2,2
+add an artifact version comparison mode in the preview panel,2,2
+keep existing diff artifact content parsing and rendering as read only legacy compatibility,2,2
+remove diff from the write_artifact tool schema and llm facing descriptions,2,2
+does not introduce worktree isolation in this change it prepares the evidence contract needed for a later isolation change,2,2
+keeps the existing agentrunner and dag execution model,2,2
+no new python dependencies,2,2
+tests new unit integration tests,2,2
+optimistic ui updates for sent messages,2,2
+add performance metrics collection,2,2
+none all enhancements are additive and backward compatible,2,2
+apps desktop src tauri,2,2
+1 sdd artifacts this change,3,2
+affected specs core engine,2,2
+_none this change extends an existing capability rather than introducing a new one _,2,2
+_ none this is a fix to an existing capability _,2,2
+changing database schema or persistence semantics,2,2
+adding a second native module copy to avoid abi flip flop entirely,2,2
+changing the electron major version,2,2
+update desktop documentation so the command ownership is explicit,2,2
+remove the obsolete package json pnpm onlybuiltdependencies block because build approval now lives in pnpm workspace yaml,2,2
+run the electron abi ensure step before build start and db commands that use electron_run_as_node,2,2
+none no existing specs change behavior,2,2
+any backend or api changes,2,2
+no ci cd pipeline configuration,2,2
+none this is a greenfield change,2,2
+created 2025 12 15,2,2
+use this as the structure for your output file fill in the sections,2,2
+graceful shutdown on sigint sigterm,2,2
+do not introduce new dependencies,2,2
+affected specs image generation,4,2
+pnpm run build succeeds,2,2
+none existing spec behavior is unchanged,2,2
+none no existing capabilities are changing,2,2
+created 2026 01 10,2,2
+none no existing openspec specs were found,2,2
+_none no existing spec requirements are changing _,2,2
+no changes to existing code,4,2
+the epic the shaped bet in meaningfy the epic is the openspec proposal,5,2
+total 6 9 hours,2,2
+no schema changes needed,2,2
+no api routing or data model changes,2,2
+no production code is modified,2,2
+build succeeds npm run build,3,2
+code splitting for faster initial load,2,2
+this change s design md,2,2
+dependencies add next intl,2,2
+1 user reviews and approves this proposal,2,2
+is_active boolean default true,2,2
+id serial primary key,2,2
+galaxy publishing automated ansible galaxy role publishing triggered by github releases,2,2
+date 2026 04 23,3,2
+id risk likelihood mitigation,2,2
+pros no changes needed,2,2
+cargo fmt all check,2,2
+daily balance history record per account daily balance income outcome snapshots using upstream real refresh data and visualize them in a dedicated options page with retention controls,2,2
+out of scope explicitly unchanged,2,2
+frontend only no backend or api changes needed,2,2
+ensure data collection respects showtodaycashflow and guide the user if showtodaycashflow is disabled and end of day capture is disabled income outcome history will not be populated,2,2
+clear documentation and examples,2,2
+no breaking changes to existing tools or apis,2,2
+no breaking changes to existing modules,5,2
+add a user configurable retention setting with a reasonable default and prune old snapshots accordingly,2,2
+created 2025 01 24,3,2
+no breaking api changes expected,2,2
+src components assistant assistantpanel tsx,2,2
+created 2026 03 05,2,2
+src tauri src lib rs register new commands,2,2
+metric before after improvement,2,2
+as part of this change,2,2
+documentation updated with examples,2,2
+add an options balance history page to visualize the recorded daily data with charts and filters,2,2
+_ none this is a bugfix to existing capabilities _,2,2
+no public api breaking change is intended,2,2
+frontend only no backend api changes,2,2
+add an optional best effort end of day capture preference disabled by default,2,2
+affected code readme md,2,2
+create tsconfig json with strict mode enabled,2,2
+risk severity likelihood mitigation,2,2
+no behavioral changes pure refactoring,2,2
+none no existing requirements change,2,2
+no server changes needed,2,2
+no breaking changes greenfield project no existing code affected,2,2
+no backend api or database schema changes expected,2,2
+deploy to staging environment,2,2
+new features or screens,2,2
+improved separation of concerns,2,2
+users will need to,2,2
+actions checkout v4 v6,2,2
+parameter type required description,2,2
+create test directory structure,2,2
+none no existing openspec specs in openspec specs,2,2
+add a multi stage dockerfile producing a distroless container image,2,2
+cli py command line interface,3,2
+__init__ py package initialization,2,2
+non goals see design md,2,2
+dependencies no new production dependency,4,2
+created 2025 11 03,2,2
+light and dark themes,2,2
+affected specs frontend architecture,3,2
+python package with uv ruff tooling,2,2
+new package structure under project root,2,2
+affected app apps web,2,2
+add collapse expand toggle button to the sidebar,2,2
+dependencies no new dependency expected,2,2
+add delete confirmation dialog,2,2
+openspec specs under openspec specs,5,2
+run full test suite,2,2
+created 2025 12 23,4,2
+replace engine requirements txt with engine pyproject toml hatchling engine becomes an installable package with console scripts ag engine ag hub,2,2
+engine lacks a focused product identity the core thesis ai agent s capability ceiling the quality of context it can read needs a concrete realization a multi agent system that maintains project context files making all ai ides smarter currently the engine is a generic agent runtime without a clear value proposition for end users,2,2
+no existing capabilities have their requirements changed,2,2
+persistence no schema change,2,2
+claude md documentation updates,2,2
+no impact on runtime code or apis,2,2
+breaking changes none new system,2,2
+real time collaborative editing,2,2
+no runtime performance impact,5,2
+as a system administrator,2,2
+date 2026 03 31,2,2
+created 2025 10 31,2,2
+2 create detailed tasks md,2,2
+created 2025 11 01,2,2
+none this is pure infrastructure no spec level behavior changes,2,2
+support all aiapiverification api types,2,2
+store profiles in extension local storage treated as secrets never logged raw,2,2
+api key masking by default with explicit reveal controls,2,2
+search filter and metadata fields tags notes,2,2
+crud create edit delete profiles,2,2
+add a new options page for managing api credential profiles,2,2
+this change adds first class management for standalone api credential profiles baseurl apikey so users can store search copy verify and export credentials even when account based onboarding is unavailable,2,2
+no spec changes to existing capabilities,2,2
+none this is a greenfield project no existing specs to modify,2,2
+affected specs none new project,2,2
+none greenfield app no existing specs,2,2
+review budget 400 changed lines,5,2
+public og default png,2,2
+new tests covering snapshot aggregation pruning and the options page rendering tests,2,2
+created 2026 02 09,2,2
+new i18n keys for ui labels and settings locales,2,2
+created 2026 01 14,2,2
+new options navigation entry page ui entrypoints options constants optionsmenuids ts,2,2
+date 2026 06 04,2,2
+no api contract changes no new dependencies,2,2
+new background scheduler storage service for daily snapshots services entrypoints background,2,2
+total estimated effort 9 days,2,2
+4 begin phase 1 implementation,2,2
+status draft awaiting review,2,2
+error recovery and retry logic,2,2
+end to end testing,2,2
+last synced status proposed,86,2
+source_repo nold ai specfact cli,100,2
+tailwind css 4 styling,2,2
+backup and restore procedures,2,2
+no existing spec files found no delta specs needed,2,2
+src types index ts,3,2
+no backend api database changes expected,2,2
+add config get path cli subcommand to retrieve individual config values,2,2
+no breaking changes to extension functionality,2,2
+contents vi chapter09 index html,2,2
+no other files change,2,2
+affected specs gateway wiki new capability,2,2
+no breaking changes to existing modules or apis,2,2
+created 2025 12 31,3,2
+none greenfield project no existing specs in openspec specs,2,2
+no code api or database changes,2,2
+backlog sync bidirectional backlog synchronization with cross adapter state mapping and lossless round trip support,2,2
+backlog add interactive and non interactive backlog item creation with parent validation dor checks and adapter specific payload construction github ado,2,2
+deprecate legacy backlog core module references in favor of bundle only ownership,2,2
+update docs to reflect restored command availability,2,2
+add ceremony aliases for high impact commands e g backlog ceremony add backlog add,2,2
+integrate command registrations with specfact backlog s typer app structure,2,2
+migrate commands into specfact backlog bundle under appropriate subcommand structure,2,2
+recover deleted backlog core command implementations from worktree git history,2,2
+commit 978cc82 deleted the backlog core module containing add analyze deps trace impact verify readiness diff sync promote generate release notes delta commands as part of backlog ownership cleanup however these commands were never migrated to the nold ai specfact backlog bundle result documented commands are missing from the cli creating a product runtime alignment gap where readme and docs describe commands that fail with no such command,2,2
+publisher integrity arch 06 marketplace readiness,6,2
+version 0 1 0,7,2
+module package yaml declares,7,2
+breaking changes none backward compatible,4,2
+last synced status open,12,2
+repository nold ai specfact cli,57,2
+template based architecture authoring,2,2
+new workflow github workflows sign modules on approval yml,2,2
+affected workflows github workflows pr orchestrator yml,2,2
+new sign modules on approval yml github actions workflow triggers on,2,2
+github hierarchy cache deterministic synchronization of github epic and feature hierarchy metadata into a repo local openspec markdown cache for low cost parent and planning lookups,2,2
+persist a repo local markdown hierarchy cache at specfact backlog github_hierarchy_cache md ignored not committed with issue number title brief summary labels and hierarchy relationships plus a companion fingerprint state file specfact backlog github_hierarchy_cache_state json so the sync can exit quickly when epic and feature metadata has not changed,2,2
+last synced status synced,14,2
+module migration 10 bundle command surface alignment validates documented vs runtime command surface this change closes the backlog gap,2,2
+backlog module ownership cleanup archived established that specfact backlog should own all backlog commands,2,2
+backlog daily markdown normalization ensure migrated commands support markdown normalization for consistency,2,2
+daily standup extend ceremony alias coverage to include migrated commands where appropriate,2,2
+backlog generate release notes generate release notes from backlog item collections and completion status,2,2
+backlog promote promote backlog items through hierarchy story feature epic with state preservation,2,2
+backlog diff compare backlog states between snapshots or adapters,2,2
+backlog verify readiness definition of ready dor validation against configurable rules before sprint planning,2,2
+backlog analyze deps dependency graph analysis for backlog items with cycle detection and impact surfacing,2,2
+backlog delta delta analysis commands status impact cost estimate rollback analysis for backlog graph change tracking,2,2
+exception management extended so clean code exceptions are expressed by policy rule id not by introducing a parallel principle exception schema,2,2
+policy engine extended to respect exception scope during validation suppress specific policy for specific scope,2,2
+exception management time bound tracked policy exceptions with automatic expiry scope limited suppression approaching expiry warnings monthly digest generation and audit trail in evidence artifacts,2,2
+new ownership authority this change is authoritative for exception scope suppression and expiry semantics evidence schema remains owned by governance 01,2,2
+extend policy engine respects exception scope during validation matching exceptions suppress the specific policy rule for the specific scope only including clean code pack rules,2,2
+extend evidence output governance 01 includes exception status in evidence artifacts,2,2
+new monthly digest generation specfact exceptions digest summary of approaching expirations for governance review,2,2
+expired exception hard failure same as if exception never existed,2,2
+approaching expiry configurable threshold default 30 days elevated warning with reminder,2,2
+active exception treated as warning locally non blocking in ci,2,2
+new behavior during validation,2,2
+new specfact exceptions check verify all exceptions are still valid not expired flag expired exceptions as hard failures,2,2
+new specfact exceptions add policy name scope scope reason reason expires date approved by name add a tracked exception,2,2
+new specfact exceptions list show all active approaching expiry and expired exceptions,2,2
+new exception declaration in specfact exceptions yaml,2,2
+enterprises always need exceptions a legacy service can t comply with the new api versioning policy until migration completes a regulatory deadline grants a 6 month grace period but untracked exceptions defeat governance they become permanent workarounds explicit tracked time bound exceptions in config with automatic expiry monthly digests and audit trail make governance flexible without losing accountability,2,2
+relevant history prior decisions current state,2,2
+what is explicitly excluded,2,2
+what s changing detail the concrete boundaries of this change,2,2
+what problem does this solve what is the business or technical need why now,2,2
+no database migration expected,3,2
+acceptance criteria high level,2,2
+affected code new files,2,2
+new project from scratch no existing code affected,2,2
+breaking move document maxsize to scraper document maxsize,2,2
+packages auth src auth ts,2,2
+created 2026 02 06,2,2
+absolute paths are used as is,2,2
+build passes with no errors,2,2
+none this is a new standalone feature,2,2
+extend spec kit backlog extension awareness prevents duplicate issue,2,2
+governance evidence output extended to include exception status in evidence artifacts,2,2
+failure mode name description,2,2
+focus on product level failures not implementation level errors,2,2
+each failure mode must include a rationale explaining why it matters,2,2
+document failure modes that shape the product experience or core functionality,2,2
+collectively what must be true for this system to be correct,2,2
+invariants what must remain true at all times during and after this change,2,2
+postconditions what must be true after this change is complete,2,2
+preconditions what must be true before this change can take effect,2,2
+this is a conceptual model of the problem domain,2,2
+no database schemas class diagrams or implementation types,2,2
+define entities and relationships,2,2
+implementation neutral description of the data domain,2,2
+links to related documents rfcs prior art external standards,2,2
+technical organizational regulatory or timeline constraints,2,2
+what must be true for this change to succeed external dependencies,2,2
+systems teams and users impacted by this change,2,2
+no new dependencies no schema changes,2,2
+no existing capabilities found in openspec specs,2,2
+src lib types ts,3,2
+new files github workflows release yml release please config json release please manifest json,2,2
+3 the cli config command only prints the entire config users cannot get or set individual values,2,2
+add test scripts to package json,2,2
+created 2026 01 08,3,2
+out of scope future,2,2
+user authentication or data persistence,2,2
+create new streamlit web application app py,2,2
+wrangler toml add kv namespace binding,2,2
+influence how this shapes the product,2,2
+target threshold measurable target,2,2
+attribute e g performance security reliability availability observability,2,2
+important quality attributes with targets thresholds and their influence,2,2
+rationale why this matters to the product,2,2
+easier to test in isolation,2,2
+dependencies no new runtime or development dependencies,2,2
+readme md documentation update,2,2
+dependencies no new runtime dependencies are expected,2,2
+no dependency or api changes,2,2
+none no existing spec s requirements are changing,2,2
+this change has two phases,2,2
+no javascript errors in browser console,2,2
+breaking changes none this is a purely additive change,2,2
+openspec project md update package references,2,2
+completed 2026 06 27,2,2
+none this change extends an existing capability rather than introducing a new one,2,2
+completed 2026 03 05,2,2
+breaking changes none new feature,2,2
+final testing and validation,2,2
+performance profiling and optimization,2,2
+created 2026 04 19,3,2
+created 2026 04 17,2,2
+none existing specs are not changed at the requirement level,2,2
+see design md goals non goals section,2,2
+non goals in design md,2,2
+no external api changes no breaking changes,2,2
+none this is the initial implementation no existing specs exist,2,2
+no api dependency or schema changes,2,2
+created 2026 06 06,2,2
+date 2026 06 07,2,2
+no code implementation in this proposal phase,2,2
+introducing a new one,3,2
+_ none this is additive no existing spec behavior changes _,2,2
+success error state handling,2,2
+no product ui changes,2,2
+none this is the first change in a greenfield project,2,2
+surface that can compare profiles validate provider fallback behavior and,2,2
+expand runtime evaluation and operator diagnostics into a release readiness,2,2
+introduce a lightweight extension packaging model for local plugins skills so,2,2
+tasks are bounded inspectable replayable and recoverable,2,2
+productize delegated background execution so subagents and long running helper,2,2
+async execution outcomes and operator facing ux in cli tui session artifacts,2,2
+turn hooks into first class workflows with inspectable registration lifecycle,2,2
+user project and machine managed guidance was active in a turn,2,2
+add explicit instruction and policy layers so users can inspect which global,2,2
+instruction governance first class delegation extensibility and release grade,2,2
+kernel into a coherent product surface by finishing the missing p1 p3 layers,2,2
+lightweight claude code style product the next step is to turn the current,2,2
+surfaces but it still feels like an advanced local runtime rather than a,2,2
+adding new api endpoints,2,2
+id uuid pk gen_random_uuid,4,2
+2 environment variable overrides require explicit mappings in configmappings for each setting making it tedious to add new config options,2,2
+1 the document maxsize setting is a top level orphan section with only one setting but semantically belongs under scraper since it s exclusively used by documentpipeline,2,2
+breaking changes none new capabilities,2,2
+api reference auto generated,2,2
+none this is a new capability set,2,2
+mode description use case,2,2
+new openspec capability specs under,2,2
+product readiness evaluation release facing evaluation provider fallback,2,2
+enablement and shareable install flows,2,2
+extension packaging lightweight local plugin skill packaging discovery,2,2
+execution with inspectable status isolated outputs and replayable summaries,2,2
+delegated background runtime product grade background and subagent,2,2
+and operator workflows that feel like a product surface instead of an internal,2,2
+first class hook workflows hook registration visibility async completion,2,2
+managed policy loading for runtime turns and session artifacts,2,2
+instruction policy layers explicit instruction precedence inspection and,2,2
+explain degraded states clearly,2,2
+documentation readme md openspec project md,2,2
+dependencies no new third party dependency expected,4,2
+the current configuration system has several limitations,2,2
+created 2026 04 30,2,2
+the change is done when,2,2
+persist language preference in localstorage,2,2
+new test file under src test java org example,2,2
+new source file under src main java org example,2,2
+total 3 5 days,2,2
+no existing code affected,2,2
+none no existing spec covers this area,2,2
+prisma schema prisma schema prisma,2,2
+affected code docs guides mcp clients md docs setup installation md,2,2
+update the cursor example to use type streamablehttp,2,2
+no existing openspec capabilities to modify,2,2
+none this is the initial project,2,2
+_ none this is a new project _,2,2
+public api signature changes,3,2
+pr scope est lines,4,2
+tsconfig json new typescript strict config,2,2
+no existing capabilities are changing at the spec level,2,2
+docker compose dev yml,2,2
+no new database tables or migrations,2,2
+no database schema changes or new dependencies are expected,2,2
+new files only no existing code modified,2,2
+update docs setup installation md,3,2
+change cursor configuration to use type streamablehttp,2,2
+update docs guides mcp clients md,2,2
+no data migration needed,2,2
+redesigning the landing page visual direction,2,2
+breaking none fully backward compatible,2,2
+run full test suite to confirm no regressions,2,2
+developer tooling how this repo defines dev ci tool versions via the mise config environment layout base dev layering lockfiles,2,2
+commit mise lockfiles generate and commit mise lock base and mise dev lock dev via mise lock so ci and dev resolve identical tool versions,2,2
+drop the mise cli version pin remove the version 2026 3 7 input the action installs latest mise the cache key is unchanged mise platform file_hash no version so the cache stays warm across mise cli releases tool versions stay pinned by the committed lockfiles until they re regenerated,2,2
+drop the wrapper delete github actions setup mise every workflow calls jdx mise action directly with mise_env ci so it installs only the base set,2,2
+the current mise toml full mise ci toml trimmed copy composite wrapper arrangement is brittle it maintains two parallel tool lists and a wrapper whose only job is to stage the ci config into runner_temp so mise action reads it instead of the full file the kai madi fleet has since standardized on mise s native config environment layering a lean base mise toml an additive mise dev toml and a committed miserc toml env dev local so dev is the local default and ci opts out with mise_env ci this drops the wrapper and the parallel file entirely,2,2
+the scheduled upgrade provider workflow has failed every day dying in the setup mise step 3 minutes in before upgrade provider ever runs root cause this workflow is the only one that calls jdx mise action directly against the repo root mise toml the full dev tool set while every other workflow pull request release installs the trimmed mise ci toml via the github actions setup mise composite wrapper the full set drags in two tools that fail to install go golang org x tools gopls latest build failure under the pinned gotoolchain and core node 22 fresh gpg verification never cached because cache_save false and the whole step exits 1,2,2
+part of the two repo effort to keep pulumi astronomer and pulumi fivetran on the same bot identity pattern each carries its own repo local change,2,2
+modified github workflows auto tag yml the push tag step only,2,2
+ci cd pipelines add a requirement that the auto tag upstream bump workflow attribute mirror tags to this repo s own release bot identity derived from the token minting app s app slug rather than the hardcoded upstream pulumi release bot identity,2,2
+extend the ci cd pipelines capability with a requirement that auto tag yml like upgrade provider yml attribute its tags to this repo s own bot identity and never hardcode the upstream pulumi release bot identity,2,2
+the push tag step gains gh_token steps app token outputs token in its env so the gh api lookup is authenticated the app token is already minted earlier in the job,2,2
+replace the two hardcoded git config lines in auto tag yml s push tag step with the same dynamic derivation upgrade provider yml uses name steps app token outputs app slug bot id gh api users name jq id then git config user name name and git config user email id name users noreply github com,2,2
+auto tag yml s push tag step hardcodes the upstream pulumi release bot bot git identity even though the token it pushes with is minted from this repo s own release bot github app vars release_bot_app_id the sibling upgrade provider yml was deliberately de hardcoded to derive its committer identity from the app that mints the token steps app token outputs app slug the app user s id and the ci cd pipelines spec already requires that auto tag yml was left behind so every mirror tag it pushes is annotated with a fabricated tagger a bare pulumi release bot bot users noreply github com with no numeric app id for an app whose real slug is whatever this repo s release_bot_app_id resolves to the tag push still succeeds but the tagger is misattributed and unverified and it silently contradicts the identity used everywhere else in the same workflow family,2,2
+db schema no changes,2,2
+none all requirements clarified with user,2,2
+no new external dependencies introduced,2,2
+configuration no changes required,2,2
+created 2026 02 28,4,2
+created 2026 02 27,3,2
+application code no changes,2,2
+affected specs none cleanup only,2,2
+no production code changes this is purely test infrastructure,2,2
+no existing specs require behavioral changes,2,2
+testing refinement 1 hour,2,2
+no breaking changes documentation only,2,2
+none no existing capabilities to modify,2,2
+part of the two repo effort to give pulumi astronomer and pulumi fivetran the same upgrade provider mise pattern each carries its own repo local change,2,2
+ci dev tooling only no provider runtime or sdk behavior change,2,2
+removed mise ci toml github actions setup mise,2,2
+modified mise toml now base mise lock regenerated github workflows pull request yml github workflows release yml github workflows upgrade provider yml,2,2
+new mise dev toml miserc toml mise dev lock,2,2
+ci cd pipelines how the github actions workflows install that toolchain and run the scheduled upgrade provider job cd release requirements can land here in future,2,2
+requirements txt removed replaced by pyproject toml,2,2
+none there are no existing specs in openspec specs to modify,2,2
+openspec specs documentation spec md,3,2
+configuration and bootstrap tests,2,2
+all existing tests must pass,5,2
+total 4 5 weeks,3,2
+none this is a pure removal,3,2
+no existing code is modified no breaking changes,2,2
+explicitly deferred to future changes,2,2
+none existing capabilities are unaffected,2,2
+affected specs new capability plugin system,2,2
+no new external dependency expected,2,2
+real time analytics dashboard,2,2
+backward compatible with existing configurations,2,2
+see design md for architectural details,2,2
+documentation includes examples for common use cases,2,2
+runtime modules that read process env directly for example src store embeddings embeddingfactory ts src scraper strategies github auth ts src cli utils ts src utils logger ts,2,2
+no breaking changes this is a purely additive change,3,2
+npm run test run passes,3,2
+configure tailwind css for styling,2,2
+exported from the package root,2,2
+author ai assistant claude,3,2
+affected specs web ui backend,2,2
+package json package lock json,2,2
+src utils config ts,2,2
+no new dependencies no config changes,2,2
+none greenfield no existing specs to modify,2,2
+none this is a greenfield openspec project,2,2
+none this is a fix to an existing capability,2,2
+none this is the project s first change,2,2
+no source files exceed 500 lines,2,2
+no api dependency or data format changes,2,2
+this change will not,2,2
+this is a greenfield application all capabilities are new,2,2
+rate limiting and throttling,2,2
+readme md update setup instructions,5,2
+adds tests for helper command generation,2,2
+extends the dashboard with a command builder panel,2,2
+adds a small helper route in the backend,2,2
+forwarder command helper generate operator ready log forwarder commands from dashboard managed device metadata,2,2
+document the helper workflow in the main readme,2,2
+success error toast notifications,3,2
+add focused regression tests,2,2
+error handling and fallbacks,2,2
+new pack packs content_strategy,2,2
+new pack packs content_pillars,2,2
+5 get approval before starting implementation,2,2
+add update i18n strings and tests for the new behavior,2,2

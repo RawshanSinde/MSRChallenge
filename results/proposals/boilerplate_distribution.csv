@@ -1,0 +1,10 @@
+metric,value
+Mean boilerplate percentage,2.7136732688517866
+Median boilerplate percentage,2.4128686327077746
+Minimum boilerplate percentage,0.0
+Maximum boilerplate percentage,100.0
+Files with no detected boilerplate,3999.0
+Files with 0–5% boilerplate,60764.0
+Files with >5–10% boilerplate,6413.0
+Files with >10–20% boilerplate,488.0
+Files with >20% boilerplate,53.0

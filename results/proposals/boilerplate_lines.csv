@@ -1,0 +1,363 @@
+line,number_of_files,number_of_repositories
+no existing specs to modify,187,132
+no existing spec level requirements are changing,125,92
+none no existing specs,88,81
+no new external dependencies,113,74
+no existing capabilities are being modified,100,72
+none no existing specs to modify,88,71
+no new dependencies required,78,65
+none no existing specs in openspec specs,70,65
+risk likelihood impact mitigation,96,59
+none no existing spec level behavior changes,64,57
+use existing spec names from openspec specs leave empty if no requirement changes,65,51
+existing capabilities whose requirements are changing not just implementation,66,51
+only list here if spec level behavior changes each needs a delta spec file,62,48
+no new external dependencies required,50,47
+_ none no existing spec level requirements change _,51,46
+none this is a greenfield project,45,45
+no existing spec level behavior changes,58,44
+none no existing spec level requirements change,51,44
+dependencies no new dependencies,55,43
+no breaking changes to existing functionality,59,42
+affected specs none new capability,54,40
+no backend changes required,49,39
+no new runtime dependencies,54,38
+_ none no existing spec level requirements are changing _,45,36
+_ none no existing specs _,40,36
+no api or dependency changes,40,35
+no existing spec level requirements change,47,35
+no new external dependencies are expected,41,34
+all existing tests pass,34,33
+none no existing spec level requirements are changing,36,32
+no new runtime dependencies are expected,50,31
+no database schema changes,41,31
+no existing capabilities to modify,35,29
+out of scope for this change,54,28
+_ none no existing spec level behavior changes _,30,28
+no production code changes,40,28
+no existing spec level requirement changes,29,27
+no new npm dependencies,40,27
+none no existing spec s requirements change,34,26
+none this is a new capability,29,26
+none greenfield project no existing specs,26,26
+none no existing spec requirements change,29,25
+_ none greenfield project _,25,25
+_ none no existing spec requirements change _,29,24
+no breaking changes purely additive,30,23
+dependencies none added or removed,30,22
+none this is a new project,22,22
+no breaking changes to existing apis,33,21
+out of scope deferred,29,20
+none no spec level behavior changes,24,20
+capabilities being introduced replace name with kebab case identifier e g user auth data export api rate limiting each creates specs name spec md,27,20
+dependencies no new external dependencies,24,20
+no new runtime dependency is expected,26,20
+breaking changes none additive only,35,20
+_ none no existing specs to modify _,24,19
+none this extends an existing capability,27,19
+no code changes documentation only,21,19
+none all changes modify existing capabilities,23,19
+explicitly out of scope,48,18
+existing name what requirement is changing,20,17
+none this is purely additive,21,17
+github workflows ci yml,17,17
+no breaking api changes,21,17
+no backend api changes,29,16
+no existing capabilities to modify this is a greenfield project,15,15
+none this is a greenfield project with no existing specs,15,15
+no existing capabilities are modified,17,15
+affected code none documentation only,125,15
+no api contract changes,17,14
+no external dependencies added,14,14
+no database schema changes required,16,14
+_ none no existing spec requirements are changing _,14,14
+no runtime behavior changes,43,14
+new file github workflows ci yml,14,14
+this section is the contract between proposal and specs phases,21,13
+1 review and approve this proposal,17,13
+_ none no existing specs are affected _,16,13
+none this extends existing capabilities,20,13
+github workflows release yml,14,13
+no changes to production code,18,13
+no breaking changes to existing code,13,13
+no existing specs are being modified,13,13
+no existing spec requirements are changing,22,13
+new project no existing code affected,12,12
+no application code changes,16,12
+no api changes no new dependencies no breaking changes,12,12
+none this is the first change no existing specs,12,12
+no code changes required,15,12
+no existing capabilities being modified,19,12
+risk impact likelihood mitigation,15,12
+dependencies no new dependencies required,14,12
+no database changes required,16,12
+database no schema changes,13,12
+none all changes extend existing capabilities,13,12
+none no spec level requirement changes,12,12
+no backend api changes required,12,11
+_none no existing spec level requirements are changing _,13,11
+no new third party dependencies,23,11
+no database migrations required,13,11
+_ none this extends an existing capability _,15,11
+none this is purely additive functionality,11,11
+name brief description of what this capability covers,11,11
+no api database or dependency changes,16,11
+no frontend changes required,13,11
+no breaking changes additive only,14,11
+none this is a new feature,12,11
+no backend changes no new dependencies,12,11
+no db schema changes,15,11
+dependencies no new packages,15,11
+non goals for this change,20,10
+no api changes no dependency changes no breaking changes,12,10
+affected specs documentation new capability,10,10
+dependencies no new runtime dependencies,14,10
+no api changes required,10,10
+risk probability impact mitigation,20,10
+none at this time,10,10
+_none greenfield project _,10,10
+_none no spec level behavior changes _,10,10
+none all capabilities are new,11,10
+no new npm dependencies required,14,10
+describe what will change be specific about new capabilities modifications or removals,10,10
+none no existing specs are changing,15,10
+no new dependencies no breaking changes,10,10
+none this change extends an existing capability,16,10
+no breaking changes to public api,13,10
+none this is the first change,10,10
+no api changes no new dependencies,14,10
+no existing code affected greenfield,9,9
+no external api or dependency changes,10,9
+none this is a bug fix,10,9
+none no existing spec requirements are changing,11,9
+this change introduces one new capability,9,9
+readme md full rewrite,9,9
+dependencies no new runtime dependencies expected,12,9
+explain the motivation for this change what problem does this solve why now,9,9
+no existing code affected greenfield project,9,9
+see tasks md for detailed implementation steps,12,9
+none no existing spec level behavior is changing,11,9
+no new npm packages required,14,9
+no existing spec level behavior is changing,9,9
+_none this extends existing capabilities _,11,9
+no code changes this is a documentation only change,9,9
+no new dependencies no api changes no breaking changes,15,9
+no new runtime dependencies expected,14,9
+affected code apis dependencies systems,10,9
+out of scope explicitly,15,9
+breaking changes none purely additive,10,9
+no code changes no api changes no dependency changes,12,9
+no new third party dependencies are expected,13,9
+no existing capability requirements are changing,10,9
+no existing specs in openspec specs nothing to modify,10,9
+_none no existing specs to modify _,12,9
+no code api or dependency changes,12,9
+none this is a bug fix not a new capability,11,8
+no new runtime dependency is required,14,8
+no breaking changes to existing commands,8,8
+no api or schema changes,10,8
+no api changes no breaking changes,9,8
+none no existing spec level behaviour changes,12,8
+all existing functionality preserved,8,8
+none this modifies an existing capability,8,8
+dependencies no new external dependencies expected,11,8
+out of scope deferred to follow up changes,12,8
+none this change extends existing capabilities,9,8
+implementation 2 3 days,9,8
+no api or data model changes,8,8
+_ none all changes modify existing capabilities _,11,8
+all existing tests continue to pass,9,8
+no new external dependencies expected,10,8
+no existing capabilities modified,11,8
+estimated effort 2 3 hours,8,8
+dependencies no new external dependencies required,9,8
+_ none this is a greenfield project _,8,8
+none extends existing capabilities,9,8
+assessed against the unbound force org constitution,16,7
+no existing specs in openspec specs,8,7
+unit and integration tests,9,7
+non goals explicitly out of scope,8,7
+no breaking changes are intended,7,7
+none this is the initial implementation,8,7
+none no existing specs are affected,12,7
+none no existing capability s requirements change,7,7
+no existing spec level capability requirements are changing,7,7
+clean separation of concerns,7,7
+none this is additive functionality,8,7
+no schema changes no new dependencies,11,7
+no new external dependencies are required,8,7
+no new runtime dependency,8,7
+no api or backend changes,9,7
+no backend or api changes,11,7
+none this is a new application,7,7
+npm run build passes,10,7
+none this change extends existing capabilities only,7,7
+breaking changes none new project,7,7
+no breaking changes to existing endpoints,9,7
+_ none this enhances an existing capability _,7,7
+no database migration required,8,7
+breaking none this is additive functionality,8,7
+none this change modifies existing capabilities only,7,7
+no existing spec level capabilities are changing,11,7
+_ no existing specs to modify _,9,7
+no new npm packages,7,7
+no existing specs are modified,8,7
+no breaking changes greenfield,7,7
+out of scope explicit non goals,13,7
+created 2025 11 10,14,6
+none this is greenfield,6,6
+none all changes are additive,6,6
+no new capabilities being introduced,9,6
+out of scope explicitly deferred,10,6
+no runtime code changes,22,6
+out of scope future work,9,6
+no source code changes,6,6
+apis no api changes,6,6
+no new dependencies or breaking changes,7,6
+risk impact probability mitigation,7,6
+no breaking changes purely additive feature,6,6
+no spec level requirement changes,6,6
+no breaking changes to existing api contracts,6,6
+affected code frontend only,7,6
+no new dependencies are expected,6,6
+implementation 2 3 hours,6,6
+none this is a purely additive change,6,6
+no new packages required,6,6
+dependencies no new dependencies expected,8,6
+all existing tests pass without modification,8,6
+no dependency changes are expected,6,6
+no existing specs are changing requirements,7,6
+6 all existing tests continue to pass,6,6
+estimated effort 4 6 hours,6,6
+no existing capabilities this is a greenfield project,6,6
+scope for this change,6,6
+no backend or api changes required,6,6
+no breaking changes to existing api,10,6
+no schema changes required,7,6
+no breaking changes greenfield project,6,6
+existing capabilities whose requirements are changing,6,6
+created 2026 01 21,13,6
+this creates several problems,6,6
+none no existing spec behavior changes,6,6
+no backend api or database changes,9,6
+dependencies no new npm packages required,6,6
+no new capabilities introduced,8,6
+no existing specs to modify openspec specs is empty,6,6
+this change is complete when,13,6
+none this is a net new feature,6,6
+created 2025 11 11,10,6
+no new dependencies expected,7,6
+affected specs none new capabilities,6,6
+no external dependencies required,6,6
+in scope out of scope,6,6
+_ none this extends existing capabilities _,7,6
+no spec level behavior changes,8,6
+_ none this change extends an existing capability _,7,6
+affected specs authentication new capability,6,6
+no breaking changes to the public api,7,6
+no existing specs require requirement level changes,7,6
+_none this change modifies existing capabilities only _,6,6
+capabilities being introduced replace name with kebab case identifier,5,5
+no backend api contract changes are expected,8,5
+total 4 5 days,5,5
+no api changes no dependency changes,8,5
+no existing specs change requirements,5,5
+none no existing specs to update,5,5
+_ none this change modifies existing capabilities _,5,5
+existing name what changes,5,5
+does this change produce machine parseable,5,5
+todo impacted packages apis external systems db migrations operations monitoring security performance,5,5
+no api or database changes,8,5
+this change does not,7,5
+scaffolded by uf vdev,5,5
+todo list existing spec units whose requirements change and describe what changes at requirement level in 1 2 lines,5,5
+affected docs readme md,8,5
+spec units must be lasting capability responsibility names not change names or task names,5,5
+no external api changes,6,5
+are components testable in isolation,5,5
+does this change verify observable side effects,5,5
+output does it maintain provenance metadata,5,5
+no external api or dependency changes are expected,7,5
+affected systems files or behaviors,5,5
+name reason for removal,5,5
+functionality does it avoid introducing mandatory,5,5
+no api changes no schema changes no new dependencies,5,5
+assessment pass n a,5,5
+communication does it maintain self describing,5,5
+how does this change affect artifact based,5,5
+none this is a new project with no existing specs,5,5
+does this change maintain standalone,5,5
+400 line budget risk high,6,5
+affected specs none existing new capability,5,5
+4 all existing tests pass,6,5
+total 4 5 hours,5,5
+none this change modifies existing capabilities,5,5
+none no existing specs to delta,5,5
+no application code changes required,5,5
+no existing capabilities are being modified at the spec level,5,5
+specific changes being proposed,5,5
+motivation for this change,5,5
+date 2026 05 24,8,5
+no existing openspec specs to modify,6,5
+breaking changes none additive feature,8,5
+no code changes required documentation only,5,5
+no public api changes,6,5
+none no existing specs in openspec specs yet,5,5
+no api routing or dependency changes,5,5
+no backend api or dependency changes,5,5
+dependencies no dependency changes,8,5
+_none no existing spec level requirements change _,5,5
+frontend no changes required,5,5
+none existing specs unchanged,5,5
+affected specs landing page new capability,6,5
+none this is a new feature addition,5,5
+none all changes modify existing specs,6,5
+none no existing specs yet,5,5
+no existing spec requirements change,5,5
+_none no existing specs are affected _,6,5
+none no existing specs to delta against,5,5
+no new external dependencies needed,5,5
+affected specs ci cd new capability,5,5
+affected specs deployment new capability,5,5
+no backend api changes expected,6,5
+no existing capabilities require requirement changes,6,5
+5 all existing tests pass,5,5
+responsive design for mobile and desktop,5,5
+this creates several issues,5,5
+no production code changes tests only,5,5
+no backend changes no api changes no new dependencies,5,5
+_none all changes modify existing capabilities _,6,5
+dependencies none no new packages,6,5
+out of scope here,5,5
+no api or frontend changes,7,5
+_ none no spec level behavior changes _,6,5
+none new capabilities only,6,5
+none no existing openspec capabilities are present,5,5
+_ none this modifies existing capabilities _,5,5
+contract between proposal and specs phases,5,5
+none this is a greenfield implementation,6,5
+this change depends on,15,5
+none all changes are modifications to existing capabilities,5,5
+none this is foundational,5,5
+the change is complete when,7,5
+_ none this is a bug fix _,6,5
+no breaking changes no new dependencies,5,5
+none extends an existing capability,6,5
+affected specs mcp server,18,5
+all changes are additive,7,5
+todo motivation describe the customer problem opportunity current pain and why now 1 2 short paragraphs,5,5
+must not describe implementation steps or task ordering here,5,5
+todo user operator facing changes list additions changes removals mark breaking changes with breaking,5,5
+no api changes no breaking changes no new dependencies,6,5
+breaking changes none purely additive feature,8,5
+this change is successful when,6,5
+none this change extends two existing capabilities,7,5
+_none this is a greenfield project _,5,5
+created 2026 01 19,5,5
+none no existing capability requirements are changing,5,5
+no breaking changes to existing tools,5,5
+no backend api or schema changes,6,5
+all unit tests pass,5,5
+affected specs cli interface,10,5
+no runtime behavior change,17,5
+this section lists impact areas only file by file implementation plans belong in design tasks,5,5

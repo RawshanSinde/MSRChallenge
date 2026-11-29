@@ -1,0 +1,406 @@
+line,number_of_files,number_of_repositories
+chained prs recommended yes,897,295
+unit goal likely pr notes,1008,287
+400 line budget risk high,753,283
+decision needed before apply no,954,275
+decision needed before apply yes,605,249
+chained prs recommended no,816,248
+delivery strategy ask on risk,661,232
+400 line budget risk low,574,200
+suggested split single pr,489,180
+chain strategy stacked to main,385,170
+400 line budget risk medium,329,169
+chain strategy size exception,256,137
+delivery strategy single pr,207,113
+chain strategy feature branch chain,208,102
+delivery strategy auto chain,147,89
+delivery strategy ask always,136,75
+dependencies all previous tasks,59,48
+dependencies task 1 1,60,43
+delivery strategy auto forecast,106,42
+suggested split pr 1 pr 2 pr 3,51,34
+dependencies task 3 1,41,33
+dependencies task 1 2,39,32
+delivery strategy exception ok,57,30
+dependencies task 2 1,39,29
+suggested split pr 1 pr 2 pr 3 pr 4,34,29
+dependencies task 4 1,34,28
+delivery strategy force chained,49,28
+dependencies task 2 2,32,28
+estimated time 30 minutes,31,25
+unit goal pr notes,33,25
+chain strategy n a,35,24
+estimated time 1 hour,37,23
+all unit tests pass,24,23
+dependencies task 3 2,26,23
+dependencies task 5 1,29,23
+800 line budget risk low,27,21
+dependencies task 4 2,24,21
+typescript compiles without errors,26,21
+dependencies task 2 3,22,20
+estimated time 2 hours,26,20
+status ready for implementation,22,20
+delivery strategy single pr default,29,20
+fix any validation errors,22,20
+chain strategy single pr,23,19
+x verify all tests pass,21,19
+estimated changed lines 350 450,21,19
+estimated effort 30 minutes,28,19
+validation all tests pass,25,19
+x run full test suite,23,19
+verify all tests pass,23,19
+dependencies task 4 3,19,18
+all integration tests pass,22,18
+estimated time 15 minutes,23,18
+estimated effort 1 hour,21,18
+dependencies task 1 3,19,17
+x fix any validation errors,17,17
+dependencies all implementation tasks,18,17
+estimated effort 2 hours,20,16
+800 line budget risk high,22,16
+estimated effort 15 minutes,28,16
+validation documentation is clear and complete,19,16
+estimated effort 20 minutes,22,16
+estimated time 45 minutes,18,16
+x all unit tests pass,17,16
+depends on 1 1,28,16
+dependencies task 3 3,16,15
+dependencies task 1 4,16,15
+x run openspec validation,40,15
+estimated effort 10 minutes,22,15
+x run npm run build,42,15
+dependencies task 5 2,17,15
+estimated time 20 minutes,15,14
+estimated changed lines 150 200,15,14
+all existing tests pass,22,14
+x run git diff check,25,13
+estimated changed lines 250 350,12,12
+depends on 2 1,21,12
+depends on 4 1,16,12
+x update readme md,14,12
+depends on 1 2,15,12
+all new tests pass,14,12
+estimated time 10 minutes,17,12
+x all tests pass,16,12
+dependencies task 6 1,14,12
+validation documentation is clear and accurate,14,12
+estimated time 3 hours,15,12
+x add troubleshooting section,12,12
+no regressions in existing functionality,12,12
+run full test suite,13,12
+depends on 3 1,17,11
+dependencies 1 1 1 2,17,11
+estimated time 5 minutes,13,11
+documentation is complete and accurate,13,11
+estimated effort 1 5 hours,15,11
+x 5 2 run npm test,12,11
+suggested split pr 1 pr 2 pr 3 pr 4 pr 5,13,11
+run npm run build,17,11
+can be done in parallel,16,11
+800 line budget risk medium,11,11
+if issues arise during implementation,13,10
+x 4 2 run npm test,16,10
+dependencies task 1 task 2,11,10
+phase tasks estimated time,12,10
+after completing all tasks,13,10
+no console errors or warnings,11,10
+files none verification only,11,10
+suggested split pr 1 pr 2,11,10
+estimated effort 3 hours,13,10
+phase 2 depends on phase 1 completion,10,10
+estimated time 1 5 hours,17,10
+estimated changed lines 600 800,13,10
+x 4 2 run npm run build,15,10
+x 1 2 validate the openspec change,23,10
+estimated effort 5 minutes,14,10
+estimated changed lines 650 900,11,10
+x 5 6 run git diff check,12,10
+estimated time 4 hours,13,10
+estimated changed lines 450 550,9,9
+x 4 6 run git diff check,14,9
+depends on task 1,14,9
+dependencies 2 1 2 2,15,9
+resolve any validation errors,16,9
+x 5 5 run git diff check,14,9
+estimated changed lines 220 320,10,9
+suggested split pr 1 pr 2 pr 3 stacked to main,10,9
+fix any failing tests,10,9
+phase 2 depends on phase 1,9,9
+validation all integration tests pass,10,9
+x 5 2 run npm run build,12,9
+dependencies task 2 4,9,9
+delivery strategy chained prs,11,9
+dependencies phase 1 complete,9,9
+estimated effort 45 minutes,11,9
+estimated changed lines 280 350,9,9
+400 line budget risk medium high,9,9
+dependencies task 3 4,9,9
+x all tasks completed,12,9
+estimated changed lines 450 650,10,9
+all integration tests passing,8,8
+dependencies tasks 1 2,8,8
+each task is complete when,8,8
+chain strategy n a single pr,8,8
+x run full test suite to ensure no regressions,9,8
+unit goal likely pr base,8,8
+estimated changed lines 150,8,8
+chain strategy not needed,9,8
+deploy to staging environment,9,8
+x 4 3 run npm test,14,8
+x openspec validation passes,10,8
+estimated time 2 3 hours,9,8
+dependencies task 4 4,8,8
+tasks 1 3 can be done in parallel,8,8
+depends on 2 4,8,8
+estimated changed lines 900 1300,13,8
+if issues are discovered,11,8
+x 5 1 run npm run lint and fix any issues,21,8
+x 5 4 run git diff check,12,8
+documentation complete and accurate,8,8
+estimated changed lines 80 120,8,8
+x 4 3 run npm run build,14,8
+estimated changed lines 700 950,8,8
+suggested split pr 1 backend pr 2 frontend,9,8
+depends on 1 3,8,8
+x test error handling,9,8
+x 5 3 run git diff check,9,8
+x documentation is complete and accurate,8,8
+estimated changed lines 300 400,7,7
+x update changelog md,12,7
+x 3 2 run git diff check,10,7
+estimated changed lines 550 700,8,7
+estimated changed lines 150 250,7,7
+depends on task 2,9,7
+task 4 depends on tasks 1 3,7,7
+documentation is clear and accurate,7,7
+dependencies task 6 2,7,7
+dependencies task 1 1 task 1 2,7,7
+dependencies 3 1 3 2,11,7
+x 4 5 run git diff check,38,7
+x 4 5 run openspec validate all strict,9,7
+unit goal likely pr base branch notes,7,7
+x 5 3 run npm run build,8,7
+depends on 5 1,7,7
+dependencies task 2 5,7,7
+x add unit tests,7,7
+estimated effort 2 3 hours,8,7
+unit goal likely pr base notes,7,7
+x 5 3 run npm run typecheck,12,7
+after completing all tasks verify,8,7
+each task should be verified by,8,7
+each task is considered complete when,7,7
+x 4 1 run npm run lint,11,7
+x handle errors gracefully,7,7
+estimated changed lines 500 700,7,7
+estimated changed lines 450 700,7,7
+x 7 1 run full test suite,7,7
+x 4 4 run git diff check,15,7
+x 1 1 create github workflows directory structure,7,7
+x 6 5 run git diff check,13,7
+delivery strategy stacked to main,7,7
+files to create modify,8,7
+estimated changed lines 250 300,8,7
+x run npm run lint,18,7
+phase 1 2 3 hours,8,7
+x no console errors or warnings,10,7
+2 1 task description,7,7
+archive validation itself is the authoritative final openspec validation gate,155,7
+verify no typescript errors,7,7
+estimated effort 25 minutes,7,7
+verification typescript compiles without errors,8,7
+ensure all requirements have scenarios,9,7
+estimated changed lines 400 500,6,6
+phase 5 depends on phase 4,6,6
+2 2 task description,6,6
+estimated changed lines 700 800,6,6
+dependencies phase 2 complete,6,6
+documentation is clear and complete,6,6
+all test scenarios pass,6,6
+x verify existing tests still pass,7,6
+code follows project conventions,7,6
+x 5 1 run cargo fmt check,11,6
+x 3 6 run git diff check,14,6
+x all integration tests pass,6,6
+dependencies tasks 1 6,6,6
+include request response examples,8,6
+phase 2 1 hour,7,6
+estimated time 2 minutes,6,6
+no regressions in existing tests,6,6
+x 4 1 run openspec validation,11,6
+x 4 4 run npm run build,7,6
+estimated changed lines 350,6,6
+estimated changed lines 250,6,6
+all existing tests continue to pass,6,6
+estimated changed lines 180 260,7,6
+validation all unit tests pass,7,6
+estimated changed lines 700 900,6,6
+x test error scenarios,6,6
+1 2 task description,6,6
+chain strategy not applicable,6,6
+dependencies task 7 1,6,6
+x add usage examples,6,6
+x 3 3 run openspec validate specs,125,6
+x 3 4 run git diff check,18,6
+verify no console errors or warnings,7,6
+estimated changed lines 60 80,6,6
+x 4 2 run full test suite,6,6
+x 3 5 run git diff check,14,6
+dependencies phase 3 complete,6,6
+dependencies phase 4 complete,6,6
+dependencies none first task,6,6
+x update openspec project md,7,6
+dependencies tasks 1 5,6,6
+version 0 1 0,6,6
+x 1 2 install and configure tailwind css,6,6
+x handle edge cases,7,6
+no regression in existing functionality,6,6
+x 5 3 run pnpm build,11,6
+fix any issues found,6,6
+total 2 5 hours,7,6
+x no typescript errors,7,6
+dependencies tasks 1 4,6,6
+validation documentation is complete and accurate,6,6
+estimated effort 4 6 hours,6,6
+git diff check passed,19,6
+dependencies 1 2 1 3,9,6
+p can run in parallel different files no dependencies,23,6
+x 4 1 run npm run typecheck,9,6
+x 5 1 run npm run typecheck,7,6
+estimated changed lines 550 650,6,6
+estimated changed lines 500 650,6,6
+dependencies task 5 3,7,6
+x 1 1 create github workflows directory,6,6
+estimated changed lines 600 800 lines,6,6
+x document configuration options,6,6
+phase 1 must complete before phase 2,6,6
+phase 2 must complete before phase 3,6,6
+the following tasks can be done in parallel,7,6
+depends on 2 2,10,6
+before marking this change as complete verify,6,6
+x 6 1 run cargo fmt check,7,6
+task 2 depends on task 1,6,6
+estimated changed lines 280 360,5,5
+x update project documentation,6,5
+validation unit tests pass,5,5
+x 6 3 run git diff check,6,5
+x documentation complete and accurate,5,5
+run full test suite to ensure no regressions,6,5
+create troubleshooting guide for common issues,5,5
+x run npm run build successfully,5,5
+a task is considered complete when,5,5
+estimated changed lines 280 380,5,5
+verification all tests pass,5,5
+dependencies all implementation tasks complete,6,5
+fix any type errors,5,5
+unit goal pr base,7,5
+estimated changed lines 250 380,6,5
+verify typescript compilation succeeds,5,5
+estimated effort 4 hours,6,5
+phase 7 1 hour,5,5
+x all tests passing,5,5
+estimated time 60 minutes,6,5
+validation all edge cases handled gracefully,5,5
+estimated changed lines 500 600,5,5
+x 6 5 run npm run build,5,5
+dependencies all phases complete,6,5
+no new external dependencies required,8,5
+dependencies task 6 3,5,5
+all test cases pass,5,5
+1 1 task description,5,5
+suggested split pr 1 pr 2 pr 3 pr 4 pr 5 pr 6,5,5
+x 4 1 run npm run check,9,5
+estimated changed lines 900 1200,5,5
+x remove unused imports,5,5
+x 3 2 run npm run build,15,5
+x 6 3 run pnpm typecheck,6,5
+estimated changed lines 150 180,5,5
+x 4 2 run npm run typecheck,9,5
+estimated changed lines 220 360,7,5
+x 4 2 run cargo test,6,5
+dependencies task 1 5,5,5
+openspec validation passes with strict flag,7,5
+handle network errors gracefully,5,5
+depends on 4 2,10,5
+depends on task 1 1,6,5
+validation openspec validation passes,6,5
+fix any linting issues,8,5
+x run focused tests,6,5
+p marks tasks eligible for parallel execution,19,5
+x 4 3 run npm run lint,6,5
+x 4 3 run go test,14,5
+estimated changed lines 200 250,5,5
+x 6 6 run git diff check,8,5
+x 1 1 write proposal md,11,5
+x fix any linting issues,7,5
+x run openspec validate all strict,7,5
+x 4 4 run npm run typecheck,5,5
+x 1 1 create proposal md,8,5
+x 5 6 run openspec validate all strict,7,5
+add p when a task a touches different files from,15,5
+suggested split not needed,8,5
+no breaking changes to existing functionality,5,5
+x 6 7 run npm run build,5,5
+x 5 2 run the full test suite,5,5
+estimated 1 5 hours,5,5
+other p tasks in the group b has no dependency,15,5
+phase 4 30 minutes,6,5
+x 4 2 run git diff check,9,5
+verify all existing tests still pass,5,5
+x validate the openspec change,10,5
+x 4 3 run npm run typecheck,9,5
+x run frontend build,6,5
+estimated changed lines 800 1100,5,5
+estimated changed lines 650 850,5,5
+x test backward compatibility,5,5
+x typescript compiles without errors,5,5
+on prior tasks in the group c can safely execute,15,5
+all tasks completed successfully,5,5
+do not add p when tasks modify the same file,16,5
+parallel workers will cause merge conflicts,15,5
+unit goal commit notes,5,5
+tasks without p run sequentially first then p,15,5
+estimated changed lines 120 220,5,5
+tasks run in parallel,15,5
+x create github workflows ci yml,6,5
+include exact file paths in descriptions,19,5
+estimated changed lines 200,5,5
+all existing functionality preserved,5,5
+phase 4 depends on phase 3,5,5
+all existing tests still pass,5,5
+x git diff check,9,5
+file src app tsx,7,5
+estimated changed lines 180 220,5,5
+x 7 2 run go test all tests pass,6,5
+validation typescript compiles without errors,7,5
+run pnpm run build,11,5
+validation integration tests pass,5,5
+x 5 2 run npm run typecheck,8,5
+estimated changed lines 280 340,5,5
+x run focused verification,7,5
+estimated effort 1 2 hours,5,5
+x 3 3 run npm run build,15,5
+chain strategy stacked to main feature branch chain size exception pending,5,5
+2 2 todo task description prefer order implementation tests refactor docs update,5,5
+2 1 todo task description if tied to a scenario id add update tests whose title includes scenario_id,5,5
+1 2 todo task description keep it small one session include how to verify,5,5
+estimated changed lines 650 950,5,5
+x run unit tests,5,5
+ensure code follows project conventions,5,5
+test error handling scenarios,5,5
+estimated changed lines 120 180,5,5
+unit goal likely pr est lines notes,6,5
+x 7 9 run git diff check,6,5
+1 1 todo task description be concrete include scope modules files and a clear done condition,5,5
+bad the system shall provide,5,5
+x 5 1 run npm test,9,5
+depends on 6 1,5,5
+must not restate requirements using shall must blocks or customer context,5,5
+this file contains implementation work only,5,5
+suggested split single pr size exception approved,5,5
+suggested split pr1 pr2 pr3,5,5
+achieve 80 code coverage,5,5
+x verify all existing tests still pass,5,5
+verify focus indicators are visible,5,5
+task 8 depends on all previous tasks,5,5
+phase 3 1 hour,5,5
+dependencies none can start immediately,5,5

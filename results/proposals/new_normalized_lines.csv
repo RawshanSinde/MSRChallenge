@@ -1,0 +1,687 @@
+line,number_of_files,number_of_repositories
+none this is a net new feature,6,6
+none this is a new project with no existing specs,5,5
+400 line budget risk high,6,5
+none no existing specs yet,5,5
+out of scope deferred to follow ups,4,4
+none no existing specs require changes,4,4
+none this change only modifies existing capabilities,5,4
+none this is a documentation only change,5,4
+none no existing specs under openspec specs,4,4
+none no existing specs have requirement changes,4,4
+out of scope deliberately,6,4
+none all new capabilities,4,4
+breaking changes none documentation only,5,4
+none this is a bug fix not a requirement change,4,4
+none no existing specs in this repo,4,4
+none no new capabilities introduced,4,4
+none no existing specs change,6,4
+none this is the first change openspec specs is empty,4,4
+none this extends an existing capability rather than introducing a new one,4,4
+none no prior specs exist,4,4
+none no existing openspec specs to modify,4,4
+non goals out of scope for this change,3,3
+none this is the first capability in the project,3,3
+dependencies none uses existing infrastructure,4,3
+readme md update installation instructions,3,3
+database no schema change,4,3
+_none no existing specs _,3,3
+breaking changes none greenfield project,3,3
+none this is entirely new functionality,3,3
+no breaking changes all existing commands continue to work unchanged,3,3
+none this is a greenfield service,3,3
+no breaking changes purely additive functionality,3,3
+breaking changes none additive,3,3
+chained prs recommended yes,3,3
+no schema migration changes,4,3
+none this is the first capability,3,3
+changelog md unreleased entry,5,3
+no backend api or data model changes,3,3
+easier onboarding for new contributors,4,3
+affected specs ui components,5,3
+none this hardens existing capabilities,3,3
+none internal refactoring only,4,3
+no breaking changes to public apis,3,3
+out of scope v1,4,3
+new dependency supabase supabase js,3,3
+no breaking changes to existing public api,3,3
+github workflows release please yml,4,3
+none openspec specs is currently empty,3,3
+total 3 5 hours,3,3
+no api behavior changes,3,3
+affected specs vscode extension,3,3
+affected specs e2e testing new capability,3,3
+affected code documentation files only no code changes,3,3
+npm run typecheck passes,5,3
+apis no public api changes,3,3
+none this is foundational infrastructure,3,3
+none there are no existing specs in openspec specs,4,3
+none greenfield no existing specs,3,3
+schema or migration changes,3,3
+breaking changes none this is purely additive functionality,3,3
+no api surface changes no new dependencies,3,3
+files expected to change,3,3
+backend no changes required,3,3
+testing validation 1 2 hours,3,3
+no db migration required,3,3
+out of scope follow ups,3,3
+no existing spec level requirements change this is purely additive infrastructure,3,3
+testing validation 1 hour,3,3
+affected specs project management,5,3
+none no existing spec changes,3,3
+total 2 3 days,3,3
+affected specs infrastructure new capability,3,3
+none no existing specs change their requirements,4,3
+no breaking changes this is purely additive,3,3
+none this modifies existing capabilities,3,3
+apis no backend api changes,3,3
+none existing capabilities unchanged,3,3
+no existing capability specs are changing,3,3
+dependencies no new packages required,3,3
+no third party dependencies,5,3
+author claude ai assistant,4,3
+non goals this change,7,3
+date 2026 05 29,3,3
+new file github workflows deploy yml,3,3
+frontend only no backend or api changes,6,3
+none this is a test only change,3,3
+lighthouse accessibility score 90,3,3
+no existing specs in openspec specs to modify,3,3
+no new dependencies introduced,3,3
+no database api or dependency changes,3,3
+created 2026 01 09,4,3
+modified files readme md,3,3
+readme md complete rewrite,3,3
+none additive change only,3,3
+no new api endpoints,4,3
+none first change no existing specs,3,3
+breaking changes none new functionality only,3,3
+review budget 400 changed lines per pr,3,3
+_ no existing specs to modify openspec specs is empty _,3,3
+dependencies no external dependency changes,3,3
+no api or configuration changes,3,2
+created 2026 02 03,2,2
+none this is a removal not a new capability,2,2
+no backend changes no schema changes no new dependencies,3,2
+no backend or frontend changes,2,2
+github dependabot yml new,2,2
+github workflows ci yml new ci workflow,2,2
+out of scope explicitly deferred to follow up changes,2,2
+affected code non exhaustive,2,2
+improve code readability and maintainability,2,2
+date 2026 05 18,3,2
+none can be implemented independently,2,2
+none pure refactor no behavior change,2,2
+none no specs exist yet,2,2
+create github workflows release yml,2,2
+github workflows deploy yml,3,2
+no api contract changes request response shapes are unchanged,2,2
+none this is a bug fix to existing behavior,2,2
+no existing spec level requirements are changing this is a new capability,2,2
+no backend api or database impact,2,2
+no api changes no database changes no new dependencies,3,2
+new file agents md at repo root,2,2
+no breaking changes new command only,2,2
+none all questions resolved,4,2
+none documentation only changes,2,2
+breaking changes for users,2,2
+no infrastructure changes required,2,2
+created 2026 01 05,2,2
+new files dockerfile docker compose yml dockerignore,2,2
+affected specs cli init cli update,2,2
+no authentication or user accounts,2,2
+date 2026 07 04,2,2
+affected specs new capability configuration,2,2
+is a separate proposal,2,2
+the new entry point,2,2
+no runtime code changes no dependency changes,2,2
+no api routing or data changes,2,2
+none no existing requirement changes,2,2
+no existing behavior changes,2,2
+conventional commits no co authored by no ai attribution,4,2
+none no existing main specs to modify,2,2
+total 3 4 hours,2,2
+dependencies systems no new runtime dependencies expected,2,2
+dependencies systems no new runtime dependencies,4,2
+no new capability is introduced,2,2
+this change is backward compatible,3,2
+none no existing specs are being modified,2,2
+no existing code modified greenfield project,2,2
+code no code changes documentation only,2,2
+no breaking changes to api endpoints,2,2
+estimated effort 1 2 days,2,2
+none self contained refactoring,3,2
+affected specs dashboard new capability,2,2
+_ no existing specs to modify this is the first spec driven change _,2,2
+not in scope deferred,2,2
+out of scope deferred to future changes,2,2
+user facing behaviour changes,4,2
+backward compatibility additive only no breaking changes,2,2
+add to pyproject toml,3,2
+go mod new dependency,2,2
+no api changes no frontend changes,2,2
+400 line budget risk low,2,2
+schema no schema changes,2,2
+none pure ui refactor no spec level behavior changes,2,2
+no production code changes this is a test only change,2,2
+no migration needed purely additive feature,4,2
+none all changes are to existing capabilities,2,2
+design md design md,2,2
+breaking changes none internal refactoring,2,2
+q ctrl c quit,2,2
+drag and drop reordering,2,2
+backend api schema changes,3,2
+_none this change extends existing capabilities _,2,2
+date 2026 06 19,2,2
+decision rejected need both unit and integration tests,2,2
+none test only change,2,2
+affected specs packaging new capability,2,2
+strict tdd is required,2,2
+created_at timestamptz not null default now,3,2
+no backend changes purely frontend,2,2
+none all work modifies existing capabilities,2,2
+resolved in design md,2,2
+out of scope deliberate,2,2
+user facing behavior change,2,2
+no breaking changes all additions,2,2
+no api or protocol changes,3,2
+documentation only no code changes,2,2
+none no existing capability specs in openspec specs,3,2
+affected specs none documentation only change,2,2
+openspec project md update tech stack and conventions,2,2
+affected specs user interface,4,2
+date 2026 05 30,4,2
+none no existing specs in this repository,2,2
+none openspec specs currently has no existing capabilities,2,2
+date 2026 04 28,2,2
+none no existing specs affected,2,2
+apis no intended public api changes,2,2
+no breaking changes all additions are backward compatible,2,2
+no schema changes no new dependencies no breaking changes,2,2
+no code changes manifests only,2,2
+affected specs hosting new,2,2
+aes 256 encryption at rest,2,2
+openspec specs testing spec md,6,2
+no breaking changes this is purely additive functionality,2,2
+no schema changes no new npm dependencies,2,2
+no new third party deps,2,2
+no production behavior changes,2,2
+none this is a new feature set,2,2
+none no existing specs change requirements,2,2
+leave empty if no spec level behavior changes,2,2
+no runtime dependencies added,2,2
+https raw githubusercontent com packtpublishing hands on artificial intelligence for cybersecurity refs heads master chapter03 datasets sms_spam_no_header csv,2,2
+none this is a greenfield feature,2,2
+affected specs ci new capability,2,2
+simpler deployment single binary,2,2
+none this is a greenfield capability,2,2
+no database or migration changes,2,2
+new files dockerfile dockerignore,2,2
+date 2026 05 07,2,2
+no css changes required,2,2
+none no existing specs are changing requirements,2,2
+none the behavior extends an existing capability rather than introducing a new one,2,2
+none this is greenfield work,3,2
+python 3 11 required,2,2
+none every change refines an existing capability,2,2
+captured in design md,2,2
+none all changes land in existing capabilities,4,2
+affected specs cli core,4,2
+none this is initial implementation,2,2
+none this is a bug fix to an existing capability,2,2
+none this is a new tool not modifying existing capabilities,2,2
+single source of truth,2,2
+5 all existing tests continue to pass,2,2
+none this is a fix to existing capabilities,2,2
+no changes to existing code or apis,2,2
+package json version bumps,2,2
+documented in readme md,2,2
+wired in this change,2,2
+decision rejected doesn t address core problems,2,2
+inconsistent error handling patterns,2,2
+created 2025 01 15,2,2
+dependencies no new npm dependencies,2,2
+openspec validate strict passes,2,2
+explicitly out of scope deferred,2,2
+out of scope tracked,4,2
+none this is purely additive infrastructure,2,2
+pnpm run typecheck passes with zero errors,2,2
+no new package dependencies,4,2
+real world use cases,2,2
+testing library react react component testing,2,2
+no new dependency is required,2,2
+created 2025 01 10,2,2
+no breaking api changes internal refactoring only,2,2
+keep runtime behavior unchanged,2,2
+affected code creates new project structure from scratch,2,2
+affected specs ui layout new capability,2,2
+affected specs template system new capability,2,2
+phase 2 integration 1 2 days,2,2
+readme md new file at repo root,2,2
+no existing specs in openspec specs this is the first spec driven change,2,2
+4 all existing tests continue to pass,2,2
+add pre commit config yaml configuration,2,2
+new dependencies github com charmbracelet bubbletea github com charmbracelet lipgloss github com charmbracelet bubbles,2,2
+non goals explicitly out of scope deferred,2,2
+affected specs exercise management new capability,3,2
+no api data model or backend changes,2,2
+dependencies no new npm dependencies required,2,2
+no new crate dependencies,2,2
+no db schema changes no new dependencies,2,2
+responsive design works on mobile and desktop,2,2
+no database schema or api changes required,2,2
+openspec project md update documentation,2,2
+no backend or database changes,2,2
+none first capability for this project,2,2
+date 2026 06 24,2,2
+is a follow up,2,2
+date 2026 03 24,2,2
+id integer primary key autoincrement,2,2
+proposal status ready for review,5,2
+model achieves 95 accuracy on test set,2,2
+no breaking changes to existing flows,2,2
+not a python extension module no cpython c api no pyobject optional,2,2
+created 2025 12 04,2,2
+progress indicators for long running operations,2,2
+conflict resolution last write wins,2,2
+tanstack query for server state,2,2
+email password sign in,2,2
+affected specs homepage new capability,2,2
+no external api contract changes are expected,2,2
+no backend api or dependency changes are expected,3,2
+unaffected by this change,2,2
+_ none greenfield project no existing specs _,2,2
+readme md update documentation with new commands,3,2
+date 2026 03 23,2,2
+file change type details,2,2
+reduce vertical space consumption,2,2
+none pure bug fix,2,2
+python bindings new capability,2,2
+none this change refines existing capabilities,2,2
+no schema change no new dependency,2,2
+changelog md entry under unreleased,2,2
+created 2026 01 15,3,2
+breaking changes none all additions are backward compatible,2,2
+changelog md document new features,2,2
+tests test_capabilities py new test file,2,2
+better scalability for large datasets,2,2
+consistent error handling across all commands,2,2
+cd frontend npm run lint,2,2
+web src styles css,4,2
+affected specs session management,4,2
+all existing functionality remains unchanged,2,2
+no breaking changes to existing endpoints or database schema,2,2
+none this is the initial baseline,2,2
+affected specs creates new testing capability,2,2
+none this is a bug fix with no new capabilities,2,2
+no existing spec changes,2,2
+created 2025 12 05,2,2
+none this is a greenfield repo with no existing specs,2,2
+add a new readme md at the repository root,2,2
+no new dependencies added,2,2
+no breaking changes greenfield repo,2,2
+none this is the first change there are no existing specs to modify,2,2
+none no existing spec level requirement changes,2,2
+no changes to existing modules,2,2
+no application code or runtime behavior changes,2,2
+no backend changes no api changes no routing changes,2,2
+if scope changes after approval proposal md design md specs and tasks md must be updated before opsx apply proceeds,2,2
+package json add dnd kit core dnd kit sortable dnd kit utilities,2,2
+message editing or deletion,2,2
+adding new test coverage,2,2
+no api shape changes are expected,2,2
+no new dependencies or external systems,2,2
+out of scope separate proposals,2,2
+no public api changes no breaking changes,3,2
+none extending existing capabilities,2,2
+docker compose yml new,2,2
+ci cd new capability,2,2
+uv run ruff check,3,2
+_ none new project _,2,2
+no api dependency or external system changes,2,2
+no new dependencies no api or schema changes,2,2
+no existing capabilities to modify this is a new project,2,2
+implementation 2 4 hours,2,2
+dependencies no new npm dependencies uses native fetch,2,2
+no existing specs to modify specs directory is empty,2,2
+documentation new readme md at project root,2,2
+none this change modifies existing behavior only,2,2
+dependencies no new nuget packages,2,2
+none modifying existing capability,2,2
+_ none bug fix _,3,2
+no api dependency or backend changes,2,2
+npx tsc noemit clean,2,2
+changelog md add breaking change entry,2,2
+wcag 2 1 aa compliant,2,2
+time to interactive 3s,2,2
+first contentful paint 1 5s,2,2
+total estimated time 7 10 hours,2,2
+testing validation 2 3 hours,2,2
+_ none no spec level requirement changes to existing capabilities _,2,2
+not in scope deliberately deferred,2,2
+new project no existing code is affected,2,2
+go build and go test pass,2,2
+none self contained feature,2,2
+created 2026 02 05,2,2
+none this change only modifies an existing capability,2,2
+no new dependencies uses existing tailwind utilities,2,2
+none this is a refactoring of existing behavior,3,2
+no api backend or infrastructure changes,2,2
+bun run typecheck passes,2,2
+project context openspec project md,2,2
+no backend schema or dependency changes,2,2
+affected specs development environment,2,2
+github workflows ci yml new,2,2
+affected specs memory system new capability,3,2
+src app auth login page tsx,2,2
+no external api changes expected,2,2
+dependencies no new nuget packages required,2,2
+backward compatible existing code continues to work,2,2
+new file readme md at repo root,2,2
+no existing specs are being modified at the requirement level,2,2
+none no data migration needed,2,2
+cargo fmt check passes,2,2
+date 2026 05 23,2,2
+none this is a documentation only change with no code modifications,2,2
+add new api endpoints,2,2
+affected specs code quality new capability,2,2
+no breaking changes all existing apis remain unchanged,3,2
+no api surface changes no db migrations no frontend changes,2,2
+no db migrations required,2,2
+no production code changes this change is test only,2,2
+no production code changes this is test only,2,2
+none openspec specs is empty this is the first set of specs for the project,2,2
+gopkg in yaml v3,2,2
+non goals deferred to future changes,2,2
+frontend only all changes in frontend src,2,2
+respects prefers reduced motion,2,2
+dependencies no new npm packages,3,2
+none every piece extends an existing capability,3,2
+package json add anthropic ai claude agent sdk dependency,2,2
+cargo test workspace green,2,2
+none no existing capability changes,2,2
+none this is a removal,2,2
+no new third party dependencies are introduced,3,2
+no api schema or database changes,7,2
+none no existing specs in openspec specs to modify,2,2
+none all changes are additive and backward compatible,2,2
+no external dependencies are added,2,2
+none this change reshapes an existing capability,2,2
+testing 0 5 days,2,2
+none this is the initial change,2,2
+none this is a new system,2,2
+affected specs markdown rendering new,2,2
+no new pages or routes,2,2
+no server changes required,2,2
+date 2026 04 09,8,2
+persisting sort preference across sessions,2,2
+password reset forgot password flow,2,2
+new files github workflows ci yml github dependabot yml,2,2
+none these are all new capabilities,2,2
+packages web vite config ts,2,2
+affected specs auth new capability,2,2
+no new external services required,2,2
+new models backend app models carrera py cohorte py materia py,2,2
+part of this change,2,2
+no new npm dependencies needed,2,2
+none openspec specs is empty this is the first capability,2,2
+no existing specs to modify this is a new project,2,2
+estimated effort 3 5 days,2,2
+created 2026 05 31,4,2
+no requirement changes to existing specs,2,2
+none this is a refactoring change,2,2
+error handling is comprehensive,2,2
+none no existing spec changes its requirements,2,2
+no frontend ui changes,2,2
+none no requirement changes,2,2
+no breaking changes this is greenfield setup,2,2
+dark mode theme switching,2,2
+delete package lock json,2,2
+react router already in use,2,2
+decision needed before apply yes,2,2
+package json modified add gsap dependency,2,2
+zero console log statements in production code,2,2
+out of scope future changes,3,2
+created 2025 12 09,2,2
+created 2025 12 26,2,2
+what this change does not do,5,2
+semantic versioning https semver org,2,2
+existing code continues to work without changes,2,2
+created 2026 02 11,2,2
+tailwind css dark mode configuration,2,2
+created 2026 01 30,3,2
+none pure refactor no new behavior,2,2
+none this is a greenfield system,2,2
+no public api additions are required,2,2
+no api changes no behavioral changes no breaking changes,2,2
+add configuration via environment variables,2,2
+breaking changes none initial implementation,2,2
+no data loss or corruption,2,2
+tests continue to pass,2,2
+see design md for,2,2
+no existing spec level capabilities are changing requirements,2,2
+kanban drag and drop,2,2
+affected specs frontend new capability,2,2
+breaking changes none internal refactoring only,2,2
+code coverage maintained or improved,2,2
+risk level medium high,2,2
+mvp is successful if,2,2
+no runtime cli behavior changes,2,2
+date 2026 06 17,2,2
+alembic versions new migration,2,2
+out of scope deliberately not in this change,2,2
+created 2026 04 08,2,2
+__init__ py package exports,2,2
+dockerignore build context optimization,2,2
+_ none purely additive _,2,2
+no api changes no frontend changes no dependency changes,2,2
+none this is the foundational layer,2,2
+package json new dependencies and scripts,2,2
+none this is a new standalone application,2,2
+no code changes this is purely documentation,2,2
+affected specs slash commands,3,2
+affected specs ui new capability,2,2
+none this is a greenfield repository,2,2
+date 2026 03 17,5,2
+no backend api schema or endpoint changes,4,2
+estimated effort 2 3 days,2,2
+openspec specs observability spec md,10,2
+no breaking changes existing behavior preserved,2,2
+no breaking changes to any existing functionality,2,2
+no api or system changes,3,2
+breaking changes none visual enhancement only,2,2
+clig dev command line interface guidelines,2,2
+no runtime behavior change in this change itself,2,2
+out of scope separate changes,4,2
+none there are no existing specs in openspec specs yet,2,2
+apps web src styles css,3,2
+human in the loop,2,2
+dependencies no new third party dependencies,4,2
+none openspec specs is empty this change introduces the first specs,2,2
+1 approve this proposal,4,2
+total 2 5 hours,2,2
+no existing spec requirements are changing only implementation details,2,2
+testing 0 5 day,2,2
+implementation 0 5 day,2,2
+run npm run build,2,2
+no external dependency additions,2,2
+total 2 5 days,2,2
+affected specs testing new capability,2,2
+dependencies none this is the foundation,2,2
+none no existing specs in this project,2,2
+estimated effort 30 minutes,3,2
+out of scope for v1,3,2
+dependencies none pure python,2,2
+no external api or dependency changes expected,2,2
+user accounts and authentication,2,2
+no backend api or dependency changes required,2,2
+none this is a bug fix within an existing capability,2,2
+none this is the foundation change,2,2
+affected runtime behavior none,12,2
+commander cli argument parsing,2,2
+affected specs new observability capability,2,2
+database schema or migrations,2,2
+no spec level behavior changes this is a pure implementation migration,2,2
+apis no runtime api changes,3,2
+mode hybrid engram openspec,2,2
+protected routes redirect unauthenticated users to login,2,2
+none bug fix only,3,2
+post auth reset password,2,2
+database schema sql modified,2,2
+no existing specs all new,2,2
+no new python dependencies,2,2
+tests new unit integration tests,2,2
+none all enhancements are additive and backward compatible,2,2
+affected specs core engine,2,2
+_ none this is a fix to an existing capability _,2,2
+none no existing specs change behavior,2,2
+any backend or api changes,2,2
+no ci cd pipeline configuration,2,2
+none this is a greenfield change,2,2
+graceful shutdown on sigint sigterm,2,2
+affected specs image generation,4,2
+none existing spec behavior is unchanged,2,2
+none no existing capabilities are changing,2,2
+created 2026 01 10,2,2
+total 6 9 hours,2,2
+no schema changes needed,2,2
+no api routing or data model changes,2,2
+no production code is modified,2,2
+build succeeds npm run build,3,2
+this change s design md,2,2
+dependencies add next intl,2,2
+1 user reviews and approves this proposal,2,2
+is_active boolean default true,2,2
+id serial primary key,2,2
+galaxy publishing automated ansible galaxy role publishing triggered by github releases,2,2
+date 2026 04 23,3,2
+cargo fmt all check,2,2
+out of scope explicitly unchanged,2,2
+no breaking changes to existing tools or apis,2,2
+created 2025 01 24,3,2
+created 2026 03 05,2,2
+src tauri src lib rs register new commands,2,2
+metric before after improvement,2,2
+as part of this change,2,2
+documentation updated with examples,2,2
+_ none this is a bugfix to existing capabilities _,2,2
+frontend only no backend api changes,2,2
+create tsconfig json with strict mode enabled,2,2
+risk severity likelihood mitigation,2,2
+no behavioral changes pure refactoring,2,2
+none no existing requirements change,2,2
+no breaking changes greenfield project no existing code affected,2,2
+no backend api or database schema changes expected,2,2
+improved separation of concerns,2,2
+users will need to,2,2
+actions checkout v4 v6,2,2
+none no existing openspec specs in openspec specs,2,2
+add a multi stage dockerfile producing a distroless container image,2,2
+cli py command line interface,3,2
+non goals see design md,2,2
+created 2025 11 03,2,2
+dependencies no new dependency expected,2,2
+created 2025 12 23,4,2
+no existing capabilities have their requirements changed,2,2
+breaking changes none new system,2,2
+date 2026 03 31,2,2
+created 2025 10 31,2,2
+2 create detailed tasks md,2,2
+created 2025 11 01,2,2
+none this is pure infrastructure no spec level behavior changes,2,2
+no spec changes to existing capabilities,2,2
+none this is a greenfield project no existing specs to modify,2,2
+affected specs none new project,2,2
+none greenfield app no existing specs,2,2
+review budget 400 changed lines,5,2
+public og default png,2,2
+created 2026 02 09,2,2
+date 2026 06 04,2,2
+no api contract changes no new dependencies,2,2
+total estimated effort 9 days,2,2
+4 begin phase 1 implementation,2,2
+status draft awaiting review,2,2
+error recovery and retry logic,2,2
+end to end testing,2,2
+no existing spec files found no delta specs needed,2,2
+no other files change,2,2
+no breaking changes to existing modules or apis,2,2
+created 2025 12 31,3,2
+none greenfield project no existing specs in openspec specs,2,2
+affected workflows github workflows pr orchestrator yml,2,2
+acceptance criteria high level,2,2
+affected code new files,2,2
+packages auth src auth ts,2,2
+created 2026 02 06,2,2
+none this is a new standalone feature,2,2
+extend spec kit backlog extension awareness prevents duplicate issue,2,2
+collectively what must be true for this system to be correct,2,2
+no new dependencies no schema changes,2,2
+no existing capabilities found in openspec specs,2,2
+new files github workflows release yml release please config json release please manifest json,2,2
+add test scripts to package json,2,2
+out of scope future,2,2
+wrangler toml add kv namespace binding,2,2
+this change has two phases,2,2
+completed 2026 06 27,2,2
+none this change extends an existing capability rather than introducing a new one,2,2
+completed 2026 03 05,2,2
+breaking changes none new feature,2,2
+created 2026 04 17,2,2
+none existing specs are not changed at the requirement level,2,2
+see design md goals non goals section,2,2
+non goals in design md,2,2
+no external api changes no breaking changes,2,2
+none this is the initial implementation no existing specs exist,2,2
+date 2026 06 07,2,2
+introducing a new one,3,2
+success error state handling,2,2
+no product ui changes,2,2
+none this is the first change in a greenfield project,2,2
+breaking changes none new capabilities,2,2
+none this is a new capability set,2,2
+created 2026 04 30,2,2
+the change is done when,2,2
+new test file under src test java org example,2,2
+new source file under src main java org example,2,2
+total 3 5 days,2,2
+no existing code affected,2,2
+none no existing spec covers this area,2,2
+prisma schema prisma schema prisma,2,2
+none this is the initial project,2,2
+public api signature changes,3,2
+no existing capabilities are changing at the spec level,2,2
+no new database tables or migrations,2,2
+new files only no existing code modified,2,2
+breaking none fully backward compatible,2,2
+db schema no changes,2,2
+no new external dependencies introduced,2,2
+configuration no changes required,2,2
+created 2026 02 28,4,2
+created 2026 02 27,3,2
+application code no changes,2,2
+affected specs none cleanup only,2,2
+no production code changes this is purely test infrastructure,2,2
+no existing specs require behavioral changes,2,2
+testing refinement 1 hour,2,2
+none no existing capabilities to modify,2,2
+none there are no existing specs in openspec specs to modify,2,2
+openspec specs documentation spec md,3,2
+all existing tests must pass,5,2
+total 4 5 weeks,3,2
+none this is a pure removal,3,2
+explicitly deferred to future changes,2,2
+none existing capabilities are unaffected,2,2
+affected specs new capability plugin system,2,2
+no new external dependency expected,2,2
+backward compatible with existing configurations,2,2
+see design md for architectural details,2,2
+no breaking changes this is a purely additive change,3,2
+exported from the package root,2,2
+author ai assistant claude,3,2
+package json package lock json,2,2
+none greenfield no existing specs to modify,2,2
+none this is a fix to an existing capability,2,2
+none this is the project s first change,2,2
+add focused regression tests,2,2
+5 get approval before starting implementation,2,2

@@ -1,0 +1,17 @@
+metric,value
+File type,tasks.md
+Minimum repository threshold,5
+Minimum heading percentage,20.0
+Exclude code blocks,True
+Total English files,73176
+Original sample size,73176
+Deduplicated sample size,70261
+Repositories after deduplication,6877
+Duplicate files removed,2915
+Unique file contents,70261
+Cross-repository duplicate groups,718
+Repeated lines,17236
+Repeated lines within repositories only,12980
+Repeated lines across repositories,4256
+Normalized repeated lines across repositories,4960
+Average heading percentage,6.21

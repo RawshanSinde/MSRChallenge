@@ -1,0 +1,17 @@
+metric,value
+File type,proposal.md
+Minimum repository threshold,5
+Minimum heading percentage,20.0
+Exclude code blocks,True
+Total English files,70681
+Original sample size,70681
+Deduplicated sample size,67718
+Repositories after deduplication,6542
+Duplicate files removed,2963
+Unique file contents,67718
+Cross-repository duplicate groups,688
+Repeated lines,11521
+Repeated lines within repositories only,8995
+Repeated lines across repositories,2526
+Normalized repeated lines across repositories,2873
+Average heading percentage,4.04
