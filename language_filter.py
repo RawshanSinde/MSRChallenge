@@ -3,9 +3,20 @@ import re
 from langdetect import detect_langs, DetectorFactory, LangDetectException
 
 DetectorFactory.seed = 0
+file_type = "design.md"
+
+file_names = {
+    "proposal.md": "proposals",
+    "tasks.md": "tasks",
+    "design.md": "designs"
+}
+
+file_name = file_names[file_type]
+
 df = pd.read_parquet("openspec_artifact_files.parquet")
-proposals = df[
-    (df["kind"] == "proposal.md") &
+
+files = df[
+    (df["kind"] == file_type) &
     (df["content"].notna())
 ].copy()
 
@@ -48,16 +59,24 @@ def is_english(text):
     except LangDetectException:
         return False
 
-english_proposals = proposals[
-    proposals["content"].apply(is_english)
+english_files = files[
+    files["content"].apply(is_english)
 ].copy()
 
-print("Total proposals:", len(proposals))
-print("English proposals:", len(english_proposals))
-print("Excluded proposals:", len(proposals) - len(english_proposals))
+print("File type:", file_type)
+print("Total files:", len(files))
+print("English files:", len(english_files))
+print("Excluded files:", len(files) - len(english_files))
 
-english_proposals.to_parquet(
-    "english_proposals.parquet",
+if len(files) > 0:
+    print("Percentage retained:",
+          round((len(english_files) / len(files)) * 100, 2), "%")
+
+output_filename = f"english_{file_name}.parquet"
+
+english_files.to_parquet(
+    output_filename,
     index=False
 )
-print("\nSaved english_proposals.parquet")
+
+print("\nSaved", output_filename)
