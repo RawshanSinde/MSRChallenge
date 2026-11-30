@@ -20,7 +20,6 @@ file_names = {
 }
 
 file_name = file_names[file_type]
-
 file_df = pd.read_parquet(f"english_{file_name}.parquet")
 
 print("File type:", file_type)
@@ -32,7 +31,6 @@ print("Exclude code blocks:", exclude_code_blocks)
 nltk.download("stopwords")
 stop_words = stopwords.words("english")
 tokenizer = RegexpTokenizer(r'\w+')
-
 
 def process_text(text):
     tokenizer = RegexpTokenizer(r'\w+')
@@ -51,14 +49,12 @@ def process_text(text):
 
     return words
 
-
 # Normalize lines to compare text with minor formatting differences
 def normalize_line(line):
     tokenizer = RegexpTokenizer(r'\w+')
     words = tokenizer.tokenize(line.lower())
 
     return " ".join(words)
-
 
 # Normalize headings by removing Markdown symbols and section numbers
 def normalize_heading(line):
@@ -69,11 +65,9 @@ def normalize_heading(line):
 
     return heading
 
-
 # Remove fenced code blocks from text used for boilerplate detection
 def remove_code_blocks(text):
     return re.sub(r"```.*?```", "\n", text, flags=re.DOTALL)
-
 
 # Create results folder
 if sample_size is None:
@@ -243,7 +237,6 @@ average_percentage = sum(heading_percentages) / len(heading_percentages)
 
 # Repeated lines of text analysis part:
 print("Analyzing repeated lines...")
-
 line_counts = {}
 
 for text in sample["analysis_content"]:
@@ -314,7 +307,6 @@ repo_df = pd.DataFrame(line_repo_counts, columns=["line", "number_of_repositorie
 
 # Keep lines appearing in at least 2 repositories
 repo_df = repo_df[repo_df["number_of_repositories"] >= 2]
-
 repo_df = repo_df.sort_values(by="number_of_repositories", ascending=False)
 
 # Compare repeated lines within and across repositories
@@ -329,7 +321,6 @@ for line in repeated_df["line"]:
 
 # Normalized repeated line analysis:
 print("Analyzing normalized lines...")
-
 normalized_line_counts = {}
 
 # Count how many files contain each normalized line
@@ -423,14 +414,11 @@ for threshold in [2, 3, 5, 10, 20, 50]:
     threshold_results.append([threshold, count])
 
 threshold_df = pd.DataFrame(threshold_results, columns=["minimum_repositories", "number_of_lines"])
-
 threshold_df.to_csv(f"{results_folder}/line_thresholds.csv", index=False)
 
 # Identify textual boilerplate candidates
 potential_boilerplate_df = normalized_df[normalized_df["number_of_repositories"] >= minimum_repos].copy()
-
 normalized_boilerplate_lines = set(potential_boilerplate_df["line"])
-
 potential_boilerplate_df.to_csv(f"{results_folder}/boilerplate_lines.csv", index=False)
 
 # Identify structural boilerplate candidates
@@ -476,7 +464,6 @@ summary_df.to_csv(f"{results_folder}/summary.csv", index=False)
 
 # Save potential structural boilerplate headings
 common_headings_df = heading_df[heading_df["heading"].isin(common_headings)]
-
 common_headings_df.to_csv(f"{results_folder}/boilerplate_headings.csv", index=False)
 
 # Save analyzed file details
@@ -496,7 +483,6 @@ new_normalized_df.to_csv(f"{results_folder}/new_normalized_lines.csv", index=Fal
 
 # Calculate boilerplate percentages
 print("Calculating boilerplate percentages...")
-
 final_results = []
 
 for index, row in sample.iterrows():
@@ -616,7 +602,6 @@ distribution_df.to_csv(f"{results_folder}/boilerplate_distribution.csv", index=F
 
 # Compare boilerplate percentages across repository thresholds
 print("Comparing repository thresholds...")
-
 boilerplate_threshold_results = []
 
 for threshold in [2, 3, 5, 10, 20, 50]:
@@ -696,7 +681,6 @@ boilerplate_threshold_df.to_csv(f"{results_folder}/repo_thresholds.csv", index=F
 
 # Compare boilerplate percentages across structural heading thresholds
 print("Comparing heading thresholds...")
-
 structural_threshold_results = []
 
 for threshold in [0.05, 0.10, 0.20, 0.30, 0.50]:
