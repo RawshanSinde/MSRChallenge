@@ -24,9 +24,9 @@ for file_type in file_types:
 x = np.arange(len(file_types))
 
 plt.figure(figsize=(6, 4))
-plt.bar(x, structural_percentages, width=0.5, label="Structural boilerplate", color="steelblue")
+plt.bar(x, structural_percentages, width=0.5, label="Structural boilerplate", color="blue")
 plt.bar(x, textual_percentages, width=0.5, bottom=structural_percentages, label="Textual boilerplate",
-        color="darkorange")
+        color="orange")
 
 # Display total boilerplate percentage above each bar
 for i in range(len(file_types)):
@@ -64,9 +64,9 @@ for file_type in file_types:
 # Fig 2: Distribution of detected boilerplate
 plt.figure(figsize=(6, 3.5))
 plt.barh(labels, no_boilerplate, height=0.5, label="0%", color="lightgray")
-plt.barh(labels, low_boilerplate, height=0.5, left=no_boilerplate, label=">0–5%", color="steelblue")
+plt.barh(labels, low_boilerplate, height=0.5, left=no_boilerplate, label=">0–5%", color="blue")
 plt.barh(labels, higher_boilerplate, height=0.5, left=np.array(no_boilerplate) + np.array(low_boilerplate), label=">5%",
-         color="darkorange")
+         color="orange")
 plt.xlabel("Percentage of files (%)")
 plt.xlim(0, 100)
 plt.gca().invert_yaxis()
@@ -77,7 +77,7 @@ plt.show()
 
 # Fig 3: Threshold sensitivity
 fig, axes = plt.subplots(1, 2, figsize=(10, 4))
-colors = ["steelblue", "darkorange", "seagreen"]
+colors = ["blue", "orange", "green"]
 markers = ["o", "s", "^"]
 
 for i in range(len(file_types)):
