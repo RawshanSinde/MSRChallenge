@@ -10,7 +10,7 @@ from pathlib import Path
 
 #merged_content = pd.read_csv(r'C:\Users\chasepittman\PycharmProjects\PythonProject\merged_content.csv')
 merged_content = pd.read_csv('merged_content')
-#print(merged_content.columns.tolist())
+print(merged_content.columns.tolist())
 merged_content = merged_content.rename(columns={'id': 'proposal_id'})
 
 final_percentages_design = pd.read_csv('boilerplate_percentages_design.csv').rename(columns={'file_id': 'proposal_id'})
@@ -85,6 +85,22 @@ kind_avg = (
 )
 kind_avg.to_csv("kind_avg.csv", index=False)
 
+fig, ax = plt.subplots()
+
+# Plot the base bars
+#ax.bar(mean_by_tool['label'], mean_by_tool['avg_boilerplate_percentage'], label='Average Boilerplate Percentage')
+# Stack the second bars on top using bottom=product_a
+ax.bar(kind_percentages['type'], kind_percentages['percentage'],label='Kind Percentage')
+# Stack the second bars on top using bottom=product_a
+ax.bar(kind_avg['type'], kind_avg['avg_boilerplate_percentage'], kind_percentages['percentage'], label='Average Boilerplate Percentage', color='orange')
+
+ax.set_xlabel('Tool')
+ax.set_ylabel('Boilerplate Percentage')
+ax.set_title('Average Boilerplate Percentage by Tool')
+ax.legend()
+
+plt.show()
+
 # Percentage of content of each owner type
 print("\nPercentage of content of each owner type:")
 print(merged_with_highest['owner_type'].value_counts(normalize=True) * 100)
@@ -109,6 +125,22 @@ owner_avg = (
 )
 owner_avg.to_csv("owner_avg_boilerplate.csv", index=False)
 
+fig, ax = plt.subplots()
+
+# Plot the base bars
+#ax.bar(mean_by_tool['label'], mean_by_tool['avg_boilerplate_percentage'], label='Average Boilerplate Percentage')
+# Stack the second bars on top using bottom=product_a
+ax.bar(owner_percentages['owner_type'], owner_percentages['percentage'],label='Owner Percentage')
+# Stack the second bars on top using bottom=product_a
+ax.bar(owner_avg['owner_type'], owner_avg['avg_boilerplate_percentage'], bottom=owner_percentages['percentage'], label='Average Boilerplate Percentage', color='orange')
+
+ax.set_xlabel('Owner')
+ax.set_ylabel('Boilerplate Percentage')
+ax.set_title('Average Spec Percentage vs Boilerplate Percentage by Owner')
+ax.legend()
+
+plt.show()
+
 print("\nProposals with highest detected boilerplate and bytes:")
 highest_bp_and_bytes = merged_with_highest[['proposal_id', 'boilerplate_percentage','file_content_bytes', 'n_bytes']].sort_values(by="boilerplate_percentage", ascending=False)
 print(merged_with_highest[['proposal_id', 'boilerplate_percentage','file_content_bytes', 'n_bytes']].sort_values(by="boilerplate_percentage", ascending=False))
@@ -122,6 +154,7 @@ print("\nProposals with highest detected boilerplate and owner type:")
 print(merged_with_highest[['proposal_id', 'boilerplate_percentage','owner_type']].sort_values(by="boilerplate_percentage", ascending=False))
 #correlation between bytes and percentage?
 
+#Define a bar plot function for plotting
 out_dir = Path("plots")
 out_dir.mkdir(exist_ok=True)
 
@@ -133,7 +166,7 @@ def bar_plot(df, label_col, value_col, title, ylabel, filename,
 
     if horizontal:
         bars = ax.barh(df[label_col].astype(str), df[value_col], color="steelblue")
-        ax.invert_yaxis()  # largest on top
+        ax.invert_yaxis()
         ax.set_xlabel(ylabel)
         ax.set_ylabel(label_col)
         ax.bar_label(bars, labels=[fmt.format(v) for v in df[value_col]], padding=3)
@@ -151,7 +184,7 @@ def bar_plot(df, label_col, value_col, title, ylabel, filename,
     plt.show()
 
 
-# 1. Role percentages (many roles likely, so horizontal)
+#Role percentages
 bar_plot(
     role_percentages, 'spec_role', 'percentage',
     title="Share of Proposals by Role",
@@ -160,7 +193,7 @@ bar_plot(
     horizontal=True,
 )
 
-# 2. Average boilerplate by role
+#Average boilerplate by role
 bar_plot(
     role_avg, 'spec_role', 'avg_boilerplate_percentage',
     title="Average Boilerplate Percentage by Role",
@@ -169,7 +202,7 @@ bar_plot(
     horizontal=True,
 )
 
-# 3. Kind percentages
+#Kind percentages
 bar_plot(
     kind_percentages, 'type', 'percentage',
     title="Share of Proposals by Kind",
@@ -184,7 +217,7 @@ bar_plot(
     filename="kind_percentages.png",
 )
 
-# 4. Owner type percentages
+#Owner type percentages
 bar_plot(
     owner_percentages, 'owner_type', 'percentage',
     title="Share of Proposals by Owner Type",
@@ -192,7 +225,9 @@ bar_plot(
     filename="owner_percentages.png",
 )
 
-# 5. Average boilerplate by owner type
+
+
+# Average boilerplate by owner type
 bar_plot(
     owner_avg, 'owner_type', 'avg_boilerplate_percentage',
     title="Average Boilerplate Percentage by Owner Type",
@@ -210,7 +245,7 @@ plt.tight_layout()
 fig.savefig(out_dir / "boilerplate_hist.png", dpi=200)
 plt.show()
 
-# Distribution by kind (overlaid)
+# Distribution by kind
 fig, ax = plt.subplots(figsize=(10, 6))
 for kind, group in final_percentages.groupby('type'):
     ax.hist(group['boilerplate_percentage'], bins=40, alpha=0.5, label=kind)
