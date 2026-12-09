@@ -11,7 +11,7 @@ path = "ShyAgarwal/specmine"
 import pandas as pd
 
 #Read the english files
-spec_files = pd.read_csv(r'C:\Users\chasepittman\PycharmProjects\PythonProject\spec_files_english.csv')
+spec_files = pd.read_csv('spec_files_english.csv')
 spec_files = spec_files.dropna(subset=['repo_name', 'file_name'])
 spec_files = spec_files[spec_files['spec_tool'] == 'openspec']
 
@@ -72,5 +72,5 @@ merged_content = (
 print(merged_content.columns.tolist())
 print(merged_content[['spec_tool', 'id','file_url_sha16']].head(30))
 print(merged_content['kind'].value_counts())
-merged_content.to_csv(r'C:\Users\chasepittman\PycharmProjects\PythonProject\merged_content.csv', index=False)
+merged_content.to_csv('merged_content.csv', index=False)
 
