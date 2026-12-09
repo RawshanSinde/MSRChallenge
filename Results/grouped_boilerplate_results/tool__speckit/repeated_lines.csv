@@ -1,0 +1,247 @@
+line,number_of_proposals,number_of_repositories
+each user story journey must be independently testable meaning if you implement just one of them,10,9
+important user stories should be prioritized as user journeys ordered by importance,10,9
+you should still have a viable mvp minimum viable product that delivers value,10,9
+x user description parsed,9,9
+x key concepts extracted,9,9
+x user scenarios defined,9,9
+demonstrated to users independently,9,8
+think of each story as a standalone slice of functionality that can be,9,8
+assign priorities p1 p2 p3 etc to each story where p1 is the most critical,9,8
+avoid how to implement no tech stack apis code structure,8,8
+written for business stakeholders not developers,8,8
+focus on what users need and why,8,8
+x all mandatory sections completed,8,8
+action required define measurable success criteria,8,7
+fill them out with the right functional requirements,8,7
+action required the content in this section represents placeholders,8,7
+these must be technology agnostic and measurable,8,7
+5 generate functional requirements,7,7
+4 fill user scenarios testing section,7,7
+1 parse user description from input,7,7
+updated by main during processing,7,7
+2 extract key concepts from description,7,7
+gate automated checks run during main execution,7,7
+7 run review checklist,7,7
+3 for each unclear aspect,7,7
+x written for non technical stakeholders,7,7
+x no needs clarification markers remain,7,7
+x focused on user value and business needs,7,7
+add more user stories as needed each with an assigned priority,7,6
+x requirements are testable and unambiguous,6,6
+x review checklist passed,6,6
+x no implementation details languages frameworks apis,6,6
+x dependencies and assumptions identified,6,6
+x success criteria are measurable,6,6
+x scope is clearly bounded,6,6
+fill them out with the right edge cases,6,5
+8 return success spec ready for planning,4,4
+optional sections include only when relevant to the feature,4,4
+data retention deletion policies,4,4
+1 mark all ambiguities use needs clarification specific question for any assumption you d need to make,4,4
+2 don t guess if the prompt doesn t specify something e g login system without auth method mark it,4,4
+4 common underspecified areas,4,4
+when a section doesn t apply remove it entirely don t leave as n a,4,4
+user types and permissions,4,4
+3 think like a tester every vague requirement should fail the testable and unambiguous checklist item,4,4
+mandatory sections must be completed for every feature,4,4
+when creating this spec from a user prompt,4,4
+performance targets and scale,4,4
+6 identify key entities,4,4
+example of marking unclear requirements,4,3
+created 2026 07 02,4,3
+created 2026 02 22,3,3
+created 2026 04 12,3,3
+created 2026 05 13,3,3
+created 2026 02 06,3,3
+created 2026 05 21,3,3
+created 2026 02 23,3,3
+mark with needs clarification specific question,3,3
+6 identify key entities if data involved,3,3
+if no clear user flow error cannot determine user scenarios,3,3
+if implementation details found error remove tech details,3,3
+no needs clarification markers remain,3,3
+scope is clearly bounded,3,3
+success criteria are measurable,3,3
+no implementation details languages frameworks apis,3,3
+dependencies and assumptions identified,3,3
+requirements are testable and unambiguous,3,3
+identify actors actions data constraints,3,3
+if any needs clarification warn spec has uncertainties,3,3
+if empty error no feature description provided,3,3
+each requirement must be testable,3,3
+created 2026 02 07,3,3
+created 2026 06 04,3,3
+created 2026 03 26,3,3
+created 2026 03 27,3,3
+created 2025 12 02,3,3
+created 2026 05 19,3,3
+created 2026 06 27,3,3
+created 2026 06 01,3,3
+created 2025 10 07,3,3
+scrape input scraperinputdto promise jobresponsedto,12,2
+created 2026 06 03,10,2
+last updated 2026 06 03,10,2
+none open see 10 decisions,10,2
+packages plugins source ats greenhouse src greenhouse service ts,10,2
+d 08 decode then strip regression guard,9,2
+d 11 run 398 defensive trim on wire department names,9,2
+canonical variant 2 d 08 company direct template,9,2
+fr 8 input searchterm honoured title department substring should,9,2
+fr 12 wire absolute_url flows through to joburl variant 2 must,9,2
+mirror the canonical variant 2 d 08 company direct template,9,2
+authenticated greenhouse harvest api support,9,2
+fr 5 tsconfig base json path alias matching jest config js mapper must,9,2
+d 04 run 398 wire shape variant 2 canonical hosted board,9,2
+bundle a unit test suite 9 cases with a mocked http fixture,9,2
+fr 10 9 unit tests with mocked http must,9,2
+plus standard cohort cases resultswanted cap searchterm,9,2
+d 10 title trim lock d 11 department trim lock and the,9,2
+d 09 run 398 wire company_name pass through,9,2
+fr 9 network errors caught returns jobs must,9,2
+fr 11 d 08 decode then strip pipeline must,9,2
+jobpostdto rows from the greenhouse board,9,2
+fr 7 input resultswanted honoured must,9,2
+wire company_name pass through defensive title department,9,2
+fr 4 the plugin is registered in all_source_modules must,9,2
+publish the plugin s module in all_source_modules,9,2
+owner claude run 398,9,2
+fr 14 d 11 defensive trim on wire department names must,9,2
+9 cases happy path asserts variant 2 url pass through,9,2
+packages plugins source company acurussolutions src acurussolutions service ts,9,2
+match non match http 500 error handling empty payload,9,2
+related specs 001 003 005,9,2
+d 10 run 398 defensive trim on wire titles,9,2
+packages common src utils html utils ts,9,2
+promise based async logger not console resilient to,9,2
+fr 13 d 10 defensive trim on wire titles must,9,2
+d 08 run 398 decode then strip description pipeline,9,2
+all transport errors swallowed caller sees jobs,9,2
+trim entity decode then tag strip descriptions,9,2
+cross board enrichment or salary inference,9,2
+nfr 1 nfr 4 same as cohort baseline no new runtime deps,9,2
+fr 002 system must specific capability e g validate email addresses,3,2
+independent test describe how this can be tested independently,3,2
+fr 001 system must specific capability e g allow users to create accounts,3,2
+what happens when boundary condition,3,2
+independent test describe how this can be tested independently e g can be fully tested by specific action and delivers specific value,3,2
+feature branch feature name,3,2
+sc 003 user satisfaction metric e g 90 of users successfully complete primary task on first attempt,3,2
+1 given initial state when action then expected outcome,3,2
+how does system handle error scenario,3,2
+sc 004 business metric e g reduce support tickets related to x by 50,3,2
+fr 005 system must behavior e g log all security events,3,2
+entity 2 what it represents relationships to other entities,3,2
+why this priority explain the value and why it has this priority level,3,2
+fr 004 system must data requirement e g persist user preferences,3,2
+fr 007 system must retain user data for needs clarification retention period not specified,3,2
+2 given initial state when action then expected outcome,3,2
+input user description arguments,3,2
+sc 002 measurable metric e g system handles 1000 concurrent users without degradation,3,2
+fr 006 system must authenticate users via needs clarification auth method not specified email password sso oauth,3,2
+describe this user journey in plain language,3,2
+sc 001 measurable metric e g users can complete account creation in under 2 minutes,3,2
+fr 003 users must be able to key interaction e g reset their password,3,2
+entity 1 what it represents key attributes without implementation,3,2
+created 2026 03 29,2,2
+created 2026 05 16,2,2
+created 2026 04 29,2,2
+created 2026 05 14,2,2
+created 2026 07 07,2,2
+created 2026 05 26,2,2
+focused on user value and business needs,2,2
+written for non technical stakeholders,2,2
+all mandatory sections completed,2,2
+created 2026 03 01,2,2
+d 5 the plugin is dependency free beyond ever jobs common http client html,2,2
+description text emails harvested via extractemails,2,2
+map every role into the standard jobpostdto contract including ats specific metadata,2,2
+application submission candidate accounts resume drop or any write operation,2,2
+wire shape jobpostdto mapping,2,2
+source jobpostdto field notes,2,2
+type safety tsc noemit against the package tsconfig ci build,2,2
+created 2026 03 05,2,2
+created 2026 05 15,2,2
+created 2025 12 07,2,2
+created 2026 02 25,2,2
+created 2026 06 19,2,2
+specification version 1 0,2,2
+created 2026 06 05,2,2
+created 2026 04 01,2,2
+created 2026 05 22,2,2
+created 2026 03 28,2,2
+created 2026 06 14,2,2
+created 2026 03 18,2,2
+created 2026 02 28,2,2
+created 2026 01 31,2,2
+created 2025 10 22,2,2
+created 2026 05 30,2,2
+created 2026 01 25,2,2
+created 2026 02 05,2,2
+created 2026 04 25,2,2
+created 2026 06 22,2,2
+created 2026 04 08,2,2
+created 2026 04 07,2,2
+created 2025 11 26,2,2
+created 2026 03 25,2,2
+created 2025 10 14,2,2
+created 2026 01 17,2,2
+created 2026 03 14,2,2
+created 2026 04 17,2,2
+created 2026 05 08,2,2
+no competitor references documented purely on the company s public,7,1
+installable removable via the barrel site enum no core changes,7,1
+fr 6 tsconfig path alias jest modulenamemapper barrel registration must,7,1
+fr 7 mocked unit suite green di resolution enum value delegation pass through resilience cap must,7,1
+typescript only plugin is ts no js python,7,1
+at runtime never imports it directly,4,1
+pluginregistry at runtime never imports it directly,3,1
+architecture architecture md architecture md,3,1
+delegates to single public careers fetch identity re stamp is o n over,2,1
+created 2026 07 05,2,1
+no peer imports delegates to the recruitee ats plugin via,2,1
+min_jobs 3 gate discovered and gated through the deterministic recruitee,2,1
+related specs 1593 1375 1194 975,2,1
+owner claude run 444,2,1
+company source pipeline probe recruitee assemble scaffold recruitee,2,1
+fr 5 fail safe return an empty jobresponsedto when recruitee is unavailable unregistered must,2,1
+last updated 2026 07 05,2,1
+the company s live postings are served by recruitee on subdomain,2,1
+wire see specify specs 1593 recruitee company source pipeline,2,1
+performance zero extra network cost over the recruitee plugin it,2,1
+new recruitee backed company direct source plugin,2,1
+sc 005 go test npm prefix frontend run build and wails build all complete successfully after the change,2,1
+id requirement priority subsystem,2,1
+cd testudo exchange cargo clippy all targets cargo test,2,1
+deduplication liveness checking and salary normalization the,2,1
+plugin performs read only unauthenticated discovery and stores no,2,1
+candidate or employer credentials,2,1
+design doc docs design 12 autonomous loop discipline md,2,1
+fr 5 fail safe return an empty jobresponsedto when lever is unavailable unregistered must,2,1
+min_jobs 3 gate discovered and gated through the deterministic lever,2,1
+related specs 1194 975,2,1
+owner claude run 442,2,1
+see specify specs 1194 lever company source pipeline,2,1
+to single public postings fetch identity re stamp is o n over jobs,2,1
+company source pipeline probe lever assemble scaffold lever wire,2,1
+no peer imports delegates to the lever ats plugin via pluginregistry,2,1
+the company s live postings are served by lever on job board,2,1
+created 2026 07 03,2,1
+performance zero extra network cost over the lever plugin it delegates,2,1
+last updated 2026 07 03,2,1
+18 live role s via a direct probe of,2,1
+for issues or questions,2,1
+measured against defer specific empirical values counts dataset sizes,2,1
+planning docs state what will be measured and the source reference it is,2,1
+measured quantities percentages to the implementation research phase,2,1
+min_jobs 3 gate discovered and gated through the deterministic ashby,2,1
+owner claude run 441,2,1
+last updated 2026 07 02,2,1
+see specify specs 975 ashby company source pipeline,2,1
+the company s live postings are served by ashby on job board,2,1
+fr 5 fail safe return an empty jobresponsedto when ashby is unavailable unregistered must,2,1
+performance zero extra network cost over the ashby plugin it delegates,2,1
+to single public job board fetch identity re stamp is o n over jobs,2,1
+related specs 975 5017,2,1
+company source pipeline probe ashby assemble scaffold ashby wire,2,1
+no peer imports delegates to the ashby ats plugin via pluginregistry,2,1

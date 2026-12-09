@@ -1,0 +1,23 @@
+line,number_of_proposals,number_of_repositories
+requirement id story phase status,56,32
+status values pending in design in tasks implementing verified,6,4
+requirement id story status,4,4
+risk likelihood impact mitigation,6,3
+explicitly excluded documented to prevent scope creep,4,3
+how we know the feature is successful,3,3
+assumption decision chosen default rationale confirmed,5,2
+created 2026 05 06,5,2
+created 2026 06 03,3,2
+coverage 9 total 0 mapped to tasks 9 unmapped,3,2
+created 2026 04 26,3,2
+docker compose up d,2,2
+created 2026 05 21,2,2
+coverage 7 total 0 mapped to tasks 7 unmapped,2,2
+date 2026 06 10,2,2
+created 2026 06 09,2,2
+coverage 14 total 0 mapped to tasks 14 unmapped,2,2
+coverage 5 total 0 mapped to tasks 5 unmapped,2,2
+coverage 8 total 8 mapped to tasks 0 unmapped,2,2
+and the exit code is 0,2,2
+and the exit code is 1,2,2
+and the exit code is 2,2,2

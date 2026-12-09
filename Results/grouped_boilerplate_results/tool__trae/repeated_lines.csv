@@ -1,0 +1,42 @@
+line,number_of_proposals,number_of_repositories
+verification programmatic human judgment,5,4
+when 访问 health 端点,2,2
+content text not null,2,2
+resources js pages refereecontroller vue,4,1
+父 plan co agent simplified v1 md documents co agent simplified v1 md,3,1
+date 2026 07 04,3,1
+script setup lang ts,2,1
+client src renderer src components settings stockstab tsx,2,1
+when 测试通过 monkeypatch setattr module _private_func 替换私有函数,2,1
+when 运行 python3 scripts check_module_size py json,2,1
+src renderer src pages monitor tsx,2,1
+affected code src core archivist py,2,1
+backend api routes chat py,2,1
+cd pwsh scripts verify_phase2_engineering ps1,2,1
+cd frontend npm run build,2,1
+cd backend python m pytest app tests q,2,1
+when updatenode 调用 neo4j set n props 失败,2,1
+when createnode 调用 neo4j create n node props 失败,2,1
+resources js pages kurashscoreboard vue,2,1
+npm run build 成功,2,1
+npm run typecheck exit 0,2,1
+src main alertservice ts,2,1
+affected specs none directly,2,1
+data that must not be stored,2,1
+then 能找到相关文件 逻辑位置 潜在影响和推荐修复方向,2,1
+affected code paperbotv2 arxiv_daily github workflows arxiv_daily_full yml github workflows arxiv_feishu_msg yml legacy workflows 中旧 arxiv workflow,2,1
+系统 shall 使用静态阅读和安全命令验证 review 结论 不触发真实飞书发送 不调用生产密钥 不破坏现有数据文件,2,1
+then 能理解 arxiv daily 从 workflow 触发到数据 页面 飞书通知的完整链路,2,1
+reason 用户当前要求是仔细 review 梳理逻辑和产出 docs 报告 未要求立即修复代码,2,1
+系统 shall 在 docs 目录新增 markdown 报告 清晰说明 paperbotv2 arxiv_daily 当前实际逻辑和自动化入口,2,1
+then 不产生线上推送 不依赖真实 secrets 且报告记录验证边界,2,1
+不直接修改 paperbotv2 arxiv_daily 代码 本次先产出 review 文档供后续实施使用,2,1
+产出一份新的 markdown 评审报告到 docs 目录,2,1
+系统 shall 在报告中列出可复核的问题清单 并按严重度或优先级说明影响 证据和建议方案,2,1
+affected specs arxiv 每日论文处理 arxiv html 页面生成 arxiv 飞书通知 github actions arxiv workflow,2,1
+报告列出各流程中的缺陷 bug 风险 健壮性问题 性能问题和更好的解决方案,2,1
+报告先梳理 paperbotv2 arxiv_daily 当前完整逻辑 包括抓取 过滤 排序 翻译 落盘 html 生成和飞书通知,2,1
+affected docs docs 新增 arxiv daily review markdown 报告,2,1
+本次 review 报告 shall 与已有 docs paperbotv2 refactor report md 保持互补关系 聚焦 paperbotv2 arxiv_daily 内部逻辑 不重复整体仓库重构报告,2,1
+paperbotv2 arxiv_daily 已成为当前 arxiv 主线入口 需要系统梳理现有流程 识别潜在缺陷和改进点 避免后续线上定时任务 飞书推送和页面产物出现隐性回归,2,1
+when 执行本次 review 验证,2,1

@@ -1,0 +1,476 @@
+heading,number_of_proposals
+goal,17
+acceptance criteria,17
+requirements,17
+boundaries,16
+ambiguity report,15
+interview log,15
+constraints,15
+background,15
+known limitations,9
+overview,9
+named rules (optional),8
+output,7
+architecture,7
+scope,6
+intent,5
+phase spec template,5
+reference architecture,5
+maintenance notes,5
+file template,5
+data flow,5
+step 3: write seed design.md,4
+pitfalls,4
+inputs / fields,4
+navigation,4
+[signature component] (optional; if the project has a distinctive custom component worth documenting),4
+6. do's and don'ts,4
+do:,4
+don't:,4
+"[derive(debug, serialize, deserialize)]",4
+step 4b: write .fk-skills/design.json sidecar (extensions only),4
+schema,4
+component translation rules,4
+step 2: five questions,4
+what to include,4
+tonal ramps,4
+chips (if used),4
+style guidelines,4
+step 4: confirm,4
+narrative mapping,4
+step 5: confirm and refine,4
+seed mode,4
+step 1: confirm seed mode,4
+cards / containers,4
+primary,4
+buttons,4
+secondary (optional; omit if the project has only one accent),4
+1. overview,4
+design system: [project title],4
+... staged frontmatter from step 2b,4
+step 4: write design.md,4
+step 3: ask the user for qualitative language,4
+step 2b: stage the frontmatter,4
+step 2: auto-extract what can be auto-extracted,4
+step 1: find the design assets,4
+"scan mode (approach c: auto-extract, then confirm descriptive language)",4
+two paths,4
+tertiary (optional),4
+5. components,4
+neutral,4
+"named rules (optional, powerful)",4
+3. typography,4
+shadow vocabulary (if applicable),4
+when to run,4
+hierarchy,4
+the markdown body: six sections (exact order),4
+...,4
+...one entry per extracted color; key = descriptive slug,4
+2. colors,4
+the frontmatter: token schema,4
+4. elevation,4
+component details,4
+runtime contract,4
+references,4
+performance characteristics,4
+security & privacy,4
+assumptions,4
+hard constraints,4
+constraints & assumptions,4
+[component b],4
+[component a],4
+component overview,4
+system architecture,4
+technical specification,4
+source and evidence model,4
+users and trigger context,4
+output files,4
+cli reference,4
+json for programmatic use,4
+get path for dynamic loading,4
+research context,4
+read from file,4
+recent research context,4
+inline context injection,4
+embedding in other skills,4
+last30days skill specification,4
+usage,4
+description,3
+/spec command - specification generator,3
+related,3
+notes,3
+what it does,3
+when to use,3
+examples,3
+objective,3
+non-goals,2
+3.1 `users_private`,2
+11) exactly what to create in appwrite console,2
+0) high-level architecture,2
+1.1 email/password (baseline),2
+1.2 google sign-in (oauth2 via appwrite),2
+12) launch checklist,2
+2) gocardless bank account data integration (ais),2
+2.2 consent flow (end-to-end),2
+2.3 ongoing sync,2
+3.3 `bank_connections`,2
+3.2 `requisitions`,2
+9) rate limits & sync strategy,2
+3.4 `bank_accounts`,2
+3.6 `transactions`,2
+either define `rows` inline or name of the `fixture`,2
+dependencies,2
+success criteria,2
+validation,2
+10) data mapping references,2
+7.1 appwrite project setup,2
+8) testing & observability,2
+4.1 environment variables (set in each function),2
+final verdict,2
+feature specification generator,2
+specification template,2
+1. objective,2
+2. implementation details,2
+3.7 `audit_logs`,2
+4. affected files,2
+"spec sheet: finance dashboard app (100% appwrite: auth, db, functions)",2
+4.2 http functions (public api surface),2
+[item name],2
+4.3 scheduled functions (cron),2
+5) frontend integration (using appwrite sdk),2
+5.1 session & identity,2
+5.2 bank linking ux,2
+5.3 dashboard views,2
+5.4 data access pattern,2
+6) security & compliance,2
+7) extremely detailed build plan (step-by-step),2
+3.5 `balances`,2
+3. acceptance criteria,2
+open questions,2
+completeness requirements,2
+inputs,2
+done when,2
+optional,2
+rules: implementation spec,2
+file: .cursor/rules/spec.md,2
+"applied by: spec writer, reviewer",2
+verifiability requirement,2
+spec,2
+scope rules,2
+constraint citation rule,2
+error handling consistency rule,2
+interface specification rules,2
+forbidden patterns,2
+workflow,2
+evaluation,2
+stop condition,2
+4. as-is / to-be,2
+when to break the model,1
+photos,1
+data & storage,1
+pages / routes (proposed),1
+simple insights,1
+review timeline,1
+identify animal later,1
+add sighting (primary flow),1
+key ux flows,1
+"tag (optional, post-mvp)",1
+sighting,1
+animal (individual),1
+location,1
+species,1
+domain model (conceptual),1
+user stories (mvp),1
+persistence,1
+auditing (nice-to-have),1
+primary users & use cases,1
+... any other context property,1
+your application config,1
+"helper methods for testing controllers (curl, with_server, context)",1
+spec helper,1
+tech stack,1
+components,1
+risk agent api - spec,1
+... any other jinja function,1
+services & responsibilities (proposed),1
+future ideas,1
+open questions (to be answered),1
+acceptance criteria (mvp),1
+security & privacy (mvp),1
+performance & reliability targets (mvp),1
+ui & accessibility requirements,1
+primary user,1
+non-goals (for initial versions),1
+a hot topic client for testing your controllers,1
+goals,1
+what,1
+why,1
+3. as-is / to-be,1
+skill writer specification,1
+spec: [project name],1
+users,1
+r1: [requirement name],1
+system context,1
+data model,1
+api / interface boundaries,1
+technology stack,1
+research findings,1
+security considerations,1
+deployment & rollback,1
+adrs (architecture decision records),1
+prompt optimizer specification,1
+resolved (architecture),1
+current repository state,1
+"graphs: frontend/public/graphs/redis_redis/{graph,project_graph,skills}.json",1
+summary,1
+animal tracker - specification,1
+suggested decision order,1
+v2 frontend,1
+deferred (v2+),1
+architectural decisions to make,1
+"cache: cache/redis_redis/{subprojects,skills,compute_meta}.json",1
+target workflow (as designed),1
+full pipeline (single repo),1
+frontend (repo dropdown + d3 graphs),1
+commands (today),1
+configuration reference,1
+per-repo cache layout (`cache/<owner>_<repo>/`),1
+data flow summary,1
+testing routes,1
+"optional, use to change the response type",1
+subagent contract summary,1
+antm hackathon agent implementation plan,1
+structured data (duckdb),1
+data sources,1
+submission format,1
+question-title,1
+question format,1
+source / evidence model,1
+evaluation expectations,1
+key design decisions,1
+phase 5: optimization & testing,1
+phase 4: evaluation & submission,1
+phase 3: langgraph workflow,1
+phase 2: core agent modules,1
+phase 1: project setup & data ingestion,1
+implementation steps,1
+directory structure,1
+logs (duckdb),1
+unstructured data (lancedb),1
+agent workflow,1
+the single primitive: edge refinement,1
+what does *not* belong in this system,1
+what goes in `rhs_*` tables,1
+invariants the system relies on,1
+concurrency,1
+lifecycle of a refinement,1
+two modes,1
+what commit review (rhs) is for,1
+evaluation workflow,1
+what manage-agents is for,1
+manage-agents: intent-level spec,1
+trigger context,1
+iterate pr specification,1
+pr writer specification,1
+mcp server integration,1
+project organization,1
+builder inputs,1
+unit testing,1
+titles,1
+4.7 test suite (`tests/`),1
+4.6 tiny c compiler (`src/compiler/`),1
+4.5 shell (`src/shell/`),1
+4.4 filesystem (`src/fs/`),1
+4.3 kernel fsm (`src/kernel/`),1
+4.2 bios (`src/bios/`),1
+4.1 8080 emulator (`src/emu/`),1
+spec command,1
+memory map (tape layout),1
+why 8080,1
+kernel fsm states,1
+2. turing machine mapping,1
+1. the big idea,1
+"the http request constitues the server context, it is optional",1
+instantiate the controller you wish to unit test,1
+4.8 pygame visualizer (`viz/`),1
+5. directory structure,1
+6. build system,1
+sorting,1
+final summary panel,1
+dimension subpanel description quill,1
+3x3 grid panels,1
+layout,1
+dimension classification,1
+data view and counts,1
+core id,1
+makefile targets,1
+cja-dimension-survey spec,1
+9. glossary,1
+8. what this is not,1
+7. build phases,1
+"python .venv (visualizer only, non-docker)",1
+docker,1
+4. component specifications,1
+what this command does,1
+spec: bookmark-api,1
+core domain concepts,1
+"signingcertificate: ""iphone distribution: <name> (<team id>)""",1
+"signingstyle: ""manual""",1
+skill.md,1
+as-is / to-be,1
+implementation order,1
+collector config (`collector.example.toml`),1
+agent config (`agent.example.toml`),1
+crate selections,1
+platform & architecture,1
+shared types (`shared/src/lib.rs`),1
+websocket message protocol,1
+rest api contract,1
+database schema (sqlite),1
+component data flow,1
+repository layout (cargo workspace + dashboard),1
+testing,1
+backend,1
+"provisioningprofiles: { ""<bundle_id>"" => ""<profile_uuid>"" }",1
+problem summary,1
+tested asc cli commands (v0.37.2),1
+release pipeline (version + metadata + attach build + validate + submit),1
+release flow: before vs after,1
+after,1
+before,1
+metadata flow: before vs after,1
+screenshot flow: before vs after,1
+"asc release run --app ""$app_id"" --version ""1.0"" --build ""$build_id"" --metadata-dir ""metadata/release/"" --dry-run --pretty",1
+"if --confirm fails, check with --dry-run first:",1
+"metadata-dir for asc release run (json format, not .strings)",1
+patch list,1
+- encryption: asc encryption set ... --uses-non-exempt-encryption false,1
+- availability: asc availability set --app $app_id --territories all,1
+- category: asc categories set --app-info $app_info_id --primary health_and_fitness,1
+- review details: asc review details-create --app $app_id --version-id $ver --demo-account-required false,1
+- age rating: asc age-rating set ...,1
+"- copyright: asc versions update --version-id $ver --copyright ""2026 daisuke kobayashi""",1
+prerequisites (must be done before asc release run):,1
+frontend,1
+task instructions,1
+pbi draft template,1
+task objective,1
+backend data flow (server actions -> supabase),1
+non-functional requirements,1
+spec-driven development skill,1
+pipeline adaptativo,1
+estrutura de arquivos,1
+feature: [nome],1
+contexto,1
+requisitos funcionais,1
+fora do escopo,1
+design: [nome da feature],1
+componentes,1
+fluxo de dados,1
+tasks: [nome da feature],1
+[ ] task-002: ...,1
+formato de commit,1
+desvios do spec,1
+regras de output,1
+functional requirements,1
+terminal state: `completed`,1
+state: `sequence_match`,1
+user input,1
+spec task,1
+common rejection reasons,1
+store specs reference,1
+game state machine,1
+state: `observation`,1
+spec: notes-cli,1
+instructions,1
+superpowers handoff,1
+state: `recall`,1
+blockers / clarifications,1
+verification plan,1
+slice 2: ...,1
+implementation slices,1
+file responsibility map,1
+source coverage,1
+state: `hide`,1
+before (us-008e),1
+after (us-008e),1
+cost projection,1
+execution plan,1
+phase 1: requirements discovery,1
+usage example,1
+execution example (step-by-step flow),1
+step-by-step workflow control,1
+trigger phrases and controls,1
+kiro standard ears notation patterns,1
+kiro-specific features,1
+phase 3: implementation planning & discussion,1
+phase 2: design exploration & discussion,1
+phase 1: requirements discovery & discussion,1
+phase-by-phase dialogue workflow,1
+devops feature,1
+backend feature,1
+frontend feature,1
+complex system feature,1
+detailed examples,1
+features of spec mode,1
+phase 2: design exploration,1
+phase 3: implementation planning,1
+completion,1
+the five tiers,1
+<pbi-id>: <title>,1
+problem,1
+out of scope,1
+risks,1
+test plan,1
+stop conditions,1
+prism spec,1
+tier detail,1
+differences from /plan,1
+promotion pathways,1
+9.3 agent api,1
+8.4 `usepreviewstore`,1
+8.3 `useagentstore`,1
+8.2 `usemessagestore`,1
+8.1 `useconversationstore`,1
+recommended use cases,1
+backend feature spec,1
+frontend feature spec,1
+database integration feature spec,1
+guidelines:,1
+requirements document,1
+3. requirements document and acceptance criteria design,1
+2. requirements analysis,1
+1. requirements clarification,1
+0. important reminder,1
+command description,1
+/spec - force use of complete spec workflow,1
+specification documentation rule,1
+requirement 1 - requirement name,1
+what is not spec,1
+adjacent artifacts,1
+per-user preferences,1
+architectural decision records,1
+quick reference,1
+system design & functional requirements: memory grid challenge,1
+files changed,1
+introduction,1
+4. technical solution design,1
+complex feature spec,1
+- design.md: design including mermaid diagrams and typescript interfaces,1
+collaboration with claude,1
+create spec for api feature,1
+create spec for system feature,1
+create spec for new feature (minimal input),1
+basic examples,1
+proven results (kiro track record),1
+- tasks.md: implementation plan with automatic application of best practices,1
+- requirements.md: requirement definitions using ears notation,1
+5. task breakdown,1
+4. generation of 3 independent files:,1
+3. refinement of specifications through step-by-step dialogue,1
+2. structured requirement descriptions using ears notation,1
+kiro's step-by-step development:,1
+request spec mode from claude (minimal requirement input),1
+applicable scenarios,1
+implementation plan,1
+adr-001: [decision title] (yyyy-mm-dd),1

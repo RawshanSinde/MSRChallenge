@@ -1,0 +1,561 @@
+line,number_of_proposals,number_of_repositories
+as a platform operator,32,1
+as a specweave user,23,1
+created 2026 02 21,20,1
+risk probability impact severity mitigation,18,1
+created 2026 03 19t00 00 00 000z,16,1
+as a skill author,13,1
+as a specweave maintainer,13,1
+created 2026 04 26t00 00 00 000z,9,1
+created 2026 03 12t00 00 00 000z,7,1
+created 2026 02 20,7,1
+as a specweave developer,7,1
+created 2026 04 24t00 00 00 000z,6,1
+as a platform admin,6,1
+created 2026 02 15,6,1
+created 2026 02 16,6,1
+as a specweave contributor,6,1
+as a frontend developer,5,1
+as a skill studio user,5,1
+created 2026 02 24,5,1
+ac us2 01 specific testable criterion,5,1
+define proper user stories with acceptance criteria,5,1
+this will activate the pm skill which will,5,1
+to complete this specification run,5,1
+template file must be completed via pm architect skills,5,1
+measurable outcomes metrics kpis,5,1
+this is a template created by increment skill,5,1
+ac us1 01 specific testable criterion,5,1
+as a user type,5,1
+conduct market research and competitive analysis,5,1
+other features or systems this depends on,5,1
+ac us2 02 another criterion,5,1
+ac us1 02 another criterion,5,1
+what this explicitly does not include,5,1
+do not manually fill in the placeholders below,5,1
+as a skill developer,4,1
+as a vskill user,4,1
+created 2026 04 25t00 00 00 000z,4,1
+created 2026 02 22t00 00 00 000z,4,1
+created 2026 04 27t00 00 00 000z,4,1
+created 2025 12 10,4,1
+created 2025 12 01,4,1
+created 2026 03 18t00 00 00 000z,4,1
+created 2026 03 10t00 00 00 000z,4,1
+as a skill consumer,4,1
+created 2026 04 30t00 00 00 000z,3,1
+created 2026 02 17,3,1
+as a developer using the specweave dashboard,3,1
+created 2026 04 29t00 00 00 000z,3,1
+created 2026 03 05,3,1
+as a platform maintainer,3,1
+as a vskill plugin author,3,1
+as a developer using specweave,3,1
+created 2026 03 17t00 00 00 000z,3,1
+increment 0031 external tool status sync,3,1
+started 2025 12 01,3,1
+created 2026 03 05t00 00 00 000z,3,1
+as an engineering manager,3,1
+created 2026 02 06t00 00 00 000z,3,1
+as a vskill maintainer,3,1
+as a specweave user reading documentation,3,1
+created 2025 12 09,3,1
+created 2026 03 03t00 00 00 000z,3,1
+as a project admin,3,1
+backgroundjobmanager src core background job manager ts,2,1
+x ac us4 05 given post api marketplace scanner start when called then launches scanner worker via job manager,2,1
+x ac us4 03 given post api marketplace queue id approve when called then updates submission to verified,2,1
+auto recovery backup queue file before writes validate json on load,2,1
+x ac us3 02 given active scanner when page loads then shows kpis worker health last scan time repos scanned rate limit remaining,2,1
+medium scale 500 5000 skills pagination with server side filtering,2,1
+zero data loss from queue file corruption auto recovery,2,1
+x ac us3 03 given submissions in queue when page loads then shows filterable table with status tier date security score,2,1
+specweave has zero workers scanning github for community skills the marketplace is a monorepo only registry with 22 internal plugins there is no external discovery no submission queue and no verification pipeline for community contributed skills users cannot see what skills are being discovered or their verification status,2,1
+x ac us2 04 given corrupted queue json when loaded then auto recovers from backup file,2,1
+x ac us1 04 given a previously discovered repo when seen again then it is skipped dedup by full_name,2,1
+so that i can monitor the skill discovery pipeline in real time,2,1
+community skill ratings or reviews,2,1
+github search api rest v3,2,1
+automated tier 3 human review pipeline,2,1
+tier 1 scan processes 100 of discovered skills automatically,2,1
+multi marketplace federation scanning npm pypi etc,2,1
+provide real time dashboard visibility into the discovery and verification pipeline,2,1
+x ac us4 04 given get api marketplace insights when called then returns aggregated discovery timeline and pass fail rates,2,1
+automated skill installation from queue,2,1
+existing securityjudge src core fabric security judge ts,2,1
+x ac us1 01 given configured search topics when scanner runs then it queries github search api for repos matching topics filenames,2,1
+x ac us2 05 given an operator action when approve reject called then submission status updates with reason,2,1
+i want discovered skills queued for automated security verification,2,1
+created 2026 02 16t00 00 00 000z,2,1
+x ac us3 01 given no scanner running when page loads then shows onboarding cta with start scanner button,2,1
+dashboard page loads in 2s with 1000 queue entries,2,1
+monthly pruning of rejected entries,2,1
+x ac us2 02 given a new submission when autoscanondiscover is true then tier 1 regex scan runs automatically,2,1
+publishing verified skills back to marketplace json,2,1
+x ac us1 03 given a scanner crash when restarted then it resumes from last checkpoint cursor,2,1
+increment 0230 marketplace scanner dashboard,2,1
+as a dashboard client,2,1
+title marketplace scanner dashboard,2,1
+automatically discover community claude code skills on github,2,1
+x ac us4 02 given get api marketplace queue with status filter when called then returns paginated results 20 page default,2,1
+x ac us2 01 given a discovered repo when added to queue then entry persists in specweave state skill submissions json,2,1
+scanner discovers 50 community skills in first week,2,1
+x ac us2 03 given a tier 1 passed skill when tier 2 triggered then consent gate checks before llm analysis,2,1
+i want rest endpoints for marketplace data and scanner control,2,1
+so that only vetted skills reach verified status,2,1
+x ac us1 05 given config with intervalminutes 30 when scanner runs then it sleeps 30 min between scans,2,1
+so that the marketplace automatically discovers new skills without manual effort,2,1
+x ac us4 01 given get api marketplace scanner status when called then returns worker health and scan statistics,2,1
+dashboard sse infrastructure src dashboard server sse manager ts,2,1
+x ac us3 04 given verified skills when page loads then shows gallery cards with security scores and author info,2,1
+x ac us3 05 given a submission status change when sse event fires then page updates without refresh,2,1
+so that the frontend can fetch filter and manage the pipeline,2,1
+x ac us1 02 given github rate limits when limit is approached then scanner applies exponential backoff,2,1
+existing securityscanner src core fabric security scanner ts,2,1
+queue and verify discovered skills through the existing tier 1 tier 2 security pipeline,2,1
+as a marketplace operator,2,1
+i want a background worker that scans github for community claude code skills,2,1
+i want a marketplace page showing scanner status queue and verified skills,2,1
+enable manual curation approve reject of queued skills,2,1
+tier 2 llm analysis costs 0 03 skill requires consent gate,2,1
+created 2026 03 07t00 00 00 000z,2,1
+as a developer using sw auto,2,1
+created 2026 03 10,2,1
+risk likelihood impact mitigation,2,1
+as a vskill platform operator,2,1
+derivecerttier at src lib submission types ts 160 existing reused,2,1
+i want every behavior change preceded by a failing test,2,1
+as a dashboard user,2,1
+so that the migration is reliable and edge cases are handled,2,1
+i want to see whether a skill s github repository is still accessible,2,1
+x ac us2 04 the cached result includes status online offline stale checkedat timestamp and lastcommitat if available,2,1
+periodic background refresh cron based health checks,2,1
+key repo health skillname,2,1
+x ac us3 02 returns 404 if the skill does not exist in the registry,2,1
+x ac us3 04 sets cache control public max age 3600 header on successful responses,2,1
+health checks for non github repositories,2,1
+value status online offline stale checkedat iso lastcommitat iso null,2,1
+existing skill detail page src app skills name page tsx,2,1
+x ac us1 03 online is shown when the github api returns http 200 for the repo,2,1
+when viewing a skill on verified skill com users currently see a repository link but have no indication whether the source repo is still accessible has gone private or was deleted this increment adds a lazy on demand health check that pings the github api caches the result in kv with a 24h ttl and displays an online offline stale status tag next to the repository link on the skill detail page,2,1
+i want a get api v1 skills name repo health endpoint,2,1
+as a skill consumer browsing the registry,2,1
+github api calls reduced to at most 1 per skill per 24 hours,2,1
+a use client component repohealthbadge that,2,1
+zero impact on initial page load time async client component,2,1
+i want repo health results cached in cloudflare kv with a 24 hour ttl,2,1
+github api public unauthenticated for public repos optional github_token for higher rate limits,2,1
+renders a colored status pill matching the existing design system mono font pill style,2,1
+x ac us2 03 kv entries use a 24 hour expirationttl so stale entries are automatically purged,2,1
+x ac us3 03 returns cached result from kv when available otherwise performs a fresh github api check,2,1
+existing getskillbyname data layer function,2,1
+x ac us1 05 stale is shown when the last commit was more than 365 days ago repo accessible but inactive,2,1
+so that we avoid excessive github api calls and stay within rate limits,2,1
+calls api v1 skills name repo health on mount via useeffect fetch,2,1
+so that the client component can fetch health status on demand,2,1
+accepts skillname and repourl as props,2,1
+x ac us3 05 gracefully handles github api errors rate limiting timeouts by returning offline status rather than 500,2,1
+the health check calls the github api get repos owner repo to determine,2,1
+x ac us1 01 the skill detail page shows a status tag online offline or stale next to the repository link when repourl is present,2,1
+webhook based real time repo status updates,2,1
+1 whether the repo is accessible http 200 online 404 offline,2,1
+ttl 86400 seconds 24 hours,2,1
+cloudflare kv new repo_health_kv namespace,2,1
+x ac us1 06 a loading skeleton is shown while the health check is in flight,2,1
+increment 0254 repo health check,2,1
+2 when the last commit was pushed pushed_at field if 365 days ago status stale,2,1
+so that i can avoid installing skills whose source code is unreachable or abandoned,2,1
+title repo health check for skill detail pages,2,1
+x ac us1 07 if the skill has no repourl no health tag is rendered,2,1
+x ac us2 01 health check results are stored in a dedicated repo_health_kv namespace with key pattern repo health skillname,2,1
+x ac us1 04 offline is shown when the github api returns http 404 or a network error,2,1
+x ac us1 02 the status tag loads asynchronously via a client component so it does not block server side rendering,2,1
+x ac us3 01 the endpoint returns json with status checkedat lastcommitat and appropriate http status codes,2,1
+health check endpoint responds in 200ms for cached results,2,1
+x ac us2 02 cached results are returned immediately without hitting the github api when the cache entry exists and is not expired,2,1
+admin dashboard for health check analytics,2,1
+worker version recorded in increment closure notes,2,1
+as an ops operator,2,1
+all existing tests pass,2,1
+as a user searching for skills,2,1
+as a studio user,2,1
+network payload per page load 10kb vs current 200kb for 500 rows,2,1
+the cloudflare submission verification pipeline is stuck due to a typescript build error blocking deploys and the public queue page has severe performance issues fetching all 500 submissions on every load and sse event this increment fixes the pipeline blockers and overhauls the q page to use server side pagination with incremental sse updates,2,1
+so that the page loads fast regardless of total submission count,2,1
+queue consumer logic changes except pause ttl,2,1
+x ac us1 02 next build succeeds without typescript errors,2,1
+x ac us3 05 stat card counts total active published rejected avg score fetched from a lightweight api v1 submissions stats endpoint instead of derived from all rows,2,1
+i want sse events to update individual rows in place without refetching the entire page,2,1
+x ac us3 01 get api v1 submissions supports state filter sort sortdir limit offset query params with proper server side application,2,1
+x ac us4 02 sse submission_created event prepends new submission to current page if it matches the active filter,2,1
+so that the submission verification pipeline processes new skills again,2,1
+cloudflare workers kv existing,2,1
+x ac us2 02 kv put call uses expirationttl so the flag auto expires,2,1
+x ac us1 01 all useref returntype typeof settimeout undefined calls replaced with useref returntype typeof settimeout null null across codebase 3 files queue page tsx animatedterminal tsx themetoggle tsx,2,1
+i want a dedicated endpoint that returns aggregate counts by state,2,1
+title queue pipeline recovery q page performance overhaul,2,1
+modify post api v1 admin queue pause to pass expirationttl to kv put default 3600s 1 hour accept optional ttlseconds in request body max 86400s 24 hours,2,1
+scanner worker health monitoring endpoint deferred,2,1
+new get api v1 submissions stats that reads the kv submissions index once counts by state category computes average score and returns aggregate only response,2,1
+build succeeds on first attempt after fixes,2,1
+sse events trigger 0 additional api calls currently triggers full refetch each time,2,1
+push deploy sh existing deploy script,2,1
+admin submissions page refactor,2,1
+x ac us3 04 sort column changes trigger server side re fetch with sort sortdir params,2,1
+x ac us4 04 stat card counters update optimistically from sse events increment decrement based on state transition,2,1
+x ac us4 03 sse scan_complete event updates score for the matching row in place,2,1
+x ac us4 01 sse state_changed event updates the matching submission row in react state without calling fetchqueue,2,1
+so that the ui stays responsive and network usage is minimal,2,1
+x ac us2 03 consumer behavior unchanged still checks queue paused key existence,2,1
+i want the queue pause flag to auto expire after 1 hour,2,1
+queue page initial load time 500ms vs current multi second with 500 rows,2,1
+modify the onevent callback in queue page tsx to mutate submissions state directly instead of calling fetchqueue the sse event already carries submissionid state score,2,1
+x ac us5 01 get api v1 submissions stats returns total active published rejected avgscore computed from kv index,2,1
+increment 0285 queue pipeline recovery perf,2,1
+x ac us3 03 filter by state all active published rejected triggers server side re fetch with state param,2,1
+as a user watching the queue,2,1
+the existing endpoint already supports limit and offset but always reads the full kv index then slices the kv index is capped at 500 entries add state sort sortdir params applied before slicing,2,1
+queue processes new submissions within 60 seconds of receiving them,2,1
+rewriting the kv based submission storage to pure postgres,2,1
+database migration for prisma indexes already have state createdat skillname indexes,2,1
+x ac us2 01 post api v1 admin queue pause accepts optional ttlseconds body parameter default 3600,2,1
+as a user viewing the submission queue,2,1
+x ac us3 02 queue page fetches only current page from api default 50 per page instead of all 500,2,1
+so that stat cards can be populated without fetching all submission rows,2,1
+replace useref returntype typeof settimeout undefined with useref returntype typeof settimeout null null in all 3 files this is a typescript strict mode issue where undefined is not assignable to the settimeout return type,2,1
+so that the queue never stays accidentally paused forever blocking all submissions,2,1
+x ac us5 02 response time under 100ms single kv read in memory aggregation,2,1
+x ac us1 03 production deploy via push deploy sh completes,2,1
+i want the page to load only 50 submissions at a time with server side pagination,2,1
+x ac us4 05 polling fallback interval increased from 5s to 30s when sse is disconnected,2,1
+i want the build to succeed and deploy cleanly,2,1
+created 2026 05 07t00 00 00 000z,2,1
+as a docs maintainer,2,1
+created 2025 11 10,2,1
+features exist in codebase and are operational,2,1
+tracking status historical ac incomplete,2,1
+status completed under early specweave architecture pre adr 0032 universal hierarchy adr 0016 multi project sync,2,1
+ac tracking discipline was less strict during early development,2,1
+unchecked acs reflect historical scope and tracking discipline core functionality verified in subsequent increments,2,1
+increment 0028 multi repo ux improvements,2,1
+increment 0033 duplicate prevention,2,1
+later increments successfully built on this foundation,2,1
+verified 2025 11 15,2,1
+no user complaints or functionality gaps reported,2,1
+recommendation accept as historical tech debt no business value in retroactive ac validation,2,1
+increment 0034 github ac checkboxes fix,2,1
+const sync new livingdocssync projectroot,2,1
+as a platform user,2,1
+as a skill author or consumer,2,1
+completed 2025 12 06,2,1
+as a user creating new increments,2,1
+as a developer maintaining the codebase,2,1
+as a user editing spec md files,2,1
+parent increment 0140 remove frontmatter project field,2,1
+so that i m not blocked when following new best practices,2,1
+the fix must be entirely within the useurlstate hook errorspage tsx and other consumers must not need modification their existing handler code calling multiple setters becomes correct automatically,2,1
+handleclearfilter 156 settypefilter setsearchquery only one filter clears,2,1
+x ac us2 03 clear all button removes both type filter and search query simultaneously,2,1
+useurlstate wraps usesearchparams each instance creates its own setvalue callback that calls setsearchparams prev react router dom s functional updater passes searchparams from the current render not the result of prior queued navigations when two or more useurlstate setters fire synchronously same click handler each reads the same stale prev and the last call wins,2,1
+x ac us2 02 clicking an error group s count navigates to all errors filtered by that error type,2,1
+incrementspage and activitypage each use 2 useurlstate hooks but currently never call both setters in one handler if they ever do they will break identically,2,1
+handlesearch 104 setsearchquery settab search query lost,2,1
+x ac us1 02 clicking timeline tab shows the error density chart and url updates to tab timeline,2,1
+i want the useurlstate hook to handle multiple simultaneous setter calls correctly,2,1
+x ac us3 01 multiple useurlstate setters called in the same synchronous handler produce a single setsearchparams call containing all changes,2,1
+x ac us2 04 url reflects all active filters e g tab errors type tool_failure q sibling,2,1
+x ac us1 01 clicking all errors tab switches to the all errors view and url updates to tab errors,2,1
+src dashboard client src pages activitypage tsx verify no regression,2,1
+i want to click any tab on the errors page and see its content,2,1
+x ac us1 05 browser back forward navigation between tabs works correctly,2,1
+as a developer investigating a specific error pattern,2,1
+src dashboard client src pages errorspage tsx primary affected page no changes needed,2,1
+src dashboard client src pages incrementspage tsx verify no regression,2,1
+handletabchange 150 settab setselectedsession tab never changes,2,1
+i want search and type filtering to work on the errors page,2,1
+as a dashboard developer,2,1
+the dashboard errors page errors is completely non interactive beyond its initial load state all 4 tabs error groups all errors timeline sessions are visually rendered but clicking any tab other than the default does nothing search group click filtering and clear all are similarly broken the root cause is a batching bug in the shared useurlstate hook where react router dom s setsearchparams overwrites prior updates when multiple hook instances fire their setters in the same event handler,2,1
+x ac us3 03 existing pages incrementspage activitypage continue working with no changes,2,1
+adding new features to the errors page,2,1
+x ac us3 04 unit tests verify that 3 setters called synchronously result in all 3 url params being set,2,1
+so that any page using multiple url persisted state values can call setters freely without race conditions,2,1
+x ac us1 04 clicking error groups returns to the default view and the tab param is removed from url,2,1
+the doctype json parse error banner separate transient api issue not related to tab switching,2,1
+refactoring errorspage component structure,2,1
+the useurlstate hook must queue param updates into a shared module level map string string null and flush all queued updates in a single setsearchparams call via queuemicrotask this ensures all synchronous setter calls within one event handler are coalesced,2,1
+increment 0236 fix errors page tabs,2,1
+react router dom usesearchparams api existing dependency,2,1
+x ac us3 02 the batching mechanism uses queuemicrotask to coalesce within a single event loop tick,2,1
+handler line setters effect,2,1
+title fix errors page tab switching url state batching,2,1
+x ac us2 01 typing a query and pressing enter clicking search switches to all errors tab with results filtered by the query,2,1
+src dashboard client src hooks useurlstate ts the hook to fix 22 lines 50 lines,2,1
+so that i can find relevant errors quickly without scrolling through hundreds of entries,2,1
+x ac us1 03 clicking sessions tab shows the session list and url updates to tab sessions,2,1
+handlegroupclick 143 settypefilter settab setselectedsession only session cleared,2,1
+so that i can investigate errors by group individual error timeline or session,2,1
+as a platform developer,2,1
+created 2025 11 26,2,1
+so that i understand how to create and manage increments correctly,2,1
+so that i have confidence the refactoring is correct,2,1
+created 2026 03 20t00 00 00 000z,2,1
+created 2026 03 02t00 00 00 000z,2,1
+as a user viewing a skill detail page,2,1
+source repo repositories anton abyzov vskill eval ui studio bundle,2,1
+all existing tests continue to pass,2,1
+created 2026 02 25t00 00 00 000z,2,1
+created 2025 12 06,2,1
+completed 2025 11 11,2,1
+status completed scope reduced,2,1
+all 6 user stories implemented with passing tests,2,1
+i want my user stories from spec md to automatically create and update github issues in the target repository,2,1
+extended externallinks github schema in spec frontmatter,2,1
+sprint iteration planning sync,2,1
+as a team lead reviewing work on github,2,1
+i want specweave to create and manage github projects v2 boards with custom fields,2,1
+ac us1 02 issue title follows format us xxx user story title for deduplication and searchability,2,1
+three resolution modes github wins spec wins prompt interactive,2,1
+ac us2 05 default sync direction is two way push then pull unless explicitly overridden with direction,2,1
+so that my team can track work on github boards without manual issue creation,2,1
+as a developer using specweave with github,2,1
+ac us3 03 status field is updated when user story status changes maps spec status to project status field options,2,1
+ac us2 04 conflict detection if both spec and github changed the same field the user is prompted with options github wins spec wins or skip,2,1
+default prompt for content changes github wins for status changes,2,1
+so that i can visualize my team s work using modern project boards with status priority columns and cross repo tracking,2,1
+native agent teams teammatetool integration skill supports both but doesn t require the experimental flag,2,1
+for bidirectional sync conflicts,2,1
+plugins specweave github primary implementation target,2,1
+so that the local spec md stays in sync with team activity on github without manual updates,2,1
+cross team repos array with relevant user story mappings,2,1
+increment 0192 github sync v2 multi repo,2,1
+ac us6 05 feature sync vs spec sync ambiguity resolved single canonical sync path documented in multi project sync architecture md,2,1
+projects v2 reference projectv2number projectv2id,2,1
+ac us3 07 config supports projects v2 via config sync profiles x config projectv2number number or projectv2id node id,2,1
+ac us4 01 with githubstrategy distributed each specweave project syncs issues to its mapped github repo via sync profiles,2,1
+ac us2 01 sw github sync spec spec id direction from github fetches current issue state for all linked user stories,2,1
+claude code agent teams experimental feature for us 005 testing,2,1
+complete the github sync implementation to support real world multi repository microservices teams the old increment based sync was correctly removed v0 17 0 but the replacement spec based sync was never fully built this increment delivers bidirectional spec to github issue sync github projects v2 board integration replacing deprecated classic projects distributed multi repo sync for microservices an agent teams orchestration skill and cleanup of deprecated code,2,1
+as a developer using claude code agent teams,2,1
+ac us4 02 project detection from spec path works specweave docs internal specs frontend spec 001 md resolves to profile frontend which targets repo org frontend app,2,1
+ac us5 04 when all agents complete a merge step combines work in dependency order database backend frontend,2,1
+error handling with graphql specific error parsing,2,1
+ac us5 01 sw team orchestrate feature description analyzes the feature detects required domains frontend backend database etc and proposes agent assignments,2,1
+ac us3 01 board resolver supports projects v2 via graphql api createprojectv2 addprojectv2itembyid updateprojectv2itemfieldvalue mutations,2,1
+ac us4 03 cross team user stories tagged with multiple projects in frontmatter create issues in all relevant repos,2,1
+story points or time tracking sync,2,1
+sync status syncstatus synced dirty conflicted,2,1
+ac us6 01 github board resolver ts classic projects v1 code is replaced with projects v2 resolver from us 003,2,1
+project creation item addition field value updates,2,1
+end to end test create spec with 3 us sync verify 3 github issues created close one on github pull verify spec updated,2,1
+so that the codebase has a single canonical sync path and no confusion between old and new systems,2,1
+ac us2 02 when a github issue is closed the corresponding user story status in spec md is updated to reflect completion,2,1
+github board resolver ts only supports classic projects v1 deprecated by github,2,1
+ac us1 06 after sync spec frontmatter is updated with externallinks github userstories us xxx issuenumber and issueurl,2,1
+ac us5 02 each spawned agent gets its own increment git worktree and sync profile targeting the correct repo,2,1
+ac us5 07 file ownership is declared per agent to prevent two agents editing the same file ownership manifest in session state,2,1
+ac us6 04 sw github sync command old increment based redirects to sw github sync spec with a deprecation notice,2,1
+github token with project scope for projects v2 mutations,2,1
+a githubgraphqlclient utility that wraps gh api graphql calls with,2,1
+backoff with retry on 429 responses,2,1
+pr to increment linking,2,1
+github gh cli v2 40 for gh project commands,2,1
+owner id resolution org or user,2,1
+ac us5 06 skill works with both subagents task tool current infrastructure and native agent teams teammatetool when claude_code_experimental_agent_teams 1 is set,2,1
+ac us4 04 cross repo issues reference each other via body links also tracked in org backend api 45,2,1
+src core types sync profile ts githubconfig interface extensions,2,1
+shared token bucket across all sync profiles,2,1
+ac us3 04 priority custom field is set from spec priority p1 p2 p3 mapped to project field options,2,1
+ac us1 07 sw github sync spec all syncs all specs in the workspace in a single batch,2,1
+no regressions in existing jira ado sync functionality,2,1
+ac us4 05 all cross repo issues can be aggregated into a single org level github project v2 board using us 003,2,1
+ac us1 04 labels are applied automatically user story spec spec id priority p1 p2 p3,2,1
+github actions ci integration,2,1
+rate limit detection from response headers,2,1
+4 multi project strategies exist project per spec team board centralized distributed,2,1
+jira and ado plugin changes separate increments,2,1
+as an architect running a microservices project,2,1
+i want each service s user stories to sync to its own github repository while sharing a single org level project board,2,1
+per user story issue tracking userstories us xxx issuenumber issueurl syncedat,2,1
+webhook based real time sync polling manual trigger only,2,1
+ac us1 05 idempotent sync if issue already exists matched by us xxx title prefix it updates the existing issue rather than creating a duplicate,2,1
+i want deprecated github sync code removed and replaced with clear migration paths,2,1
+title github sync v2 spec to issue projects v2 multi repo agent teams,2,1
+ac us6 03 github issue tracker skill deprecated is removed from the plugin,2,1
+multi repo test 2 repos distributed strategy cross team story issues in both repos shared project v2 board,2,1
+ac us2 03 when ac checkboxes are toggled in the github issue body those changes are reflected back in spec md,2,1
+ac us1 01 running sw github sync spec spec id creates one github issue per user story in the target repository,2,1
+github spec sync ts 1207 lines handles push direction only using 2 graphql mutations rest gh cli,2,1
+specweave already has parallel auto mode sw auto parallel with git worktrees,2,1
+ac us6 02 task sync ts and task parser ts deprecated increment based sync are deleted with git history preserved,2,1
+batch mutations multiple items in single request,2,1
+agent teams is a new claude code experimental feature feb 2026 with teammatetool 13 operations,2,1
+i want status changes made in github issue closed labels changed checkbox toggles to flow back into specweave specs,2,1
+progressive warnings at 80 utilization,2,1
+ac us1 03 issue body contains user story description acceptance criteria as checkboxes priority label and link back to local spec,2,1
+ac us5 05 each agent s completed increment triggers github sync to its target repo with all issues appearing on the shared org level project v2,2,1
+so that i can build full stack features with multiple agents working simultaneously while tracking progress on github,2,1
+field level comparison title body checkboxes status,2,1
+i want a sw team orchestrate skill that spawns parallel agents per microservice each working on their own increment and syncing to their own github repo board,2,1
+conflict log stored in metadata for audit trail,2,1
+specs are permanent increments are temporary only specs sync to github sync architecture fix summary md,2,1
+ac us3 06 gh project cli commands are used where available with graphql fallback for operations the cli doesn t support,2,1
+ac us3 05 cross repo support works issues from multiple repositories can be added to a single org level project v2,2,1
+ac us4 06 rate limiting coordinates across simultaneous multi repo syncs using a shared token bucket to prevent 429 errors,2,1
+github api limit 5000 requests hour for authenticated users,2,1
+pre flight estimation count expected api calls before sync,2,1
+so that each team sees only their issues locally but management gets a unified cross repo view,2,1
+ac us5 03 sw team status shows all agents increment progress task completion and per agent sync status in a table view,2,1
+ac us3 02 running sync creates a github project v2 if enabled in config and adds user story issues as project items,2,1
+as a developer using claude code,2,1
+created 2026 03 13t00 00 00 000z,2,1
+as a release engineer,2,1
+as a vskill studio user,2,1
+as a technical lead,2,1
+specweave s homepage currently highlights enterprise capabilities but doesn t prominently feature the verified skills v skills security system given that 36 82 of public ai skills contain security flaws snyk toxicskills feb 2026 the trust and verification story is a key differentiator that must be front and center on the homepage,2,1
+x ac us1 02 section displays 36 82 statistic prominently with source attribution snyk toxicskills,2,1
+remotion video integration see increment 0269,2,1
+x ac us3 02 dark mode compatible uses existing css custom properties,2,1
+x ac us2 03 link to verifiedskill com from the feature card,2,1
+shield security visual metaphor,2,1
+x ac us2 01 extensible skills solid card updated to also mention verified installation,2,1
+i want to immediately see that specweave only installs verified skills,2,1
+as a mobile or dark mode user,2,1
+so that the security message is clear on all devices and themes,2,1
+this increment adds a dedicated v skills security section and updates the existing features section to highlight verified only skill installation,2,1
+changes to other pages,2,1
+x ac us1 01 new vskillssection component added to index tsx between problemsection and whatsnewsection,2,1
+x ac us1 03 three tier trust ladder visualized scanned verified certified,2,1
+x ac us2 02 a new verified skills feature card added with shield icon and 3 tier description,2,1
+use existing purple theme with red accent for danger stats and green for trust verified,2,1
+new css file extend existing index module css,2,1
+so that the security story is reinforced throughout the page,2,1
+i want the new section to render correctly,2,1
+i want the skills feature card to mention v skills verification,2,1
+so that i understand the security advantage over other ai skill systems,2,1
+x ac us1 06 section uses contrasting dark shield visual treatment red accent for danger green for trust,2,1
+x ac us3 01 section is responsive on mobile stacks vertically,2,1
+as a visitor scanning the features grid,2,1
+three tier badges similar style to what s on the verified skills docs page,2,1
+x ac us1 04 cta links to docs skills verified skills or docs skills if 0267 not yet done,2,1
+keep consistent with existing homepage section patterns badge title subtitle grid,2,1
+x ac us1 05 link to verifiedskill com included,2,1
+as a visitor evaluating specweave,2,1
+as a site visitor,2,1
+splitfrom 0128 process lifecycle zombie prevention,2,1
+renaming umbrella to workspace in config schema,2,1
+integration tests 90 coverage,2,1
+unit tests 95 coverage,2,1
+created 2025 11 24t00 00 00 000z,2,1
+risk probability impact mitigation,2,1
+zero unauthorized external tool updates,2,1
+created 2026 03 09t00 00 00 000z,2,1
+created 2026 03 06t00 00 00 000z,2,1
+ac us2 02 bug issue 1223 is closed with a reference to the fix commit fd61f51c,2,1
+ac us1 03 all 59 existing github reconciler tests pass,2,1
+the githubreconciler reconcile method previously called loadconfig twice in sequence once to check permissions line 85 and again inside initclient which had its own loadconfig call in test scenarios the second readfile call consumed mock data meant for metadata causing all reconciliation operations close reopen to silently fail in production this caused unnecessary disk i o and potential race conditions if config changed between reads,2,1
+i want the fd61f51c fix to be verified with a specific regression test,2,1
+i want the 13 stale open github issues with status complete label to be closed,2,1
+ac us1 04 new test confirms loadconfig only reads from disk once even when called multiple times,2,1
+so that the github issue tracker accurately reflects the current state of completed increments,2,1
+i want the reconciler to cache its config after the first load,2,1
+ac us1 02 the existing reconcile flow passes config to initclient fd61f51c fix verified in place,2,1
+the immediate fix commit fd61f51c passes the already loaded config to initclient config however the loadconfig pattern across the sync pipeline still lacks caching each call re reads from disk this increment adds a simple per instance config cache and closes the stale issues that accumulated while the reconciler was broken,2,1
+so that the double loadconfig bug cannot reoccur without test failure,2,1
+ac us2 01 all open issues with status complete label are closed with a reconciliation comment,2,1
+ac us3 01 a dedicated regression test verifies that reconcile calls loadconfig exactly once not twice,2,1
+ac us2 03 no issues that should remain open are accidentally closed,2,1
+fix the githubreconciler s double loadconfig bug issue 1223 already fixed on develop at fd61f51c add config caching to the reconciler to prevent race conditions and close the 13 github issues that are marked status complete in specweave but remain open on github a direct symptom of the reconciler bug,2,1
+ac us3 02 the test documents the bug scenario mock data consumed by extra config read leaving stale data for metadata,2,1
+so that multiple calls within the same reconciliation cycle don t re read from disk preventing race conditions and improving performance,2,1
+ac us1 01 githubreconciler loadconfig caches the parsed config on first call and returns the cached value on subsequent calls,2,1
+created 2026 03 16t00 00 00 000z,2,1
+no race condition errors in production logs from worker context,2,1
+x ac us1 01 getsubmissionsfresh reads all sub id kv keys in parallel using promise all instead of a sequential for loop,2,1
+x ac us1 02 the function still handles individual key failures gracefully skip missing errored keys,2,1
+x ac us2 03 if getworkerenv returns null during queue processing cleared prematurely getcloudflarecontext fallback is invoked safely,2,1
+x ac us1 03 latency for fetching n active submissions is o 1 network round trips instead of o n,2,1
+title fix queue page loading worker context race condition and sequential kv reads,2,1
+increment 0281 queue loading worker context kv fixes,2,1
+so that queue consumer batch processing does not leak env state to concurrent next js requests,2,1
+x ac us3 02 the parallel getsubmissionsfresh integration in the route handler works correctly with the existing merge logic,2,1
+x ac us3 03 stat card counts total active published rejected reflect actual data on initial page render,2,1
+2 getcloudflarecontext race condition in worker context the worker context ts module uses a module level let _env variable to store the cloudflare env set by the queue consumer however since the consumer processes batch messages via promise allsettled concurrently and clearworkerenv is called in the finally block after all messages complete there is a potential race if a next js request also calls getkv during batch processing it could pick up the worker env intended for the queue consumer or vice versa the current pattern of set then clear at batch level is fragile,2,1
+the set clear lifecycle of _env must be safe for concurrent batch message processing since cloudflare workers are single threaded no true parallelism only concurrent i o the current module level variable is acceptable for the queue consumer use case but the clearworkerenv must not run while async operations from processsubmission are still in flight,2,1
+queue page stat cards show correct non zero values on first load when submissions exist,2,1
+as a queue page user,2,1
+getsubmissionsfresh 10 ids completes in roughly 1 kv round trip time 50ms instead of 10 sequential 500ms,2,1
+existing test infrastructure vitest with esm mocking,2,1
+so that the stat cards and table show accurate data without unnecessary delay,2,1
+3 sequential kv reads in getsubmissionsfresh the getsubmissionsfresh function in submission store ts reads individual sub id keys one at a time in a for loop with 10 active submissions this creates sequential network round trips to kv adding 50 100ms per key this should use promise all for parallel reads,2,1
+the get submissions endpoint must merge fresh individual key reads with the stale index blob to provide accurate state for in flight submissions,2,1
+rewriting the entire kv based submission index that s a larger architectural change,2,1
+getsubmissionsfresh must use promise allsettled or promise all with per item error handling to read all requested submission keys concurrently,2,1
+x ac us3 01 the get api v1 submissions endpoint returns accurate submission states by re hydrating active submissions from individual kv keys,2,1
+i want the worker context module to be safe against concurrent access,2,1
+i want the submission data to load quickly,2,1
+1 queue page shows all zeros on load the queue page fetches submissions via get api v1 submissions limit 500 but stat cards show 0 0 0 0 until data arrives the getsubmissionindex function returns the shared submissions index kv blob which can be stale or empty and the re hydration path via getsubmissionsfresh reads kv keys sequentially in a for loop rather than in parallel causing unnecessary latency when the index is empty or slow the page renders zeros,2,1
+x ac us2 01 the getkv pattern in submission store external scan store repo health store and external scan dispatch correctly prioritizes worker env over getcloudflarecontext without race conditions,2,1
+x ac us2 02 clearworkerenv in the consumer s finally block does not break in flight parallel message processing,2,1
+i want the stat cards to show accurate counts on first load,2,1
+three related bugs in the vskill platform queue submission infrastructure,2,1
+so that i can trust the dashboard data immediately without waiting for sse updates,2,1
+admin queue page admin queue changes,2,1
+adding a real database backed queue page already tracked separately,2,1
+project vskill vskill platform,2,1
+admin can filter by state,2,1
+x ac us1 02 the search param filters submissions by skillname case insensitive contains,2,1
+dashboard shows live stats from the database,2,1
+existing prisma schema submission model,2,1
+x ac us2 02 stats cards show totalskills pendingcount approvalrate and totalsubmissions from the api,2,1
+x ac us2 03 state distribution breakdown is displayed showing count per submissionstate,2,1
+full text search across all fields,2,1
+so that i have real time visibility into the pipeline health,2,1
+admin can search submissions by skill name,2,1
+x ac us2 01 dashboard fetches stats from api v1 admin stats on load,2,1
+create admin submissions page tsx with search input state filter dropdown paginated table and navigation to detail pages,2,1
+real time websocket updates,2,1
+x ac us3 01 admin submissions page renders a searchable filterable table,2,1
+add search filter capabilities to the admin submission queue api replace hard coded mock stats on the dashboard with live database counts by status and add a dedicated admin submissions list page with search filter and pagination,2,1
+all tests pass with 80 coverage on new code,2,1
+as an admin reviewer,2,1
+x ac us3 04 pagination controls allow navigating through results,2,1
+x ac us3 02 search input filters by skill name in real time debounced,2,1
+x ac us1 03 the state param filters by submissionstate enum value,2,1
+so that i can browse and manage all submissions efficiently,2,1
+x ac us3 03 state dropdown filters submissions by pipeline state,2,1
+so that i can quickly find specific submissions without scrolling through the full list,2,1
+i want the dashboard to show live counts by submission state,2,1
+i want a dedicated submissions list page with search state filter and pagination,2,1
+x ac us1 05 the endpoint returns real database results instead of mock data,2,1
+existing auth module requirerole,2,1
+x ac us3 05 clicking a submission row navigates to the detail page,2,1
+the get api v1 admin submissions endpoint must query prisma with optional where clauses for skillname contains case insensitive and state exact match must support page limit search state and sort query params returns submissions totalcount page limit,2,1
+increment 0280 queue search observability admin,2,1
+x ac us1 04 results are paginated with page limit params and return totalcount,2,1
+x ac us1 01 get api v1 admin submissions accepts search state and sort query params,2,1
+replace hard coded stats array in admin dashboard with data from api v1 admin stats display total skills pending submissions approval rate and total submissions with real values,2,1
+title queue search observability admin monitoring,2,1
+i want to search and filter submissions by skill name state and date range,2,1
+as a new specweave user,2,1
+105 105 security tests pass 91 scanner 9 judge 5 cli,2,1
+i want an llm judge that detects semantic security threats in skill files,2,1
+x ac us2 02 tier 1 critical high findings produce blocked verdict skip llm,2,1
+as a skill marketplace operator,2,1
+title tier 2 llm security judge,2,1
+llm provider abstraction src core llm,2,1
+consent management src core llm consent ts,2,1
+llm based security judge that catches semantic threats regex patterns miss closes the 25 detection gap identified in tier 1 testing against snyk toxicskills samples,2,1
+x ac us1 01 securityjudge returns fail for social engineering content,2,1
+x ac us2 01 judge skill runs tier 1 scan tier 2 llm judge,2,1
+x ac us1 03 securityjudge falls back gracefully when no llm configured concerns verdict,2,1
+i want a cli command that combines tier 1 tier 2 analysis,2,1
+x ac us1 02 securityjudge returns pass for clean legitimate skills,2,1
+x ac us1 04 securityjudge respects consent gate no api calls without permission,2,1
+so that social engineering and obfuscated attacks are caught before skills reach users,2,1
+so that i get comprehensive security assessment in a single command,2,1
+all 4 toxicskills samples correctly classified,2,1
+increment 0229 tier2 llm security judge,2,1
+as a developer reviewing third party skills,2,1
+x ac us2 03 json model scan only flags work correctly,2,1
+increment 0226 tier 1 scanner 41 patterns,2,1
+clean build no regressions,2,1

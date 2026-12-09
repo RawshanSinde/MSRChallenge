@@ -1,0 +1,25 @@
+line,number_of_proposals,number_of_repositories
+type valid states cardinality precision notes,4,2
+boundary input parsed into rejects,3,2
+field type description validation,2,2
+file_size must be non negative,3,1
+file_size int file size in bytes,3,1
+file_path must exist and be readable,3,1
+date 2025 10 06,2,1
+date 2026 06 04 spec spec md spec md research research md research md,2,1
+processing_time float time taken for vlm processing,2,1
+transformerror indicates transformer execution failed,2,1
+requiredlabels map string string,2,1
+unmatchedcomponenterror indicates no transformer matched a component,2,1
+unhandledtraiterror indicates a trait was not handled by any transformer,2,1
+labels map string string,2,1
+rendererror is a base interface for render errors,2,1
+transformersummary provides guidance on transformer requirements,2,1
+content must not be empty,2,1
+from typing import list optional,2,1
+date 2025 10 02,2,1
+date 2026 06 07,2,1
+type error std error error send static,2,1
+processing_time must be positive,2,1
+mkunknownmediamode text either modeparseerror unknownmediamode,2,1
+smart constructor mkunknownmediamode text either modeparseerror unknownmediamode,2,1

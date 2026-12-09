@@ -1,0 +1,447 @@
+line,number_of_proposals,number_of_repositories
+speckit_template_source spec core v2 2,210,1
+id requirement acceptance criteria,189,1
+type item impact mitigation,185,1
+file path change type description,177,1
+parent spec spec md,102,1
+recent_action backfilled _memory block repo wide frontmatter sweep,39,1
+last_updated_at 2026 04 24t15 25 01z,39,1
+next_safe_action revalidate packet docs and update continuity on next save,39,1
+last_updated_by backfill memory block,39,1
+template_source_hint speckit_template_source spec core v2 2,35,1
+risk id description impact likelihood mitigation,32,1
+essential what why how only,31,1
+add l2 l3 addendums for complexity,31,1
+core template 80 lines,31,1
+task breakdown see tasks md,30,1
+implementation plan see plan md,30,1
+verification checklist see checklist md,29,1
+speckit_template_source spec core level2 verify level3 arch v2 2,25,1
+last_updated_by claude opus 4 7,23,1
+when this phase closes refresh the matching file in changelog using the parent packet number plus this phase folder name,22,1
+decision records see decision record md,19,1
+from to criteria verification,15,1
+content discipline phase parent,15,1
+parent plan plan md,14,1
+speckit_template_source spec core level2 verify v2 2,13,1
+phase folder focus status,13,1
+last_updated_by claude opus 4 8,12,1
+template_source speckit_template_source spec core v2 2,12,1
+last_updated_by gpt 5 5 fast,11,1
+created 2026 05 23,11,1
+template_source_hint speckit_template_source spec core level2 verify level3 arch v2 2,11,1
+description what is broken missing or inefficient 2 3 sentences describing the specific pain point,11,1
+scope drift vague acceptance criteria and optimistic done language without evidence,10,1
+remove placeholders stale status and claims that are not backed by a check,10,1
+confirm the artifact states the current problem intended outcome scope and verification evidence,10,1
+created 2026 05 14,10,1
+created 2026 04 29,10,1
+created 2026 06 10,9,1
+created 2026 03 31,9,1
+question 2 requiring clarification,9,1
+dependency system api what if blocked fallback plan,9,1
+risk risk description high med low mitigation strategy,9,1
+question 1 requiring clarification,9,1
+req 001 requirement description how to verify it s done,9,1
+sc 001 primary measurable outcome,9,1
+what is broken missing or inefficient 2 3 sentences describing the specific pain point,9,1
+one sentence outcome statement what does success look like,9,1
+priority p0 p1 p2,9,1
+excluded item 1 why,9,1
+path to file js modify create delete brief description,9,1
+status draft in progress review complete,9,1
+excluded item 2 why,9,1
+req 002 requirement description how to verify it s done,9,1
+sc 002 secondary measurable outcome,9,1
+what needs done the high level outcome the phases work toward,9,1
+heavy docs plan md tasks md checklist md decision record md implementation summary md these belong in child phase folders only,9,1
+migrated from ported from originally in,9,1
+root purpose what problem does this entire phased decomposition solve,9,1
+merge migration consolidation narratives consolidate merged from renamed from collapsed x y reorganization history,9,1
+required content must author at phase parent level,9,1
+forbidden content do not author at phase parent level,9,1
+created 2026 03 22,9,1
+file path change type phase description,9,1
+parent spec spec md spec md,8,1
+created 2026 05 15,8,1
+to be defined during planning,8,1
+handoff criteria to be defined during planning,8,1
+scope boundary to be defined during planning,8,1
+parent spec see spec md,8,1
+created 2025 01 01,7,1
+created 2026 05 12,7,1
+sub phase list which child phase folders exist and what each one does,7,1
+last_updated_at 2026 05 12t00 00 00z,6,1
+template compliance shim section legacy phase content continues below,6,1
+auto generated compliance shim to satisfy required template headers anchors,6,1
+created 2026 05 16,6,1
+created 2026 06 02,6,1
+created 2026 05 06,6,1
+created 2026 05 26,6,1
+created 2026 05 13,6,1
+parent spec tracks aggregate progress via this map,6,1
+total 32 70 level 2,6,1
+created 2026 05 21,6,1
+risk likelihood impact mitigation,6,1
+parent packet system spec kit 027 xce research based refinement,5,1
+last_updated_by claude opus 4 7 1m,5,1
+created 2026 06 11,5,1
+created 2026 05 29,5,1
+created 2026 04 03,5,1
+stakeholder role interest communication,5,1
+checkpoint approver status date,5,1
+phase 7 of 7,5,1
+last_updated_by copilot gpt 5 4,5,1
+anchor what needs done,5,1
+phase children see sub folders 0 9 0 9 0 9 for per phase spec md plan md tasks md,5,1
+each phase must pass validate sh independently before the next phase begins,5,1
+total 30 70 level 2,5,1
+branch system speckit 027 xce research based refinement,5,1
+branch 028 mcp to cli tool transition,5,1
+key decisions audit against current feature catalog as source of truth document findings per feature,5,1
+risk source code changed since catalog update med cross reference git history,5,1
+req 003 source file references validated all listed source files confirmed to exist,5,1
+feature partially implemented document completion percentage,5,1
+source file referenced in catalog no longer exists document as finding,5,1
+req 002 discrepancies documented any catalog vs code mismatches recorded,5,1
+feature with no source files listed flag as catalog gap,5,1
+sc 002 zero unverified features remaining in this category,5,1
+implementing new features or fixing bugs discovered during audit,5,1
+req 005 audit results reusable for release control follow up summary stats and companion doc cross references recorded in this packet,5,1
+given the listed source files for a feature when maintainers spot check them against the repo then the packet either confirms them or records the drift,5,1
+feature spanning 10 source files prioritize primary implementation file,5,1
+given a release control follow up session when the packet is reopened then the category verdict and summary statistics remain easy to find,5,1
+risk some features span multiple source files low follow import chains,5,1
+multi agent 5 15 single phase audit,5,1
+nfr r01 findings must be reproducible by re reading same sources,5,1
+critical dependencies feature catalog must be current and accurate,5,1
+modifying source code audit is read only,5,1
+dependency feature catalog accuracy audit based on stale catalog verify catalog currency first,5,1
+r 002 missing source files l m flag in findings,5,1
+given a feature catalog entry in this phase when the packet is reviewed then the primary implementation or discrepancy is explicitly documented,5,1
+r 001 catalog out of date m l verify against latest commit,5,1
+coordination 5 15 depends on feature catalog,5,1
+1 given a feature catalog entry when audited then implementation matches description,5,1
+given the companion packet documents when a validator checks cross references then the phase remains reusable inside the recursive 007 validation run,5,1
+risk 8 25 read only audit no breaking changes,5,1
+nfr p01 audit completable by ai agent in single session,5,1
+req 001 each feature verified against source code every feature file cross referenced with implementation,5,1
+req 004 feature interactions mapped cross feature dependencies documented,5,1
+next_safe_action replace template defaults on first save,5,1
+recent_action initialize continuity block,5,1
+template compliance shim anchor for scope,5,1
+template compliance shim anchor for questions,5,1
+this phase addresses concrete context preservation and code graph reliability gaps tracked in this packet,5,1
+template compliance shim anchor for risks,5,1
+req 902 keep packet documentation and runtime verification aligned for this phase,5,1
+template compliance shim anchor for metadata,5,1
+template compliance shim anchor for requirements,5,1
+req 904 keep packet documentation and runtime verification aligned for this phase,5,1
+req 903 keep packet documentation and runtime verification aligned for this phase,5,1
+given phase context is loaded when verification scenario 2 runs then expected packet behavior remains intact,5,1
+given phase context is loaded when verification scenario 4 runs then expected packet behavior remains intact,5,1
+given phase context is loaded when verification scenario 3 runs then expected packet behavior remains intact,5,1
+template compliance shim anchor for problem,5,1
+given phase context is loaded when verification scenario 1 runs then expected packet behavior remains intact,5,1
+template compliance shim anchor for success criteria,5,1
+req 900 keep packet documentation and runtime verification aligned for this phase,5,1
+req 901 keep packet documentation and runtime verification aligned for this phase,5,1
+created 2026 06 06,5,1
+graph metadata see graph metadata json for derived last_active_child_id pointer,5,1
+created 2026 05 05,5,1
+total 34 70 level 2,4,1
+created 2026 05 02,4,1
+created 2026 05 27,4,1
+created 2026 06 04,4,1
+last_updated_at 2026 06 02t00 00 00z,4,1
+last_updated_at 2026 04 24t14 55 00z,4,1
+next_safe_action revalidate packet docs,4,1
+recent_action backfilled memory block,4,1
+speckit_template_source spec v2 2,4,1
+opencode skills system spec kit mcp_server readme md,4,1
+this spec uses phased decomposition each phase is an independently executable child spec folder all implementation details plan tasks checklist decisions continuity live inside the phase children,4,1
+last_updated_at 2026 04 29t20 35 30 02 00,4,1
+next_safe_action use packet for downstream work,4,1
+recent_action resource map indexed,4,1
+speckit_addendum phase child header,4,1
+template_source speckit_template_source spec core level2 verify v2 2,4,1
+parent arc spec md,4,1
+opencode bin lib ensure rerank sidecar cjs,4,1
+opencode bin mk spec memory launcher cjs,4,1
+created 2026 06 07,4,1
+created 2026 04 27,4,1
+created 2026 05 08,3,1
+last_updated_by codex gpt 5,3,1
+skill md readme md feature_catalog manual_testing_playbook frontmatter those have their own template contracts,3,1
+graph metadata json derived trigger_phrases curation owned by skill advisor registration flow,3,1
+doc body content changes this phase touches only yaml frontmatter,3,1
+adding the minimal contract to any doc missing frontmatter entirely,3,1
+req 002 no doc body content changed git diff shows only frontmatter block hunks,3,1
+risk stripping fields a future consumer expects low contract decision documents the consumer audit git history preserves removed values,3,1
+none scope is mechanical once the contract is fixed by 001,3,1
+dependency 001 investigation outcome cannot start without a fixed contract operator decision recorded in 001 implementation summary,3,1
+handoff criteria coverage check green for the skill routing smoke passes packet docs validate strictly,3,1
+001 frontmatter benefit investigation must be complete and the operator must have fixed the canonical frontmatter contract it recommends,3,1
+opencode skills system spec kit skill md,3,1
+opencode skills system spec kit shared embeddings factory ts,3,1
+review review report md,3,1
+keep a concise validator compliant record of the archived work so future maintainers can understand the topic and safely retain the folder,3,1
+memory mcp and spawnagent forbidden,3,1
+opencode skills mcp coco index mcp_server cocoindex_code client py,3,1
+total 48 70 level 2,3,1
+opencode skills mcp coco index mcp_server cocoindex_code daemon py,3,1
+total 26 70 level 2,3,1
+speckit_template_source spec core level2 verify level3 arch level3plus govern v2 2,3,1
+opencode skills sk code skill md,3,1
+total 42 70 level 2,3,1
+phase 8 of 8,3,1
+last_updated_at 2026 05 26t00 00 00z,3,1
+039 token aware chunking,3,1
+last_updated_at 2026 05 27t00 00 00z,3,1
+run validate sh recursive on parent to validate all phases as integrated unit,3,1
+parent_folder replaced with relative path from child to parent folder by create sh,3,1
+inject into child spec md metadata table append rows after core metadata,3,1
+title feature specification name template level_1 spec md,3,1
+created yyyy mm dd,3,1
+opencode skills cli opencode skill md,3,1
+total 38 70 level 2,3,1
+this document records the current verified state for this scope use spec md spec md and plan md plan md to trace requirements and implementation evidence,3,1
+created 2026 03 16,3,1
+handoff criteria validate sh test suite passing,3,1
+parent 026 graph and context optimization 007 hook parity,3,1
+created 2026 06 17,3,1
+parent spec md 002 spec memory stack,3,1
+created 2026 06 12,3,1
+created 2024 12 25,3,1
+next_safe_action parent agent commit handoff,3,1
+created 2026 05 07,3,1
+scenario id scenario name feature catalog ref,3,1
+opencode skills system spec kit shared embeddings registry ts,3,1
+total 40 70 level 2,3,1
+created 2026 05 22,3,1
+approval workflow compliance stakeholders,3,1
+core l2 l3 l3 addendums,3,1
+implementation summary see implementation summary md,3,1
+phase 5 of 5,3,1
+description json graph metadata json create spec metadata,3,1
+phase parent note this spec md is the only authored document at the parent level all detailed planning task breakdowns checklists and decisions live in the child phase folders listed in the phase documentation map below this keeps the parent from drifting stale as phases execute and pivot,3,1
+speckit_template_source spec phase parent v2 2,3,1
+parent packet system spec kit 028 code graph and cocoindex,2,1
+speckit_template_source phase parent spec v2 2,2,1
+last_updated_at 2026 05 16t00 00 00z,2,1
+next_safe_action campaign continues in sibling phases,2,1
+total 44 70 level 2,2,1
+last_updated_at 2026 05 21t00 00 00z,2,1
+sc 002 the folder retains a readable summary of the archived work and why the archive was normalized,2,1
+normalize the core spec documents to the current level 1 structure,2,1
+spec md modify create restore current level 1 specification structure,2,1
+given a maintainer opens this archived folder when they read the core docs then they can understand the original topic and the normalization work that kept the archive valid,2,1
+given the validator scans top level markdown in this folder when integrity checks run then no error level issues are reported for missing files broken markdown references or mismatched metadata,2,1
+tasks md modify create capture the cleanup and validation tasks,2,1
+reconstructing every historical draft that existed before archive cleanup git history remains the source of truth,2,1
+reopening implementation work for this archived item the folder stays archival,2,1
+implementation summary md modify create summarize the archived state and validation outcome,2,1
+req 003 top level markdown references must resolve cleanly inside the archived folder integrity checks find no broken backticked markdown references or stale folder metadata,2,1
+sc 001 the archived folder validates with zero errors,2,1
+none at this time reopen the archive only if historical implementation detail needs to be reconstructed,2,1
+dependency current system spec kit validator rules archive compliance depends on active validator behavior keep the archive on the current template structure and rerun validation after edits,2,1
+req 002 the core spec documents must follow the current level 1 template structure validator structural checks pass with zero errors for spec md plan md tasks md and implementation summary md,2,1
+plan md modify create record the archival normalization approach,2,1
+risk historical implementation detail is condensed some older narrative detail is no longer in top level docs preserve the topic summary here and rely on git history for deeper reconstruction,2,1
+ensure top level markdown in the folder resolves cleanly during validation,2,1
+total 28 70 level 2,2,1
+last_updated_at 2026 05 23t00 00 00z,2,1
+opencode skills deep research scripts reduce state cjs,2,1
+opencode skills mcp coco index mcp_server cocoindex_code protocol py,2,1
+opencode skills mcp coco index mcp_server cocoindex_code server py,2,1
+branch main no commits,2,1
+opencode skills mcp coco index mcp_server cocoindex_code query py,2,1
+parent spec spec md 014 local embeddings migration,2,1
+last_updated_at 2026 05 14t00 00 00z,2,1
+opencode skills system spec kit mcp_server lib providers retry manager ts,2,1
+r1 test requirement for validation,2,1
+recent_action scaffolded level 2 child packet,2,1
+key_files spec md plan md tasks md checklist md,2,1
+opencode skills system spec kit mcp_server lib embedders reindex ts,2,1
+opencode commands doctor code graph md,2,1
+given this phase is rerun in a clean environment when the same commands are executed then outcomes are reproducible,2,1
+given completion is claimed when evidence is inspected then each required acceptance outcome is explicitly supported,2,1
+given the phase scope and requirements are loaded when implementation starts then only in scope files and behaviors are changed,2,1
+given the phase deliverables are implemented when verification runs then required checks complete without introducing regressions,2,1
+given this phase depends on predecessor outputs when those dependencies are present then this phase behavior composes correctly with adjacent phases,2,1
+given this phase modifies documented behavior when packet docs are reviewed then spec plan tasks checklist remain internally consistent,2,1
+scaffold low docs only level 2 packet,2,1
+parent spec spec md 014 local embeddings migration phase parent,2,1
+branch creation commits or pr work,2,1
+branch main no feature branch no commit per dispatch,2,1
+037 llama cpp embedding worker deep dive,2,1
+total 15 70 level 2,2,1
+resource map see resource map md,2,1
+last_updated_at 2026 05 22t10 20 00z,2,1
+this parent spec lists no files directly per phase blast radius,2,1
+created 2026 05 01,2,1
+last_updated_at 2026 05 18t00 00 00z,2,1
+phase folder authoritative file ledger,2,1
+this file declares root purpose the sub phase manifest and what needs done nothing else,2,1
+all planning tasks checklists decisions and continuity live inside the child phase folders 001 002 003,2,1
+phase parent note this spec md is the only authored document at the parent level all detailed planning task breakdowns checklists and decisions live in the child phase folders 001 002 003 this keeps the parent from drifting stale as phases execute and pivot,2,1
+each phase must pass validate sh strict independently before the next phase begins,2,1
+created 2026 05 30,2,1
+use speckit resume parent folder nnn phase to resume a specific phase,2,1
+last_updated_at 2026 06 13t11 40 00z,2,1
+last_updated_at 2026 05 23t08 00 00z,2,1
+last_updated_at 2026 06 01t00 00 00z,2,1
+last_updated_by codex gpt 5 5,2,1
+completed 2026 03 16,2,1
+opencode skills system spec kit mcp_server env_reference md,2,1
+opencode skills system spec kit references embedder pluggability md,2,1
+created 2026 05 28,2,1
+opencode skills system spec kit mcp_server package json,2,1
+opencode skills system spec kit shared embeddings auto select ts,2,1
+implementing fixes for findings a successor packet owns remediation,2,1
+any write by a research seat seats are read only analysis only,2,1
+req 003 findings classified and synthesized research research md aggregates findings by class bug broken feature doc drift readme misalignment refinement new feature with per angle attribution,2,1
+orchestrator written iteration delta and state artifacts plus a synthesized findings registry,2,1
+dependency warm spec memory daemon and quiet tree seats misread mid maintenance state dispatch after the recovery chain completes,2,1
+sc 002 the synthesis ranks findings by severity and names the affected files for each,2,1
+risk seat hallucination on plausible findings false findings seed wasted remediation findings require file line evidence synthesis re verifies high severity claims,2,1
+live daemon or database mutation,2,1
+parent 003 fix mcp runtime stress findings,2,1
+last_updated_at 2026 06 06t00 00 00z,2,1
+id category requirement threshold,2,1
+total 46 100 level 3,2,1
+opencode bin lib ensure rerank sidecar vitest ts,2,1
+edge case expected handling,2,1
+opencode skills system rerank sidecar scripts ensure_rerank_sidecar py,2,1
+total 20 70 level 2,2,1
+recent_action implemented and verified,2,1
+created 2026 03 29,2,1
+resource map resource map md,2,1
+opencode commands deep assets deep_start agent improvement loop_confirm yaml,2,1
+verification checklist checklist md,2,1
+opencode commands deep assets deep_start agent improvement loop_auto yaml,2,1
+task breakdown tasks md,2,1
+implementation plan plan md,2,1
+total 33 100 level 3,2,1
+sc 001 all 2 features audited with findings documented,2,1
+scope 7 25 features 2,2,1
+research 8 20 must trace each feature to source,2,1
+created 2026 04 25,2,1
+opencode bin mk code index launcher cjs,2,1
+last_updated_at 2026 05 12t16 27 50z,2,1
+type cli opencode deepseek v4 pro variant high dispatch,2,1
+dispatch self reported status,2,1
+created 2026 05 18,2,1
+next_safe_action commit scoped files,2,1
+next_safe_action run strict validation,2,1
+created 2026 03 04,2,1
+implementation summary md create summarize the repaired archive state,2,1
+plan md create record the archive normalization approach,2,1
+none this folder now serves as a concise archival record,2,1
+req 003 top level archive markdown must validate without error level integrity issues strict validation reports zero errors for the folder,2,1
+sc 001 the archived feature purpose remains clear,2,1
+tasks md create capture the cleanup and verification work,2,1
+dependency current level 1 templates archive compliance depends on the active template contract rewrite directly from the current templates and validate after edits,2,1
+keep top level archive markdown free of broken markdown references,2,1
+req 002 core archive documents must follow the current level 1 template structure strict validation reports no template_headers or anchors_valid errors,2,1
+normalize the core archive documents to the current level 1 structure,2,1
+sc 002 the folder validates with zero errors under strict mode,2,1
+given strict validation scans this folder when it checks required files structure anchors and references then it reports zero errors,2,1
+spec md create restore a compliant archive specification,2,1
+parent 003 post program quality pass,2,1
+dependency source research packets missing evidence can cause duplicate or misordered fixes keep source links in every phase summary,2,1
+phase 1 of 10,2,1
+risk cleanup work kills an expected warm daemon can interrupt unrelated user workflows require inventory exact identity and dry run proof before destructive cleanup,2,1
+when this phase closes refresh the parent arc status and note validation evidence in the phase implementation summary,2,1
+none at scaffold time phase specific questions must be recorded in this section before implementation begins,2,1
+parent 041 sk improve agent loop,2,1
+sc 001 validate_document py type readme passes with zero issues,2,1
+changelog refresh the matching changelog file when this phase closes,2,1
+dependencies the narrative template phase 001 and the deep context gather in this folder s context,2,1
+req 002 readme passes structure validation validate_document py type readme reports zero issues,2,1
+total 43 70 level 2,2,1
+last_updated_at 2026 05 21t15 30 00z,2,1
+recent_action superseded by 011 005 opt in closure,2,1
+next_safe_action use 011 005 instead,2,1
+superseded do not execute,2,1
+parent spec 030 opencode graph plugin,2,1
+handoff criteria the documented phase boundary verification evidence and level 3 artifacts are sufficient for packet recovery and successor review,2,1
+parent packet see spec md,2,1
+decision record see decision record md,2,1
+total 68 100 level 3,2,1
+total 54 100 level 3,2,1
+opencode skills mcp coco index mcp_server cocoindex_code config py,2,1
+opencode skills system spec kit mcp_server skill_advisor lib scorer lanes explicit ts,2,1
+opencode skills system spec kit mcp_server skill_advisor scripts skill_advisor py,2,1
+parent track skilled agent orchestration,2,1
+opencode skills system spec kit mcp_server tool schemas ts,2,1
+phase 13 of 13,2,1
+session_id scaffold 2026 05 23,2,1
+generated index files descriptions json cannot be hand rotated refresh via generate context js during final memory save,2,1
+advisor runtime continues to dispatch correctly to sk prompt,2,1
+last_updated_at 2026 05 06t13 35 00z,2,1
+resource map resource map md resource map md,2,1
+recent_action phase complete via direct sed cli dispatch unreliability rule applied,2,1
+phase scope is mechanical reference rotation acceptance criteria covered in handoff criteria,2,1
+race against parallel orchestration sessions touching overlapping files mitigated direct sed under heavy parallelism per memory rule,2,1
+phase folder strict validation passes,2,1
+all in scope files have zero sk improve prompt literal references,2,1
+parent packet 082 sk improve prompt rename,2,1
+phase 2 of 3,2,1
+created 2026 05 11,2,1
+opencode skills system rerank sidecar scripts rerank_sidecar py,2,1
+memory_index embedding_status failed cleanup,2,1
+opencode skills system spec kit mcp_server scripts repair failed embeddings mjs,2,1
+graph metadata see graph metadata json for direct child edges,2,1
+phase parent note this spec md is the only authored document at the parent level all detailed planning task breakdowns and continuity live in the child phase folders listed in the phase documentation map below,2,1
+this spec uses phased decomposition each phase is an independently executable child spec folder all implementation details plan tasks continuity live inside the phase children,2,1
+detailed per phase implementation plans at the parent level,2,1
+use spec_kit resume parent folder nnn phase to resume a specific phase,2,1
+summary of aggregate file scope per phase detail lives in child plans,2,1
+phase children see sub folders 0 9 0 9 0 9 for per phase spec md plan md tasks md implementation summary md,2,1
+next_safe_action dispatch cli codex,2,1
+spec md plan md tasks md implementation summary md create packet docs,2,1
+sc 003 validate sh strict pass,2,1
+all r1 r10 satisfied,2,1
+sub phase manifest which child phase folders exist and what each one does,2,1
+last_updated_at 2026 04 29t09 35 00z,2,1
+last_updated_at 2026 06 10t19 51 18z,2,1
+depends on 001 contract,2,1
+total 50 70 level 2,2,1
+research 9 20 must trace each feature to source,2,1
+sc 005 strict validate exit 0,2,1
+total 36 70 level 2,2,1
+created 2026 06 08,2,1
+implementation summary implementation summary md,2,1
+next_safe_action plan or resume a child phase folder,2,1
+recent_action initialize phase parent continuity block,2,1
+last_updated_at 2026 04 11t00 00 00z,2,1
+description template compliance shim section legacy phase content continues below,2,1
+continuity ladders resume on this parent first follows,2,1
+graph metadata json derived last_active_child_id else lists children with,2,1
+graph metadata json live here heavy docs plan tasks checklist,2,1
+stay accurate to that phase s actual work phase children own their own,2,1
+this is a lean phase parent control file only spec md description json,2,1
+statuses per spec_kit resume step 3b,2,1
+implementation summary decision record live in each phase child where they,2,1
+graph metadata graph metadata json,2,1
+phase 4 of 5,2,1
+3 core hive operations feature plan 03 core hive operations feature plan,2,1
+key_files plan md tasks md,2,1
+last_updated_at 2026 05 17t20 40 00z,2,1
+checklist see checklist md,2,1
+scripts tests vitest ts modify create regression tests for each fixed finding,2,1
+regression tests for each fixed finding where a test or adversarial check applies,2,1
+tasks see tasks md,2,1
+new benchmark fixtures or profiles beyond what the fixes need,2,1
+plan see plan md,2,1
+decision register see decision record md,2,1
+phase 2 of 4,2,1
+template_source_hint speckit_template_source spec core level2 verify phase child header v2 2,2,1
+speckit_template_source spec core level2 verify phase child header v2 2,2,1
+opencode skills system spec kit mcp_server code_graph lib ensure ready ts,2,1
+phase 1 of 5,2,1
+opencode skills system spec kit readme md,2,1
+total 72 100 level 3,2,1
+opencode skills system spec kit feature_catalog,2,1
+none at this time,2,1

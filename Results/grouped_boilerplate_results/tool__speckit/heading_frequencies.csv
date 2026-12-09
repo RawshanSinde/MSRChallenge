@@ -1,0 +1,2213 @@
+heading,number_of_proposals
+functional requirements,237
+edge cases,211
+measurable outcomes,197
+user scenarios & testing *(mandatory)*,168
+requirements *(mandatory)*,168
+assumptions,163
+success criteria *(mandatory)*,162
+key entities,144
+clarifications,78
+out of scope,53
+key entities *(include if feature involves data)*,49
+success criteria,34
+dependencies,27
+user scenarios & testing,24
+requirements,24
+overview,22
+user scenarios & testing _(mandatory)_,22
+requirements _(mandatory)_,22
+success criteria _(mandatory)_,21
+acceptance criteria,18
+1. problem statement,13
+2. goals,13
+3. non-goals,13
+7.1 api / interface,12
+11. references,12
+10. decisions,12
+9. open questions,12
+7.2 errors,12
+8. test plan,12
+non-functional requirements,12
+6. non-functional requirements,12
+5. functional requirements,12
+4. user / caller stories,12
+7. contracts,12
+problem statement,11
+acceptance scenarios,10
+review & acceptance checklist,10
+content quality,10
+requirement completeness,10
+scope,10
+execution status,10
+primary user story,10
+open questions,9
+non-goals,9
+user stories,9
+in scope,8
+user story,8
+key entities _(include if feature involves data)_,7
+summary,7
+constitution cross-check,7
+execution flow (main),7
+highlights,7
+problem,6
+overview & purpose,5
+notes,5
+goals,5
+goal,5
+constraints,5
+context,5
+next steps,4
+accessibility,4
+scope boundaries,4
+section requirements,4
+for ai generation,4
+prerequisites,3
+user story 3 - [brief title] (priority: p3),3
+file structure,3
+error handling,3
+references,3
+status,3
+feature specification: [feature name],3
+architecture,3
+6. acceptance criteria,3
+user story 1 - [brief title] (priority: p1),3
+test plan,3
+user story 2 - [brief title] (priority: p2),3
+requirements (mandatory),3
+session 2026-01-08,3
+key entities (include if feature involves data),3
+user scenarios & testing (mandatory),3
+testing requirements,3
+responsive design,3
+completion signal,3
+success criteria (mandatory),3
+related,3
+layout & navigation,2
+transfer initiation,2
+feature: add email field to student entity,2
+performance,2
+user scenarios,2
+testing strategy,2
+session 2026-04-08,2
+risks,2
+transfer acceptance,2
+comment input,2
+dependencies and assumptions,2
+1. resumen,2
+session 2026-05-30,2
+background,2
+session 2026-02-25,2
+primary feature: automatic anchor reading creation,2
+support,2
+purpose,2
+session 2025-10-26,2
+session 2025-12-02,2
+authorization,2
+verification,2
+technical implementation,2
+data model,2
+session 2026-06-14,2
+session 2026-04-13,2
+clarification status,2
+ui states,2
+display & threading,2
+session 2026-05-22,2
+reactions,2
+api contract,2
+session 2026-02-23,2
+session 2025-10-27,2
+5. fuera de alcance,2
+4. alcance,2
+3. objetivo,2
+domain & async impact *(mandatory when applicable)*,2
+design reference,2
+constitution alignment *(mandatory)*,2
+dependencies & assumptions,2
+implementation phases,2
+performance requirements,2
+expected behavior,2
+cross-references,2
+out of scope *(mandatory)*,2
+security considerations,2
+session 2026-05-09,2
+motivation,2
+user story 1 - existing user login (priority: p1),1
+user story 2 - task lifecycle state machine validator (priority: p2),1
+feature specification: user authentication system,1
+user story 3 - checkpoint recovery algorithm (priority: p3),1
+023 composable workload manifests,1
+user story 5 - buffer status visibility (priority: p3),1
+user story 4 - manual resume control (priority: p3),1
+direction,1
+product model,1
+user story 2 - new user sign-up (priority: p2),1
+domain & data model,1
+user story 1 - fencing token validation module (priority: p1),1
+user story 3 - auto-resume to live stream (priority: p2),1
+user story 3 - profile access (priority: p3),1
+user story 4 - repository source tree is clean (priority: p3),1
+user story 3 - deprecated `lpx_*` api replaced (priority: p2),1
+user story 2 - existing test suite passes (priority: p1),1
+user story 1 - build against system glpk (priority: p1),1
+session 2026-03-22,1
+authentication flow,1
+registration flow,1
+session management,1
+feature specification: remove embedded glpk source,1
+feature specification: dafny critical verification modules,1
+user story 2 - pause for historical analysis (priority: p2),1
+firebreak-owned platform primitives,1
+package-owned workload declarations,1
+2. align recipe helpers with the schema,1
+1. define the manifest schema,1
+proposed implementation shape,1
+publication,1
+artifact identity,1
+workload identity,1
+identity and publication model,1
+package author experience,1
+why this scales,1
+disallowed package composition,1
+allowed package composition,1
+traces,1
+composition rules,1
+7. validation surface,1
+6. capability requirements,1
+feature specification: dual-mode streaming chart,1
+5. state and credential policy,1
+session 2025-10-22,1
+4. environment overlay declaration,1
+3. guest artifact selection,1
+user story 1 - real-time data monitoring (priority: p1),1
+2. boot-base selection,1
+1. runtime class selection,1
+workload manifest model,1
+user story 2 - cognitive planning with llms (priority: p2),1
+user story 3 - end-to-end system (priority: p3),1
+sub-specifications,1
+user story 1 - voice-to-action (priority: p1),1
+user story 4 - calculation history (priority: p4),1
+community tab,1
+dashboard tab,1
+page shell & layout,1
+user story 14 - responsive mobile experience (priority: p3),1
+user story 13 - about page (priority: p3),1
+user story 5 - keyboard shortcuts (priority: p2),1
+user story 6 - responsive design & mobile support (priority: p1),1
+authorization & deletion,1
+260's http 200 probe of the live api where the first job's,1
+emoji picker,1
+lazy loading,1
+collapsible & full-height modes,1
+post-contribution comment-swap (selected-post mode),1
+260's http probe of the live api where the first job's `company_name`,1
+user story 12 - callout comments & discussions (priority: p3),1
+feature specification: full crud operations coverage,1
+user story 1 - manage student records (priority: p1),1
+user story 11 - callout templates (priority: p3),1
+user story 10 - callout contributions (priority: p2),1
+user story 9 - tab action buttons (priority: p2),1
+user story 8 - callout management (priority: p2),1
+user story 7 - callout creation & editing (priority: p2),1
+user story 6 - custom tabs / knowledge base (priority: p2),1
+user story 5 - community tab (priority: p2),1
+user story 4 - callout content blocks (priority: p1),1
+subspaces tab,1
+user story 3 - memory functions (priority: p3),1
+feature specification: module 4: vision-language-action (vla),1
+user story 2 - clear and all-clear functions (priority: p2),1
+4. use manifest metadata in ci,1
+profile access,1
+architecture & coexistence,1
+session 2025-11-20,1
+cors configuration required (backend),1
+lazy loading & real-time,1
+display modes,1
+callout comments,1
+callout templates,1
+callout contributions,1
+feature specification: introduction to physical ai & humanoid robotics,1
+session 2026-01-06,1
+callout creation & editing forms,1
+callout management,1
+callout framing types,1
+user story 1 - understanding physical ai fundamentals (priority: p1),1
+user story 2 - learning the simulation-first approach (priority: p2),1
+user story 3 - understanding book structure and requirements (priority: p3),1
+feature specification: web-based calculator,1
+callout content rendering,1
+session 2025-11-13,1
+about page,1
+tab actions,1
+custom tabs (knowledge base and beyond),1
+user story 1 - basic arithmetic calculations (priority: p1),1
+3. expose identity in diagnostics,1
+work packages,1
+5. keep exceptions explicit,1
+user story 1 - developer standardizes naming across reporting (priority: p1),1
+user story 1 - define sections for a story (priority: p1),1
+user story 1 - automatically produce release-ready binaries after meaningful repository updates (priority: p1),1
+feature specification: sections collection,1
+user story 2 - preserve repeatable build knowledge in repository documentation (priority: p2),1
+platform abstraction (future),1
+build & verification,1
+reporting renderers as plugins,1
+contract proxies,1
+naming & structure,1
+user story 4 - prepare for platform-agnostic plugin loading (priority: p3/future),1
+user story 3 - reporting renderers become replaceable plugins (priority: p2),1
+user story 2 - contract projects expose generated proxies (priority: p1),1
+feature specification: .net project naming and architecture adjustment,1
+integration & external dependencies,1
+documentation and terminology requirements *(mandatory)*,1
+compatibility and migration requirements *(mandatory when applicable)*,1
+user story 3 - capture reference validation environment for auditability (priority: p3),1
+feature specification: admin user seeding & casl-based rbac,1
+user story 1 - admin user seeding (priority: p1),1
+user story 2 - admin signs into web app (priority: p1),1
+user story 3 - rbac protects api endpoints (priority: p1),1
+user story 4 - extensible rbac for future roles (priority: p2),1
+session 2026-01-11,1
+spec: lenses lineage stability bridge,1
+user story 3 - subspaces tab (priority: p1),1
+monorepo impact requirements *(mandatory)*,1
+user story 2 - order sections within a story (priority: p2),1
+feature specification: automated binary build workflow,1
+user story 3 - guided upgrade workflow (priority: p3),1
+user story 3 - differentiate section types (priority: p3),1
+loading & feedback,1
+interaction states,1
+intent,1
+out of scope (deferred),1
+visual design,1
+ux requirements,1
+user story 3 - view video details (priority: p3),1
+user story 2 - search videos (priority: p2),1
+acceptance,1
+post-merge verification,1
+feature specification: three.js version management & upgrade workflow,1
+user story 1 - upgrade to latest release (priority: p1),1
+user story 1 - add video to library (priority: p1),1
+session 2026-01-27,1
+feature specification: youtube video library,1
+user story 2 - select specific three.js version (priority: p2),1
+"verification items (empirical, pre-implementation)",1
+user story 6 - redaction-miss recovery (priority: p3),1
+user story 5 - retention and rotation policy (priority: p3),1
+user story 4 - past dialogs are semantically recallable via dedicated `dialog_recall` tool (priority: p2),1
+"user story 3 - index.md auto-population, atomic and idempotent (priority: p2)",1
+"user story 2 - normalization produces a tool-neutral, secret-redacted record (priority: p1)",1
+user story 1 - automatic raw-layer capture for claude code sessions (priority: p1),1
+testing scenarios,1
+feature: student entity management web application,1
+product ruling,1
+routing contract (single source of truth),1
+user story 4 - overview ctas avoid dead navigation (priority: p1),1
+feature specification: mcp server distribution,1
+us14: filtrar consultas por turma e/ou data (priority: p3),1
+us13: consultar reservas (priority: p2),1
+3. aluno,1
+resolved decisions,1
+us11: cancelar reservas (priority: p2),1
+us09: consultar minhas reservas (professor) (priority: p2),1
+2. professor,1
+us06: cadastro de turmas (priority: p2),1
+us02: editar e remover recursos (priority: p2),1
+spec: heliosapp completion and modernization,1
+meta,1
+past work (retroactive specs),1
+core runtime (completed),1
+ci/cd (completed),1
+present work (current),1
+wp001: oxc migration,1
+wp002: consolidated stabilization,1
+wp003: phase 2 decomposition,1
+future work (planned),1
+wp010: feature completeness audit,1
+wp011: performance optimization,1
+wp012: desktop integration,1
+1. administrador,1
+feature specification: resource allocation system,1
+dependencies and risks,1
+out of scope (fora do escopo),1
+lineage viewer contract,1
+non-negotiable invariants,1
+park/reactivate behavior,1
+user story 3 - detail pages enforce mismatch safety (priority: p2),1
+user story 2 - requests and drafts flows stay community-scoped (priority: p1),1
+user story 1 - community coordination navigation works end-to-end (priority: p1),1
+feature specification: community coordination hub and overview cta safety,1
+user story 3 - backward compatible integration (priority: p3),1
+user story 2 - automatic trace id generation (priority: p2),1
+user story 1 - secure trace id processing (priority: p1),1
+feature specification: trace id validation for tracingunaryserverinterceptor,1
+identity rule,1
+removed-goal state machine,1
+data model direction,1
+user story 4 - dismiss the drawer without side effects (priority: p3),1
+user story 3 - edit an existing operation (priority: p2),1
+user story 2 - register a trade (asset swap) via the drawer (priority: p2),1
+user story 1 - register a buy or sell operation via the drawer (priority: p1),1
+feature specification: history view redesign with entry drawer,1
+backfill rules,1
+save behavior,1
+year frame save,1
+descent save,1
+user story 3 - one release ships both the cli and the mcp server (priority: p3),1
+ttv commit behavior,1
+user story 2 - mcp results match the cli exactly (priority: p2),1
+bar plant behavior,1
+user story 1 - add runboard to a tool-calling client with zero install (priority: p1),1
+feature specification: enrollment credential hot-reload,1
+fix direction,1
+user story 2 - dashboard tab (priority: p1),1
+session 2026-05-23,1
+8. success criteria *(mandatory)*,1
+7. security & isolation requirements,1
+6.10 user-visible outcomes,1
+6.9 audit and observability expectations,1
+6.8 invalid / incomplete / malformed pos payloads,1
+6.5 alias uniqueness and conflict behavior,1
+6.4 duplicate detection on capture,1
+6.3 idempotency for pos submissions,1
+6.2 tenant and store scoping,1
+6.1 lifecycle states,1
+6. requirements *(mandatory)*,1
+5. user scenarios & testing *(mandatory)*,1
+4. actors,1
+1. background & why,1
+feature specification: pos catalog sync & unknown item reconciliation,1
+10. dependencies,1
+user story 5 - compose a full workflow without ui (priority: p1),1
+user story 4 - snapshot current variable values (priority: p2),1
+user story 3 - set a runtime input value (priority: p1),1
+user story 2 - describe a model's inputs and parameters (priority: p1),1
+user story 1.6 - read the current source of an open document (priority: p1),1
+user story 1.5 - compile a specific class from a multi-class document (priority: p1),1
+user story 1 - fuzzy find model across all sources (priority: p1),1
+agent-workflow anchor,1
+feature specification: agent-driven simulation loop,1
+ui scenario matrix,1
+ip-006: google keep official api migration path,1
+ip-005: checklist completion intelligence,1
+ip-004: note clustering and idea development tracking,1
+ip-003: scheduled takeout automation,1
+9. assumptions,1
+11. open questions,1
+7. constraints & steering check,1
+feature specification: realtime sync & broadcast,1
+4. user stories,1
+3. statement assessment (traceability),1
+2. goals / non-goals,1
+1. overview,1
+feature specification: rock on! - band management platform,1
+feature specification: ai canvas mvp,1
+session 2026-04-19,1
+feature specification: billing product and entitlement policy,1
+session 2026-06-18,1
+feature specification: bulk rename via editor + undo of file operations,1
+user story 3 - book reader integrates vla architectures (priority: p3),1
+user story 2 - book reader completes module 2: digital twin simulation (priority: p2),1
+user story 1 - book reader completes module 1: ros 2 fundamentals (priority: p1),1
+feature specification: physical ai & humanoid robotics book,1
+user story 3 - preservar rastreabilidade e resultado do processamento (priority: p3),1
+12. out of scope (reaffirmed),1
+user story 1 - disparar processamento direto por upload (priority: p1),1
+feature specification: s3 eventbridge ecs,1
+user story 3 - clear feedback when dependencies are out of date (priority: p3),1
+user story 2 - fsi repl sessions use current dlls (priority: p2),1
+user story 1 - rebuilding after upstream changes (priority: p1),1
+feature specification: fix stale dll cache problem,1
+user story 1 - render mermaid diagrams inline (priority: p1),1
+feature specification: mermaid rendering support,1
+feature specification: investigating the relationship between brain network dynamics and creative problem solving,1
+b.5 implementation sequencing if/when adopted,1
+b.4 identity / matching guarantees (unchanged from 005),1
+b.3 redaction posture,1
+b.2 sticky first-non-null write semantic,1
+b.1 suggested shape,1
+ip-002: keep-to-smackerel capture redirect,1
+improvement proposals,1
+competitive gap assessment,1
+user story 1 - send market orders to mt4 (priority: p1),1
+r-002: google takeout import (primary sync path),1
+r-001: connector interface compliance,1
+implementation architecture,1
+available options,1
+the problem,1
+outcome contract,1
+user story 3 - calendar data stays consistent with related modules (priority: p3),1
+user story 2 - player views upcoming team schedule (priority: p2),1
+user story 1 - coach manages team calendar events (priority: p1),1
+feature specification: shared calendar system workflow,1
+user story 5 - manage multiple expert advisors (priority: p2),1
+user story 4 - query account information (priority: p3),1
+user story 3 - stream live market data (priority: p2),1
+user story 2 - receive order status updates (priority: p1),1
+feature specification: mt4 integration,1
+how other tools handle google keep integration,1
+user story 1 - install skills from readme instructions (priority: p1),1
+feature specification: fix readme install command,1
+timeline,1
+risk assessment,1
+test matrix,1
+raidconf field format,1
+element reference,1
+disksetup field format,1
+task 5: documentation,1
+task 4: run and validate tests,1
+task 3: handle raidconf field,1
+task 2: remove t.skip() statements,1
+task 1: update test xml format,1
+implementation tasks,1
+r-003: gkeepapi bridge (optional secondary sync path),1
+r-004: note type handling,1
+r-005: metadata preservation,1
+r-006: dedup strategy,1
+competitive landscape,1
+image processing,1
+error handling & resilience,1
+label & topic integration,1
+search & discovery,1
+incremental sync & dedup,1
+connector setup & initial sync,1
+business scenarios (gherkin),1
+uc-006: image ocr processing,1
+uc-005: label-driven topic enrichment,1
+uc-004: cross-domain connection discovery,1
+uc-003: semantic search of keep notes,1
+uc-002: incremental sync via gkeepapi,1
+uc-001: initial takeout import,1
+use cases,1
+actors & personas,1
+r-013: health reporting,1
+processing settings,1
+"keep_google_app_password (google app password, not account password)",1
+keep_google_email,1
+credentials provided via environment variables:,1
+"gkeepapi settings (optional, opt-in)",1
+takeout settings,1
+r-012: configuration,1
+r-011: error handling and resilience,1
+r-010: image content extraction (ocr),1
+r-009: label-to-topic mapping,1
+r-008: source qualifier processing tiers,1
+r-007: cursor-based incremental sync,1
+5. requirements (ears),1
+8. open questions,1
+user story 1 - full crd space page shell (priority: p0),1
+alcance,1
+admin surfaces,1
+retrieval & citation,1
+authoring pipeline,1
+storage & identity,1
+session 2026-04-18,1
+user story 3 - finance configuration management (priority: p2),1
+secondary symptom (same architectural smell),1
+root cause,1
+qa esperado,1
+criterios de aceptacion,1
+eventos phaser <-> react,1
+reglas narrativas,1
+decisiones tecnicas,1
+fuera de alcance,1
+objetivo,1
+auditing & compliance checklist *(mandatory)*,1
+feature specification: agent sprite forge integration,1
+user story 4 - competitions retain fee_per_student as reference (priority: p3),1
+user story 3 - team.fee column is removed with no disruption (priority: p2),1
+user story 2 - admin adds a member to an existing team with a fee (priority: p1),1
+user story 1 - admin registers a team with per-student fees (priority: p1),1
+feature specification: competition fee user input,1
+feature specification: booking negotiation loop,1
+story 5 - govern all notification flows,1
+story 4 - review recent notification activity,1
+story 3 - manage notification preferences,1
+story 2 - send a real test notification,1
+story 1 - open the notification center,1
+feature specification: notification-center,1
+error scenarios,1
+environment & cost constraints,1
+audit events required,1
+feature specification: ai-powered code wiki platform,1
+user story 2 - worker acquires partitions and processes tasks (priority: p1),1
+session 2026-05-20,1
+session 2026-04-09,1
+component mapping reference,1
+relationship to previous work,1
+prototype reference,1
+callout data loading strategy,1
+routing strategy,1
+third-party integration boundaries,1
+feature specification: crd space l0 page migration (with callouts),1
+session 2026-03-29,1
+rebalancing strategy,1
+user story 5 - stale lock recovery (priority: p2),1
+user story 4 - priority-based task processing and postponed tasks (priority: p2),1
+user story 3 - dynamic partition rebalancing across workers (priority: p1),1
+user story 1 - producer fills tasks table (priority: p1),1
+audit implementation requirements,1
+feature specification: coordinated table workers,1
+user story 3 - search and filter tasks (priority: p2),1
+user story 2 - mark tasks as completed (priority: p1),1
+user story 1 - create and view tasks (priority: p1),1
+user scenarios *(mandatory)*,1
+feature specification: todo management application,1
+approach,1
+activity panel refresh,1
+user story 3 - keep the pipeline easy to maintain (priority: p3),1
+user story 2 - diagnose failures quickly (priority: p2),1
+user story 1 - block unsafe changes early (priority: p1),1
+feature specification: orangehrm qa pipeline baseline,1
+non-functional quality attributes,1
+compliance considerations,1
+design references,1
+api endpoints involved,1
+fr-5: iam bindings (terraform),1
+feature specification: olmv1 file-based catalog bundle,1
+3.1 list partners,1
+3. api design & endpoints,1
+2.3 pricing & slas (`partnersla`),1
+2.2 coverage area entity (`partnercoverage`),1
+2.1 partner entity (`servicepartner`),1
+2. core data models,1
+1. module overview,1
+session 2026-05-03,1
+user story 5 - registry-server compatibility (priority: p3),1
+user story 4 - multi-channel support (priority: p4),1
+user story 3 - operator sdk validation (priority: p3),1
+user story 2 - container image build (priority: p2),1
+user story 1 - bundle metadata creation (priority: p1),1
+glossary,1
+user story 6 - plugin template files (priority: p6),1
+fr-4: secret provisioning,1
+user story 5 - validation state tracking and rollback (priority: p5),1
+user story 4 - tasks-level validation with oracle (priority: p4),1
+user story 3 - plan-level validation with metis (priority: p3),1
+user story 2 - spec-level validation with momus (priority: p2),1
+user story 1 - natural intent-driven speckit flow (priority: p1),1
+feature specification: speckit artifact validation orchestration,1
+dependencies *(optional)*,1
+out of scope *(optional)*,1
+assumptions *(optional)*,1
+user story 4 - visual architecture and relationship diagrams (priority: p4),1
+user story 3 - interactive ai-powered chat assistant (priority: p3),1
+user story 2 - real-time documentation synchronization (priority: p2),1
+user story 1 - automatic wiki generation from code (priority: p1),1
+product vision *(mandatory)*,1
+`get /api/v1/partners`,1
+3.2 add partner,1
+`post /api/v1/partners`,1
+3.3 partner verification & approval,1
+fr-3: anthropic-oauth headless probe,1
+fr-2: `python -m minion.spike` cli entry,1
+fr-1: multi-stage container image,1
+spec: hello-veilleur spike,1
+user story 4 - environment variable validation & api review (priority: p1),1
+user story 3 - comprehensive logging standardization (priority: p2),1
+user story 2 - build warning and error mitigation (priority: p1),1
+user story 1 - quality assurance & hard-coded string removal (priority: p1),1
+feature specification: production readiness,1
+user story 3 - error handling with available ids (priority: p3),1
+user story 2 - case-sensitive id matching (priority: p2),1
+user story 1 - quick non-interactive switch by id (priority: p1),1
+feature specification: direct context switching by id,1
+deployment and reproducibility,1
+user story 5 - delete tasks (priority: p5),1
+user story 4 - edit task details (priority: p4),1
+user story 3 - mark tasks complete/incomplete (priority: p3),1
+user story 2 - create and view tasks (priority: p2),1
+user story 1 - user registration and authentication (priority: p1),1
+feature specification: todo full-stack web application,1
+change classification,1
+user story 3 - learn available keys in the current context (priority: p3),1
+user story 2 - understand nested layers and permanent contexts (priority: p2),1
+user story 1 - see current keyboard context (priority: p1),1
+session 2026-05-13,1
+feature specification: keyboard state display element,1
+5. document attachments,1
+4. payload validations,1
+`patch /api/v1/partners/:partner_id/status`,1
+user story 2 - school operations management (priority: p2),1
+user story 3 - prepare scoped read sync work (priority: p3),1
+student management,1
+user story 2 - edit default prompts (priority: p2),1
+user story 2 - location autocomplete in scene heading (priority: p0),1
+user story 1 - character autocomplete in script (priority: p0),1
+design principles,1
+fr-11: contributor-guide.md,1
+user story 4 - initiale wlan-konfiguration via access point (priority: p1),1
+user story 2 - beamer-steuerung via mqtt (priority: p2),1
+user story 1 - beamer einschalten und steuern via rest api (priority: p1),1
+feature specification: rs232-wifi beamer adapter,1
+feature specification: ipc bridge,1
+business rules,1
+what the user can do,1
+mongodb chat history migration guide,1
+non-functional requirements *(mandatory)*,1
+user story 3 - maintain prompt library safely (priority: p3),1
+user story 1 - create custom meeting types (priority: p1),1
+user story 4 - companies tab: full list and ranking (priority: p4),1
+feature specification: custom meeting type prompts,1
+feature specification: evtx viewer vs code extension,1
+user story 3 - low-level def statements parsed without crashing (priority: p3),1
+user story 2 - type-declaration statements as parsed no-ops (priority: p2),1
+user story 1 - define and call single-argument user functions with def fn (priority: p1),1
+feature specification: def statements,1
+user story 2 - maintain consistent styling (priority: p2),1
+user story 1 - scan footer links quickly (priority: p1),1
+feature specification: footer social icons,1
+security and privacy considerations,1
+"us-4: missing token permissions produce a clear error, not a silent failure",1
+"us-3: dirty working tree causes a clean, explicit abort",1
+us-2: re-running ba agent on the same issue is idempotent,1
+us-1: new spec creates branch and opens pr automatically,1
+user story 3 - prop mentions in action blocks (priority: p1),1
+user story 4 - character mentions in action blocks (priority: p1),1
+user story 5 - real-time entity updates (priority: p1),1
+user story 6 - scene metadata quick editor (priority: p1),1
+sync strategy,1
+real-time collaboration architecture,1
+api contract extensions,1
+state management for real-time,1
+hooks architecture,1
+scene editor components,1
+preview components,1
+autocomplete components,1
+react components,1
+3. scenemetadata extension,1
+2. locationsuggestion extension,1
+1. entitymention extension,1
+tiptap extensions,1
+technical architecture,1
+constitution alignment,1
+sync event payloads (websocket-ready),1
+entity link reference (for sync),1
+extended script block node attributes,1
+key entities *(data structures)*,1
+theme integration,1
+preview & quick edit,1
+real-time synchronization,1
+entity linking & tracking,1
+autocomplete & linking,1
+user story 11 - theme passage tagging (priority: p3),1
+user story 10 - wildcard reference system (priority: p2),1
+user story 9 - timeline linking (priority: p2),1
+user story 8 - story arc progress tracking (priority: p2),1
+user story 7 - inline entity preview (priority: p2),1
+session 2026-06-22,1
+user story 3 - connections phone book (priority: p3),1
+"school operations (teachers, classes, subjects)",1
+design decisions & clarifications,1
+user story 1 - viewing news overview (priority: p2),1
+"feature specification: news, pests pages, and calendar bug fix",1
+session 2025-12-26,1
+feature specification: /proc filesystem expansion,1
+event payloads,1
+attachment (prisma model),1
+cross-package modification,1
+package boundary with hono (adr-022),1
+d6. soft delete with deferred purge,1
+d5. provider-level encryption,1
+d4. deferred ai-core integration,1
+d3. two-phase upload with best-effort rollback,1
+d2. uuid v7 file naming,1
+d1. provider strategy pattern,1
+user story 2 - attachment metadata tracking (priority: p1),1
+user story 2 - company autofill in application creation (priority: p2),1
+user story 1 - multi-provider file upload (priority: p1),1
+feature specification: storage engine (unified s3/drive/telegram/local),1
+session 2026-03-31,1
+background & ecological context,1
+feature specification: ecology-informed habitat feature engineering,1
+{ok := value} ->,1
+acceptance examples,1
+guardrails,1
+current implementation notes,1
+semantics,1
+tuple example,1
+user-facing syntax,1
+match,1
+example response formats,1
+user story 2 - browsing pests and classifications (priority: p1),1
+user story 3 - pest and crop connection (priority: p1),1
+user story 4 - calendar task click bug fix (priority: p1),1
+feature specification: firebase authentication flow with mongodb profile storage,1
+user story 1 - unified company database (priority: p1),1
+feature specification: companies and connections management,1
+user story 4 - consistent behaviour across backends (priority: p3),1
+user story 3 - use scylladb backend with schema migrations (priority: p2),1
+user story 2 - use in-memory backend for local development (priority: p2),1
+user story 1 - select storage backend via config (priority: p1),1
+feature specification: api datastore abstraction with config-selected runtime backend,1
+feature specification: chore for all kids,1
+migration note,1
+feature specification: git-based deviation detection system,1
+feature specification: sessions,1
+ui component library,1
+api endpoints for rbac management,1
+or auto-execute on first app start (check in main.ts),1
+manual execution,1
+rbac seed script implementation,1
+rbac management page structure,1
+rbac left navigation menu implementation,1
+technical implementation guidance,1
+user story 7 - rbac permission management (priority: p2),1
+user story 6 - user profile creation and management (priority: p2),1
+user story 5 - api endpoint protection (priority: p1),1
+user story 4 - admin application access protection (priority: p1),1
+user story 3 - authenticated user sign out (priority: p3),1
+user story 2 - existing user sign in (priority: p2),1
+user story 1 - new user registration (priority: p1),1
+session 2026-01-16 (validation library and architecture),1
+session 2026-01-15 (implementation planning),1
+session 2026-01-15,1
+version tracking,1
+event-driven updates,1
+offline support,1
+e2e test derivation (chk064),1
+1. context window overflow,1
+context management and error resilience architecture,1
+user story 4 - following collections (priority: p2),1
+user story 3 - collection ownership attribution (priority: p2),1
+user story 2 - manage songs within a collection (priority: p1),1
+user story 1 - add song to collection from album page (priority: p1),1
+feature specification: collection song actions,1
+glossary (chk070),1
+api contract to requirements (chk069),1
+clarifications to requirements (chk068),1
+data model to functional requirements (chk067),1
+functional requirements to user stories (chk066),1
+traceability,1
+priority justification (chk065),1
+sc-006 verification method (chk063),1
+data flow diagrams,1
+sc-005 verification method (chk062),1
+sc-004 verification method (chk061),1
+acceptance criteria verification,1
+aria labels (chk060),1
+touch targets (chk059),1
+screen reader announcements (chk058),1
+keyboard navigation for member list (chk057),1
+wcag 2.1 aa components (chk056),1
+realtime subscription scaling (chk055),1
+progress indicator frequency (chk054),1
+batch size (chk053),1
+30-second threshold test method (chk052),1
+10-second threshold test method (chk051),1
+performance & non-functional,1
+2. orphaned tool calls,1
+3. a2a queue closure spam,1
+4. loss of conversation context,1
+test scenarios,1
+user story 3 - release age verification before auto-approval (priority: p3),1
+user story 2 - dependency usage as informational context for maintainers (priority: p2),1
+user story 1 - reliable auto-approval for safe dependency updates (priority: p1),1
+feature specification: robust dependabot auto-approval,1
+user interface,1
+configuration,1
+export formats,1
+data retrieval,1
+query & filtering,1
+session 2025-10-05,1
+feature specification: vulnerability query tool,1
+user story 8 - fancy terminal ui with progress indicators (priority: p3),1
+user story 7 - help command with alphabetical listing (priority: p3),1
+"user story 6 - configure mcp tools, prompts, and resources (priority: p2)",1
+user story 5 - open unity project (priority: p2),1
+user story 4 - remove plugin from unity project (priority: p2),1
+user story 3 - install plugin into unity project (priority: p1),1
+user story 2 - create unity project (priority: p1),1
+user story 1 - install unity editor (priority: p1),1
+session 2026-03-14,1
+feature specification: unity-mcp cli tool,1
+notes & assumptions,1
+feature specification: codeforge ai - multi-agent system for automated code generation,1
+related changes,1
+test orphaned tool call recovery,1
+"verify queue closure (should see 1 message, not 35+)",1
+test langmem summarization,1
+test context overflow,1
+manual testing,1
+group deletion (chk050),1
+upgrading archived conversations (chk049),1
+pending key re-sync across devices (chk048),1
+retry rationale (chk005),1
+ecdh key derivation for group key encryption (chk003),1
+key generation (chk002),1
+symmetric key algorithm (chk001),1
+encryption & key management,1
+technical specifications,1
+user story 6 - view group info and members (priority: p3),1
+user story 5 - remove member / leave group (priority: p2),1
+user story 4 - upgrade 1-to-1 to group (priority: p2),1
+user story 3 - add members to group (priority: p2),1
+user story 2 - send/receive group messages (priority: p1),1
+user story 1 - create group chat (priority: p1),1
+feature specification: group chats,1
+why this is one line,1
+dispatch,1
+"/speckit-gaia-spec, thin redirect to the gaia router",1
+data migration,1
+existing scripts,1
+migration notes,1
+e2e tests,1
+integration tests,1
+unit tests,1
+phase 6: theme & polish (week 6-7),1
+phase 5: preview & story features (week 5-6),1
+phase 4: real-time sync foundation (week 4-5),1
+phase 3: prop & extended mentions (week 3-4),1
+phase 2: scene entity integration (week 2-3),1
+phase 1: core autocomplete infrastructure (week 1-2),1
+real-time entity update flow,1
+character autocomplete flow,1
+key rotation triggers (chk004),1
+key version behavior (chk007),1
+offline message queue for groups (chk047),1
+client-side key caching (chk008),1
+orphaned group keys (chk046),1
+partial key distribution failure (chk045),1
+concurrent add/remove operations (chk044),1
+adding user who blocks adder (chk043),1
+edge cases & recovery,1
+owner indicator in member list (chk042),1
+error messages (chk041),1
+add people button visibility (chk040),1
+progress indicator for key distribution (chk039),1
+group info panel content (chk038),1
+system message display formats (chk037),1
+auto-generated group name (chk036),1
+avatar stack display (chk035),1
+ux & ui specifications,1
+owner removal vs leaving consistency (chk034),1
+leave group disabled for owner (chk033),1
+transfer decline (chk032),1
+ownership transfer atomicity (chk031),1
+200-member limit enforcement (chk030),1
+connection requirement for adding (chk029),1
+member management,1
+verification method (chk015),1
+original dm participants (chk014),1
+consistency: dm upgrade vs new member add (chk013),1
+placeholder text (chk012),1
+key version comparison logic (chk011),1
+history restriction,1
+iv generation (chk010),1
+encrypted key format (chk009),1
+endpoints,1
+api specification preview,1
+project structure,1
+user story 5 - copy to clipboard (priority: p2),1
+feature specification: isaac documentation module,1
+user story 4 - reader navigates with polished header/footer (priority: p2),1
+user story 3 - reader uses blog in dark mode (priority: p2),1
+user story 2 - reader browses polished homepage (priority: p1),1
+user story 1 - reader views article with rich markdown (priority: p1),1
+feature specification: blog ui polish,1
+downstream dependents,1
+session 2026-03-20,1
+user story 5 - failure modes and graceful degradation (priority: p3),1
+user story 4 - learning loop and continuous improvement (priority: p3),1
+user story 3 - swarm plugin integration (priority: p2),1
+user story 2 - artifact handoff protocol (priority: p1),1
+user story 1 - feature lifecycle workflow: idea to deployment (priority: p1),1
+feature specification: swarm orchestration,1
+user story 4 - export to latex/tikz (priority: p2),1
+assumptions & dependencies,1
+user story 3 - export to pdf (priority: p1),1
+user story 2 - export to svg (priority: p1),1
+user story 1 - export to png (priority: p1),1
+feature specification: export pipeline,1
+10. open questions,1
+9. out of scope (for this spec),1
+8. acceptance criteria (definition of done for phase 1),1
+7. non-functional requirements,1
+6. functional requirements,1
+5. finding classes (the coherence checks),1
+4. cli surface (contract),1
+3.3 coherencereport (computed),1
+3.1 intentmodel (read from speckit),1
+3. the model (contract),1
+user story 1 - isaac sim documentation (priority: p1),1
+user story 2 - isaac ros documentation (priority: p2),1
+user story 3 - nav2 for humanoids documentation (priority: p3),1
+feature specification: complete config wizard and validation command,1
+user story 3 - display window controls (priority: p3),1
+user story 2 - graceful fallback between display systems (priority: p2),1
+user story 1 - render output to wayland display (priority: p1),1
+feature specification: wayland display driver support,1
+existing functionality preservation,1
+visual consistency,1
+user menu,1
+user story 4 - consistent component styling (priority: p4),1
+user story 3 - responsive mobile layout (priority: p3),1
+user story 2 - user menu with profile and logout (priority: p2),1
+user story 1 - application shell with collapsible sidebar (priority: p1),1
+feature specification: shadcn/ui frontend migration,1
+user story 4 - compact conversation list styling (priority: p2),1
+user story 3 - add timestamps to conversation list (priority: p2),1
+user story 2 - maintain chat input focus (priority: p1),1
+user story 1 - conversation history ordering (priority: p1),1
+feature specification: conversation ux fixes,1
+user story 7 - cost optimization & tracking (priority: p3),1
+user story 6 - experiment tracking with mlflow (priority: p3),1
+user story 5 - multi-agent orchestration with langgraph (priority: p3),1
+user story 4 - final decision & explanation generation (priority: p2),1
+user story 3 - policy compliance via rag (priority: p2),1
+user story 2 - financial risk analysis (priority: p1),1
+user story 1 - document processing & extraction (priority: p1),1
+feature specification: multi-agent ai loan underwriting system,1
+user story 3 - configuration validation with issue summary (priority: p2),1
+user story 2 - configuration validation command (priority: p1),1
+user story 1 - interactive configuration wizard (priority: p1),1
+session 2026-01-31,1
+2. users & primary stories,1
+1. problem & intent,1
+feature: create teacher entity,1
+user story 3 - correct return types from internal functions (priority: p3),1
+user story 1 - type-safe component usage (priority: p1),1
+feature specification: enable strict typescript compliance,1
+sc-005: auth enforcement,1
+sc-004: backup restoration,1
+sc-003: dashboard access,1
+sc-002: terraform reproducibility,1
+sc-001: pipeline executes end-to-end,1
+ec-006: terraform state loss,1
+ec-005: vm disk full,1
+ec-004: tailscale down,1
+ec-003: ghcr rate limiting,1
+ec-002: database migration on deploy,1
+ec-001: deploy during active trade,1
+nfr-005: security,1
+nfr-004: reproducibility,1
+nfr-003: cost,1
+nfr-002: zero-downtime tolerance,1
+nfr-001: deploy speed,1
+fr-009: deploy notifications,1
+fr-008: production docker compose,1
+fr-007: postgresql backup automation,1
+fr-006: dashboard authentication (bearer token),1
+fr-005: vm bootstrap script,1
+fr-004: terraform infrastructure,1
+fr-003: auto-deploy to digitalocean on merge,1
+fr-002: docker build & push to ghcr,1
+fr-001: github actions quality gate,1
+technical constraints & assumptions,1
+finance (fees),1
+user story 2 - library maintainers have confidence in type safety (priority: p2),1
+feature specification: remove vscode quickpick integration,1
+user story 3 - monitor the system end to end (priority: p3),1
+session 2025-10-21,1
+user story 2 - process the document in the background (priority: p2),1
+user story 1 - upload and accept a document (priority: p1),1
+feature specification: asynchronous document processing,1
+out of scope for phase 1,1
+user story 4 - track source updates (priority: p3),1
+user story 3 - pipe prompts to execution tools (priority: p1),1
+user story 2 - bookmark and organize prompts (priority: p2),1
+user story 1 - subscribe and discover prompts (priority: p1),1
+session 2025-12-25,1
+feature specification: pkit phase 1 mvp - pure bookmark manager,1
+user story 4 - ai chat responds via openai agents sdk (priority: p2),1
+user story 3 - dashboard pages are accessible (priority: p1),1
+user story 2 - password verification rejects wrong passwords (priority: p1),1
+user story 1 - database persistence works reliably (priority: p1),1
+feature specification: todo ai chatbot - critical fixes,1
+operating model alignment,1
+approach 1: use discovered schema (recommended),1
+user story 2 - inspect and revoke vaulted consent (priority: p2),1
+user story 1 - grant read sync consent (priority: p1),1
+feature specification: esi token vault sync,1
+user story 4 - seed process provides progress feedback (priority: p3),1
+user story 3 - seed process is idempotent (priority: p2),1
+user story 2 - documents are chunked and embedded correctly (priority: p1),1
+user story 1 - categories and documents are pre-loaded on first run (priority: p1),1
+feature specification: legislation seed data pipeline,1
+user story 4 - clean codebase without broken functionality (priority: p3),1
+user story 3 - works from both claude code cli and vscode extension (priority: p2),1
+user story 2 - conflict resolution with git markers (priority: p2),1
+user story 1 - claude code execution with summary approval (priority: p1),1
+documentation requirements,1
+compatibility,1
+architecture principles,1
+feature specification: shopping cart core behaviors,1
+user story 3 - import existing user (priority: p2),1
+user story 2 - update user attributes (priority: p2),1
+user story 1 - create bcm user for kubernetes administration (priority: p1),1
+feature specification: bcm user resource (bcm_cmuser_user),1
+user story 2 - session summary shows again count (priority: p2),1
+user story 1 - grade a card as 'again' during study (priority: p1),1
+feature specification: add 'again' grade back to sm-2 grading ui,1
+secondary feature: hidden reading handling,1
+secondary feature: hidden reading visibility control,1
+session 2025-10-07,1
+feature specification: hidden readings for better graphs,1
+user story 3 - save for later (priority: p3),1
+user story 2 - merge duplicate add-to-cart items (priority: p2),1
+user story 1 - update item quantity (priority: p1),1
+session 2026-01-12,1
+reliability,1
+c-005: metadata refresh strategy,1
+c-004: runrecord lacks worktree branch field,1
+c-002: health status data source,1
+c-001: logo animation frame definition,1
+user story 4 - no_color and accessibility compliance (priority: p3),1
+user story 3 - dynamic branch display on pipeline selection (priority: p2),1
+user story 2 - animated logo during pipeline execution (priority: p2),1
+user story 1 - static header with project metadata (priority: p1),1
+feature specification: tui header bar with animated logo and project metadata,1
+user story 6 - search tasks by keywords (priority: p2),1
+user story 5 - manage subtasks (priority: p3),1
+user story 4 - assign priority levels (priority: p2),1
+user story 3 - remove tasks (priority: p2),1
+user story 2 - mark tasks as complete (priority: p1),1
+user story 4 - delete user (priority: p2),1
+user story 5 - drift detection (priority: p3),1
+crud operations,1
+data handling,1
+go standards,1
+technical constraints *(from constitution)*,1
+user story 4 - query cluster services info (priority: p3),1
+user story 3 - control homeassistant devices (priority: p2),1
+user story 2 - health check and service discovery (priority: p1),1
+user story 1 - query homeassistant device status (priority: p1),1
+feature specification: home lab api service,1
+deferred scope (post-mvp),1
+user story 1 - navigate a configured star system (priority: p1),1
+session 2026-04-25,1
+feature specification: modular astronomical exploration engine (mvp),1
+verify user creation via data source,1
+create user for kubernetes administration,1
+integration with existing resources,1
+user with full configuration,1
+basic user creation,1
+example usage,1
+test configuration pattern,1
+acceptance tests (modern patterns - terraform-plugin-testing v1.13.3+),1
+computed attributes,1
+optional attributes,1
+required attributes,1
+resource schema,1
+field mapping (terraform snake_case to bcm camelcase),1
+user entity structure (from cmuser.getusers response),1
+api methods (based on existing data source research),1
+bcm api contract,1
+state management,1
+validation,1
+user story 1 - add and view tasks (priority: p1),1
+feature specification: task management system,1
+user story 1 - resolve build failure (priority: p1),1
+"user story 5 - operational polish: project management, cost visibility, jobs tray, settings (priority: p5)",1
+user story 3 - train and use a custom avatar (priority: p3),1
+user story 2 - train and use a custom professional voice clone (priority: p2),1
+"user story 1 - end-to-end avatar video from prompt, using stock voice and stock avatar (priority: p1)",1
+about this document,1
+done signal,1
+implementation checklist,1
+risks & mitigations,1
+integration tests verify rule evaluation sequences,1
+all tests pass including trade manager unit tests,1
+persistence & recovery,1
+price feed integration,1
+state machine,1
+service interaction,1
+key files,1
+trade manager rule evaluation (per tick),1
+[async_trait],1
+exchangeapi trait,1
+managed position (postgresql),1
+ext-09: backend trade management engine,1
+user story 5 - switch between light and dark mode (priority: p5),1
+user story 4 - install application on mobile device (priority: p4),1
+user story 3 - view rentals and process rental transactions (priority: p3),1
+user story 2 - view and search customers (priority: p2),1
+user story 1 - browse and search film catalog (priority: p1),1
+feature specification: react frontend scaffold,1
+feature: add teacher relationship to course entity,1
+session 2026-01-24,1
+session 2026-04-15,1
+security & compliance,1
+"user story 4 - compose a branded final video with intro, outro, and overlays (priority: p4)",1
+specification: quota forecasting & smart throttling,1
+feature specification: fix-naive-ui-type-error,1
+1. executive summary,1
+scope inventory & out-of-scope,1
+user story 1 - eliminate enumeration/type duplication (priority: p1),1
+feature specification: shared common package refactoring,1
+multi-tenancy scope,1
+feature specification: examination & result management module,1
+recovery strategies,1
+failure modes,1
+clarify cycle 3: edge case & failure analysis,1
+dependency analysis,1
+new test files,1
+existing components to modify,1
+new components required,1
+clarify cycle 2: component impact analysis,1
+ambiguities identified,1
+clarify cycle 1: ambiguity search,1
+7. references,1
+6. open questions,1
+5. out of scope (v0.2.0),1
+4.3 observability,1
+4.2 reliability,1
+4.1 performance,1
+4. non-functional requirements,1
+3. acceptance scenarios (bdd),1
+us-004: request classification,1
+us-003: proactive quota alerts,1
+us-002: efficient background processing,1
+us-001: human request priority,1
+2. user stories,1
+core principle,1
+approach 2: remove raidconf from current tests,1
+feature specification: add midnight adapter,1
+solution design,1
+manifestmanager.psm1,1
+workflow 5: first-time manifest generation,1
+workflow 4: rollback,1
+workflow 3: check-only mode,1
+workflow 2: update with conflicts (flow a),1
+workflow 1: standard update (no conflicts),1
+core workflows,1
+return values,1
+parameters,1
+command signature,1
+command interface,1
+file state object (internal),1
+manifest file (`.specify/manifest.json`),1
+technical specification,1
+us-3: intelligent conflict resolution,1
+us-2: version awareness and tracking,1
+us-1: safe update with customizations,1
+specification: speckit safe update claude code skill,1
+plan (inline),1
+what,1
+why,1
+spec: tts pause / resume,1
+scope adjustment (mvp catalog),1
+user story 3 - view/copy generated code (react or react native) (priority: p3),1
+"user story 2 - select, edit, and delete components (priority: p2)",1
+user story 1 - build page layout via drag-and-drop (priority: p1),1
+feature specification: drag-and-drop ui builder,1
+frontend behavior,1
+backend behavior,1
+inherited constraints,1
+module specifications,1
+returns: pscustomobject or $null if not found,1
+returns: backup path string,1
+validates schema version,1
+compute sha-256 hash,1
+remove bom if present,1
+trim trailing whitespace from each line,1
+read file as bytes to handle encoding correctly,1
+scans .claude/commands/ for files not in $officialcommands,1
+returns: string[] of custom command filenames,1
+ignores bom,1
+returns: sha-256 hash string,1
+uses normalized hash comparison,1
+returns: bool,1
+compares manifest hashes vs current hashes vs upstream hashes,1
+returns: filestate[] for all tracked files,1
+"determines: iscustomized, hasupstreamchanges, isconflict",1
+computes current normalized hash,1
+returns: filestate object,1
+conflictdetector.psm1,1
+caches result for performance,1
+returns: string[],1
+fetches list of official commands from github release,1
+used when official speckit command is removed upstream,1
+removes entry from tracked_files,1
+adds new entry to tracked_files,1
+preserves tracked_files and custom_files,1
+updates speckit_version and last_updated,1
+sets customized=$assumeallcustomized,1
+generates hashes for all files,1
+scans .specify/ and .claude/commands/,1
+creates new manifest.json,1
+throws if corrupted,1
+why this feature exists now,1
+failure statistics,1
+user story 3 - handle operational edge conditions reliably (priority: p3),1
+user story 2 - track tournament progress publicly (priority: p2),1
+user story 3 - file viewer persistence on first session (priority: p1),1
+user story 2 - browser zoom persistence on first session (priority: p1),1
+user story 1 - browser url persistence on first session (priority: p1),1
+feature specification: fix browser and file viewer first-session persistence,1
+session 2026-03-01,1
+user story 3 - validate schema with real objects (priority: p2),1
+user story 2 - connect to production wiki output (priority: p1),1
+user story 1 - define canonical metadata schema (priority: p1),1
+feature specification: integrate trading platform knowledge,1
+user story 3 - ml/dl refinement with expert annotations (priority: p3),1
+user story 2 - expert visual annotation (priority: p2),1
+user story 1 - automated feature engineering & gis layer preparation (priority: p1),1
+feature specification: human-in-the-loop habitat mapping,1
+measurement approach,1
+user story 5 - advanced dom generation (priority: p5),1
+user story 4 - quick actions and side panel integration (priority: p4),1
+user story 3 - data persistence plugin (priority: p3),1
+user story 2 - interactive plugin with ui actions (priority: p2),1
+user story 1 - basic plugin creation (priority: p1),1
+feature specification: plugin example implementations,1
+7. out of scope,1
+admesh-domains,1
+chilmesh,1
+5. cross-repo integration,1
+4. convergence risk and mitigation,1
+3. proposed fix,1
+2. root cause,1
+user story 4 - farmer views full credit history with bar chart (priority: p2),1
+user story 3 - farmer views credit history preview on home screen (priority: p3),1
+user story 4 - consistent behavior with notes and draw windows (priority: p2),1
+feature 018: global requirement id migration,1
+objective,1
+feature specification: close structural test coverage gaps,1
+user story 1 - run a tournament end-to-end (priority: p1),1
+feature specification: chess tournament api,1
+user story 3 - the cheap path is opt-in and safe to fail (priority: p2),1
+user story 2 - enriched skills are equivalent to today (priority: p1),1
+user story 1 - re-enriching the corpus is cheap enough to run routinely (priority: p1),1
+feature specification: enrichment cost reduction,1
+user story 6 - maintainer validates mcp tool routing (priority: p3),1
+user story 5 - maintainer upgrades llm provider sdk without silent breakage (priority: p3),1
+user story 4 - contributor changes configuration without breaking deployments (priority: p2),1
+user story 3 - maintainer trusts recipe pipeline end-to-end (priority: p2),1
+user story 2 - contributor verifies safety boundaries (priority: p1),1
+user story 1 - maintainer validates orchestration regressions (priority: p1),1
+delphi panel conditions (2026-02-25),1
+user story 3 - custom data patterns (priority: p3),1
+fr-018-001: feature-scoped id scheme,1
+user story 2 - structured dataset generation (priority: p2),1
+user story 1 - basic data generation (priority: p1),1
+feature specification: fake data generation mcp server,1
+9. cierre registrado,1
+2. estado real actual,1
+spec 298 - datawindow sql lineage read only (b253),1
+scenario 3: administrative or operational flow,1
+scenario 2: error or edge-case handling,1
+scenario 1: primary happy-path flow,1
+definitions,1
+fr-018-004: tooling integration,1
+fr-018-003: ci validation,1
+fr-018-002: retroactive migration,1
+backupmanager.psm1,1
+creates timestamped directory in .specify/backups/,1
+user story 1 - farmer views ctt balance on home screen (priority: p1),1
+display results,1
+6. check internet connectivity,1
+5. check if vscode is installed (for diff/merge),1
+non-critical checks (warnings only),1
+4. check git working directory state,1
+3. check write permissions,1
+2. check if .specify/ directory exists,1
+1. check if git is installed,1
+critical checks (must pass),1
+prerequisite validation,1
+claude invokes /speckit.constitution with context about what changed,1
+"claude->>user: constitution template updated, reviewing changes...",1
+orchestrator->>claude: please invoke /speckit.constitution,1
+claude->>orchestrator: constitution needs update,1
+"todo: in full claude code integration, this would be:",1
+"for now, we'll provide instructions to the user:",1
+constitution updates intelligently.,1
+the /speckit.constitution command to guide the user through merging,1
+note to claude code: this is where claude should automatically invoke,1
+check if constitution template changed between versions,1
+constitution update integration,1
+cleanup temp files,1
+copy result back to original location,1
+open vscode merge editor,1
+write files,1
+create merge files,1
+create temporary merge directory,1
+"add to ""unresolved conflicts"" list for final summary",1
+skip,1
+use new version,1
+7. check disk space,1
+success summary output,1
+copies .specify/ and .claude/ recursively,1
+testing specification,1
+readme.md structure,1
+repository setup,1
+installation and distribution,1
+context detection test,1
+backup retention test,1
+error handling test,1
+rollback test,1
+custom commands test,1
+conflict resolution test,1
+standard update test,1
+fresh project test,1
+installation test,1
+manual test checklist,1
+verify content restored,1
+update should fail and rollback,1
+force a failure during update,1
+check-only should report conflict,1
+customize a file that will conflict,1
+verify manifest updated,1
+run actual update,1
+run update in check-only mode first,1
+mock github api,1
+initialize git repo for testing,1
+set up test environment with mocked github api,1
+integration test example,1
+return mock zip file bytes,1
+mock github api responses,1
+unit test examples,1
+test framework,1
+no action needed (file already has user's version),1
+keep my version,1
+open merge editor,1
+flow a: ask user which conflict to review (one at a time),1
+"checks: $env:vscode_pid, $env:term_program",1
+returns: 'vscode-extension' | 'vscode-terminal' | 'standalone-terminal',1
+vscodeintegration.psm1,1
+rate limit exceeded,1
+example response structure,1
+warns if close to limit,1
+endpoint: get /rate_limit,1
+returns: pscustomobject with rate limit status,1
+downloads and extracts templates for claude code agent,1
+"filters for agent-specific assets (e.g., ""claude-templates.zip"")",1
+returns: pscustomobject[] of release assets (zip files),1
+endpoint: get /repos/github/spec-kit/releases/tags/$version,1
+returns: pscustomobject for specific version,1
+handles rate limiting (60 req/hour),1
+endpoint: get /repos/github/spec-kit/releases/latest,1
+returns: pscustomobject with release info,1
+githubapiclient.psm1,1
+logs reason for rollback,1
+restores from backup without user interaction,1
+called on update failure,1
+if -whatif: shows what would be deleted without deleting,1
+keeps $keepcount newest backups,1
+returns: string[] of backups to delete,1
+sorted by timestamp (newest first),1
+returns: pscustomobject[] with backup metadata,1
+updates manifest.json,1
+overwrites current state,1
+restores all files from backup,1
+updates manifest.json backup_history,1
+in vscode: uses claude code quick pick (via claude orchestration),1
+in terminal: falls back to numbered menu with read-host,1
+returns: string or string[] (if multiselect),1
+4. fetch target version info,1
+conflict resolution (flow a),1
+automatic rollback on failure,1
+15. show success summary,1
+14. cleanup old backups,1
+13. update manifest,1
+12. update constitution via /speckit.constitution,1
+11. handle conflicts (flow a: one at a time),1
+10. apply updates (fail-fast with rollback),1
+9. download target templates,1
+8. create backup (unless --no-backup),1
+7. show update summary and get confirmation,1
+6. check-only mode: show report and exit,1
+5. analyze file states,1
+3. load or create manifest,1
+"executes: code --diff ""$leftpath"" ""$rightpath""",1
+2. handle rollback if requested,1
+1. validate prerequisites,1
+main execution flow,1
+import modules,1
+requires -version 7.0,1
+update orchestrator (main script),1
+running inside vscode,1
+in terminal: uses write-host with color coding,1
+in vscode: could integrate with extension notifications,1
+returns: bool (success/failure),1
+blocks until merge complete,1
+"executes: code --merge ""$basepath"" ""$currentpath"" ""$incomingpath"" ""$resultpath""",1
+works from any context if vscode is installed,1
+user story 2 - farmer views land parcel list and audit status (priority: p2),1
+feature specification: dashboard module,1
+raidconf field,1
+user story 5 - query graph state (priority: p2),1
+user story 3 - track effect creation and execution (priority: p1),1
+user story 2 - track memo creation and evaluation (priority: p1),1
+user story 1 - track signal creation and updates (priority: p1),1
+feature specification: core instrumentation layer,1
+user story 2 - schema regression detection (priority: p2),1
+user story 1 - schema validation on commit (priority: p1),1
+hypotheses,1
+feature specification: schema validation tests,1
+session 2026-01-22 - ci/cd integration implementation,1
+session 2026-01-21,1
+user story 6 - regression detection (priority: p3),1
+user story 5 - ground truth management (priority: p2),1
+user story 4 - citation quality validation (priority: p2),1
+user story 3.1 - ci/cd pipeline integration (priority: p1) **[new - session 2026-01-22]**,1
+user story 3 - reproducible test execution (priority: p1),1
+user story 2 - performance benchmark (priority: p1),1
+user story 1 - core accuracy benchmark (priority: p1),1
+feature specification: llm benchmark test suite,1
+feature specification: wire webchat end-to-end demo,1
+user story 7 - quality-gate guard before any behavioral default change (priority: p3),1
+user story 6 - output schema and downstream contracts unchanged (priority: p2),1
+user story 5 - default cpu profile and ci without gpu stay safe (priority: p2),1
+user story 4 - skip-fallback behavior for ocr-only `sufficient` runs (priority: p1),1
+user story 3 - gate decision and signal set are visible in operator-facing output (priority: p1),1
+user story 2 - three-state early-sufficiency gate decision (priority: p1),1
+user story 1 - deterministic vendor-identity evidence signals derived from `preprocess_output.json` (priority: p1),1
+session 2026-05-16,1
+session 2026-05-14,1
+feature specification: deterministic vendor-identity signals and early accept gate,1
+user story 4 - subscribe to reactivity events (priority: p2),1
+reactivitytracker core,1
+user story 6 - pdf preview (priority: p2),1
+instrumented primitives,1
+user story 4 - cover page creation (priority: p3),1
+user story 3 - theme selection and application (priority: p2),1
+user story 2 - basic markdown editing and pdf export (priority: p1),1
+user story 1 - project selection and creation (priority: p1),1
+session 2025-11-07,1
+feature specification: markdown to pdf export,1
+answer log,1
+interview,1
+session 2026-02-24,1
+user story 5 - future oauth sign-in (priority: p3),1
+user story 4 - access protected pages (priority: p1),1
+user story 3 - sign out (priority: p1),1
+user story 2 - sign in with email and password (priority: p1),1
+user story 1 - register a new account (priority: p1),1
+feature specification: user authentication,1
+session 2026-05-21,1
+user story 5 - powershell parity for integration coverage validation (priority: p3),1
+user story 4 - extended traceability matrix with architecture layer (priority: p2),1
+user story 3 - validate architecture-level bidirectional coverage (priority: p1),1
+user story 2 - generate iso 29119-4 integration test plan (priority: p1),1
+user story 1 - generate 42010/4+1 architecture design (priority: p1),1
+governing standards,1
+user story 3 - deeply nested recursive structures (priority: p3),1
+user story 2 - self-recursive record type (priority: p2),1
+user story 1 - self-recursive discriminated union (priority: p1),1
+feature specification: recursive type schema generation,1
+edge data,1
+node data,1
+event system,1
+user story 3 - laser trail never persists to canvas (priority: p1),1
+user story 2 - laser tool accessible via toolbar (priority: p2),1
+user story 1 - draw laser trail while moving mouse (priority: p1),1
+"feature specification: laser pointer (local, transient)",1
+user story 5 - identify technical debt and obsolete code (priority: p5),1
+user story 4 - assess security posture (priority: p4),1
+user story 3 - review technology stack (priority: p3),1
+user story 2 - understand error handling patterns (priority: p2),1
+user story 1 - view complete project status (priority: p1),1
+feature specification: project status overview document,1
+decision log *(mandatory)*,1
+validation plan *(mandatory)*,1
+catalog / provider scope,1
+shared contract alignment *(mandatory)*,1
+user story 3 - fail explicitly on contract incompatibility (priority: p2),1
+user story 2 - integrate canon refs into assurance and governed stage flow (priority: p1),1
+user story 1 - use stable project memory without treating pending output as truth (priority: p1),1
+governance context *(mandatory)*,1
+feature specification: project memory delivery integration,1
+user story 4 - connection sensitivity (priority: p2),1
+user story 3 - replay mode exclusion (priority: p2),1
+user story 2 - immediate hiding in garage (priority: p1),1
+user story 1 - active racing visibility (priority: p1),1
+feature specification: adaptive dashboard visibility (on-track only),1
+user story 3 - search rules by keyword (priority: p3),1
+user story 2 - filter rules by category or rule set (priority: p2),1
+user story 1 - browse all available rector rules (priority: p1),1
+session 2025-10-23,1
+feature specification: list available rector rules,1
+user story 3 - daemon ignores incomplete or corrupt credential directories (priority: p3),1
+user story 2 - re-enroll an existing project on a running node (priority: p2),1
+user story 1 - enroll a new project on a running node (priority: p1),1
+session 2026-02-22,1
+feature specification: repository file tree right-rail panel,1
+user story 1 - browse the connected repository structure (priority: p1),1
+user story 2 - see which files the run has touched (priority: p2),1
+user story 3 - public app admin removal (priority: p1),1
+`createdirector(backend: backendconfig): proxyrequestcallback`,1
+`initializeproxies(config: config): proxyinstances`,1
+actual behavior,1
+user story 4 - single-level highlighting fix (priority: p2),1
+user story 3 - per-level highlighting in layered mode (priority: p2),1
+user story 2 - higher-level layer chord sustain (priority: p1),1
+user story 1 - unified playback timeline (priority: p1),1
+session 2026-04-29,1
+feature specification: layering timeline sync & highlighting fix,1
+user story 7 - big e-commerce operations console (priority: p1),1
+user story 6 - admin role lifecycle and bootstrap (priority: p1),1
+user story 5 - admin hosting and release separation (priority: p2),1
+user story 4 - firebase-enforced authorization (priority: p1),1
+user story 2 - role-based admin operations (priority: p1),1
+user story 3 - filter the tree by selected agent activity (priority: p3),1
+user story 1 - secure admin entry (priority: p1),1
+feature specification: olmeg connect admin web console,1
+session 2024-11-16,1
+session 2026-04-20,1
+status: ready for `/speckit.plan`,1
+user story 3 - use encoding choice consistently (priority: p3),1
+user story 2 - get clear failure behavior (priority: p2),1
+user story 1 - choose message encoding (priority: p1),1
+feature specification: support avro encoding,1
+constitution-derived requirements *(mandatory)*,1
+ux states,1
+approval and safety impact,1
+architecture and boundaries,1
+user story 5 - custom theme creation (priority: p4),1
+user story 7 - project save and load (priority: p2),1
+user story 4 - ui dashboard (priority: p2),1
+entidad: strategyrecommendation,1
+entidad: asset (activo financiero),1
+entidades clave (modelo de datos),1
+rnf-004: equipo desacoplado de frontend y broker,1
+rnf-003: estrategias con contratos claros entrada/salida,1
+"rnf-002: core explicable, auditable, reproducible",1
+"rnf-001: ia no ejecuta, asiste",1
+requisitos no-funcionales expandidos (preservando canon diana),1
+rf-005: salidas estructuradas para consumo multi-equipo,1
+rf-003: familia de estrategias de opciones base,1
+rf-002: perfil fundamental de viabilidad,1
+requisitos funcionales expandidos (preservando canon diana),1
+requisitos *(mandatory)*,1
+user story 6: integrarse con oracle ia (claude api) para explicabilidad (priority: p2),1
+user story 5: consumir salidas estructuradas desde otros equipos (priority: p2),1
+user story 3: chat ia explica fundamentos y decisiones (priority: p1),1
+user story 2: seleccionar estrategia de opciones apropiada (priority: p1),1
+files to modify,1
+"2) simple route migrations (fr-2, fr-3, fr-4, fr-5)",1
+1) decoupled create_trade (fr-1),1
+constraint: behavioral equivalence,1
+specification: actor route migration,1
+user story 5 - automated clean up of test workspaces (priority: p2),1
+user story 4 - workspace context propagation to llm agents (priority: p1),1
+user story 3 - existing workspace last-session restore & session list (priority: p2),1
+user story 2 - toggle mcp tools inside active workspace session (priority: p1),1
+user story 1 - create named workspace & auto-start chatting (priority: p1),1
+feature specification: workspace mcp & session isolation,1
+user story 1 - click any wiki link and navigate reliably (priority: p1),1
+feature specification: wiki link navigation fix,1
+entidad: fundamentalanalysis,1
+entidad: chatmessage,1
+user story 1 - ver el estado real de la partida al ingresar (priority: p1),1
+arquitectura de alto nivel,1
+user story 3 - persistent data storage (priority: p1),1
+user story 2 - keyword search & context extraction (priority: p1),1
+user story 1 - daily automated monitoring (priority: p1),1
+feature specification: automated daily dou monitor (mvp),1
+feature specification: mvp demo polish,1
+feature specification: hub app content management and approval system,1
+user story 4 - document validation state (priority: p3),1
+user story 3 - run baseline validation (priority: p2),1
+user story 2 - fix target repo branch sync (priority: p1),1
+user story 1 - merge pending template changes (priority: p1),1
+feature specification: validation baseline establishment,1
+siguientes pasos,1
+trazabilidad al canon diana,1
+fase 1: mvp - core fundamental + estrategias base (semanas 1-4),1
+riesgo 4: cumplimiento regulatorio y liability,1
+riesgo 3: alucinaciones del chat ia (claude api),1
+riesgo 2: volatilidad extrema o cambios abruptos,1
+riesgos y mitigaciones,1
+csf-9: disponibilidad y confiabilidad,1
+csf-8: performance operacional,1
+csf-7: auditabilidad integral,1
+csf-6: explicabilidad completa,1
+csf-5: salidas consumibles por speckit sin perder canon global,1
+csf-2: estrategias de opciones generan escenarios claros de riesgo/recompensa,1
+csf-1: core fundamental produce evaluaciones coherentes y trazables,1
+dependencias inter-equipo,1
+flujo 3: chat ia explicativo,1
+flujos de datos principales,1
+componentes principales,1
+inter-service context,1
+"feature specification: file read, download url & delete apis",1
+constraints & assumptions,1
+directory structure,1
+functional,1
+feature specification: solo-project calibration brackets,1
+8. riesgos y notas,1
+7. criterios de aceptacion,1
+6. requisitos,1
+2. problema,1
+spec 218 - project routing invariants closure (b141a/b141),1
+user story 4 - graceful handling of missing os information (priority: p4),1
+user story 3 - platform-specific dotfile sources (priority: p3),1
+user story 2 - architecture-aware github release downloads (priority: p2),1
+user story 1 - portable apt repository configuration (priority: p1),1
+feature specification: os release variable substitution,1
+spec: visual parity round2,1
+safety and provenance requirements *(mandatory for this repository)*,1
+user story 3 - produce a review report for librarian queries (priority: p3),1
+user story 2 - inspect staging versus vault coverage (priority: p2),1
+user story 1 - ask where knowledge exists (priority: p1),1
+feature specification: vault-aware read-only librarian,1
+user story 2 - real-time updates (priority: p2),1
+user story 1 - panel survives tab idle (priority: p1),1
+feature specification: push-driven panel updates,1
+user story 3 - keep required current text (priority: p3),1
+user story 2 - match the reference design direction (priority: p2),1
+user story 1 - view a fullscreen hero (priority: p1),1
+session 2026-06-17,1
+feature specification: update hero page,1
+feature specification: joplin mcp server,1
+user story 3 - ver resultado al finalizar la partida (priority: p2),1
+user story 2 - recibir actualizaciones de partida en tiempo real (priority: p1),1
+non-functional,1
+0013-role-management - specification,1
+business context,1
+us-3: start and stop the service (priority: p1),1
+dependencies (api layer only),1
+technical approach,1
+nfr-004: security,1
+nfr-003: reliability,1
+nfr-002: privacy,1
+nfr-001: performance,1
+fr-006: error handling,1
+fr-005: temporary file management,1
+fr-004: request queuing,1
+fr-003: service lifecycle,1
+fr-002: health endpoint,1
+fr-001: transcription endpoint,1
+us-4: handle concurrent requests (priority: p2),1
+us-2: check service health (priority: p1),1
+get /api/roles,1
+us-1: submit audio for transcription (priority: p1),1
+feature: local api service,1
+session 2026-04-16,1
+feature specification: case compass,1
+user story 4 - accessible and responsive interface (priority: p4),1
+user story 3 - view structured tool results (priority: p3),1
+user story 2 - view conversation history (priority: p2),1
+user story 1 - send a message and receive a response (priority: p1),1
+feature specification: react personal assistant web app,1
+database impact,1
+post /api/roles/{id}/permissions,1
+post /api/roles,1
+get /api/roles/{id},1
+speckit safe update - claude code skill,1
+installation,1
+from github,1
+template edge cases,1
+ansi parser edge cases,1
+html parser edge cases,1
+user story 8 - flexible api input (priority: p2),1
+user story 7 - pygments token conversion (priority: p3),1
+user story 6 - formatted text merging (priority: p2),1
+user story 5 - template interpolation (priority: p2),1
+user story 4 - fragment list utilities (priority: p2),1
+user story 3 - ansi escape sequence parsing (priority: p1),1
+user story 2 - html-like markup parsing (priority: p1),1
+user story 1 - plain text to styled text conversion (priority: p1),1
+python api mapping *(reference)*,1
+feature specification: formatted text system,1
+feature specification: product spec/status validation semantics and integration tests,1
+user story 6 - auto-stop when opportunity disappears (priority: p3),1
+user story 5 - view tracking history and details (priority: p2),1
+user story 4 - stop tracking manually (priority: p2),1
+user story 3 - record settlement snapshots automatically (priority: p1),1
+user story 2 - view active trackings and cumulative returns (priority: p1),1
+user story 1 - start tracking an arbitrage opportunity (priority: p1),1
+feature specification: simulated apy tracking,1
+user story 4 - consulter la liste du personnel (priority: p2),1
+user story 1 - enregistrer un nouveau membre du personnel (priority: p1),1
+feature specification: ajouter du personnel,1
+constitution check (mandatory),1
+user story 8 - adjust commit history depth (priority: p3),1
+user story 7 - override model selection (priority: p3),1
+user story 6 - global configuration (priority: p3),1
+user story 5 - repository-level instructions (priority: p3),1
+user story 4 - customize message format style (priority: p2),1
+fragment utility edge cases,1
+conversion/merge edge cases,1
+user story 4 - update task details (priority: p2),1
+core types (fr-001 to fr-006),1
+user story 2 - view all tasks (priority: p1),1
+user story 1 - add new task (priority: p1),1
+notes for claude code,1
+feature: mark task complete / incomplete,1
+feature: delete task,1
+feature: update task,1
+feature: view task list,1
+feature: add task,1
+feature specification: todo cli application,1
+user story 2 - document input schemas for all built-in capabilities (priority: p1),1
+user story 1 - complete tool definitions in ai prompt (priority: p1),1
+session 2026-02-26,1
+feature specification: uruk tool context definitions,1
+design decisions,1
+style string interpretation,1
+consumers,1
+downstream integration *(informational)*,1
+test mapping to python,1
+functional criteria,1
+performance criteria,1
+thread safety,1
+constants and special values,1
+anyformattedtext union type (fr-032 to fr-034),1
+pygmentstokens (fr-031),1
+merge and conversion (fr-028 to fr-030),1
+template (fr-027),1
+fragment utilities (fr-022 to fr-026),1
+ansi parser (fr-013 to fr-021),1
+html parser (fr-007 to fr-012),1
+user story 3 - copy message to clipboard (priority: p2),1
+user story 2 - influence message with runtime hints (priority: p2),1
+user story 1 - generate basic commit message (priority: p1),1
+feature specification: llm-powered commit message generator,1
+quick spec: create tasks from todo folder,1
+user story 6 - translations and i18n language management (priority: p3),1
+"user story 5 - settings (user, group, and site defaults) (priority: p2)",1
+user story 4 - admin dashboard (priority: p2),1
+user story 3 - audit and activity logs (priority: p2),1
+user story 2 - user management crud (priority: p1),1
+user story 1 - role and permission management (priority: p1),1
+feature specification: initial project setup,1
+session 2026-03-24 (second),1
+session 2026-03-28,1
+session 2026-03-27,1
+session 2026-03-26,1
+session 2026-03-24,1
+session 2026-03-23,1
+session 2026-03-18,1
+"architecture: `skillsmiddleware` lifecycle, shared graph, and per-invoke `files` (fr-015 / fr-020)",1
+supervisor runtime reference (caipe platform engineer),1
+"user story 4 - try skills gateway, external clients, and guided setup (priority: p1)",1
+user story 3 - add skill hubs from external sources (e.g. github) (priority: p2),1
+user story 2 - /skills in chat to show available skills (priority: p1),1
+user story 1 - single source of skills for ui and assistant (priority: p1),1
+"feature specification: integrated skills with single source, chat commands, and skill hubs",1
+affected ui locations,1
+user story 3 - select image in loop and break conditions (priority: p2),1
+user story 2 - select image in sequence step conditions (priority: p1),1
+user story 1 - select image via dropdown in command form (priority: p1),1
+feature specification: image selector dropdown,1
+user story 4 - prompt tuning documentation (priority: p3),1
+user story 3 - format reinforcement in follow-up (priority: p2),1
+workflow type,1
+task scope,1
+files to read,1
+user story 3 - administrator manages the car fleet (priority: p2),1
+pr template,1
+verification requirements,1
+pr size limits,1
+development process constraints,1
+user story 4 - centralized logging (priority: p2),1
+user story 3 - static asset storage (priority: p2),1
+user story 2 - secure network access (priority: p1),1
+user story 1 - deploy api service to aws (priority: p1),1
+session 2026-02-01,1
+feature specification: aws api infrastructure,1
+access scope of existing operations,1
+account & profile,1
+authentication,1
+user story 2 - authenticated customer rents and returns cars (priority: p1),1
+tasks found,1
+user story 1 - sign up and sign in with a google account (priority: p1),1
+feature specification: user authentication & authorization,1
+user story 2 - administrar empleados como superusuario/admin (priority: p1),1
+session 2026-03-13,1
+feature specification: frontend crud de empleados con login,1
+implementation notes & env / debug policy _(supporting information)_,1
+session 2025-12-12,1
+session 2025-12-11,1
+user story 3 - validate model performance and generate publication-quality visualizations (priority: p3),1
+user story 2 - compute molecular flexibility descriptors and correlate with permeability (priority: p2),1
+user story 1 - retrieve and preprocess caco-2 permeability dataset (priority: p1),1
+feature specification: exploring the correlation between molecular flexibility and drug transport across cell membranes,1
+change details,1
+user story 3 - mark task complete/incomplete (priority: p1),1
+user story 5 - delete task (priority: p2),1
+navigate to claude code skills directory,1
+user story 4 - atualizar status da entrega (priority: p1),1
+user story 2 - abrir rota no google maps (priority: p1),1
+user story 1 - visualizar detalhes da entrega (priority: p1),1
+user story 5 - observe device status remotely (priority: p3),1
+user story 4 - full expressive control surface over the network (priority: p2),1
+user story 3 - discover and connect to the device easily (priority: p2),1
+user story 2 - resilient connection that survives interruptions (priority: p1),1
+user story 1 - drive emotions in real time from a controller machine (priority: p1),1
+session 2026-05-31,1
+feature specification: esp32 network control service,1
+user story 3 - extract 2d slices (priority: p3),1
+user story 2 - inspect phantom components (priority: p2),1
+user story 1 - generate standard phantom (priority: p1),1
+feature specification: forbild phantom package,1
+research findings summary *(context for implementation)*,1
+session 2025-10-08,1
+feature specification: async sqlalchemy support via pgwire,1
+dependencies & assumptions (optional),1
+user story 5 - test rpc connectivity (priority: p5),1
+"user story 4 - customize write function form, execute, and export (priority: p4)",1
+user story 3 - automatic simple view rendering (priority: p3),1
+user story 2 - load a midnight contract into the builder (priority: p2),1
+user story 1 - connect midnight wallet and show account (priority: p1),1
+user story 3 - generar conocimiento para escrituras futuras (priority: p3),1
+user story 2 - procesar documentos a markdown y chunks (priority: p2),1
+user story 1 - subir y catalogar documentos legales (priority: p1),1
+feature specification: laboratorio de escrituras,1
+security & privacy,1
+responsive behavior,1
+input area,1
+status management,1
+feature specification: live fasting timer,1
+feature specification: view plan and tasks documentation,1
+user story 1 - in-app live timer display (priority: p1),1
+key schema differences from failed attempts,1
+discovery,1
+root cause analysis,1
+issue reference,1
+feature specification: bcm xml schema for disksetup and raidconf tests,1
+screen progression,1
+decision analysis,1
+user interface flow,1
+user story 4 - open file with application picker (priority: p4),1
+user story 3 - delete associated file (priority: p3),1
+user story 2 - reveal file in system explorer (priority: p2),1
+user story 1 - open associated file (priority: p1),1
+feature specification: wire up file actions in associated files dropdown,1
+known limitations,1
+json api format,1
+technical notes,1
+nfr-3: privacy,1
+nfr-2: performance,1
+nfr-1: api compatibility,1
+fr-3: adguard dns family,1
+fr-2: adguard dns non-filtering,1
+fr-1: adguard dns default,1
+solution,1
+specification: add adguard dns provider support,1
+explicitly not included,1
+dependencies *(mandatory)*,1
+assumptions *(mandatory)*,1
+user story 3 - timer status at page load (priority: p2),1
+user story 2 - timer auto-stop on fast break (priority: p1),1
+message display,1
+chat panel,1
+chatbot button,1
+ui/ux requirements,1
+general,1
+pending transfer management,1
+user story 5 - handle network errors (priority: p2),1
+user story 4 - view pending transfer details (priority: p2),1
+user story 3 - view ownership status (priority: p1),1
+user story 2 - accept pending ownership transfer (priority: p1),1
+user story 1 - initiate ownership transfer (two-step) (priority: p1),1
+existing infrastructure (role manager),1
+two-step vs single-step ownership transfer,1
+context & background,1
+session 2024-12-14,1
+feature specification: contract ownership transfer,1
+cp-6 (verification),1
+cp-5 (pulsestrip removal),1
+cp-4 (correlationstack + grid),1
+cp-2/cp-3 (rich exchangecard),1
+cp-1 (overview hero),1
+dependencies added,1
+files,1
+paved roads,1
+overview hero extension,1
+exchangecard dossier layout,1
+architecture change,1
+vertical checkpoints,1
+non-goals (explicit anti-scope),1
+user story 3 - view shipped feature documentation (priority: p3),1
+user story 2 - view task list for active ticket (priority: p2),1
+user story 1 - view implementation plan for active ticket (priority: p1),1
+auto-resolved decisions,1
+owner display (roles page),1
+pending transfers (dashboard page),1
+initiate transfer (two-step),1
+user story 2 - conversational task querying (priority: p1),1
+error handling examples,1
+multi-step examples,1
+user identity examples,1
+task deletion examples,1
+task update examples,1
+task completion examples,1
+task querying examples,1
+task creation examples,1
+natural language examples,1
+user story 6 - multi-step task operations (priority: p2),1
+user story 5 - user identity queries (priority: p3),1
+user story 4 - task deletion via chat (priority: p3),1
+user story 3 - task status management via chat (priority: p2),1
+user story 1 - natural language task creation (priority: p1),1
+accept transfer (two-step),1
+feature specification: ai todo chatbot integration,1
+signal examples,1
+execution changes (`execution/rest_commander.py`),1
+sizing engine changes (`execution/sizing.py`),1
+updated validation rules,1
+new sizing mode,1
+new fields on `tradesignal`,1
+model changes (`gateway/models.py`),1
+cross-cutting,1
+ownership status display,1
+single-step adaptation,1
+wallet & authentication,1
+transaction execution (all actions),1
+user story 2 - robust parsing of mixed output (priority: p2),1
+user story 1 - structured review findings (priority: p1),1
+feature specification: prompt tuning for structured copilot output,1
+feature specification: cloudwatch cost estimation,1
+user story 4 - configure battery indicator visibility (priority: p3),1
+user story 3 - customize quick action buttons (priority: p2),1
+user story 2 - configure auto-launch behavior (priority: p2),1
+user story 1 - access settings from home screen (priority: p1),1
+feature specification: launcher settings activity,1
+platform-specific features,1
+content and data expansion,1
+advanced technical features,1
+internationalization beyond current support,1
+future enhancement features,1
+low priority risks,1
+medium priority risks,1
+high priority risks,1
+risks & mitigation,1
+scope constraints,1
+timeline constraints,1
+accessibility constraints,1
+performance constraints,1
+content constraints,1
+design constraints,1
+device support constraints,1
+browser support constraints,1
+technical constraints,1
+browser api dependencies,1
+internal dependencies,1
+external dependencies,1
+performance assumptions,1
+scope assumptions,1
+resource assumptions,1
+user story 5 - reset settings to defaults (priority: p3),1
+session 2025-12-30,1
+user story 3 - triggered diff comparison with results display (priority: p3),1
+user story 1 - estimate log costs (ingestion & storage) (priority: p1),1
+docling pdf processing,1
+document upload & status tracking,1
+scenario 10: error handling - corrupted pdf,1
+scenario 9: end-to-end processing status polling,1
+scenario 8: rate limiting & fallback handling,1
+scenario 7: cost optimization - token batching,1
+scenario 6: bit deduplication by semantic similarity,1
+scenario 5: question quality validation & auto-retry,1
+scenario 4: hybrid chunking respects document structure,1
+scenario 3: unstructured document (wall of text),1
+scenario 2: structured document (well-organized notes),1
+scenario 1: student uploads exam notes (happy path),1
+user scenarios & acceptance criteria,1
+feature specification: document ingestion & module generation pipeline,1
+user story 6 - export pdf de facture (priority: p3),1
+user story 4 - consultation des factures (priority: p2),1
+user story 2 - association client-intervention (priority: p1),1
+user story 1 - gestion des clients (priority: p1),1
+contexte,1
+feature specification: gestion de la facturation,1
+contracts,1
+user experience consistency requirements,1
+security & privacy requirements,1
+user story 3 - consistent behaviour across all editable entity types (priority: p3),1
+user story 2 - no warning when no changes have been made (priority: p2),1
+user story 1 - warning on dismiss when changes exist (priority: p1),1
+feature specification: unsaved changes warning in edit modals,1
+user story 3 - combined usage estimation (priority: p3),1
+user story 2 - estimate custom metric costs (priority: p2),1
+design assumptions,1
+content assumptions,1
+user behavior assumptions,1
+technical assumptions,1
+session 2026-06-05,1
+feature specification: invitar a partida a los amigos,1
+feature specification: wifi network connection with fallback,1
+user story 2 - consistent package images (priority: p1),1
+user story 1 - view packages on papyrus design (priority: p1),1
+feature specification: papyrus package ui,1
+user story 3 - generated bindings and internal utilities use xml entry points correctly (priority: p3),1
+user story 2 - explicit failures instead of silent mis-shaping (priority: p2),1
+user story 1 - predictable typed values from xml (priority: p1),1
+session 2026-05-09 (zero residual probing),1
+session 2026-05-09 (typed lookup & `_value` topology),1
+goal (non-negotiable),1
+feature specification: metadata-guided xml deserialization,1
+implementation timeline,1
+definition of done,1
+/speckit-update,1
+commands,1
+speckit safe update,1
+skill.md content,1
+license,1
+documentation,1
+features,1
+rollback,1
+update to specific version,1
+update to latest version,1
+check for updates,1
+usage,1
+restart vscode,1
+clone this repository,1
+session 2026-06-06,1
+user story 1 - invitar a un amigo a mi partida desde la pantalla de espera (priority: p1),1
+user story 3 - gestionar mis invitaciones enviadas (priority: p2),1
+animation & transitions,1
+assumptions _(mandatory)_,1
+adoption metrics (baseline: pre-optimization analytics),1
+quality metrics,1
+accessibility metrics,1
+performance metrics,1
+engagement metrics (baseline: pre-optimization analytics),1
+usability metrics,1
+footer & app information,1
+data & content preservation,1
+cross-browser & device support,1
+accessibility requirements,1
+native integration,1
+progressive web app,1
+color & contrast,1
+feature specification: mobile optimization,1
+typography & readability,1
+gesture system,1
+filter interface,1
+content display - detail modal,1
+content display - terpene cards,1
+navigation & header,1
+touch interaction standards,1
+layout & viewport management,1
+user story 5 - touch-optimized gestures and interactions (priority: p5),1
+user story 4 - progressive web app installation (priority: p4),1
+user story 3 - mobile navigation and settings access (priority: p3),1
+user story 2 - effect-based filtering on mobile (priority: p2),1
+user story 1 - quick terpene lookup on mobile (priority: p1),1
+hybrid chunking algorithm,1
+document complexity detection,1
+structured path module generation,1
+user story 1 - player starts game with zero score (priority: p1),1
+feature specification: core download flow hardening,1
+user story 3 - remove an existing axiom expression (priority: p2),1
+user story 2 - add a new axiom expression to a section (priority: p1),1
+user story 1 - read multiple axiom expressions without confusion (priority: p1),1
+feature specification: multi-axiom expression editor,1
+agent forge github action workflow setup,1
+key entities (additions to phase 1),1
+feature specification: atrium observatory service,1
+asynchronous operations & waiters,1
+timeouts,1
+resiliency & retry policy,1
+error handling contract,1
+sdk initialization & client structure,1
+user story 8 - view project quotas (priority: p2),1
+user story 7 - discover flavors (priority: p3),1
+user story 6 - manage security groups (priority: p2),1
+user story 5 - manage routers (priority: p2),1
+user story 4 - manage keypairs (priority: p2),1
+user story 3 - manage servers (priority: p1),1
+user story 2 - manage floating ips (priority: p1),1
+user story 1 - manage networks (priority: p1),1
+constitution constraints (must reflect in requirements & tests),1
+feature specification: vps project apis sdk,1
+user story 3 - view task details and mark complete/delete (priority: p2),1
+user story 2 - create and edit tasks (priority: p1),1
+user story 1 - view tasks dashboard (priority: p1),1
+feature specification: next.js frontend with ui & api client,1
+user story 4 - score display visibility (priority: p2),1
+user story 3 - extra ball every 5000 points (priority: p1),1
+user story 1 - notification permission prompt (priority: p1),1
+user story 2 - queued download feedback (priority: p1),1
+user story 3 - notification tap actions (priority: p2),1
+feature specification: synchronous tools + web search,1
+user story 2 - vim keybindings for text editing (priority: p2),1
+user story 1 - basic dual-pane text editing (priority: p1),1
+feature specification: tui diff viewer,1
+user story 4 - cloud-specific deployment gates (priority: p2),1
+user story 3 - external observability sink (priority: p2),1
+user story 2 - cloud artifact storage and signed urls (priority: p1),1
+user story 1 - durable cloud audio export jobs (priority: p1),1
+scope boundary *(mandatory)*,1
+feature specification: cloud deployment extensions,1
+user story 4 - fault containment & timeouts (priority: p4),1
+user story 3 - metering and spend control (priority: p3),1
+user story 2 - access control & sandboxing (priority: p2),1
+user story 1 - gated synchronous tool use (priority: p1),1
+user story 3 - robust timestamp handling (priority: p3),1
+user story 4 - partial file cleanup on cancel (priority: p2),1
+user story 2 - accurate prometheus metrics (priority: p2),1
+user story 1 - correct decay configuration loading (priority: p1),1
+feature specification: fix decay calculation bugs,1
+suggested dark theme color palette,1
+user story 3 - dark theme visual quality (priority: p1),1
+user story 2 - manual theme selection via settings (priority: p2),1
+user story 1 - system theme follows device setting (priority: p1),1
+feature specification: dark theme with system setting toggle,1
+scope & boundaries,1
+user story 8 - safe retry handling (priority: p3),1
+user story 7 - url survives process death (priority: p3),1
+user story 6 - accurate downloaded bytes during progress (priority: p3),1
+user story 5 - accurate file size in history (priority: p3),1
+user story 2 - points awarded on brick destruction (priority: p1),1
+session 2025-12-16,1
+unstructured path module generation,1
+feature specification: add scoring system,1
+implementation sketch,1
+costs,1
+benefits,1
+user story 2 - contextual ask (priority: p2),1
+user story 1 - persistent chat (priority: p1),1
+feature specification: global rag chat with contextual ask,1
+open questions resolved (clarifications answered),1
+postman collection json structure,1
+postman test scenarios,1
+test files provided,1
+testing strategy (postman collection),1
+dependencies & blockers,1
+quiz (existing),1
+"vectorembedding (new, pgvector table)",1
+question (existing),1
+knowledgebit (existing),1
+knowledgemodule (existing),1
+"learningmap (existing, extended)",1
+file,1
+key entities & data model,1
+testing & validation,1
+scalability,1
+cost optimization,1
+data quality,1
+cost & token management,1
+api endpoints implementation,1
+notification schedule generation,1
+question generation (fixed 2 per bit),1
+knowledge bit generation (ai-designed count),1
+recommendation,1
+feature specification: 117-improve-enrich-speed,1
+clarifications (q&a),1
+user story 3 - delete chat threads successfully (priority: p2),1
+user story 3 - correct output across all layer types (priority: p1),1
+user story 2 - profiled and measurable performance (priority: p2),1
+user story 1 - fast token generation (priority: p1),1
+feature specification: decode performance optimization,1
+implementation notes,1
+data model changes,1
+why now,1
+log search,1
+feature specification: trickplay seek preview,1
+10. dependency / sequencing,1
+9. out of scope,1
+8. resolved decisions (t-058-*),1
+5.5. detached panel layout,1
+user story 2 - send messages successfully (priority: p1),1
+user confirmation,1
+user story 1 - load chat threads successfully (priority: p1),1
+feature specification: fix fastapi authentication errors in next.js chat app,1
+user story 3 - administrator logs chat history (priority: p3),1
+user story 2 - developer ingests documentation (priority: p2),1
+user story 1 - student gets textbook answers (priority: p1),1
+session 2025-11-29,1
+feature specification: rag chatbot backend & ingestion engine,1
+"technical requirements *(include for technical, architectural, migration, security, operational, refactoring, or enabling work)*",1
+verifiable technical outcomes *(use instead of user stories for technical/enabling work)*,1
+"user scenarios, technical outcomes & testing *(mandatory)*",1
+feature specification: pr description templates for sidecar coordinator delivery,1
+impact on existing code,1
+guardrail exemptions,1
+user story 4 - robust dependency information extraction (priority: p1),1

@@ -1,0 +1,97 @@
+line,number_of_proposals,number_of_repositories
+when the page renders,2,2
+then all tests pass,2,2
+the archive command shall support a skip specs flag that skips all spec update operations and proceeds directly to archiving,2,2
+then display a clear summary showing,2,2
+when target archive already exists,2,2
+when no change name is provided,2,2
+and format the confirmation prompt as,2,2
+then use that change directly,2,2
+cli init from changes update init command specs cli init spec md,2,2
+overwrite existing spec files specs represent current reality change specs are the new reality,2,2
+5 move the entire change directory to the archive location,2,2
+non blocking confirmation declining spec updates doesn t cancel archiving users can review specs and choose to update them separately if needed,2,2
+4 update main specs from the change s future state specs unless skip specs is provided see spec update process below,2,2
+track which specs were updated for the success message,2,2
+and do not overwrite existing archive,2,2
+and display success message indicating specs were not updated,2,2
+when change name is provided,2,2
+task checking prevents accidental archiving of incomplete work,2,2
+when incomplete tasks are found marked with,2,2
+then fail with error message,2,2
+then skip spec updates,2,2
+then handle the following conditions,2,2
+and display a message indicating specs were skipped,2,2
+and default to no for safety,2,2
+and allow user to select one,2,2
+which specs will be updated existing capabilities,2,2
+3 check if target directory already exists,2,2
+missing openspec changes directory,2,2
+then display all incomplete tasks to the user,2,2
+update 2 specs and archive add archive command y n,2,2
+and display message indicating specs were skipped,2,2
+the following specs will be updated,2,2
+when prompting for confirmation and skip specs is not provided,2,2
+2 display a summary of spec updates to the user see confirmation behavior below,2,2
+when user declines the spec update confirmation,2,2
+then skip the spec update operations,2,2
+then display interactive list of available changes excluding archive,2,2
+when the skip specs flag is provided,2,2
+the archive operation shall follow a structured process to safely move changes to the archive,2,2
+which specs will be created new capabilities,2,2
+then skip the spec update step,2,2
+4 if confirmed for each capability spec in the change directory,2,2
+and continue with the archive operation,2,2
+when executing openspec archive change skip specs,2,2
+existing specs to be updated,2,2
+when archiving a change,2,2
+file system permissions issues,2,2
+then execute these steps,2,2
+then default to no for safety require explicit y or yes,2,2
+2 generate target name as yyyy mm dd change name using current date,2,2
+then display success message with archived name and list of updated specs if any,2,2
+the command shall handle various error conditions gracefully,2,2
+and display a success message indicating specs were not updated,2,2
+interactive selection reduces typing and helps users see available changes,2,2
+the archive command moves completed changes from the active changes directory to the archive folder with date based naming following openspec conventions,2,2
+new specs to be created,2,2
+then proceed with archiving without prompting,2,2
+then skip all spec discovery and update operations,2,2
+and skip confirmation when yes or y flag is provided,2,2
+the archive operation shall proceed when the user declines spec updates instead of cancelling the entire operation,2,2
+and proceed with archiving,2,2
+1 analyze which specs will be affected by comparing with existing specs,2,2
+and skip entire spec confirmation when skip specs flag is provided,2,2
+spec updates before archiving specs in the main directory represent current reality when a change is deployed and archived its future state specs become the new reality and must replace the main specs,2,2
+and proceed directly to moving the change to archive,2,2
+skip specs skip spec update operations entirely for changes without spec modifications,2,2
+cli archive from changes add archive command specs cli archive spec md,2,2
+skip specs flag enables archiving of changes that don t modify specs like infrastructure tooling or documentation changes without unnecessary spec update prompts or operations,2,2
+the command shall verify task completion status before archiving to prevent premature archival,2,2
+the spec update confirmation shall provide clear visibility into changes before they are applied,2,2
+when all tasks are complete or no tasks md exists,2,2
+yes y skip confirmation prompts for automation,2,2
+yes flag for automation allows ci cd pipelines to archive without interactive prompts while maintaining safety by default for manual use,2,2
+confirmation for spec updates provides visibility into what will change prevents accidental overwrites and ensures users understand the impact before specs are modified,2,2
+the source path for each spec,2,2
+copy the spec from changes name specs capability spec md to openspec specs capability spec md,2,2
+when waiting for user confirmation,2,2
+1 create archive directory if it doesn t exist,2,2
+create the target directory structure if it doesn t exist,2,2
+before moving the change to archive the command shall update main specs to reflect the deployed reality unless the skip specs flag is provided,2,2
+the command shall support both interactive and direct change selection methods,2,2
+when no specs exist in the change and skip specs is not provided,2,2
+and validate it exists,2,2
+openspec archive change name yes y skip specs,2,2
+3 prompt for confirmation unless yes flag is provided,2,2
+when the change contains specs in changes name specs and skip specs is not provided,2,2
+when the user declines spec update confirmation,2,2
+archive target already exists,2,2
+no overwrite preserves historical archives and prevents data loss,2,2
+then skip spec discovery and update confirmation,2,2
+and prompt for confirmation to continue,2,2
+date prefixing maintains chronological order and prevents naming conflicts,2,2
+and display message skipping spec updates proceeding with archive,2,2
+when a commit is pushed to main,2,2
+when the command runs,2,2
+then an empty array is returned,2,2

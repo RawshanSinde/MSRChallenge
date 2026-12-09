@@ -1,0 +1,22 @@
+line,number_of_proposals,number_of_repositories
+action required define measurable success criteria,3,3
+these must be technology agnostic and measurable,3,3
+created 2026 05 11,2,2
+email user example com,2,2
+date 2026 04 22,2,2
+created 2026 05 08,2,2
+name text not null,2,2
+content text not null,2,2
+demonstrated to users independently,2,2
+think of each story as a standalone slice of functionality that can be,2,2
+each user story journey must be independently testable meaning if you implement just one of them,2,2
+important user stories should be prioritized as user journeys ordered by importance,2,2
+fill them out with the right functional requirements,2,2
+assign priorities p1 p2 p3 etc to each story where p1 is the most critical,2,2
+action required the content in this section represents placeholders,2,2
+you should still have a viable mvp minimum viable product that delivers value,2,2
+id text primary key,2,2
+status ready for implementation,2,2
+created 2026 01 04,2,2
+created 2025 12 29,2,2
+version 1 0 0,2,2

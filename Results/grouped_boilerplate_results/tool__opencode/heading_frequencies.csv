@@ -1,0 +1,928 @@
+heading,number_of_proposals
+1. metadata,254
+3. scope,252
+2. problem & purpose,248
+4. requirements,236
+out of scope,236
+problem statement,236
+in scope,233
+5. success criteria,231
+purpose,225
+6. risks & dependencies,216
+files to change,194
+p0 - blockers (must complete),159
+p1 - required (complete or user-approved deferral),143
+7. open questions,113
+reliability,88
+performance,80
+data boundaries,76
+error scenarios,75
+l2: edge cases,70
+related documents,69
+l2: complexity assessment,69
+l2: non-functional requirements,69
+security,65
+10. open questions,65
+phase context,55
+acceptance scenarios,52
+state transitions,47
+executive summary,43
+7. non-functional requirements,42
+8. edge cases,42
+9. complexity assessment,36
+10. risk matrix,33
+11. user stories,33
+12. open questions,29
+p1 - required,23
+requirements,18
+scope,17
+phase handoff criteria,16
+phase transition rules,16
+phase documentation map,15
+4. open questions,14
+maintainability,13
+8. open questions,11
+7. risks & dependencies,11
+p0 - blockers,10
+success criteria,9
+dependencies,8
+6. approach,8
+acceptance criteria,7
+9. open questions,7
+9. cross-links,6
+overview,6
+user stories,6
+audit findings,6
+6. success criteria,6
+risk matrix,5
+us-001: feature verification (priority: p0),5
+summary,5
+requirements traceability,5
+15. change log,4
+problem,4
+16. open questions,4
+12. complexity,4
+14. stakeholder matrix,4
+metadata,4
+security compliance,4
+13. compliance checkpoints,4
+12. approval workflow,4
+10. non-functional requirements,4
+11. edge cases,4
+code compliance,4
+background,4
+files changed,4
+1. root purpose,4
+8. non-functional requirements,4
+constraints,4
+scenario registry,3
+2. root purpose,3
+feature specification: [name],3
+2. phase map,3
+3. what needs done,3
+loc estimate,3
+files modified,3
+10. complexity assessment,3
+feature: zed-extension,3
+plan section,3
+goal,3
+9. edge cases,3
+ambiguity report,3
+boundaries,3
+non-functional requirements,3
+safety,3
+interview log,3
+task type,3
+functional requirements,3
+10. edge cases,2
+4. success criteria,2
+auditability,2
+cross-cutting invariants,2
+9. non-functional requirements,2
+in scope (delivered by dispatch),2
+11. complexity,2
+risks,2
+5. requirements,2
+12. cross-links,2
+speckit_template_source: spec-core | v2.2,2
+out of scope (at the parent level),2
+what this is,2
+4. scope,2
+files expected to change,2
+2. problem,2
+reproducibility,2
+8. complexity assessment,2
+9. risks & dependencies,2
+what to build,2
+1. problem,2
+9. related documents,2
+2. scope,2
+p1 - required (complete or documented-accept),2
+6. references,2
+references,2
+6. related documents,2
+5. handoff criteria,2
+4. implementation approach,2
+known limitations,2
+solution,2
+what to update,2
+4. phase documentation map,2
+13. related documents,2
+files to change/create,2
+5. core hive operations - context & skills,1
+phase 5: command & agent alignment,1
+gap analysis,1
+1. memory commands (`.opencode/commands/memory/`),1
+2. spec kit commands (`.opencode/commands/spec_kit/`),1
+3. agent definitions,1
+4. query-intent routing,1
+5. working-set awareness (iteration 053),1
+5. audit narrative,1
+feature specification: agent routing documentation update,1
+important context,1
+phase 5: design restraint ladder in sk-code phase 1,1
+feature specification: cli devin skill advisor userpromptsubmit hook + plugin rename + post-extraction audit,1
+files to change in phase c,1
+task: 05-core-hive-operations---context--skills,1
+us-001: devin advisor brief (priority: p0),1
+us-002: plugin rename clarity (priority: p1),1
+us-003: extraction ownership cleanup (priority: p1),1
+feature specification: phase 2 -- sk-deep-review improvements,1
+feature specification: generated js and declaration alignment,1
+feature specification: code-graph system + hooks improvement investigation,1
+files likely to be referenced,1
+4. core hive operations - task & status,1
+task: 04-core-hive-operations---task--status,1
+feature specification: memory and causal runtime,1
+spec: filesystem durability closure for f22 f28 f59 f66 f67 f72 f89 f103 f104,1
+fr-005.1: missing index creation,1
+fr-005.2: timestamp format standardization,1
+fr-005.3: cascade delete implementation,1
+nfr-001: reliability,1
+nfr-002: maintainability,1
+nfr-003: compatibility,1
+nfr-004: performance,1
+risks and mitigations,1
+appendix a: bug reference table,1
+feature specification: naming convention test suite,1
+files to create,1
+spec: harness telemetry export mode,1
+1. purpose,1
+2. entry point,1
+3. scope / out of scope,1
+4. acceptance,1
+feature specification: sk-doc playbook markdown-agent coverage,1
+feature specification: migrate high-volume skills (wave b),1
+in scope (skill | catalog | playbook | total),1
+spec: 016/004/014 mirror dedup with canonical preference,1
+compatibility,1
+6. execution note,1
+lease hardening from review,1
+fr-004.3: allowed-tools accuracy,1
+10. complexity,1
+scenario: controller is idle,1
+scenario: controller is starting or stopping,1
+scenario: controller has failed,1
+out of scope (locked),1
+feature specification: sk-doc smart router stress test (15 scenarios x 3 clis = 45 cell matrix),1
+files likely to be modified,1
+requirement: status item label adapts to system appearance,1
+scenario: system switches between light and dark mode,1
+requirement: clicking the status item shows the detail panel,1
+scenario: user clicks the status item,1
+scenario: user clicks outside the popover,1
+why this is the right starting point,1
+requirement: status item label updates automatically,1
+scenario: telemetry snapshot refreshes,1
+spec: 022/011 arc follow-ons,1
+spec: off baseline audit + weight_reranker penalty removal,1
+in scope (shipped this packet),1
+out of scope (deferred follow-ons),1
+feature specification: 073 test + toolchain cleanup,1
+in scope (3 shipped fixes),1
+out of scope (1 deferred fix),1
+scenario: controller is running,1
+requirement: status indicator dot renders with correct color,1
+scenario: all telemetry unavailable,1
+v1.3 (2025-01-20),1
+feature specification: add user authentication,1
+concurrent operations,1
+us-001: new user registration (priority: p0),1
+us-002: returning user login (priority: p0),1
+us-003: user logout (priority: p1),1
+process compliance,1
+v1.0 (2025-01-15),1
+v1.1 (2025-01-16),1
+v1.2 (2025-01-17),1
+spec: 021/002 root readme update,1
+scenario: telemetry partially unavailable,1
+spec: self-test fixes and reducer improvements,1
+feature specification: intent classifier stability + paraphrase corpus + normalized telemetry,1
+feature specification: fix opus review findings for two-lane code,1
+feature specification: phase 006 advisor and validate,1
+files to change (aggregate),1
+feature specification: documentation impact remediation for 009 hook/daemon parity,1
+added requirements,1
+requirement: menu bar label renders as a custom two-line nsview,1
+scenario: normal telemetry display,1
+fr-005: database integrity,1
+fr-004.1: skill reference fixes,1
+fr-004.2: intent_boosters reachability,1
+feature specification: code-index cli feasibility,1
+req-010: runner starts a second stdioclienttransport for cocoindex_code,1
+sc-001 (revised): runner uses one mcp client connection per daemon surface,1
+req-011: runner survives partial connect failure without crashing during cleanup,1
+req-012: runner times out daemon connections that hang during mcp handshake,1
+"in scope (live surfaces, must update)",1
+"out of scope (historical surfaces, must not edit)",1
+6.5 non-functional requirements,1
+3. success criteria,1
+req-d4-006: shadow scoring with holdout,1
+req-d4-005: assistive reconsolidation,1
+req-d4-004: weekly batch feedback learning,1
+6.6 edge cases,1
+6.7 complexity assessment,1
+mcp launcher concurrency arc,1
+req-d4-003: short-critical quality gate exception,1
+req-d4-002: fsrs hybrid decay,1
+req-d4-001: implicit feedback event ledger,1
+feature specification: 036 failed embedding cleanup retry,1
+feature specification: 002 library implementation,1
+"feature specification: manual testing playbook refresh for checkpoint-v2, enrichment v30, index_scan, front-proxy, sk-git",1
+us-001: operator validates checkpoint-v2 from the playbook (priority: p0),1
+4. risks,1
+feature specification: 045 shared daemon suite runner,1
+5. approach,1
+phase 024: hookless priming optimization,1
+2. create `claude.md` (gap b fix),1
+3. runtime-specific instruction files,1
+4. mcp-level compaction detection (optional),1
+test strategy (iteration 015),1
+feature specification: re-election default-on rollout,1
+feature specification: deep-loop-runtime utilization hardening,1
+us-001: safe deep-improvement concurrent runs (priority: p0),1
+us-002: safe concurrent deep-review (priority: p0),1
+us-003: code-enforced recursion guard on cli seats (priority: p1),1
+recommendations from research 106-110,1
+spec: 016/013/001 indexer surface investigation,1
+estimated loc: 350-550,1
+phase parent: 000-release-cleanup/005-stress-test,1
+5. verification (level 2),1
+2. phase children,1
+3. sub-phase control file,1
+4. what needs done (parent-level pointer),1
+5. provenance,1
+"feature specification: reusable, config-driven model-benchmark framework for deep-improvement",1
+in scope (across phases),1
+us-002: operator validates the front-proxy reconnect contract (priority: p0),1
+research key questions,1
+l2: effort estimation,1
+feature specification: cocoindex daemon resilience,1
+runtime state,1
+us-002: accurate documentation,1
+us-003: portable configuration,1
+us-004: robust skill system,1
+fr-001: memory system reliability,1
+fr-001.1: duplicate entry prevention,1
+fr-001.2: orphan detection,1
+fr-001.3: race condition prevention,1
+fr-001.4: embedding failure rollback,1
+release evidence,1
+key delivered surfaces,1
+feature specification: further deep-loop improvements,1
+fr-002: documentation accuracy,1
+fr-002.1: gate numbering standardization,1
+fr-002.2: missing scripts resolution,1
+fr-002.3: anchor link correction,1
+fr-002.4: tool naming consistency,1
+fr-003: configuration portability,1
+fr-003.1: relative path usage,1
+fr-003.2: cross-platform commands,1
+fr-004: skill system robustness,1
+us-001: reliable memory system,1
+objective,1
+post-release refinement 1: infrastructure bug fixes,1
+us-001: workflow maintainer (priority: p0),1
+feature specification: skill advisor finding remediation,1
+feature specification: verification & reconciliation,1
+feature specification: multi-ai council persistence,1
+us-001: persist a council dispatch deterministically (priority: p0),1
+2. requirements,1
+1. overview,1
+feature specification: feedback & quality learning,1
+us-002: catch 4-runtime mirror drift at test time (priority: p1),1
+feature specification: create command yaml refinement,1
+us-002: command author (priority: p1),1
+us-002: the runtime is self-contained (priority: p1),1
+us-003: reviewer (priority: p1),1
+feature specification: fix doctor bootstrap symlink restart loop,1
+feature specification: tri-system deep research program,1
+2. root cause,1
+5. acceptance,1
+feature specification: implement the improvement-research findings,1
+in scope (by cluster),1
+"out of scope (the meta ""do not"" recommendations + deliberate defers)",1
+us-001: drift is caught in ci (priority: p1),1
+out of scope (already shipped),1
+given/when/then verification scenarios,1
+phase position,1
+10. data and state requirements,1
+12. testing requirements,1
+13. documentation and memory requirements,1
+14. acceptance criteria,1
+15. assumptions,1
+16. blocking questions,1
+final response requirements,1
+execution note,1
+assumptions,1
+blocking questions,1
+gate status,1
+audit gate status,1
+feature specification: local-llm legacy remediation (post-021 review),1
+in scope (5 batches),1
+feature specification: dfidf cold start cache,1
+feature specification: architecture boundary remediation,1
+specification: system-spec-kit upgrade from research synthesis,1
+1. executive summary,1
+2. problem statement,1
+current gaps in system-spec-kit,1
+root cause analysis,1
+3. goals and success criteria,1
+11. error handling and failure modes,1
+9. contract requirements,1
+feature specification: opencode transport adapter,1
+8. architecture constraints,1
+feature specification: documentation-drift review vs session changes (013-016 + release),1
+/spec,1
+hard rules,1
+repository context,1
+project guidance context,1
+agent memory context,1
+documentation discovery context,1
+.net discovery context,1
+targeted inspection guidance,1
+specification scope rules,1
+v1.1 (2026-02-01),1
+v1.0 (2026-02-01),1
+output format,1
+specification: <task name>,1
+2. goal,1
+us-002: causal lineage query (priority: p1),1
+3. in scope,1
+4. out of scope,1
+5. non-goals,1
+6. affected areas,1
+7. functional requirements,1
+primary goals,1
+in-scope,1
+out-of-scope,1
+us-001: session deduplication (priority: p0),1
+state file lifecycle,1
+7. risk assessment,1
+risk mitigation details,1
+8. implementation phases,1
+phase 1: foundation (week 1-2) - p0 items,1
+req-d5-006: retrieval session state,1
+phase 2: enhancement (week 2-3) - p1 items,1
+phase 3: integration (week 3-4),1
+10. references,1
+source research synthesis documents,1
+external sources,1
+req-d5-005: progressive disclosure,1
+req-d5-004: per-result calibrated confidence,1
+req-d5-003: mode-aware response shape,1
+req-d5-002: two-tier explainability,1
+req-d5-001: empty/weak result recovery,1
+related internal documentation,1
+11. approvals,1
+changelog,1
+feature specification: align skill docs and consolidate changelog,1
+feature specification: retrieval ux & result presentation,1
+component integration,1
+6. architecture overview,1
+proposed: dual threshold,1
+fr-6: status dashboard command - *out of scope*,1
+embedding provider edge cases,1
+deferred (future consideration),1
+p0 - embedding resilience (must complete),1
+fr-1: memory-based state persistence (p0) - *replaces state file*,1
+debug & escalation,1
+fr-2: explicit uncertainty tracking (p0),1
+fr-3: dual-threshold validation (p0),1
+fr-4: preflight/postflight learning measurement (p0),1
+fr-5: enhanced resume detection (p1),1
+validation & completion,1
+current: confidence threshold only,1
+session continuity,1
+memory & context,1
+spec folder creation,1
+skill triggers,1
+feature specification: speckit reimagined,1
+risks & mitigations,1
+fr-7: five checks evaluation framework (p1),1
+fr-8: structured decision format (p1),1
+fr-9: enhanced skill advisor (p1),1
+feature specification: phase 30: client-side mcp reconnect survival,1
+feature specification: phase 2: public-figma-agent,1
+us-004: migrate existing tracked packets safely (priority: p1),1
+feature specification: code graph rpc classifier surface,1
+scenario: scanned tag-harga barcode resolves to menu details,1
+feature specification: fix deep-review findings for two-lane code,1
+scenario: unrecognized format,1
+requirement: menu lookup is vendor-scoped,1
+scenario: own menu lookup succeeds,1
+us-002: profile selection auditability (priority: p2),1
+scenario: foreign menu lookup returns 404 (no enumeration leak),1
+us-001: methodology parity (priority: p2),1
+scenario: unauthenticated request rejected,1
+feature specification: memory overhaul and agent upgrade release,1
+spec: cocoindex install hygiene pipx repair,1
+coverage summary,1
+18. test documentation,1
+requirement: manual input accepts both formats,1
+scenario: manual order id,1
+scenario: manual id_barang (lowercase ok),1
+017/001: playbook fairness audit,1
+rerank sidecar arc,1
+feature specification: code_graph_status read-only readiness snapshot,1
+feature specification: phase 4: vec-store-rebuild,1
+17.5 documentation accuracy fixes applied,1
+feature specification: speckit commands - verify and ux,1
+scenario: scanned order qr resolves to order details (regression check),1
+requirement: vendor scanner recognizes both order qr and tag-harga barcode,1
+pi-b3: description-based spec folder discovery [p2/optional],1
+us-001: inject context at the right hook (priority: p0),1
+us-002: keep the plugin thin (priority: p1),1
+feature specification: token-aware chunking for llamacppprovider,1
+observability,1
+feature flags,1
+non-functional,1
+functional,1
+pageindex integration,1
+pi-a2: search strategy degradation with fallback chain [deferred],1
+acceptance scenarios (validator coverage),1
+feature specification: 001 code-graph consistency remediation,1
+feature specification: cli-claude-code skill,1
+feature specification: storage adapter ports (five divergence seams),1
+slice 1 status,1
+feature specification: phase 3: advisor-packed-bm25-lexical,1
+feature specification: phase 071 verifier remediation,1
+p2 - documentation and hygiene,1
+generated and aggregated content,1
+verification residuals,1
+modified requirements,1
+feature specification: skill-benchmark d3/d4 fidelity track,1
+test feature - priority context reset,1
+us-003: trust repo docs and helpers (priority: p1),1
+feature specification: 005 curator integration,1
+feature specification: index workflows code,1
+17.4 new commands recommended,1
+feature specification: manual-testing-per-playbook mutation phase,1
+p1 - packet governance requirements,1
+17.3 command documentation planned,1
+17.2 template improvements planned,1
+17.1 competitor patterns adopted,1
+17. 20-agent analysis findings,1
+v1.2 (2026-02-01),1
+test spec level 1,1
+spec: deep-review p1 findings remediation for lifecycle and sidecar hardening,1
+feature specification: recursive agent command rename,1
+feature specification: skill description budget trim,1
+spec: 021/003 embedder-pluggability narrative,1
+research basis,1
+task: 12-documentation--publishing,1
+12. documentation & publishing,1
+feature specification: phase 1: provenance-and-audit,1
+feature specification: sk-deep-research path migration,1
+us-001: find the research packet in one place (priority: p0),1
+us-002: keep review packets internally consistent (priority: p0),1
+feature specification: session source validation,1
+review findings (iter 042),1
+implementation status (current state),1
+feature specification: readme cluster update,1
+phase 001: prerequisites & baseline,1
+feature specification: system-spec-kit readme,1
+spec: cap spec-memory rerank top-k,1
+why this isn't pre-empted by packet 007 hold,1
+feature specification: spec-folder control-metadata reconciliation,1
+spec: cli skills codebase-agnostic standards contract,1
+1. problem and purpose,1
+3. requirements,1
+5. related documents,1
+error-code accuracy,1
+dependencies: none,1
+tool count,1
+context compaction behavior,1
+phase 018: non-hook cli auto-priming & session health,1
+plain-english summary,1
+part 1: mcp first-call auto-prime (from research iter 096),1
+part 2: session health monitor (from research iter 097),1
+part 3: gate doc instructions,1
+cross-runtime impact,1
+estimated loc: 360-670,1
+schema narrative,1
+3. hook registration,1
+1. claude.md compaction recovery enhancement,1
+us-002: assess council convergence (priority: p1),1
+6. validation,1
+feature specification: phase 5: cosine-topn-reorder,1
+spec: valid priority tags fixture,1
+ux deep analysis - memory & speckit systems,1
+analysis method,1
+status,1
+6. non-functional requirements,1
+7. edge cases,1
+feature specification: 101/003 deep ai council graph support,1
+us-001: query council deliberation structure (priority: p0),1
+feature specification: eval rig for cli-devin swe 1.6 optimization,1
+code-adjacent readmes (5 files),1
+us-001: 003 consumes the rig (priority: p0),1
+us-002: operator dry-runs the rig (priority: p0),1
+feature specification: layer d launcher pre-flight reap and parity fixtures,1
+l2: complexity & impact,1
+feature specification: phase 7: sk-code asset-template alignment + smart-router conformance,1
+feature specification: pc-005 bench doc + gate calibration (f2),1
+feature specification: embedding-status integrity (durable prevention fixes),1
+feature specification: verification and standards sync,1
+feature specification: design phase (broken),1
+spec: stale doc + readme fixes (tier 1+2),1
+5. what needs done,1
+4. execution order,1
+3. phase documentation map,1
+code review,1
+spec: v1.0.4 full-matrix stress test design,1
+discovery evidence,1
+catalog and playbook breadth,1
+stress-test pattern evidence,1
+current harness evidence,1
+recent refinement evidence,1
+feature matrix,1
+executor matrix,1
+execution constraints,1
+us-001: full feature coverage (priority: p0),1
+us-002: executor variance coverage (priority: p0),1
+us-003: honest regression reporting (priority: p1),1
+sequence: 1,1
+part_of: nnnn,1
+depends_on: [],1
+objetivo,1
+passos,1
+change budget,1
+comando de teste,1
+fora de escopo,1
+resultado,1
+packet continuity (4 files),1
+skill readmes (3 files),1
+shared cross-runtime capabilities,1
+no change required,1
+system 2: narsil mcp,1
+"voyage 4 model family (released january 15, 2026)",1
+new models available,1
+key features,1
+upgrade recommendations,1
+spec kit memory mcp,1
+narsil mcp (code search),1
+affected files,1
+must update,1
+consider updating,1
+migration considerations,1
+feature specification: 096/004 - redirect cross-runtime symlinks,1
+database compatibility,1
+dimension compatibility,1
+feature specification: phase 8: codegraph-why-included,1
+feature specification: ipc client cap hardening and silent bridge skip,1
+link formats fixture,1
+feature specification: speckit template optimization refinement,1
+us-001: template optimization review (priority: p0),1
+us-002: multi-agent orchestration (priority: p0),1
+us-003: refinement implementation (priority: p1),1
+documentation compliance,1
+system 1: spec kit memory mcp,1
+current state analysis,1
+voyage 4 model upgrade analysis,1
+remediation: deep-agent-improvement rulecoherence inline fallback (playbook 008),1
+success,1
+feature specification: llm and embedding-model runtime inventory per subsystem,1
+feature specification: rename `@improve-agent` agent to `@deep-agent-improvement`,1
+p2 - optional (defer with reason),1
+reference shapes,1
+atomic ordering,1
+mirrors,1
+mcp topology pivot: adr-002 supersedes adr-001 q3 (co-resident -> standalone),1
+feature specification: memory causal trust display (012/005),1
+5. verification,1
+feature specification: upgrade create:changelog with github release creation,1
+feature specification: ensure rerank sidecar from launchers,1
+companion changes,1
+spec: 016/013 ollama + bge promotion arc,1
+5. sequencing,1
+feature specification: phase 5: q4-quantization,1
+feature specification: phase 22: system-spec-kit frontmatter alignment,1
+spec: 019/002 install_guide + readme updates,1
+spec 076: post-speckit template upgrade - command alignment,1
+documentation level,1
+feature specification: phase 4: release and program cleanup,1
+feature specification: presentation adherence research,1
+spec: 016/002/015 local-first cascade reorder + nomic hf-local default (adr-014),1
+feature specification: phase 6: broad-scope-timeout-caveat,1
+feature specification: phase 8: deep-loop-runtime frontmatter alignment,1
+feature specification: 041 cocoindex ipc observability,1
+feature specification: 005 substrate-stability-instrumentation,1
+test spec level 2,1
+test feature - l3 missing decision,1
+feature specification: 005 stress tests integration,1
+feature specification: agent improvement full skill,1
+us-001: benchmark operator (priority: p0),1
+us-002: target onboarder (priority: p0),1
+us-003: safe packager (priority: p1),1
+feature specification: phase 3: memory-write-correctness,1
+memory commands (p1),1
+feature specification: copilot wrapper schema fix for .claude/settings.local.json,1
+audit criteria,1
+agent routing patterns (spec 014),1
+"script references (specs 124, 128, 129)",1
+expected output,1
+approval workflow,1
+compliance checkpoints,1
+documentation standards,1
+quality gates,1
+stakeholder matrix,1
+change log,1
+feature specification: deep research hygiene and negative knowledge dedup,1
+feature specification: sk-git worktree convention (wt/nnnn-name) + skill-advisor routing optimization,1
+feature specification: spec doc anchor tags,1
+feature specification: tool_layer_map drift fix (memory_causal_unlink l6),1
+5. phase handoffs,1
+feature specification: causal traversal bfs read path,1
+spec: 065/001 - baseline reindex and stress results,1
+3. sub-phase control,1
+4. scope boundary,1
+6. dependencies,1
+feature specification: 008-tier-d-documentation-execution,1
+feature specification: phase 9: deep-research frontmatter alignment,1
+feature specification: skill references assets alignment,1
+us-001: accurate skill entry (priority: p0),1
+us-002: reliable reference docs (priority: p0),1
+us-003: aligned assets (priority: p1),1
+spec: @orchestrate agent optimization,1
+feature specification: damp explicit/lexical lane contributions when their evidence is weak,1
+feature specification: robust embedding-provider auto-resolution fix (node:sqlite metadata read),1
+feature specification: opus-4.8 deep review (daemon-shutdown + code-graph),1
+p0,1
+phase spec template,1
+file template,1
+edge coverage,1
+prohibitions (must-not),1
+v1.0 (2026-02-16),1
+feature specification: single-writer / durability cluster (coordinated),1
+in scope (to implement as one coordinated change set),1
+feature specification: real-world usefulness test,1
+in scope (each independently optional),1
+p0 - blockers (must complete per chosen add-on),1
+feature specification: evergreen doc packet id removal,1
+feature specification: rerank reaper env knobs and operator docs,1
+feature specification: phase 1: mimo-provider-integration,1
+feature specification: strict-validation fixtures,1
+in scope (extended),1
+feature specification: 041 resource maps and memory finalization,1
+shared commits,1
+missing paths,1
+phase parent,1
+feature specification: quality scorer unification,1
+spec: 022/002 cocoindex embedder doc-drift resync,1
+out of scope (deferred to phase 002b),1
+why split,1
+feature specification: spec doc indexing bypass,1
+feature specification: remove remaining post-014-deprecation coco/ccc/rerank residue across non-code-graph surfaces,1
+feature specification: sk-code-review promotion,1
+2. metadata,1
+3. problem & purpose,1
+files to change (grouped),1
+phase 6 (optional): smaller + heavier add-ons,1
+feature specification: post-remediation confirmatory re-review: 10-iter /deep:start-review-loop:auto against the same scope as 021 to confirm fail -> pass transition after 022's 5-batch remediation lands. same executor: cli-codex gpt-5.5 reasoning=high service_tier=fast.,1
+p0 - blockers (must complete before implementation),1
+autonomous dependency patching,1
+feature specification: system code graph comprehensive deep review,1
+feature specification: command description trim,1
+feature specification: phase 7: governance-alignment,1
+feature specification: spec & memory compliance audit,1
+complete folder inventory,1
+"00--ai-systems-non-dev (6 active, 0 archived, 10 phase children = 16 total)",1
+"00--anobel.com (7 active, 28 archived, 0 phase children = 35 total)",1
+"system-spec-kit (5 active, 20 archived, 45 phase children = 70 total)",1
+"03--commands-and-skills (38 active, 0 archived, 0 phase children = 38 total)",1
+"04--agent-orchestration (10 active, 17 archived, 0 phase children = 27 total)",1
+feature specification: devin static scenarios (code graph playbook 002),1
+feature specification: phase 12 - v3 remediation,1
+feature specification: 035 cocoindex mcp reliability,1
+test feature - missing decision sections,1
+feature specification: hook-doc reconciliation + 022 transitive re-verify (029 phase 007),1
+058: align 3 skill.md + 3 mcp_server readmes + 2 references/ folders,1
+quality,1
+013: embedder testing and architecture (umbrella),1
+3. sub-phase list,1
+4. what needs done,1
+test feature - with scratch,1
+stakeholder responsibilities,1
+v1.0 (2026-01-19),1
+v1.1 (2026-01-19),1
+6. effort estimation,1
+cross-cutting features,1
+documentation drift,1
+shared ownership,1
+summary statistics,1
+feature specification: auto-review stretch uplift,1
+phase-to-teaching mapping,1
+8. iteration plan,1
+feature specification: doctor router phase 1 (additive),1
+`_routes.yaml` schema (canonical),1
+end-to-end success criteria,1
+7. edge cases & failure modes,1
+environment boundaries,1
+feature specification: phase 5: retroactive-rewrite-execution,1
+feature specification: post-022 skill review and remediation,1
+test feature spec,1
+phase 1: compaction context injection (precompact + sessionstart),1
+what exists,1
+cocoindex integration,1
+token budget allocation (iteration 049),1
+latency budget (iteration 046),1
+architecture (corrected),1
+1. `hooks/claude/compact-inject.ts`,1
+files referenced,1
+feature specification: phase 004 runtime mirrors,1
+feature specification: phase 3: sk-git-skill-update,1
+"files to change (summary, per-phase detail in children)",1
+feature specification: sandbox testing playbook,1
+discoverability,1
+test quality,1
+scenario authoring,1
+sandbox harness,1
+cross-cutting,1
+notes,1
+feature specification: cli-opencode `</dev/null` stdin-redirect fix,1
+files modified (write paths),1
+specification: 016-rewrite-memory-mcp-readme,1
+phase navigation,1
+4.1 p0 (blocker),1
+4.2 p1 (required),1
+4.3 p2 (suggestion),1
+5. acceptance scenarios,1
+6. files to change,1
+moves (via `git mv` to preserve history),1
+modified (import-path updates),1
+unchanged (kept in place),1
+feature specification: track review of skilled-agent-orchestration packets 093-096,1
+feature specification: card-relocation-and-guard,1
+2. `hooks/claude/session-prime.ts`,1
+2. purpose,1
+spec: investigate rerank-sidecar accumulation + design three-layer reaper architecture,1
+feature specification: mcp runtime stress-test remediation,1
+resume + q&a history (append-only),1
+spec: final regression and operator runbook,1
+feature specification: command alignment,1
+feature specification: speckit commands presentation workflow separation (phase parent),1
+feature specification: contamination detection,1
+feature specification: 027/004/004 impact analysis tests,1
+feature specification: documentation truth deep review,1
+audit boundaries,1
+spec: 016/002/021 hardcoded-default audit deep-research,1
+feature specification: bulk toc block removal,1
+003 mcp-server-build-fix,1
+l2: complexity notes,1
+feature specification: global security sweep + supply-chain audit,1
+8. iteration plan (20 cli-devin + 5 cli-opencode),1
+feature specification: phase 7: output-surface-parity,1
+f03 discrepancy detail,1
+spec: investigation p1 fixes for sidecar-client constructor and helpers,1
+feature specification: workflow correctness release-readiness audit,1
+phase 4: cross-runtime fallback,1
+gap analysis (iteration 012),1
+runtime detection (iteration 015),1
+/ba:spec,1
+partial finding details,1
+us-001: investigation deliverable drives implementation packet (priority: p0),1
+feature results,1
+feature specification: 018 deep-review remediation,1
+in scope (14 fixes),1
+out of scope (deferred per reviewer),1
+out of scope (won't address),1
+spec: layer b sidecar self-check and in-flight gate,1
+feature specification: system hardening (post-consolidation research + remediation train),1
+us-001: researcher needs one coordinated entry point (priority: p0),1
+us-002: implementer needs research-grounded scope (priority: p1),1
+spec: invalid priority tags fixture,1
+feature specification: followup research on 060/002 r1 results,1
+4. research questions (iteration anchors),1
+004 failed-embedding-cleanup,1
+failure modes,1
+feature specification: command presentation workflow separation (phase parent),1
+feature specification: embedding-stack hardening,1
+feature specification: causal-graph relation-window balance metrics + auto-edge caps,1
+feature specification: scoring-and-calibration manual testing,1
+phase 011 test coverage,1
+feature specification: relation-backfill review remediation,1
+us-001: protect established edges (priority: p0),1
+us-002: trust the summary (priority: p1),1
+spec: 065/005 - ambiguous debug review routing,1
+feature specification: 023d doctor model swap ux,1
+v1.2 (2026-01-20),1
+us-001: evidence-based runtime decision (priority: p0),1
+test area 1 - script functionality (priority: p0),1
+test area 2 - template validation (priority: p0),1
+test area 3 - documentation consistency (priority: p1),1
+test area 4 - path verification (priority: p0),1
+test area 5 - integration testing (priority: p1),1
+feature specification: byte-bounded embedding cache,1
+feature specification: tiny reminder toggle,1
+spec: sk-ai-council shared runtime deliberation,1
+convergence outcomes,1
+implementation outcomes,1
+us-002: reusable extraction boundary (priority: p1),1
+f-ac5 ambiguity fixture,1
+feature specification: 002-codesight research phase,1
+us-001: researcher needs adopt/adapt/reject guidance for codesight patterns,1
+us-002: researcher needs to know what the readme overreaches,1
+us-003: researcher needs to bound cross-phase overlap,1
+feature specification: architecture audit,1
+us-001: architecture maintainer (priority: p0),1
+us-002: new contributor (priority: p1),1
+us-003: tooling owner (priority: p1),1
+feature specification: code graph gold-query battery repair,1
+feature specification: documentation alignment for spec 126,1
+3. test areas,1
+1. objective,1
+feature specification: speckit post-rename testing,1
+7. references,1
+feature specification: manual-testing-per-playbook discovery phase,1
+test feature - invalid priority tags,1
+spec: 022/005 spec-memory p1 registry consolidation,1
+spec: valid anchors fixture,1
+feature catalog comprehensive audit & remediation,1
+accuracy,1
+coverage,1
+completeness,1
+us-001: complete feature verification (priority: p0),1
+us-002: gap documentation (priority: p0),1
+us-003: remediation roadmap (priority: p1),1
+additional acceptance scenarios,1
+historical merge note: 016-feature catalog code references,1
+problem & purpose,1
+reference convention,1
+constraint: reference by name only,1
+risks & dependencies,1
+edge cases,1
+complexity assessment,1
+open questions,1
+5. key decisions (already locked from 060/003 research),1
+feature specification: 037/005 stress test folder migration,1
+spec: research synthesis and remediation map,1
+spec: holistic agent evaluation & integration-aware improvement,1
+feature specification: append nested child phases in create.sh,1
+existing tree states,1
+us-001: append a new child phase under a nested parent (priority: p0),1
+us-002: keep existing flat parent append behavior intact (priority: p0),1
+us-003: reject invalid parent paths clearly (priority: p1),1
+spec: 022/007 code-graph p1 config extraction,1
+out of scope (rebutted),1
+trigger,1
+uso,1
+detectar change activo,1
+leer spec completa,1
+ver solo los acs (escenarios gherkin),1
+ver tasks del change,1
+buscar tests que referencian el ac,1
+editar spec directamente,1
+"registrar el cambio en evidence.md como ""spec amendment""",1
+salida esperada,1
+desviaciones detectadas,1
+reglas,1
+errores y modo degradado,1
+siguiente paso,1
+feature specification: docs and catalogs rollup,1
+path boundaries,1
+us-002: keep artifact preview safe (priority: p1),1
+feature specification: post-speckit template upgrade testing,1
+us-001: trust readiness output (priority: p0),1
+us-001: validate core module functionality (priority: p0),1
+us-002: validate mcp tool responses (priority: p0),1
+us-003: validate memory system (priority: p1),1
+v1.0 (2026-01-20),1
+feature specification: sk-prompt readme,1
+feature specification: foundation phases 0 1 1 5,1
+spec-driven development,1
+api base,1
+phase 1: plan,1
+phase 2: implement,1
+mark task started,1
+phase 3: verify,1
+phase 4: learn,1
+via mcp tool (preferred),1
+2a. save candidate,1
+2b. generate proposal from candidate,1
+rules,1
+feature specification: stress test folder completion,1
+spec: spec-memory mps rerank promotion candidate,1
+why this isn't pre-empted by phase 005 hold,1
+feature specification: code graph operations hardening,1
+feature specification: 037/002 feature-catalog-trio,1

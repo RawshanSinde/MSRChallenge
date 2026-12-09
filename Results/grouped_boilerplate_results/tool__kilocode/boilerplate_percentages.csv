@@ -1,0 +1,4 @@
+id,repo_name,total_words,structural_boilerplate_words,textual_boilerplate_words,boilerplate_percentage
+810abaa489324156,qdon314/obsidian-vault-RAG,122,0,0,0.0
+ba49d18a6385ad82,photonia-io/photonia,74,0,0,0.0
+efd2a7fee611f810,shapris/svarus-darbas,196,18,0,9.183673469387756

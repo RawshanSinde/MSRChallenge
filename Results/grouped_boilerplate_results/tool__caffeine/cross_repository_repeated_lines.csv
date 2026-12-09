@@ -1,0 +1,509 @@
+line,number_of_proposals,number_of_repositories
+new project no existing code,32,32
+n a new project,23,23
+new project no existing application files,11,11
+responsive design for various screen sizes,4,4
+nothing new to add,3,3
+3 validate and deploy,3,3
+gettotalprofilecount returns total number of profiles created with timestamps,3,3
+comment modals with full username display and proper username lookup integration,3,3
+app creators can post updates for their existing app showcases,3,3
+message button navigation to chat view for new or existing conversations,3,3
+expanded card width and padding to accommodate all interactive buttons,3,3
+real time polling for new messages using react query,3,3
+follow unfollow button on user profile pages,3,3
+real time data updates using react query integration,3,3
+short update description field for providing context about changes or improvements,3,3
+discover tab combining category browsing and personalized feed functionality,3,3
+backend readiness validation before accepting any frontend requests,3,3
+getthemepreference retrieves user s saved theme preference defaults to light mode for new users,3,3
+initialization timeout handling to prevent indefinite startup delays,3,3
+getanalyticsdata returns comprehensive analytics data including profile creation metrics page traffic statistics and total app showcase count for summary metrics admin access only,3,3
+real time theme switching across all ui elements including backgrounds text colors and accents,3,3
+error boundary components catching and displaying initialization failures with detailed error messages,3,3
+user profiles searchable by username displaying profile cards with username bio and message follow buttons,3,3
+a comment is added notify app creator,3,3
+following tab showing personalized feed from followed users only,3,3
+clean timestamped charts and counters for data visualization,3,3
+graceful degradation when backend services are partially unavailable,3,3
+notifications data structure for each user storing,3,3
+backend service health status and initialization state tracking,3,3
+enhanced principal validation and error handling,3,3
+getfollowing caller returns list of users the caller follows,3,3
+admin users identified by admin role for access control to analytics features,3,3
+new message modal with user search selection functionality and start dm button,3,3
+clickable followers and following count displays on profile pages with hover effects,3,3
+error handling and logging for initialization failures with detailed error reporting,3,3
+external links stored as optional array of objects with label and url fields,3,3
+rejection of showcase creation and editing when live link is missing doesn t end with xyz or category is invalid relaxed url format validation,3,3
+event type like comment app_roast follow message app_update,3,3
+followers following lists styled with café theme and consistent with existing ui design,3,3
+both feed tabs display posts in reverse chronological order with identical showcase card design,3,3
+message persistence for chat history with proper linking between participants,3,3
+prevention of messaging operations with placeholder system generated or invalid principals,3,3
+user profile crud operations including external links icp nft gallery persistence and retrieval with icp nft url validation and theme preference storage,3,3
+input validation ensuring only valid existing user principals are used for messaging,3,3
+rejection of messaging operations with invalid malformed or non existent principals,3,3
+nft image cards fetch and render preview images from the nft urls,3,3
+internet identity authentication and principal management,3,3
+loading states during initial app startup to prevent blank screens with proper loading indicators,3,3
+enhanced comment operations with username integration,3,3
+role based ui rendering ensuring analytics features are only visible to admin users,3,3
+anonymous flag controls whether submitter principal is stored displayed,3,3
+submitapproast appid text content text anonymous bool creates roast entry with validation,3,3
+optional anonymous posting toggle hides user identity when enabled,3,3
+comprehensive principal validation before any messaging operations,3,3
+loading states and error handling for follower following data retrieval,3,3
+icp nft gallery section allowing users to share only icp based nft urls,3,3
+total app showcase count for summary metrics,3,3
+toggle placement and styling integrated seamlessly within edit profile modal layout with café aesthetic,3,3
+user profile creation with username bio and profile picture upload,3,3
+app roast feature for constructive criticism,3,3
+add nft option during profile editing allowing users to input icp nft urls with validation,3,3
+prevention of messaging operations with malformed or placeholder principals,3,3
+fallback mechanisms for failed backend connections with automatic retry functionality and exponential backoff,3,3
+updated logo maintains aspect ratio and fits neatly within existing design structure,3,3
+user friendly error messages when receiver principal is invalid or not found,3,3
+active tab highlighting and seamless tab switching with proper state management,3,3
+enhanced health check endpoints for frontend to verify backend availability during startup with detailed status reporting,3,3
+page traffic metrics showing visits per main page discover profile messages search notifications,3,3
+fallback handling for comments from users without profiles or deleted profiles,3,3
+summary metrics section at the top with three key metric boxes,3,3
+integration with existing notification system for app update events,3,3
+savethemepreference theme text stores user s selected theme light dark in profile data,3,3
+messages list page displaying,3,3
+search page ui components,3,3
+preservation of existing likes comments and roasts from the original post,3,3
+post update button visible only to app creators on their showcase cards,3,3
+toggle styled with café aesthetic using warm browns and creams with smooth transition animations,3,3
+optional hashtags array of text tags,3,3
+search tab in top navigation bar with search icon,3,3
+user interactions likes comments with commenter principal for username lookup,3,3
+chat view with threaded message display and message input,3,3
+getbackendstatus returns detailed backend health status for frontend validation including service readiness indicators,3,3
+full threaded messages in chronological order,3,3
+followers following list operations,3,3
+categorized results sections for user profiles hashtags and app showcases,3,3
+error handling for backend actor initialization failures with user friendly error messages and detailed logging,3,3
+icp nft gallery management in profile editing,3,3
+graceful degradation when backend services are unavailable with offline mode indicators,3,3
+corrected conversation id generation for consistent message threading,3,3
+validation that receiver principal corresponds to an actual registered user profile,3,3
+real time analytics data collection and storage,3,3
+content validation requires non empty roast text,3,3
+hashtags displayed as styled clickable tags with café theme styling,3,3
+recordpagevisit page text tracks page visits for traffic analytics discover profile messages search notifications,3,3
+unfollowuser target principal removes target from caller s following list,3,3
+fallback handling for principals without associated profiles,3,3
+username lookup functionality for all comment displays across app cards comment modals and feed views,3,3
+any user can submit constructive criticism via app roast modal,3,3
+improved error handling for messaging operations with detailed user friendly error messages,3,3
+landing page displayed at the root route featuring the updated app logo,3,3
+app detail pages displaying all comments with usernames,3,3
+robust application initialization sequence ensuring proper backend actor connection before rendering,3,3
+initializebackend ensures all backend services are properly initialized and ready with comprehensive validation,3,3
+feed filtering based on caller s following list to provide personalized content,3,3
+add edit and delete up to 5 external links,3,3
+savecalleruserprofile and getcalleruserprofile operations handle external links icp nft gallery data with icp nft url validation and theme preference storage,3,3
+ownership validation ensuring only the original creator can update their apps,3,3
+gettotalappshowcasecount returns total count of all app showcases posted on the platform for summary metrics,3,3
+feed views showing comment previews with usernames,3,3
+profile setup and editing ui includes external links management,3,3
+message notifications integrated into existing notification system,3,3
+most recent update timestamp displayed inside the latest update box for updated apps,3,3
+responsive grid or list layout for user display with proper spacing and alignment,3,3
+username lookup functionality resolving commenter principals to their saved profile usernames,3,3
+user list items showing profile photo username and action buttons view profile message,3,3
+comprehensive logging and monitoring of initialization processes for debugging,3,3
+hero image maintains responsive design across various screen sizes while staying prominently displayed,3,3
+grid based layout for displaying showcased apps,3,3
+clean scrollable interface showing app thumbnails and basic details,3,3
+seamless tab switching between all users and following feeds with active tab highlighting,3,3
+batch username lookup for efficient comment display with multiple commenters,3,3
+getallusers returns list of all users with profiles for user selection,3,3
+fixed conversation id generation ensuring reliable message threading,3,3
+prevention of race conditions between actor initialization and component mounting,3,3
+app showcase cards showing comments with usernames,3,3
+follow button clicks execute follow actions correctly without page reloads or search disruption,3,3
+smooth color transitions when switching between light and dark modes,3,3
+styled with café aesthetic using warm browns creams and soft contrast colors,3,3
+profile creation and management operations linked to internet identity principal,3,3
+users can view their following list and see who follows them,3,3
+form validation with clear error messages for invalid xyz links and missing category relaxed url format validation,3,3
+café themed styling consistent with existing design,3,3
+automatic notification to all followers when an update is posted,3,3
+day night mode toggle switch in edit profile modal positioned seamlessly within existing layout,3,3
+retry buttons for failed backend connections with exponential backoff strategy,3,3
+sendmessage receiver principal content text creates new message with enhanced principal validation ensuring both sender and receiver exist in profile registry,3,3
+fixed searchpage user interaction behavior ensuring username text and follow button are fully clickable and interactive,3,3
+visual indicators showing current theme state sun icon for light mode moon icon for dark mode,3,3
+fixed message sending interface with proper error handling and loading states,3,3
+updated apps reinserted into global and following feeds as if freshly posted,3,3
+profile pages display icp nft gallery as responsive grid of uniformly sized clickable image cards,3,3
+getuserconversations returns conversation summaries for logged in user with validated participants only,3,3
+each showcase post includes,3,3
+new message modal includes search bar or input to enter username from existing users and button to start the dm,3,3
+startup progress indicators showing initialization stages backend connection authentication data loading,3,3
+optional hashtags input field in app creation and edit modals accepting comma or space separated tags,3,3
+principal registry validation preventing storage of invalid or non existent principals,3,3
+category selector displaying apps belonging to selected category immediately below,3,3
+validation requirements for app showcase creation and editing,3,3
+edit modal pre filled with current app data for modification,3,3
+visual indicators for updated apps in feeds and search results,3,3
+principal existence verification against internal profile registry before any messaging operations,3,3
+automatic generation of five temporary demo user profiles upon first deployment or reset,3,3
+internet identity login integration with profile creation flow for new users,3,3
+image upload and storage for profiles and optional thumbnails,3,3
+demo content integrates seamlessly with existing feed and profile systems,3,3
+direct messages data structure with enhanced validation and storage,3,3
+browse by category section at the top with grid or horizontally scrollable list of available app categories,3,3
+category information displayed on profile pages and detailed views,3,3
+proper alignment ensuring post update edit roast and other buttons are fully visible,3,3
+theme toggle ui components,3,3
+getfollowinglist userprincipal principal returns detailed list of users that the specified user follows with profile information,3,3
+edit functionality with ownership validation only post creators can edit their showcases,3,3
+robust backend actor initialization with proper error handling and connection validation,3,3
+all users tab showing showcases from all users sorted by timestamp newest first,3,3
+ownership validation ensuring only the original app creator can post updates,3,3
+verification that both sender and receiver principals exist in the internal profile registry,3,3
+theme aware styling for all ui elements including backgrounds text colors buttons and accents,3,3
+timestamps remain unchanged when editing posts,3,3
+an app roast is submitted notify app creator,3,3
+social interaction management likes comments with enhanced username lookup functionality,3,3
+private view app roasts section accessible only to app creators showing chronological feedback,3,3
+close button or navigation for modal subpage with smooth transitions,3,3
+robust principal handling preventing placeholder or system generated principal usage,3,3
+username lookup integration for all comment displays including,3,3
+clickable followers and following counts on profile pages,3,3
+category must be selected from allowed categories business productivity e commerce social community gaming entertainment finance crypto tools utility education healthcare sports fitness logistics real estate travel government public services other,3,3
+app roasts content timestamp app showcase id submitter principal anonymous flag,3,3
+remove nft functionality for existing nft urls,3,3
+consistent username styling across all comment interfaces with café theme,3,3
+dynamic search filtering with live results from backend queries,3,3
+username clicks properly navigate to user profile pages without breaking search state,3,3
+analytics tab in navigation bar visible only to users with admin role,3,3
+creates two sample app showcases per demo user with realistic names descriptions valid xyz links random categories example hashtags and timestamps,3,3
+validation that all messaging principals correspond to actual registered user profiles,3,3
+notification cleanup and management for optimal performance,3,3
+icp nft url validation with error messages for non icp nft domains,3,3
+startconversation receiver principal creates or retrieves existing conversation with comprehensive principal validation,3,3
+each demo user creates two sample app showcases with realistic names descriptions valid xyz links random categories from allowed list example hashtags and timestamps,3,3
+navigation bar includes discover tab combining category browsing and tabbed app feed messages tab notifications tab search tab and analytics tab admin only,3,3
+profile system linked to user s internet identity principal,3,3
+consistent username display formatting across all comment interfaces,3,3
+icp nft gallery stored as optional array of validated icp nft urls,3,3
+personalized feed based on followed users,3,3
+multi category search functionality across,3,3
+single row button layout without clipping or overflow issues,3,3
+consistent styling with existing profile page design and café theme,3,3
+case insensitive search functionality across all search operations,3,3
+getallappshowcases returns all app showcases from all users sorted by timestamp newest first including hashtags and update information,3,3
+recordprofilecreation tracks new profile creation with timestamp for analytics,3,3
+live link must be provided and end with xyz accepts flexible formats like example xyz,3,3
+café inspired theme and color scheme,3,3
+fixed user interaction behavior in searchpage ensuring username text and follow button are fully clickable and interactive,3,3
+like functionality for showcased apps,3,3
+input validation preventing message sending with missing or invalid receiver principals,3,3
+each notification includes clickable links to associated app or user profile,3,3
+demo users have proper principal ids for messaging system testing and validation,3,3
+app showcase posts name description thumbnail mandatory live link ending with xyz mandatory category optional hashtags array timestamp creator principal for ownership validation optional update description optional update timestamp,3,3
+admin access validation ensuring only users with admin role can access analytics data,3,3
+individual messages with content timestamp sender principal and conversation id,3,3
+unified café style layout for search results with clickable items,3,3
+browse by category section at the top of discover tab with grid or horizontally scrollable list of available app categories,3,3
+notifications automatically triggered when,3,3
+unread notifications marked visually until viewed,3,3
+real time analytics data collection and storage for platform monitoring,3,3
+theme preference stored in user profile data and persisted in backend for cross session consistency,3,3
+no text title displayed below the hero image on the welcome screen,3,3
+all users tab showing global feed from all users,3,3
+postappupdate appid text updatedescription text updates existing app showcase with new update description and timestamp,3,3
+notifications tab in header navigation accessible to logged in users,3,3
+private 1 on 1 chat system between users with reliable message handling,3,3
+nft cards open the full nft url in new tabs when clicked,3,3
+profile creation metrics with timestamps and total counts,3,3
+access control ensuring analytics tab and data are never visible to non admin users,3,3
+automatic profile creation prompt for newly authenticated users without existing profiles,3,3
+hashtags processing and storage optional array of text tags,3,3
+total page visits sum of all recorded visits across all pages,3,3
+night mode existing cocoa accent color with lighter hover tone unchanged,3,3
+page traffic metrics including site views and visits per main page discover profile messages search notifications,3,3
+new update badge displayed on app showcase cards that have recent updates,3,3
+canister cafe is a social media platform where users can share and discover applications built with caffeine the platform features a café inspired design with instagram like grid layouts for showcasing user created applications and includes a follow system for personalized content discovery,3,3
+profile creation statistics with total counts and timestamped charts,3,3
+searchbyappname query text returns app showcases matching app name or description search query,3,3
+analytics tab in navigation bar with analytics icon visible only to admin users,3,3
+external links stored as array of objects with label and url fields,3,3
+each demo profile includes unique username short bio and default profile picture,3,3
+enhanced card responsiveness for various screen sizes,3,3
+profile pages display external links below bio as clickable buttons opening in new tabs with automatic https prepending for display,3,3
+a new follow occurs notify the followed user,3,3
+content validation ensures non empty roast text,3,3
+profile cards in search results showing username bio and message follow buttons,3,3
+visual notification type indicators like comment roast follow message update,3,3
+proper error handling for message sending and loading operations,3,3
+analytics data presented in café themed ui consistent with existing design,3,3
+admin role assignment based on user principal matching predefined admin list,3,3
+category display prominently shown on each app showcase card,3,3
+default theme set to light mode for new users,3,3
+main feed displaying all app showcases in reverse chronological order,3,3
+related entity id app id for likes comments roasts updates user principal for follows conversation id for messages,3,3
+updated apps maintain their original creation timestamp but get new update timestamp for feed positioning,3,3
+react query integration for live feed updates and cache invalidation after edits,3,3
+update description display in app detail view and feed cards,3,3
+prevention of messaging operations with placeholder or system generated principals,3,3
+following tab showing showcases only from users that the logged in user follows sorted by timestamp newest first,3,3
+profile existence checking for authenticated users,3,3
+user friendly error handling and toast notifications,3,3
+url validation accepts flexible formats e g twitter com username example xyz without requiring protocol prefixes,3,3
+users can create posts to showcase their applications,3,3
+validateprincipalformessaging principal principal validates that principal exists in profile registry and is valid for messaging operations,3,3
+new message button in messages tab that opens a modal for selecting a user to start a conversation with,3,3
+flexible url validation accepts formats without protocol prefixes,3,3
+smooth transitions between category browsing and feed tabs within the same discover tab,3,3
+message button on user profile pages next to follow unfollow button that navigates directly to chat with that user,3,3
+comprehensive error logging for internet identity and access control initialization failures,3,3
+getapproasts appid text returns roasts for specific app only accessible to app creator,3,3
+backend validation ensuring only admin users can access analytics data,3,3
+brief description of canister café s purpose and features,3,3
+success messages after successful edits with immediate ui updates,3,3
+automatic profile creation prompt modal for authenticated users without profiles,3,3
+total apps shared box displaying count of all app showcases posted with café themed styling,3,3
+reliable backend actor method calls from frontend components,3,3
+enhanced privacy validation ensuring only validated conversation participants can access messages,3,3
+anonymous roasts hide the submitter s principal and display as anonymous user,3,3
+real time username resolution ensuring current usernames are displayed,3,3
+admin role assignments mapping specific principals to admin privileges,3,3
+unread message badge counts,3,3
+getappsbycategory category text returns app showcases filtered by specific category,3,3
+icp nft urls must match known icp nft domains or collection patterns for validation,3,3
+analytics data accessible only to admin users with proper access control,3,3
+summary metrics section at the top featuring three prominent metric boxes,3,3
+clicking nft cards opens the full nft url in new tabs,3,3
+app roast modal with text area for feedback and anonymous toggle checkbox,3,3
+an app receives a like notify app creator,3,3
+app showcase results displayed as standard app showcase cards,3,3
+localized human readable timestamp formatting e g updated on mar 12 2025 at 3 42 pm,3,3
+comment cards displaying username comment content and timestamp in consistent formatting,3,3
+enhanced principal validation in messaging ui,3,3
+update description shown on app showcase cards for apps with updates,3,3
+total page visits box showing sum of all recorded page visits across the platform with café themed styling,3,3
+getpagetrafficmetrics returns page visit counts and traffic data per main page,3,3
+getusernotifications user principal returns chronological list of notifications for user,3,3
+getfollowers user returns list of users following the given user,3,3
+preservation of all existing comment functionalities timestamps notifications likes and threading,3,3
+day night mode toggle in the edit profile modal allowing users to switch between light daytime and dark night themes,3,3
+navigation from search results to respective profile pages or app detail pages,3,3
+data fetching validation with proper error boundaries and loading indicators,3,3
+logo navigation from header returns users to this welcome screen,3,3
+access control ensuring only admin users can view or access analytics data,3,3
+real time username updates when users modify their profile usernames,3,3
+graceful validation with clear error messages,3,3
+hero image prominently displayed centered and responsive across all device sizes,3,3
+app update modal with text area for update description,3,3
+live search updates with react query integration,3,3
+application startup and error handling ui,3,3
+initial route handling ensuring welcome screen displays correctly on first load after successful initialization,3,3
+addcomment appid text content text creates comment with commenter principal stored for username lookup,3,3
+view counts and engagement metrics,3,3
+new message button that opens modal for starting new conversations,3,3
+update system integrates with existing notification mechanism,3,3
+chat view page component featuring,3,3
+efficient data retrieval for displaying follower following lists in ui components,3,3
+getfollowerslist userprincipal principal returns detailed list of users following the specified user with profile information,3,3
+demo profiles created with valid internet identity principals generated through proper backend initialization,3,3
+searchusersbyusername query text returns list of users matching username search query for new message modal and search page,3,3
+icp nft url validation against known icp nft domains and collection patterns,3,3
+individual profile pages displaying user s published apps,3,3
+each link has custom label and url fields,3,3
+clear feedback when attempting to message users who don t have profiles,3,3
+summary metrics displayed prominently above existing charts and tables with café themed styling,3,3
+following relationships are tracked by mapping each user s principal to their following list,3,3
+reliable conversation initialization and message threading,3,3
+partial matching support for flexible search results,3,3
+tagline a showcase for your caffeine powered web applications,3,3
+hashtags displayed as clickable tags under each app showcase card with café theme styling cocoa accent color with lighter hover tone,3,3
+user friendly error messages for messaging failures instead of technical errors,3,3
+roasts are only visible to the app creator not public,3,3
+app feed section below category browsing with two tabs,3,3
+all communications private to sender and receiver only,3,3
+new update badge styling on app showcase cards with café theme colors,3,3
+getusernamebyprincipal principal principal returns username from user profile for given principal,3,3
+real time theme switching across entire application without page refresh,3,3
+app update ui components,3,3
+comment modals displaying full comment threads with usernames,3,3
+users can follow and unfollow other users,3,3
+maintained café theme styling and existing functionality,3,3
+app roast option appears alongside like and comment buttons on app showcases,3,3
+timestamps maintain existing layout and functionality without modifications,3,3
+each contact s username and profile picture,3,3
+comment sections showing usernames prominently with commenter s profile username,3,3
+user search and discovery operations,3,3
+followuser target principal adds target to caller s following list,3,3
+robust principal handling ensuring no invalid principals are used in messaging operations,3,3
+prevention of ui rendering until all critical initialization steps complete successfully,3,3
+modal or subpage for displaying full user lists with café themed styling,3,3
+category validation against predefined list with case insensitive comparison both user input and allowed categories normalized to lowercase,3,3
+enhanced direct messages operations with comprehensive principal validation,3,3
+search page with prominent search bar and real time search functionality,3,3
+app update functionality includes,3,3
+follow button clicks execute follow actions properly without reloading or disrupting search functionality,3,3
+crud operations for app showcases with mandatory xyz link validation flexible format and category validation,3,3
+profile operations maintain backward compatibility with existing profiles without links nft galleries or theme preferences,3,3
+conversation threads with consistent unique ids based on sender and receiver principals,3,3
+enhanced principal validation ensuring only valid existing user principals are stored,3,3
+editappshowcase id text appname text description text thumbnail storage externalblob livelink text category text hashtags text validates caller ownership updates post data with relaxed url validation,3,3
+messages list page with conversation summaries contact info and unread badges,3,3
+café themed ui styling consistent with existing design,3,3
+demo user profiles and app showcases for testing purposes with valid principals,3,3
+search tab in top navigation bar accessible to all users,3,3
+admin only analytics system for platform monitoring and insights,3,3
+comments display the commenter s username from their profile instead of principal id,3,3
+user profiles linked to internet identity principal username bio profile picture optional external links array optional icp nft gallery array theme preference,3,3
+startup health checks ensuring all critical services are ready before app becomes interactive,3,3
+original post timestamp displayed on every app showcase card in feeds user profiles and discovery listings,3,3
+enhanced comment system displaying commenter usernames from their saved profiles,3,3
+profile pages display external links as labeled clickable buttons below bio with automatic https prepending for functionality,3,3
+hashtags are optional can be entered as comma or space separated text validated to remove duplicates and trim whitespace,3,3
+timestamp display throughout the application,3,3
+new update badge displayed on app showcase cards in all feeds,3,3
+demo content appears in app feed like normal posts for testing purposes,3,3
+an app update is posted notify all followers of the app creator,3,3
+target user principal notification recipient,3,3
+total number of profile creations with timestamps,3,3
+fixed message storage and retrieval ensuring messages are properly linked between sender and receiver,3,3
+total profiles box displaying count of all created user profiles with café themed styling,3,3
+page traffic data including site views and visits per main page,3,3
+actor initialization completion validation before any reactive queries or operations execute,3,3
+pre validation of receiver principals before attempting to send messages,3,3
+clickable followers and following counts displaying user lists with interaction options,3,3
+notification id and timestamp,3,3
+category dropdown selection in app creation and edit modals with 15 predefined options,3,3
+hashtags searchable hashtags showing app showcases with matching hashtags in grid layout,3,3
+timestamp preservation during edit operations,3,3
+app showcase editing with ownership validation only creators can edit their posts,3,3
+enhanced comment data structure storing commenter principal for username resolution,3,3
+daytime mode dark brown or charcoal gray text color for high contrast against light backgrounds,3,3
+theme preference persistence indication in ui showing saved state,3,3
+summary boxes positioned above existing charts and tables with consistent café theme colors and typography,3,3
+user engagement counters and platform growth visualization,3,3
+theme preference automatically applied on user login and profile loading,3,3
+dynamic follower following data retrieval from backend queries,3,3
+caching mechanisms for frequently accessed username lookups,3,3
+roasts displayed chronologically newest first in creator s private view,3,3
+admin role validation and access control for analytics features,3,3
+search page with search bar and categorized results section,3,3
+validateactorconnection confirms actor system is properly connected and responsive,3,3
+real time search updates as user types in search bar,3,3
+principal validation ensuring all returned users have valid principals for messaging,3,3
+comprehensive notification system tracking user events likes comments app roasts new followers direct messages and app updates,3,3
+users can start direct conversations with any other profile,3,3
+nft image cards fetch and render preview images from validated icp nft urls,3,3
+smooth transitions between welcome screen feed and profile sections,3,3
+graceful handling of backend initialization failures with appropriate error responses and retry mechanisms,3,3
+welcome screen as landing page with centered updated logo large responsive hero image using cccafe jpeg tagline description and call to action,3,3
+theme preference integrated into existing profile save and retrieval operations,3,3
+category selection displays apps belonging to that category immediately below the selector,3,3
+feed generation and sorting,3,3
+analytics operations admin only,3,3
+each user in followers following list includes view profile and message buttons,3,3
+fallback display for comments from users without profiles showing unknown user or similar,3,3
+source user principal who triggered the notification,3,3
+app creators have private view app roasts section to read all feedback for their apps,3,3
+update timestamp tracking for feed repositioning while preserving original creation timestamp,3,3
+header navigation with updated logo title linking to welcome screen unchanged from current implementation,3,3
+nft urls stored as optional array of validated icp nft urls,3,3
+auto generation runs only once and doesn t overwrite real user profiles,3,3
+service dependency validation ensuring all required components are operational before marking backend as ready,3,3
+user list data includes username profile picture and principal for interaction buttons,3,3
+getmessages conversationid text returns all messages between validated users in chronological order,3,3
+loading spinner or skeleton screens during initial app initialization with clear progress indicators,3,3
+theme system leverages existing color scheme defined in css with light and dark mode variants,3,3
+runs only once upon first deployment or reset to avoid overwriting real user data,3,3
+automatic notification creation for all followers of the app creator when update is posted,3,3
+getfollowingappshowcases caller principal returns app showcases only from users that the caller follows sorted by timestamp newest first,3,3
+validateicpnfturl url text validates that nft url matches known icp nft domains or collection patterns,3,3
+sequential service initialization ensuring dependencies are met before proceeding to next stage,3,3
+update description displayed in app detail view and feed cards for quick context,3,3
+searchbyhashtag hashtag text returns app showcases containing the specified hashtag,3,3
+username clicks navigate to corresponding user profile page without breaking search state,3,3
+graceful handling of principal validation failures with informative error messages,3,3
+sequential initialization flow backend actor connection internet identity setup authentication state ui rendering,3,3
+app roast button styled consistently with like and comment buttons,3,3
+a direct message is received notify message recipient,3,3
+updated placeholder image for app posts without thumbnails displaying appuccino placeholder text with the existing logo positioned above,3,3
+createnotification targetuser principal eventtype text sourceuser principal entityid text creates new notification entry,3,3
+analytics dashboard with clean organized layout displaying key metrics,3,3
+user profiles support up to 5 external links with custom labels e g twitter portfolio site github personal website,3,3
+hasprofile principal principal checks if user has created a profile,3,3
+clear feedback when attempting to message users without profiles,3,3
+automatic notification triggering integrated into existing like comment app roast follow message and app update operations,3,3
+category validation is case insensitive and normalizes both user input and allowed categories to lowercase for comparison,3,3
+app showcases searchable by app name or description displayed as app showcase cards,3,3
+mandatory live app link ending with xyz flexible format without requiring protocol prefix,3,3
+graceful degradation mechanisms for partial service availability,3,3
+consistent timestamp rendering across light and dark modes,3,3
+enhanced comment display ui components,3,3
+application initialization data ensuring proper backend actor setup and connection validation,3,3
+message button on profile pages creates new conversation or navigates to existing chat,3,3
+notifications page ui with chronological notification list type grouping clickable links visual type indicators and unread status marking,3,3
+instagram like grid layout for app showcases,3,3
+category based app filtering,3,3
+messages tab in navigation bar accessible to authenticated users with profiles,3,3
+clean modern interface focused on visual content,3,3
+comment system for each app showcase with username display integration,3,3
+follow relationships mapping each user s principal to their following list and followers list,3,3
+discover tab ui components,3,3
+total profiles count of all created user profiles,3,3
+profile page app showcase cards with improved responsive layout,3,3
+principal registry validation ensuring receiver principal corresponds to an actual registered user profile,3,3
+category filtering with case insensitive matching against stored app categories,3,3
+real time username updates when users change their profile usernames,3,3
+users can edit their existing app showcase posts,3,3
+text message sending with timestamps and sender identity,3,3
+real time like auto refresh with react query polling,3,3
+clear error messages for common initialization issues including internet identity and actor setup failures,3,3
+optional thumbnail image upload,3,3
+proper dependency management preventing circular imports and missing references,3,3
+profile page message button next to follow unfollow button with café theme styling,3,3
+no text title displayed below the main hero image,3,3
+user engagement statistics and platform growth metrics,3,3
+internet identity authentication integration for secure user login,3,3
+getcommentswithusernames appid text returns comments with resolved usernames from commenter profiles,3,3
+followers following modal or subpage displaying full list of users with profile photos usernames and action buttons,3,3
+app feed section below category browsing with two tabs all users and following,3,3
+mandatory category selection from predefined list,3,3
+following based feed operations,3,3
+hashtag results displaying app showcases with matching hashtags in grid layout,3,3
+total apps shared count of all app showcases posted on the platform,3,3
+read status unread read,3,3
+followers following ui components,3,3
+last message snippet and timestamp,3,3
+edit button visible only to post creators on app showcase cards,3,3
+icp nft gallery displayed as responsive grid of uniformly sized clickable image cards,3,3
+call to action button prompting users to view the feed or create their profile,3,3
+notifications page displays chronological list of notifications grouped by type,3,3
+clickable search results navigating to profile pages or app detail pages,3,3
+large centered responsive main hero image using cccafe jpeg as the primary visual element,3,3
+all conversations for the logged in user,3,3
+marknotificationasread notificationid text user principal updates notification read status,3,3
+backend initialization and health check operations,3,3
+smooth transitions between category browsing and feed tabs within same discover tab,3,3
+internet identity authentication state and principal mapping,3,3
+clear error responses for messaging failures with specific validation failure reasons,3,3
+thumbnail image is optional but can be uploaded for preview,3,3
+analytics ui components admin only,3,3
+generatedemocontent creates five demo user profiles with unique usernames bios and default profile pictures,3,3
+new project with empty backend and no frontend implementation,3,3
+footer with social links,2,2
+mobile first responsive layout,2,2
+2 frontend react tailwind,2,2
+3 build react frontend with,2,2
+contact form submissions stored in backend,2,2
+user accounts and authentication data,2,2
+user registration and login system,2,2
+nothing removed only enhanced,2,2
+order confirmation and tracking,2,2
+new project no existing files,2,2
+1 select authorization and blob storage components,2,2
+2 generate motoko backend with,2,2

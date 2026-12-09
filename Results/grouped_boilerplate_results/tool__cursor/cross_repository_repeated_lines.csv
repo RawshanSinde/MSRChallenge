@@ -1,0 +1,778 @@
+line,number_of_proposals,number_of_repositories
+ambiguity 0 12 0 20,5,5
+1 short label specific testable statement,5,5
+s3 or remote storage separate backlog item,5,5
+get api feed supports cursor parameter for pagination,5,5
+current what exists or does not exist today,5,5
+context md how the phase will be implemented decisions patterns tradeoffs,5,5
+3 boundary keeper what s not this phase creating posts reactions out of scope,5,5
+current pg_dump fails immediately on network error,5,5
+partial file cleanup on failure,5,5
+adjacent problems excluded from this phase brief reason,5,5
+3 retries on network failure then exit code 1 with stderr message,5,5
+each item is a concrete deliverable or behavior,5,5
+feed query must use cursor based pagination not offset the database has 500k posts and offset pagination is unacceptably slow beyond page 3,5,5
+ambiguity score score gate 0 20,5,5
+new posts indicator appears when posts newer than current view exist,5,5
+acceptance simulating 2 sequential network failures causes 2 retries then success simulating 4 failures causes exit code 1 and stderr message,5,5
+gsd backup subcommand full dump only,5,5
+encryption separate backlog item,5,5
+acceptance criteria 0 85 0 70 6 pass fail criteria,5,5
+current state from codebase what exists today what s broken or missing what triggers this work grounded in code reality not abstract description,5,5
+target what it should become after this phase,5,5
+explicit list of what this phase produces,5,5
+no backup tooling exists the project uses postgresql developers currently use pg_dump manually there is no standardized process no output naming convention and no ci integration three incidents in the last quarter involved restoring from wrong or corrupt dumps,5,5
+spec created 2025 01 20,5,5
+acceptance query returns correct posts for a user who follows 3 accounts with known post counts cursor based pagination advances correctly,5,5
+incremental backups separate backlog item full dump only for now,5,5
+purpose capture what a phase delivers and why with enough precision that requirements are falsifiable discuss phase reads this file and focuses on how to implement skipping what why questions already answered here,5,5
+no retry flag skips retries and fails immediately on first error,5,5
+target the concrete change not improve x but x becomes y,5,5
+acceptance after a new post is created in test pull to refresh shows the new post without full app restart,5,5
+every requirement needs all three fields,5,5
+current no feed query exists posts table is queried directly only from profile pages,5,5
+1 backup creation cli command executes a full database backup,5,5
+current no such mechanism,5,5
+spec md is a one way door for requirements discuss phase will treat these as locked if requirements change after spec md is written the user should update spec md first then re run discuss phase,5,5
+next step gsd discuss phase 3 implementation decisions card layout loading skeleton etc,5,5
+constraint clarity 0 65,5,5
+example 1 feature addition post feed,5,5
+pull to refresh gesture,5,5
+boundaries protect the phase from scope creep the out of scope list with reasoning is as important as the in scope list future phases that touch adjacent areas can point to this spec md to understand what was intentionally excluded,5,5
+pull to refresh triggers refetch,5,5
+constraint clarity 0 80 0 65 cursor pagination required,5,5
+acceptance criteria 0 80 0 70 5 pass fail criteria,5,5
+discuss phase reads spec md at startup treats requirements boundaries and acceptance criteria as locked skips what why questions,5,5
+gsd backup uses database_url env var or db flag for connection,5,5
+gsd planner reads locked requirements to constrain plan scope,5,5
+discuss phase generates context md after reading spec md,5,5
+continue for all requirements each must have current target acceptance,5,5
+constraint clarity 0 75 0 65 pg_dump required,5,5
+target backup retries up to 3 times with 5 second delay 4th failure exits with code 1 and a message to stderr,5,5
+target 3 new posts banner appears when refetch returns posts newer than the oldest visible post tapping banner scrolls to top and shows new posts,5,5
+performance compatibility data volume dependency or platform constraints,5,5
+phase 03 post feed,5,5
+2 short label specific testable statement,5,5
+round perspective question summary decision locked,5,5
+a gsd backup cli command creates a reproducible database snapshot that can be restored by gsd restore a separate phase,5,5
+scheduled cron backups separate backlog item,5,5
+if auto mode note auto selected decisions with the reasoning claude used,5,5
+empty state when user follows no one or no posts exist,5,5
+current home screen shows static placeholder text,5,5
+feed query backend posts from followed accounts paginated,5,5
+pass fail criterion unambiguous verifiable,5,5
+target pull down gesture triggers refetch new posts appear at top of list,5,5
+goal clarity 0 75,5,5
+next step gsd discuss phase x implementation decisions how to build what s specified above,5,5
+reacting to posts that is phase 5,5,5
+current grounds the requirement in reality what exists today,5,5
+acceptance concrete pass fail check how a verifier confirms this was met,5,5
+2 simplifier minimum viable backup full dump only local only,5,5
+acceptance concrete pass fail check,5,5
+acceptance feed renders without error for 0 posts empty state shown 1 post and 20 posts,5,5
+phase 02 backup command,5,5
+new posts indicator banner,5,5
+explicit list of what this phase does not do brief reason why it s excluded,5,5
+acceptance running gsd backup on a test database creates a dump file running pg_restore on that file recreates the database without error,5,5
+acceptance after a simulated failure mid dump no dump file exists in backups,5,5
+every acceptance criterion must be a checkbox that resolves to pass or fail,5,5
+following unfollowing accounts that is phase 2 already done,5,5
+feed renders correctly at 0 1 and 20 posts,5,5
+3 partial cleanup failed backups do not leave corrupt files,5,5
+one precise sentence specific and measurable not improve x instead x changes from a to b,5,5
+acceptance criteria 0 70,5,5
+gsd verifier uses acceptance criteria as explicit pass fail checks,5,5
+1 researcher what was asked what was decided,5,5
+2 network retry transient network failures are retried automatically,5,5
+boundary clarity 0 70,5,5
+the feed card component must reuse the existing avatarimage component from phase 2,5,5
+4 failure analyst what goes wrong on failure partial files ci fail fast needed,5,5
+status met minimum below minimum planner treats as assumption,5,5
+2 simplifier minimum viable feed cards pull refresh no auto scroll,5,5
+ambiguity score 0 12,5,5
+acceptance banner appears for 1 new post does not appear when no new posts tap navigates to top,5,5
+spec md what the phase delivers requirements boundaries acceptance criteria,5,5
+example 2 cli tool database backup,5,5
+2 feed display posts display in a scrollable card list,5,5
+feed list ui frontend post cards with author timestamp content reaction counts,5,5
+current no backup subcommand exists in the cli,5,5
+network retry 3 attempts,5,5
+target home screen renders feed cards with author timestamp post content and reaction count,5,5
+get api feed returns posts only from followed accounts not all posts,5,5
+no partial dump file left after a failed backup,5,5
+template for planning phases xx name phase_num spec md locks requirements before discuss phase,5,5
+creating posts that is phase 4,5,5
+output to backups directory created if missing,5,5
+3 boundary keeper what does done look like scrollable feed with 4 card fields,5,5
+target if backup fails after starting the partial dump file is deleted before exit,5,5
+3 pull to refresh user can refresh the feed manually,5,5
+goal clarity 0 90 0 75,5,5
+current no refresh mechanism exists,5,5
+1 feed query returns posts from followed accounts ordered by creation time descending,5,5
+created 2025 01 20,5,5
+3 boundary keeper what was asked what was decided,5,5
+current manual pg_dump leaves partial files on failure,5,5
+push notifications for new posts separate backlog item,5,5
+key principle every requirement must be falsifiable you can write a test or check that proves it was met or not vague requirements like improve performance are not allowed,5,5
+no retry flag must be available for ci use fail fast no retries,5,5
+key decisions made during the socratic interview format round question answer decision locked,5,5
+4 new posts indicator when new posts arrive a banner appears instead of auto scrolling,5,5
+3 boundary keeper what s not this phase restore s3 encryption excluded,5,5
+users can scroll through posts from accounts they follow with new posts available after pull to refresh,5,5
+spec md does not replace context md they serve different purposes,5,5
+gsd restore that is phase 3,5,5
+ambiguity report must reflect the actual interview if a dimension is below minimum mark it the planner knows to treat it as an assumption rather than a locked requirement,5,5
+target gsd backup connects to the database via database_url env or db flag runs pg_dump writes output to backups yyyy mm dd_hh mm ss dump,5,5
+empty state renders when user follows no one,5,5
+no should feel good looks reasonable or generally works those are not checkboxes,5,5
+next step gsd discuss phase 2 implementation decisions progress reporting flag design etc,5,5
+1 researcher what exists in posts today posts follows tables exist no feed,5,5
+goal clarity 0 92 0 75,5,5
+gsd backup creates a dump file in backups yyyy mm dd_hh mm ss dump format,5,5
+boundary clarity 0 95 0 70 explicit out of scope list,5,5
+ambiguity 0 15 0 20,5,5
+2 simplifier what was asked what was decided,5,5
+if none no additional constraints beyond standard project conventions,5,5
+dimension score min status notes,5,5
+must use pg_dump not a custom query ensures compatibility with standard pg_restore,5,5
+ambiguity score 0 15,5,5
+the database has a posts table and follows table no feed query or feed ui exists today the home screen shows a placeholder your feed will appear here this phase builds the feed query api endpoint and the feed list component,5,5
+interview log is evidence of rigor don t skip it it shows that requirements came from discovery not assumption,5,5
+1 researcher what backup tooling exists none pg_dump manual only,5,5
+target get api feed returns paginated posts from followed accounts newest first max 20 per page,5,5
+acceptance the falsifiable check how does a verifier confirm this,5,5
+html button class ds btn primary get started button,4,4
+your own write is the freshest source subsequent commands in this session don t need a reload,4,4
+exact values in parens hex codes px rem values font weights always the number in parens alongside the description,4,4
+single sans warm technical geometric humanist pick a feel,4,4
+full palette 3 4 named color roles each deliberate,4,4
+5 one anti reference what it should not feel like also named,4,4
+don t paste raw css class names translate to descriptive language,4,4
+do specific prescription with exact values named rule,4,4
+narrative overview the philosophy paragraphs from overview,4,4
+7 visible rendered output if browser automation tools are available load the live site and sample computed styles from key elements body h1 a button card this catches values that tokens miss,4,4
+display font family with fallback,4,4
+fontfamily cormorant garamond georgia serif,4,4
+responsive feedback transitions no choreography,4,4
+spacing layout fold into overview or relevant components the spec does not have a layout section,4,4
+descriptive name hex text background border divider role,4,4
+the user just ran fk setup and needs the visual side documented,4,4
+token refs use path to token e g colors primary rounded md components may reference primitives primitives may not reference each other,4,4
+don t invent components that don t exist if the project only has buttons and cards only document those,4,4
+scale keys are open ended use whatever names the project already uses oxblood deep surface container low don t rename to material defaults,4,4
+kind button input nav chip card custom,4,4
+do not reword the panel shows these as secondary collapsible context the same voice that s in the markdown carries through,4,4
+colors color strategy as a named rule e g the drenched rule the surface is the color hue family or anchor reference no hex values mark as to be resolved during implementation,4,4
+don t duplicate token values between frontmatter and prose if a color is in colors primary as hex the prose can name it and describe its role but should not reassert a different hex the frontmatter is normative,4,4
+generatedat iso 8601 string,4,4
+if a design md already exists do not silently overwrite it show the user the existing file and ask the user directly to clarify what you cannot infer whether to refresh overwrite or merge,4,4
+description one line what and when,4,4
+display displayname display purpose hero headlines only,4,4
+rounded spacing whatever scale steps the project actually uses keyed by whatever scale name the project uses sm md lg or surface sm or numeric steps,4,4
+backgroundcolor colors primary deep,4,4
+scan mode default the project has design tokens components or rendered output extract then confirm descriptive language use when there s code to analyze,4,4
+reference product md the anti references section of product md should directly inform the do s and don ts section here quote or paraphrase,4,4
+1 show the seed design md call out that it is a seed the marker is the literal commitment,4,4
+don t duplicate content from product md design md is strictly visual,4,4
+creative north star named metaphor in quotes,4,4
+shape radius described exact value in parens,4,4
+description one line tagline,4,4
+search the codebase in priority order,4,4
+2 token resolution if the project exposes tokens as css custom properties on root e g color primary radius md reference them via var color primary they inherit through the shadow dom and stay live bound if tokens live only in js theme objects styled components css in js resolve to literal values at generation time,4,4
+an existing design md is stale the design has drifted,4,4
+name ambient low value 0 4px 24px rgba 0 0 0 0 12 purpose diffuse hover glow under accent elements,4,4
+name sm value 640px,4,4
+before interviewing there s no existing visual system to scan i ll ask five quick questions to seed a starter design md you can re run fk spec once there s code to capture the real tokens and components ok,4,4
+be forceful the voice of a design director prohibited forbidden never always not consider might prefer match product md s tone,4,4
+narrative dos narrative donts the bullet lists from do s and don ts verbatim,4,4
+textcolor colors neutral bg,4,4
+3 offer to refine any section want me to revise a section add component patterns i missed or adjust the atmosphere language,4,4
+2 tailwind config if tailwind config js ts mjs exists read the theme extend block for colors fontfamily spacing borderradius boxshadow,4,4
+don t overwrite an existing design md without asking,4,4
+for each component lead with a short character line then specify shape color assignment states and any distinctive behavior,4,4
+2 tell the user re run fk spec once you have some code that pass will extract real tokens and generate the sidecar,4,4
+don t rename sections even slightly colors not color palette roles typography not typography rules tooling parsing depends on exact headers,4,4
+primary color assignment padding in semantic exact terms,4,4
+donts don t use,4,4
+your own write is the freshest source no reload needed,4,4
+before a large redesign to capture the current state as a reference,4,4
+then one hue family or anchor reference deep teal mustard klim ff4500 orange,4,4
+one paragraph does this system use shadows tonal layering or a hybrid if no shadows say so explicitly and describe how depth is conveyed instead,4,4
+2 3 paragraph holistic description personality density aesthetic philosophy start from the north star and work outward state what this system explicitly rejects pulled from product md s anti references end with a short key characteristics bullet list,4,4
+variants are naming convention not schema button primary button primary hover button primary active as sibling keys,4,4
+typography one entry per role display headline title body label typography is an object include only the props that are real for the project fontfamily fontsize fontweight lineheight letterspacing fontfeature fontvariation,4,4
+if the project has no component library yet bare landing page new project synthesize canonical primitives from the tokens using best practice defaults consistent with the design md s rules every fk skills design json has something to render even on day zero,4,4
+6 scoped class names prefix every class with ds e g ds btn primary ds input search so component css doesn t collide with other components css in the same shadow dom,4,4
+1 show the user the full design md you wrote briefly highlight the non obvious creative choices descriptive color names atmosphere language named rules,4,4
+stitch validates colors as hex srgb only rgb rgba rrggbb rrggbbaa oklch hsl p3 trigger a linter warning not a hard error yaml accepts the string either way and our own parser is format agnostic choose based on project posture a if the project has an oklch only doctrine or uses display p3 values that don t round trip through srgb put oklch directly in the frontmatter and accept the stitch linter warning b if the project wants strict stitch compliance or plans to use their tailwind dtcg export pipeline put hex in the frontmatter and keep oklch in prose as the canonical reference never split the source of truth without explicit reason,4,4
+overview voice mood adjectives aesthetic philosophy in 2 3 sentences anti references what the system should not feel like,4,4
+narrative rules every the name rule body across all sections tagged with section,4,4
+descriptive name hex role,4,4
+decide by scanning first scan mode step 1 if the scan finds no tokens no component files and no rendered site offer seed mode don t silently switch fk spec seed forces seed mode regardless of code presence,4,4
+component sub tokens are limited to 8 props backgroundcolor textcolor typography rounded padding size height width shadows motion focus rings backdrop filter none of those fit carry them in the sidecar step 4b,4,4
+1 css custom properties grep for color font spacing radius shadow ease duration declarations in css files usually src styles public css app globals css etc record name value and the file it s defined in,4,4
+what changed from schemaversion 1 the old sidecar carried token primitive arrays tokens colors tokens typography etc those values now live in the frontmatter the sidecar only carries metadata that can t live in the frontmatter tonal ramps canonical oklch when the hex is an approximation display names role hints keyed by the frontmatter token name colormeta token name typographymeta token name components still carry full html css because stitch s 8 prop set can t hold them,4,4
+cool paper role neutral displayname cool paper canonical oklch 96 0 005 230 tonalramp,4,4
+the frontmatter owns token primitives colors typography rounded spacing components the sidecar at fk skills design json carries what stitch s schema can t hold tonal ramps per color shadow elevation tokens motion tokens breakpoints full component html css snippets the panel renders these into a shadow dom and narrative north star rules do s don ts it extends the frontmatter it doesn t duplicate it,4,4
+the skill noticed no design md exists and nudged the user to create one,4,4
+use named rules the name rule short doctrine these are memorable citable and much stickier for ai consumers than bullet lists stitch s own outputs use them heavily the no line rule the ghost border fallback aim for 1 3 per section,4,4
+the rule name rule short forceful prohibition or doctrine e g the one voice rule the primary accent is used on 10 of any given screen its rarity is the point,4,4
+components omit entirely no components exist yet,4,4
+3 motion energy pick one,4,4
+headline weight size line height purpose,4,4
+label weight size letter spacing case if uppercase purpose,4,4
+style typography default hover active states mobile treatment,4,4
+elevation catalogue the shadow vocabulary if the project is flat and uses tonal layering instead that s a valid answer state it explicitly,4,4
+skip anything the project doesn t have empty scale keys or fabricated tokens pollute the spec,4,4
+committed one saturated color carries 30 60 of the surface,4,4
+seed re run fk spec once there s code to capture the actual tokens and components,4,4
+if the user prefers to skip stop no file,4,4
+style stroke background radius,4,4
+4 design token files tokens json design tokens json style dictionary output w3c token community group format,4,4
+group into one askuserquestion interaction options must be concrete,4,4
+style background text color border treatment,4,4
+design md follows the official google stitch design md format https stitch withgoogle com docs design md format yaml frontmatter carrying machine readable design tokens followed by a markdown body with exactly six sections in a fixed order tokens are normative prose provides context for how to apply them sections may be omitted when not relevant but do not reorder them and do not rename them section headers must match the spec character for character so the file stays parseable by other design md aware tools stitch itself awesome design md skill rest etc,4,4
+concrete forceful guardrails lead each with do or don t be specific include exact colors pixel values and named anti patterns the user mentioned in product md every anti reference in product md should show up here as a don t with the same language so the visual spec carries the strategic line through quote product md directly where possible if product md says avoid dark mode with purple gradients neon accents glassmorphism the don ts here should repeat that by name,4,4
+serif display sans body,4,4
+component philosophy the feel of buttons cards inputs in one phrase tactile and confident vs refined and restrained,4,4
+seed mode the project is pre implementation fresh init nothing built yet interview for five high level answers write a minimal design md marked seed re run in scan mode once there s code,4,4
+6 do s and don ts,4,4
+display weight size clamp line height purpose where it appears,4,4
+shadow strategy reference elevation section,4,4
+group colors by role not by hex order or hue order primary secondary tertiary neutral is the spec ordering,4,4
+from the auto extracted tokens draft the yaml frontmatter now you ll write it at the top of design md in step 4 this is the machine readable layer what the live panel and stitch s linter consume,4,4
+describe the palette character in one sentence,4,4
+choreographed orchestrated entrances scroll driven sequences,4,4
+lead the file with,4,4
+seed mode writes a minimal frontmatter with name and description only no colors typography rounded spacing or components yet real tokens land on the next scan mode run skip the fk skills design json sidecar in seed mode for the same reason nothing to render,4,4
+typography map observed sizes and weights to the material hierarchy display headline title body label note font family stacks and the scale ratio,4,4
+elevation inferred from motion energy restrained responsive flat by default choreographed layered one sentence,4,4
+3 icons inline as svg do not reference lucide heroicons packages icon fonts or img src a typical icon is 16 24px copy the svg path data directly,4,4
+components for each common component button card input chip list item tooltip nav extract shape radius color assignment hover focus treatment internal padding,4,4
+the file opens with the yaml frontmatter staged in step 2b schema documented at the top of this reference then the markdown body using the structure below headers must match character for character optional evocative subtitles e g 2 colors the coastal palette are allowed,4,4
+generate a design md file at the project root that captures the current visual design system so ai agents generating new screens stay on brand,4,4
+elevation philosophy flat layered lifted if shadows exist is their role ambient or structural,4,4
+concrete anti pattern tests stitch writes things like if it looks like a 2014 app the shadow is too dark and the blur is too small a one sentence audit test beats a paragraph of principle,4,4
+the yaml frontmatter is the machine readable layer it s what stitch s linter validates and what the live panel renders tiles from keep it tight every entry should correspond to a token the project actually uses,4,4
+name ease standard value cubic bezier 0 4 0 0 2 1 purpose default easing for state transitions,4,4
+match the spec don t invent new sections the six section names are fixed if you have layout motion responsive content to document fold it into overview philosophy level rules or components per component behavior,4,4
+primary role primary displayname editorial magenta canonical oklch 60 0 25 350 tonalramp,4,4
+rules name the one voice rule body section colors typography elevation,4,4
+role name box shadow exact value when to use it,4,4
+cite product md anti references by name in the do s and don ts section if product md lists saas landing page clichés or generic ai tool marketing as anti references the design md don ts should repeat those phrases verbatim so the visual spec enforces the strategic line,4,4
+4 three named references brands products printed objects not adjectives,4,4
+functional decorative for each token explain where and why it s used not just what it is,4,4
+state selected unselected filter action variants,4,4
+for projects with no visual system to extract yet produces a minimal scaffold not a full spec,4,4
+label mono font family if distinct,4,4
+aim for a tight set of 5 10 components that best represent the visual system,4,4
+restrained tinted neutrals one accent 10,4,4
+3 css in js theme files styled components emotion vanilla extract stitches look for theme ts tokens ts or equivalent,4,4
+fontsize clamp 2 5rem 7vw 4 5rem,4,4
+restrained state changes only,4,4
+the rule name rule e g the flat by default rule surfaces are flat at rest shadows appear only as a response to state hover elevation focus,4,4
+overview 2 3 paragraphs of the philosophy pulled from design md overview section,4,4
+creative north star a single named metaphor for the whole system the editorial sanctuary the golden state curator the lab notebook offer 2 3 options that honor product md s brand personality,4,4
+do s and don ts carry product md s anti references directly plus the anti reference named in q5,4,4
+colors one entry per extracted color key descriptive slug oxblood deep editorial magenta not blue 800 value whichever format the project treats as canonical oklch or hex see the frontmatter rules above don t split the source of truth one format in the frontmatter don t redefine the same token in prose with a different value,4,4
+5 reset bloat extract only the component s distinctive css background color padding border radius typography transition skip universal resets box sizing border box line height inherit webkit font smoothing the panel already has a neutral canvas don t re ship resets,4,4
+build a structured draft from the discovered tokens for each token class,4,4
+title design system project title,4,4
+use the six section spec from scan mode populate what the interview answers leave the rest as honest placeholders the seed is a scaffold not a fabricated spec,4,4
+skip the rest utility components form building blocks wrapper layouts not worth documenting unless visually distinctive,4,4
+components one entry per variant button primary button primary hover button ghost reference primitives via colors x rounded y if a variant needs a property stitch s 8 prop set doesn t cover shadow focus ring backdrop filter carry the full snippet in the sidecar instead,4,4
+descriptive technical gently curved edges 8px radius rounded lg include the technical value in parens lead with the description,4,4
+the html and css fields must be self contained drop in snippets that render correctly when injected into a shadow dom the panel applies them directly no post processing no framework runtime,4,4
+1 color strategy pick one,4,4
+hover focus transitions treatments,4,4
+drenched the surface is the color,4,4
+title weight size line height purpose,4,4
+signature components include if distinctive hero cta featured card filter pill any custom pattern the user mentioned as important in product md,4,4
+2 mention that fk skills design json was also written alongside the live panel will now render this project s actual button input nav primitives instead of generic approximations,4,4
+4 states include hover focus visible and if meaningful active rules inline a static default only snapshot makes the panel feel dead hover focus rules in the css make it feel alive,4,4
+don t specific prohibition e g use border left greater than 1px as a colored stripe,4,4
+pull directly from the design md you just wrote,4,4
+narrative keycharacteristics the bulleted key characteristics list,4,4
+frontmatter first prose second tokens go in the yaml frontmatter prose contextualizes them don t redefine a token value in two places the frontmatter is normative,4,4
+descriptive name hex oklch where and why this color is used be specific about context not just role,4,4
+5 component library scan the main button card input navigation dialog components note their variant apis and default styles,4,4
+1 tailwind expansion if the source uses tailwind classname bg primary text white rounded lg px 6 py 3 expand every utility to literal css properties in the css string do not reference tailwind classes do not assume a tailwind css bundle is loaded each component is self contained,4,4
+colors group into primary secondary tertiary neutral the material derived roles stitch uses if the project only has one accent express it as primary neutral omit secondary and tertiary rather than inventing them,4,4
+don t invent frontmatter token groups outside stitch s schema no motion breakpoints shadows at the top level stitch s zod schema only accepts colors typography rounded spacing components anything else belongs in the sidecar s extensions,4,4
+css ds btn primary background 191c1d color fff padding 16px 48px letter spacing 0 05em text transform uppercase font weight 500 border none border radius 0 transition background 0 2s transform 0 2s ds btn primary hover background oklch 60 0 25 350 transform translatey 2px,4,4
+northstar the editorial sanctuary,4,4
+don t add a layout principles or motion or responsive behavior top level section the spec has six not nine fold that content where it belongs,4,4
+6 global stylesheet the root css file usually has the base typography and color assignments,4,4
+overview creative north star and philosophy phrased from the answers color strategy motion energy references reference the user s anti reference directly,4,4
+body font family with fallback,4,4
+regenerate the sidecar whenever you regenerate root design md if the user only asks to refresh the sidecar e g from the live panel s stale hint preserve design md and write only fk skills design json,4,4
+optional evocative subtitles are allowed in the form 2 colors the name palette stitch s own outputs do this but the literal word in each header overview colors typography elevation components do s and don ts must be present do not add extra top level sections layout principles responsive behavior motion agent prompt guide fold that content into the six spec sections where it naturally belongs,4,4
+canonical primitives always include if the project has them button each variant as a separate component entry input text field navigation chip tag card,4,4
+for each color token generate an 8 step tonalramp array dark to light same hue and chroma stepped lightness from 15 to 95 the panel renders this as a strip under the swatch if the project already defines a tonal scale material surface container low family tailwind style blue 50 blue 900 use those values otherwise synthesize in oklch,4,4
+secondary ghost tertiary if applicable brief description,4,4
+error disabled if applicable,4,4
+the following require creative input that cannot be auto extracted group them into one askuserquestion interaction,4,4
+character 1 2 sentence personality description of the pairing,4,4
+per section guidance in seed mode,4,4
+focus treatment e g glow border shift etc,4,4
+2 typography direction pick one specific fonts come later,4,4
+body weight size line height purpose include max line length like 65 75ch if relevant,4,4
+the rule name rule short doctrine about type use,4,4
+don t extract every token stop at what s actually reused one offs pollute the system,4,4
+typography the direction the user picked e g serif display sans body no font names yet font pairing to be chosen at implementation,4,4
+narrative northstar the creative north star line from overview,4,4
+color character for auto extracted colors descriptive names deep muted teal navy not blue 800 suggest 2 3 options per key color based on hue saturation,4,4
+quote a line from product md when possible so the user sees their own strategic language carry forward,4,4
+dates py date range calculation and confidence scoring,4,3
+the orchestrator last30days py coordinates discovery enrichment normalization scoring deduplication and rendering each concern is isolated in scripts lib,4,3
+cat local share last30days out last30days context md,4,3
+mock use fixtures instead of real api calls,4,3
+emit mode output mode compact json md context path default compact,4,3
+raw_xai json raw xai api response,4,3
+raw_reddit_threads_enriched json enriched reddit thread data,4,3
+report md human readable full report,4,3
+python3 claude skills last30days scripts last30days py topic options,4,3
+cache py 24 hour ttl caching keyed by topic date range,4,3
+models py auto selection of openai xai models with 7 day caching,4,3
+schema py type definitions and validation,4,3
+all outputs are written to local share last30days out,4,3
+http py stdlib only http client with retry logic,4,3
+python3 claude skills last30days scripts last30days py topic emit json research json,4,3
+context_path python3 claude skills last30days scripts last30days py topic emit path,4,3
+the skill operates in three modes depending on available api keys reddit only openai key x only xai key or both full cross validation it uses automatic model selection to stay current with the latest models from both providers with optional pinning for stability,4,3
+refresh bypass cache and fetch fresh data,4,3
+python3 claude skills last30days scripts last30days py your topic emit context,4,3
+score py compute popularity aware scores relevance recency engagement,4,3
+other skills can import the research context in several ways,4,3
+sources mode source selection auto reddit x both default auto,4,3
+last30days context md compact reusable snippet for other skills,4,3
+report json normalized data with scores,4,3
+raw_openai json raw openai api response,4,3
+reddit_enrich py fetch reddit thread json for real engagement metrics,4,3
+openai_reddit py openai responses api web_search for reddit,4,3
+dedupe py near duplicate detection via text similarity,4,3
+xai_x py xai responses api x_search for x,4,3
+normalize py convert raw api responses to canonical schema,4,3
+render py generate markdown and json outputs,4,3
+constraint 1 e g requires gpu with x gb vram,4,3
+their relationships reference a diagram if one exists,4,3
+stage input format transformation output format notes,4,3
+what this software does at a technical level one paragraph covering purpose approach,4,3
+high level description of how the system is organized describe major components and,4,3
+outputs data format destination,4,3
+name what it does repo path other components,4,3
+assumption 2 what we assume is true about the use case,4,3
+1 name format what happens format notes,4,3
+2 name format what happens format notes,4,3
+inputs data format source constraints,4,3
+remove this comment block before finalizing,4,3
+paper x relevant methods architecture sections,4,3
+component purpose location dependencies,4,3
+parameter type default description,4,3
+param type default desc,4,3
+source paper x and repo file lines,4,3
+ascii diagram or description of component layout,4,3
+assumption 1 what we assume is true about the input environment,4,3
+version version or commit hash this spec describes,4,3
+purpose what this component is responsible for,4,3
+any security considerations data handling requirements or access control needs,4,3
+operation duration hardware used paper x,4,3
+repo path to file implementation,4,3
+limitation 1 what doesn t work or isn t supported,4,3
+limitation 2 edge cases or failure modes,4,3
+input component a component b component c output,4,3
+instructions replace all bracketed placeholders with project specific content,4,3
+constraint 2 e g input must be in pdb format,4,3
+3 name format what happens format notes,4,3
+error handling how failures are handled,4,3
+describe how data moves through the system from input to output,4,3
+operation expected time hardware notes,4,3
+last30days is a claude code skill that researches a given topic across reddit and x twitter using the openai responses api and xai responses api respectively it enforces a strict 30 day recency window popularity aware ranking and produces actionable outputs including best practices a prompt pack and a reusable context snippet openai auth can come from openai_api_key or codex login credentials,3,2
+env py load api keys from config last30days env and codex auth from codex auth json,3,2
+hackernews py hacker news search via algolia api free no auth,3,2
+polymarket py polymarket prediction market search via gamma api free no auth,3,2
+applies controlled rupture operators,3,2
+weave integrate requirements into coherent specification,3,2
+data models and schemas,3,2
+ana abstract requirements into formal structure,3,2
+spec user story story,3,2
+requirement the requirement or feature to specify,3,2
+generates comprehensive technical specifications from requirements user stories or feature descriptions uses controlled rupture operators to ensure specifications are complete consistent and handle edge cases,3,2
+requirement text explicit requirement description,3,2
+starting new feature development,3,2
+dependencies and security considerations,3,2
+functional and non functional requirements,3,2
+use api for api specific specifications,3,2
+spec requirement user authentication with jwt tokens,3,2
+edge cases and error handling,3,2
+feature text feature description,3,2
+spec feature real time notifications using websockets,3,2
+spec feature feature description,3,2
+from path read requirement from file,3,2
+api specifications and contracts,3,2
+kata compress into structured output,3,2
+use ux for user experience specifications,3,2
+use data for data model specifications,3,2
+spec user story as a user i want to reset my password so that i can regain access,3,2
+ortho validate and correct specification,3,2
+spec from file path,3,2
+user story text user story format as a i want so that,3,2
+if specifying a plan step reveals missing scope escalate to developer do not add silently,2,2
+do not introduce a new error handling style exceptions vs asserts vs return codes,2,2
+a spec is complete when every plan step has a spec entry containing,2,2
+threading assumption yes every new symbol even if single threaded,2,2
+observable as state returns empty vector when input is empty,2,2
+ownership rule cite rules cpp md or specific architecture pattern,2,2
+error handling must follow the existing pattern of the module being modified,2,2
+works correctly not verifiable,2,2
+pre conditions yes every new public function,2,2
+without an explicit architectural decision in architecture,2,2
+default arguments are part of the interface must be specified if used,2,2
+test designer confirms spec is sufficient for test design,2,2
+performance constraint cite rules hotpath md or specific architecture rule,2,2
+every post condition must be verifiable,2,2
+similar to existing y implementer must read two places specify directly,2,2
+all post conditions are verifiable,2,2
+measurable getcost returns same value for same input after caching,2,2
+determinism rule cite rules determinism md,2,2
+spec is ready for test designer when,2,2
+a constraint without a source citation cannot be verified in code review,2,2
+spec must not add symbols not in plan,2,2
+completeness requirements and forbidden patterns for implementation specs,2,2
+checkable by reviewer reading the code,2,2
+an incomplete spec must not be passed to test designer or implementer,2,2
+all test designer feedback is incorporated or escalated,2,2
+parameter types must include const ref qualifiers,2,2
+behaves as expected not verifiable,2,2
+check the module s existing pattern before specifying error handling,2,2
+interface declaration yes every new or modified symbol,2,2
+abi rule cite rules abi md,2,2
+noexcept must be specified if the function must not throw hot path functions,2,2
+performance constraint yes every symbol even if none,2,2
+implement x appropriately leaves decision to implementer,2,2
+every constraint in spec must reference its source,2,2
+forbidden post condition forms,2,2
+spec must not add new functionality not in request,2,2
+return types must be explicit no auto in spec declarations,2,2
+no spec entry leaves a non trivial decision to implementer,2,2
+constraint without source citation cannot be verified in review,2,2
+all constraints have source citations,2,2
+spec is final ready for cp3 when,2,2
+determinism rule when applicable every symbol in an ai decision path,2,2
+every new public function must have a complete c declaration in the spec,2,2
+all plan steps have complete spec entries,2,2
+updates the state appropriately not verifiable,2,2
+post condition works correctly not verifiable,2,2
+spec entry for a symbol not in plan scope creep flag to developer,2,2
+spec must not change the implementation approach from plan,2,2
+interface with implicit types ambiguous specify fully,2,2
+integration called from calls into yes every new symbol,2,2
+a spec entry with any required element missing is incomplete,2,2
+post conditions yes every new public function must be verifiable,2,2
+error handling tbd implementer makes inconsistent choices,2,2
+invariants when applicable when the symbol participates in a class invariant,2,2
+handles errors properly not verifiable,2,2
+error handling yes every new public function,2,2
+ownership rule yes every new object or field,2,2
+https icons getbootstrap com accessibility https icons getbootstrap com accessibility,2,2
+上記 3 と 4 の製品情報から 登録するためのタグを抽出,2,2
+上記手順 3 5 の間 output の製品情報抽出が終わるまで ローディング画面を表示してください,2,2
+if 成功 上記 3 が成功していた場合は 写真のテキスト化のみです,2,2
+input 上記 2 の写真,2,2
+if 成功 手順 2 に自動で移行してください,2,2
+読み取り or アップロード後 手順 6 の画面に移行できるように 入力確定ボタンを用意してください,2,2
+if 失敗 上記 3 失敗時の照合は 写真からテキスト化した情報を楽天 api 検索等からお願いします,2,2
+公開は github にあげて render,2,2
+https www dash bootstrap components com docs https www dash bootstrap components com docs,2,2
+model meta llama llama 3 2 90b vision instruct,2,2
+curl https api intelligence io solutions api v1 chat completions,2,2
+注意事項 楽天 api で参照できる製品情報が理解できていないため 探索用の eda py を作成して 照合結果を全部表示してください,2,2
+製品は グッズから漫画 書籍まで 何が登録されるか分かりません 1 バーコードの読み取り or アップロード or バーコード番号の入力,2,2
+手順 4 上記の 2 の写真を io intelligence api で画像内容を説明 if 上記 3 が失敗した場合 テキストベースで楽天 api で照合,2,2
+上記手順 5 が修了していなくても 利用者が登録ボタンを押せば登録できるようにしてください,2,2
+input 上記 1 のバーコード情報,2,2
+参考 精度が上がるならば検討してください clip 画像 テキスト特徴抽出 ベクトル化 faiss 類似検索,2,2
+もう一度挑戦する or スキップ のボタンも選べるようにしてください,2,2
+ファイルは 関数化してください 写真の登録は 一覧に追加してからも関連写真として 追加できるようにするため 何度も使用機会があります,2,2
+精度向上の参考 解像度の統一 トリミング 主題を中央に配置 ノイズ除去 露出補正,2,2
+参考 io intelligence api の使用方法,2,2
+if 失敗 失敗した場合は 利用者に知らせる通知は不要 そのまま 4 の手順に進むだけ,2,2
+参考 io intelligence api llm spacy や keybert タグ抽出,2,2
+output バーコード情報を楽天 api に渡す 撮影した写真は 登録しない,2,2
+手順 3 上記 1 のバーコード情報を楽天 api で照合して 製品情報を抽出,2,2
+io intelligence api vision モデル 例 llava 系 は 絶対に使用してください,2,2
+https bootswatch com https bootswatch com,2,2
+barcode_service py と photo_service py に該当,2,2
+最初のこの製品登録の際は 正面写真 のみに限定します 可能な限り アップで正面写真を撮ってもらうようにしてください,2,2
+この写真は 保存して 後で登録グッズの一覧画像で使用します また 後でその写真を飾り付けたりにも使用します,2,2
+if 失敗 バーコード読み取りに失敗した場合は もう一度挑戦する or スキップ の 2 択を選べるようにしてください,2,2
+h content type application json,2,2
+上記 1 と 2 の両方をスキップした場合は 製品情報が無いため 手順 6 の画面に移動して 全てを利用者が入力できるようにしてください,2,2
+messages role user content say this is a test,2,2
+登録完了後は 利用者に登録完了を通知する画面表示の後 最初の手順 1 の画面に戻ってください,2,2
+手順 5 上記 3 の製品情報と上記 4 の製品テキスト情報からタグ抽出,2,2
+curl https api intelligence io solutions api v1 models,2,2
+ダブり 交換 ok 数管理,2,2
+if 成功 成功しても 4 の手順に進みます,2,2
+output 製品情報 登録情報 タグ付けに使用,2,2
+手順 2 正面写真の登録 アップロード or 撮影,2,2
+1 ページ内の表示の順番は上から 読み取り アップロード バーコード番号の入力の順,2,2
+h authorization bearer io_intelligence_api_key,2,2
+規定サイズタグを使用して 収納枚数計算 例 缶バッチ 24x24 が収納するのに仕分けクリアファイルが何枚必要か 全数は,2,2
+読み取り or アップロード or バーコード番号の入力後 手順 2 に移行できるように自動遷移や入力確定ボタンを用意してください,2,2
+5 never de scope any checklist item unless i explicitly say de scope item,2,2
+implementation only exists in dev fallback non primary path,2,2
+do not protect my feelings,2,2
+8 if a feature exists only behind fallback dev mode and not as the primary production path label it not done,2,2
+interpret the checklist literally,2,2
+your job is not to simplify requirements,2,2
+blocker must be named concretely,2,2
+if something cannot be completed you must mark it blocked and explain the real blocker precisely,2,2
+4 never say equivalent custom solution when the spec names a specific technology or component,2,2
+echidna integration exists it must run in the pipeline not as a manual side note,2,2
+status implemented blocked not done,2,2
+ai sdk elements is required implement ai sdk elements not a hand rolled substitute,2,2
+if something is unfinished you must mark it not done,2,2
+3 never replace runtime behavior with a static endpoint placeholder config field or yaml entry,2,2
+no core behavior is replaced by docs or placeholders,2,2
+do not rewrite the spec,2,2
+monitoring agent watches deployed contracts it must actually run post deploy monitoring,2,2
+primary production path uses it,2,2
+you must still describe exactly what remains,2,2
+implementation was narrowed or made optional against spec,2,2
+report the repo against the checklist exactly as written,2,2
+treat every listed item as required exactly as written,2,2
+only include if blocked,2,2
+acontext improves future runs memory must materially affect later runs,2,2
+do not optimize for optimism,2,2
+if one of those ideas is actually true translate it into,2,2
+wired into the real runtime path,2,2
+do not use any of these,2,2
+for each checklist item output exactly this structure and nothing else,2,2
+your job is not to de scope defer narrow soften relabel document instead of build or mark core features optional unless i explicitly authorize that exact change,2,2
+7 if a feature is only partial label it not done not mostly done,2,2
+1 never change mandatory to optional,2,2
+queue job model is required it must be the production path not a fallback beside background tasks,2,2
+exploit simulation is core it must remain mandatory,2,2
+if the checklist says,2,2
+deployed hosting is required implement real hosted deployment flow not only zip ipfs docs,2,2
+any item where scope was narrowed de scoped made optional documented instead of built or moved to a later phase must count as not done,2,2
+your job is not to reinterpret scope,2,2
+cannot be completed because of a real dependency missing credential external system missing binary or hard technical blocker,2,2
+10 preserve all already completed hardening and do not regress existing behavior,2,2
+implementation was replaced by docs config placeholders,2,2
+do not convert missing implementation into future work phase 2 follow up optional out of scope equivalent or documented,2,2
+at the end include this exact section,2,2
+list exact missing code runtime pieces,2,2
+6 never claim completion unless the code path runtime behavior and validation all exist,2,2
+erc 8004 registration exists real on chain registration flow must exist,2,2
+2 never replace implementation with documentation,2,2
+do not infer permission to narrow scope,2,2
+9 if you are uncertain say blocked or not done never invent completion,2,2
+only include if blocked or not done,2,2
+you are acting as a strict implementation executor for this repo,2,2
+treat the ordered checklist as a binding spec,2,2
+exact blocker no excuses no speculation,2,2
+eigenda anchoring exists traces artifacts must really anchor there,2,2
+1 the objective and target users,2,2
+description start spec driven development write a structured specification before writing code,2,2
+3 tech stack preferences and constraints,2,2
+4 known boundaries what to always do ask first about and never do,2,2
+begin by understanding what the user wants to build ask clarifying questions about,2,2
+then generate a structured spec covering all six core areas objective commands project structure code style testing strategy and boundaries,2,2
+invoke the agent skills spec driven development skill,2,2
+save the spec as spec md in the project root and confirm with the user before proceeding,2,2
+2 core features and acceptance criteria,2,2
+id integer primary key autoincrement,2,2
+ac 2 another testable condition e g if the input is invalid it must throw a specific error,2,2
+create list of new files to be created,2,2
+goal a clear statement of what this feature will accomplish,2,2
+outputs describe the return values or side effects,2,2
+inputs describe the inputs arguments or data the feature will receive,2,2
+modify list of existing files to be modified,2,2
+usage used internally by feature or directly spec feature description,2,2
+ac 1 a testable condition that must be met e g given input x the function must return y,2,2
+act as a senior developer to translate a feature request into a clear actionable technical specification,2,2
+core logic a high level description of the steps the code will perform,2,2
+read from appwrite bank_accounts balances transactions owner only docs,2,2
+backoff on 429 5xx errors log to audit_logs,2,2
+respect per endpoint and per bank rate limits cap sync to a small number of runs day per bank stagger cron some clients report 4 syncs day per bank is reasonable confirm with your bad contract oai_citation 33 actualbudget org https actualbudget org docs advanced bank sync gocardless utm_source chatgpt com,2,2
+6 cors platforms add your web app origin to appwrite platforms and cors settings,2,2
+idx_balances_user_acct_date on userid accountid referencedate,2,2
+status string e g link_created undergoing_authentication expired linked revoked,2,2
+uniq_txn_per_account on accountid transactionid unique,2,2
+entrypoint src index ts or index js,2,2
+idx_users_private_userid on userid unique,2,2
+accounts list get returns accounts for the user connectionid optional to filter,2,2
+amount string or decimal required,2,2
+transactions get query transactions by accountid with pagination and optional from to,2,2
+counterparty string optional map from creditor debtor names,2,2
+error status mapping surfaced in ui expired revoked oai_citation 44 developer gocardless com https developer gocardless com bank account data statuses utm_source chatgpt com,2,2
+respect api rate limits use retry backoff some providers limit daily calls design sync windows appropriately oai_citation 13 developer gocardless com https developer gocardless com bank account data overview utm_source chatgpt com,2,2
+operational logs optionally keep admin only read,2,2
+requisitionid string required unique,2,2
+document read update userid create by the user on first run via function delete by owner,2,2
+summary cards this month income expenses net saved,2,2
+events triggers http for routes cron for schedulers,2,2
+logs log every function execution outcome persist structured events in audit_logs,2,2
+data deletion provide ui to delete account function deletes all docs for userid requisitions connections accounts balances transactions logs,2,2
+balances get get returns latest balance s for a given accountid,2,2
+connect bank button open institution picker client fetches institutions through your bank connect pre step or directly from a function if you prefer not to expose institution api,2,2
+on submit post to bank connect with institutionid receive requisitionlink window location href link,2,2
+on the web call account createoauth2token google successredirect failureredirect which redirects to google then back to appwrite to create the identity session finally redirects back to your app exact method name may vary by sdk version follow the oauth2 reference oai_citation 7 appwrite io https appwrite io docs products auth oauth2 utm_source chatgpt com,2,2
+create collections in order with attributes indexes and row security enabled,2,2
+2 bank callback http get,2,2
+read query params from redirect,2,2
+backend appwrite functions node js runtime for all privileged logic and to call gocardless bank account data apis functions expose http routes and scheduled jobs cron oai_citation 0 appwrite io https appwrite io docs products functions utm_source chatgpt com,2,2
+implementation details per function,2,2
+track gocardless requisitions links,2,2
+call gocardless requisitions create endpoint with redirect persist in requisitions return requisitionlink oai_citation 20 developer gocardless com https developer gocardless com bank account data quick start guide utm_source chatgpt com,2,2
+5 functions node js,2,2
+backfills for new users run full 24 month pull where available for existing only incremental,2,2
+connectbankmodal calls post bank connect redirects to requisition link,2,2
+role string default user,2,2
+row security enforced no cross user reads oai_citation 43 appwrite io https appwrite io docs products databases permissions utm_source chatgpt com,2,2
+create these functions node js runtime each with,2,2
+idx_logs_user_time on userid timestamp,2,2
+appwrite_endpoint appwrite_project_id appwrite_api_key used server to server in functions sdk,2,2
+owner only read write,2,2
+verify appwrite session with the jwt or cookies depending on your integration use appwrite node sdk to get current user or require a userid header signed by your frontend after verifying session,2,2
+postcallback page shown after return from bank calls accounts list shows syncing until records present,2,2
+bank callback http same env,2,2
+accounts list http appwrite_,2,2
+controls date range sync now,2,2
+for each bank_connections with status active if accessexpiresat near expiry refresh,2,2
+all writes go through the databases api using a service api key scoped to the db set document permissions to owner only userid oai_citation 19 appwrite io https appwrite io docs references 1 6 x client web databases utm_source chatgpt com,2,2
+bank connect validate institutionid post to bad requisitions create with redirect write document in requisitions return link oai_citation 28 developer gocardless com https developer gocardless com bank account data quick start guide utm_source chatgpt com,2,2
+error ux map bad statuses to actionable copy reconnect try later etc oai_citation 32 developer gocardless com https developer gocardless com bank account data statuses utm_source chatgpt com,2,2
+createdat datetime default now,2,2
+https only restrict origins in appwrite project settings,2,2
+configure in console function settings environment variables mark secrets as secret oai_citation 18 appwrite io https appwrite io docs products functions utm_source chatgpt com,2,2
+bank connect http env gc_bad_base_url gc_bad_access_token gc_redirect_uri appwrite_ encryption_key,2,2
+create server api key with databases functions scopes for functions to use sdk server to server,2,2
+syncnowbutton calls bank refresh,2,2
+balanceamount string or decimal,2,2
+for each bank_accounts pull incremental transactions since last fetch dedupe and insert update lastsyncedat,2,2
+use this for preferences currency locale etc,2,2
+5 transactions get http get,2,2
+collections enable row security on each set owner only permissions at creation,2,2
+goal users can continue with google to create login to an appwrite account identity is attached to the same user oai_citation 5 appwrite io https appwrite io docs products auth oauth2 utm_source chatgpt com,2,2
+add a small internal library in your functions repo,2,2
+row security on for all user data set doc level permissions to the owner s userid oai_citation 24 appwrite io https appwrite io docs products databases permissions utm_source chatgpt com,2,2
+status string active expired revoked disconnected,2,2
+uniq_acct_per_conn on connectionid accountid unique,2,2
+secrets gocardless keys app settings stored as function environment variables marked secret and never exposed to the client oai_citation 2 appwrite io https appwrite io docs products functions utm_source chatgpt com,2,2
+bank refresh http gc_bad_ appwrite_ encryption_key,2,2
+1 in appwrite console auth settings oauth2 providers click google,2,2
+use appwrite account api for signup login logout in the client sessions are cookie based the sdk manages them oai_citation 4 appwrite io https appwrite io docs references 1 6 x client web databases utm_source chatgpt com,2,2
+transaction feed large volume index carefully,2,2
+enable google provider paste google client id secret copy appwrite s redirect uri into google cloud test login oai_citation 26 appwrite io https appwrite io integrations oauth google utm_source chatgpt com,2,2
+audit_logs attrs 3 7 index userid timestamp,2,2
+transactions get get paginated transactions for accountid with from to filters,2,2
+_target b2c personal finance dashboard integrated with gocardless bank account data ais all authentication and data live in appwrite add google sign in via appwrite oauth _,2,2
+1 create project in appwrite console,2,2
+bank refresh if accessexpiresat threshold call refresh on success update else mark status revoked and log,2,2
+crypto ts aes gcm encrypt decrypt helpers using encryption_key,2,2
+5 initial data pull for each account fetch balances and transactions up to the provider s available history and write to appwrite db oai_citation 12 developer gocardless com https developer gocardless com bank account data transactions utm_source chatgpt com,2,2
+raw json optional full provider payload for debugging,2,2
+uniq_requisitionid on requisitionid unique,2,2
+env vars per 4 1 mark secrets,2,2
+4 api key server_finance_key with databases functions scopes,2,2
+users_private attrs userid role createdat updatedat index userid unique oai_citation 38 appwrite io https appwrite io docs products databases permissions utm_source chatgpt com,2,2
+accounts balances transactions pull data after consent,2,2
+transactions fields transaction id amount currency booking value dates descriptions bank codes counterparty details oai_citation 34 developer gocardless com https developer gocardless com bank account data transactions utm_source chatgpt com,2,2
+balances attrs 3 5 index userid accountid referencedate,2,2
+auth pages sign in sign up with continue with google email password use appwrite web sdk oai_citation 30 appwrite io https appwrite io docs products auth oauth2 utm_source chatgpt com,2,2
+accounts details iban name type if available map to bank_accounts oai_citation 36 developer gocardless com https developer gocardless com bank account data account details utm_source chatgpt com,2,2
+userid string required equals account id,2,2
+accounts returned by gocardless for a connection,2,2
+currency string required 3 letter iso,2,2
+balances get http appwrite_,2,2
+gc_bad_base_url e g https bankaccountdata gocardless com api,2,2
+category string optional your classifier,2,2
+gocardless ts thin client for bad endpoints institutions requisitions accounts balances transactions include retry backoff and 429 handling,2,2
+google oauth verified and working identity merges with existing user oai_citation 40 appwrite io https appwrite io docs products auth oauth2 utm_source chatgpt com,2,2
+exchange confirm authorization persist connection then fetch accounts,2,2
+mapping align fields with gocardless transactions output amount currency booking value dates descriptions codes oai_citation 16 developer gocardless com https developer gocardless com bank account data transactions utm_source chatgpt com,2,2
+data layer hooks around appwrite sdk to read collections with current user session,2,2
+transactions get http appwrite_,2,2
+write by functions read by owner or admin only if you prefer,2,2
+confirm requisition status via statuses requisition retrieval,2,2
+bank_connections attrs 3 3 indexes userid status,2,2
+3 accounts list http get,2,2
+idx_txn_user_date on userid bookingdate,2,2
+updatedat datetime default now,2,2
+bank refresh post force a token refresh for a connectionid updates db state,2,2
+use exponential backoff on 429 5xx capture retry after headers if provided,2,2
+balances fields amount currency type interimbooked closingbooked referencedate lastchangedatetime oai_citation 35 developer gocardless com https developer gocardless com bank account data balance utm_source chatgpt com,2,2
+requisition flow works end to end callback persists connections and pulls initial data oai_citation 41 developer gocardless com https developer gocardless com bank account data quick start guide utm_source chatgpt com,2,2
+data deletion endpoint gdpr friendly,2,2
+permissions allow any to invoke http routes if they verify session inside or restrict to authenticated only,2,2
+category breakdown donut or bar,2,2
+enable google provider paste google credentials copy appwrite redirect into google console test login oai_citation 37 appwrite io https appwrite io integrations oauth google utm_source chatgpt com,2,2
+function http method purpose,2,2
+1 list institutions optional by country render picker modal oai_citation 10 developer gocardless com https developer gocardless com bank account data quick start guide utm_source chatgpt com,2,2
+for sync now call bank refresh or a sync now end point that triggers a fetch for a specific account,2,2
+connectionid string required document id of bank_connections,2,2
+2 create requisition with institution_id and your redirect uri the route handled by your function store the returned requisition id link oai_citation 11 developer gocardless com https developer gocardless com bank account data quick start guide utm_source chatgpt com,2,2
+users_private requisitions bank_connections bank_accounts balances transactions audit_logs see 3 for exact fields indexes permissions oai_citation 27 appwrite io https appwrite io docs products databases permissions utm_source chatgpt com,2,2
+4 handle callback on your function s http endpoint,2,2
+gc_bad_secret or gc_bad_access_token authorization token for bad,2,2
+create or update bank_connections with encrypted accesstoken refreshtoken expiries then call accounts list and seed bank_accounts balances transactions oai_citation 21 developer gocardless com https developer gocardless com bank account data statuses utm_source chatgpt com,2,2
+rate limits respected backoff retries,2,2
+statuses errors track requisition account states for ui,2,2
+3 redirect user to the requisition link for psd2 consent login,2,2
+7 sync connections cron,2,2
+never expose tokens to the client keep in functions only encrypted at rest,2,2
+all endpoints require authorization token bearer oai_citation 9 developer gocardless com https developer gocardless com bank account data overview utm_source chatgpt com,2,2
+accountid string required provider account id,2,2
+bank_accounts attrs 3 4 indexes userid unique connectionid accountid,2,2
+prefer db reads fetch from provider only if cache miss or forced refresh support page limit from to,2,2
+create a single database e g finance with the following collections enable row security on all user data collections and set owner only permissions at document creation time oai_citation 14 appwrite io https appwrite io docs products databases permissions utm_source chatgpt com,2,2
+filters date range account selector,2,2
+idx_txn_user_account on userid accountid,2,2
+bank callback get redirect uri target verifies requisition finalizes access creates updates bank_connections triggers initial fetch,2,2
+requisitions create a link consent flow receive user back on your redirect,2,2
+scheduled sync jobs successfully refresh tokens and fetch incremental transactions oai_citation 42 appwrite io https appwrite io docs products functions execute utm_source chatgpt com,2,2
+1 bank connect http post,2,2
+institutions show searchable list for users to pick their bank,2,2
+any feature flags logging levels etc,2,2
+accesstoken string encrypted client side in function before write,2,2
+sync connections cron 0 4 same env oai_citation 39 appwrite io https appwrite io docs products functions functions utm_source chatgpt com,2,2
+action string e g bank_connect_start token_refresh_ok sync_fail,2,2
+validate query params state,2,2
+minimal per user profile settings appwrite account is source of truth for auth,2,2
+timestamp datetime default now,2,2
+sandbox use gocardless sandbox postman collection to simulate flows oai_citation 31 postman https www postman com gocardlessapi gocardless api collection 28f4dal gocardless utm_source chatgpt com,2,2
+encryption_key for encrypting tokens before db write,2,2
+2 in google cloud console create oauth 2 0 client id web application add authorized redirect uri that appwrite shows for google provider paste the client id client secret into appwrite save oai_citation 6 appwrite io https appwrite io integrations oauth google utm_source chatgpt com,2,2
+frontend web next js react or your preferred stack using appwrite web sdk for auth email password google oauth and databases access,2,2
+scheduling use function cron schedules to periodically refresh tokens and sync new transactions oai_citation 3 appwrite io https appwrite io docs products functions functions utm_source chatgpt com,2,2
+4 balances get http get,2,2
+1 project finance b2c,2,2
+error states map provider statuses expired revoked to ui prompts to re connect oai_citation 25 developer gocardless com https developer gocardless com bank account data statuses utm_source chatgpt com,2,2
+line chart income vs expenses over time,2,2
+currency string 3 letter,2,2
+sync connections cron iterate active connections refresh if due for each account fetch incremental transactions since last known record insert new update lastsyncedat,2,2
+one per consented institution per user stores tokens status,2,2
+cron job to refresh tokens before expiry and fetch incremental transactions dedupe by provider transaction id,2,2
+users can have multiple identities appwrite merges under one account session management is identical to email password auth through the sdk oai_citation 8 appwrite io https appwrite io docs products auth oauth2 utm_source chatgpt com,2,2
+sync connections every 4 6 hours,2,2
+balance snapshots optionally keep a time series,2,2
+requisitions attrs 3 2 indexes userid requisitionid unique,2,2
+summarycards linechart transactionstable categorychart,2,2
+bank callback verify requisition status if linked store encrypted tokens expiries in bank_connections pull accounts then initial balances transactions write oai_citation 29 developer gocardless com https developer gocardless com bank account data statuses utm_source chatgpt com,2,2
+6 bank refresh http post,2,2
+recent transactions paginated table negative in red positive in green,2,2
+gc_redirect_uri your requisition redirect url handled by callback function,2,2
+sign up in email password or google button that calls appwrite oauth2 on return you have an appwrite session oai_citation 23 appwrite io https appwrite io docs products auth oauth2 utm_source chatgpt com,2,2
+data appwrite databases with row level permissions row security so users can only access their data oai_citation 1 appwrite io https appwrite io docs products databases permissions utm_source chatgpt com,2,2
+transactions attrs 3 6 indexes unique accountid transactionid userid bookingdate userid accountid,2,2
+use node js runtime each function has its own env vars permissions and http url use cron for scheduled sync oai_citation 17 appwrite io https appwrite io docs references cloud server nodejs functions utm_source chatgpt com,2,2
+balancetype string e g interimbooked closingbooked map to provider oai_citation 15 developer gocardless com https developer gocardless com bank account data balance utm_source chatgpt com,2,2
+after bank auth user returns to your bank callback route show syncing poll bank_connections bank_accounts then dashboard,2,2
+example schedules 0 4 every 4 hours or stagger per user to spread load oai_citation 22 appwrite io https appwrite io docs products functions functions utm_source chatgpt com,2,2
+transactionid string provider id required,2,2
+check expiry call token refresh if supported update db,2,2
+bank connect post start the consent flow takes institutionid creates requisition returns requisitionlink,2,2
+appwriteclient ts creates server appwrite client with appwrite_endpoint appwrite_project_id appwrite_api_key,2,2

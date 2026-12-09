@@ -1,0 +1,433 @@
+heading,number_of_proposals
+vision,144
+constraints,140
+goals,140
+success criteria,138
+non-goals (out of scope),125
+users,97
+as a {user type},39
+user stories (optional),20
+technical requirements (optional),20
+technical requirements,13
+tech stack,10
+2. design requirements (milestone 1),9
+system specification: promptly (algorand port),9
+1. vision,9
+3. product scope,9
+3.1. core screens,9
+4. technical constraints,9
+3.2. blockchain integration,9
+requirements,8
+user stories,7
+1. overview,7
+objective,5
+project overview,5
+non-goals (out of scope for v1),4
+architecture,4
+overview,4
+non-goals,4
+out of scope,3
+status,3
+goal,3
+status: finalized,3
+core requirements,3
+5. frontend,2
+authentication,2
+irion pay - technical specification,2
+4. api endpoints,2
+3. database schema (supabase),2
+2. core requirements,2
+context,2
+technical stack,2
+3. repository migration,2
+2. frontend-contract integration,2
+1. smart contract suite & deployment,2
+functional requirements,2
+core user flow,2
+core features,2
+key decisions,2
+non-functional requirements,2
+active,2
+key features breakdown,2
+features,2
+acceptance criteria,2
+2. requirements,2
+blockchain,2
+video verification (webrtc),2
+admin panel,2
+agent portal,2
+frontend (visitor),2
+decisions,2
+validated,2
+open questions,2
+prior art,2
+other,2
+timeline,2
+technical,2
+as a inspector / property manager,2
+0to1 devhub mvp spec,2
+core value,2
+what this is,2
+`pools` table,2
+backend,2
+target users,2
+non-goals (out of scope for mvp),2
+frontend,2
+step 3: initial payment,1
+step 10: trial phase,1
+step 9: rider travels to customer,1
+step 8: order pickup verification,1
+step 7: merchant packing confirmation,1
+step 6: rider arrives at merchant,1
+step 5: rider allocation,1
+step 4: merchant notification,1
+utilisateurs,1
+step 12: trial completion,1
+step 2: checkout initiation,1
+step 1: cart creation,1
+2. the 12-step order flow,1
+flashfits try & buy order flow specification,1
+ui/ux,1
+upi payment flow,1
+dashboard,1
+api endpoints,1
+risk analysis engine,1
+step 11: trial timer,1
+scenario 2: partial return,1
+scenario 1: customer buys all products,1
+hashing contract (deterministic),1
+technical details,1
+as a health-conscious consumer with high blood pressure,1
+as a parent of a child with multiple severe food allergies,1
+project identity,1
+core philosophy (non-negotiable),1
+domain models (strict definitions),1
+all models must use:,1
+endpoints contract,1
+"system architecture (""the invisible git"")",1
+4. verification,1
+3. non-functional requirements,1
+0rca protocol ui update spec.md,1
+get /availability,1
+get /input_schema,1
+3. key data structures,1
+scenario 3: full return,1
+input methods,1
+f14: mobile-first responsive design,1
+objectifs,1
+as a phone caller,1
+f5: admin dashboard,1
+f4: video assembly (auto-process),1
+f3: user dashboard,1
+f2: prompt file upload (admin),1
+f1: authentication,1
+users (10 invited members),1
+admin (you),1
+user roles,1
+as a returning user,1
+data model,1
+as a user giving commands,1
+as a caller,1
+project hire guard specification,1
+9. resolved decisions,1
+8. supabase project,1
+typography colors,1
+warning / error,1
+backgrounds,1
+f6: batch scheduling,1
+prompt batch,1
+f13: vehicle service history badge,1
+f4: kanban auto-archive,1
+f12: job timer (auto work duration),1
+f11: daily closing summary,1
+f10: duplicate record prevention,1
+f9: payment status + proof upload,1
+f8: quick print button,1
+f7: remove master branch page,1
+f6: customer history page,1
+f5: print template customization,1
+f3: mechanic assignment + kpi,1
+prompt,1
+f2: ad-hoc line items,1
+post /start_job,1
+get /status/{job_id},1
+post /provide_input,1
+error handling,1
+architecture decisions,1
+upload,1
+user,1
+specification: promptly phase 1 - core ui,1
+verification plan,1
+key repos (do not clone these into the project),1
+success criteria (phase 7),1
+spec.md - project specification,1
+notification model,1
+identity model,1
+demo seed data (bhubaneswar),1
+features (mvp),1
+department routing table,1
+multi-agent architecture,1
+tech stack (decided and locked),1
+performance,1
+as billing staff,1
+acceptance criteria (definition of done),1
+specification,1
+project: adis portfolio,1
+spec: women's dashboard immersive folds,1
+3. coach portal changes ([coach.html](file:///c:/nandithamanoj/pulseiq-app/coach.html)),1
+2. client portal changes ([client.html](file:///c:/nandithamanoj/pulseiq-app/client.html)),1
+1. database schema (supabase / postgres),1
+technical requirements & schema migrations,1
+as an admin,1
+as the business owner,1
+2.1 fold architecture,1
+security,1
+competition context,1
+contraintes,1
+scope (this iteration),1
+current milestone: v2.0 geometry operations,1
+lecg revit plugin,1
+as a developer,1
+as a shopper,1
+promotional video (remotion),1
+deployment,1
+infrastructure,1
+api routes,1
+functional,1
+ai features,1
+reports,1
+"ux / ""wow factor""",1
+admin,1
+customer,1
+integrations,1
+"5. identity shift (the ""club mentor"" program)",1
+4. interactive transformation timeline slider,1
+stack,1
+bot-camomila,1
+data strategy,1
+evolution,1
+verification unknowns,1
+driver model risks,1
+distributed model unknowns,1
+non-goals (out of scope for initial version),1
+active goal,1
+requirements (in-scope),1
+technical architecture (high-level),1
+featured projects,1
+as a tenant,1
+non-goals (out-of-scope),1
+payment flexibility,1
+double pata month,1
+reference,1
+spec: integrating nvidia nim provider,1
+structure,1
+chit fund business rules,1
+developer profile,1
+spec: fix fastapi import error and security hardening,1
+"3. ""coach nudges"" & dopamine sparks",1
+non-goals for v1,1
+2.2 parallax mechanics,1
+"2. social proof & team goals (""our center wall"")",1
+"1. the ""visual wellness garden"" (visualizing habit growth)",1
+2.3 transition rituals,1
+3. implementation checklist,1
+4. acceptance criteria,1
+"vision: security-first, distributed, ai-native microkernel",1
+7. design system,1
+success criteria for first prototype (v1),1
+1. requirements,1
+key features & apis,1
+core stack,1
+spec: queueiq backend,1
+technical constraints,1
+ux/visual requirements,1
+backlog of open questions & risks,1
+3. success criteria,1
+2. constraints,1
+7.1 color palette,1
+per-stage payloads:,1
+authorization logic,1
+scope,1
+analytics dashboard flow,1
+pronunciation practice flow,1
+multi-modal review flow,1
+user flows,1
+success criteria (v1.5),1
+new goals (v1.5),1
+vision for v1.5,1
+phase 6 extension: advanced learning experience (v1.5),1
+success criteria (v1.0),1
+current goal,1
+6. right sidebar (analytics panel),1
+services offered,1
+6. real-world handling,1
+5. wheelchair lifecycle states,1
+4. ai layers,1
+3. user roles,1
+2. core constraints & details,1
+1. problem statement,1
+wheeltrack aiims - specifications,1
+4. verification requirements,1
+non-goals (v1.5),1
+metrics for success,1
+experiment design,1
+evaluation protocol,1
+4. central analytics,1
+3. left sidebar,1
+2. top navigation / view switcher,1
+1. database (neondb/postgresql),1
+state: draft | finalized,1
+project goal: [title],1
+.gsd/templates/spec.md,1
+modelseed ui spec,1
+non-goals (out of scope for v0.3),1
+key features,1
+project specification,1
+phase 35 goals (new),1
+phase 30 goals (new),1
+phase 16 goals (new),1
+phase 15 goals,1
+phase 14 goals,1
+project structure,1
+deliverables,1
+risk handling,1
+3. ui/ux excellence,1
+2. security & robustness (ralph loop extension),1
+1. core feature set (p0/p1),1
+project specification: rtl-gen ai production hardening,1
+problem statement,1
+project specification: antigravity android app [finalized],1
+verification,1
+wave 3: cron jobs & automations,1
+wave 2: referral tracking & analytics,1
+wave 1: discounts & promo codes,1
+"phase 6: marketing, discounts & referrals",1
+success metrics,1
+non-goals (for hackathon scope),1
+hackathon demo flow (minimum viable demo),1
+features by phase,1
+auth,1
+database,1
+tech stack (decided),1
+core value proposition,1
+site architecture,1
+design system,1
+dependencies,1
+advanced techniques to implement,1
+solution,1
+milestone 2: enterprise capabilities,1
+as another {user type},1
+1. full multi-modal chat (global rag),1
+7) criterios de aceptacion para beta interna windows,1
+6) roles y permisos,1
+5) requisitos no funcionales,1
+4) fuera de alcance v1 (post-beta),1
+3) alcance v1 (must-have),1
+2) problema y objetivo,1
+1) producto,1
+spec.md - especificacion del proyecto,1
+phase 3: deployment & app orchestration,1
+phase 2: core task robustness,1
+phase 1: stabilization & voice removal (current phase),1
+project specification (spec.md) - autoflow cognitive assistant,1
+the 5 screens blueprint,1
+"the ""end of day check-out"" rule",1
+handling early departures (edge case),1
+core mechanics,1
+exclusions,1
+3. multi-language support (v2),1
+2. admin dashboard & rbac,1
+5. daily habits heatmap grid,1
+7. real-time,1
+auth provider: clerk,1
+5. rejection & retry loops,1
+8. external side effects,1
+7. gate validators (data completeness checks),1
+6.4 read endpoints,1
+6.3 upload documents to s3,1
+6.2 progress vehicle status (unified workflow endpoint),1
+6.1 create vehicle,1
+6. api endpoints,1
+5.2 insurance rejection loop,1
+5.1 document rejection loop,1
+4.2 system-protected statuses,1
+out of scope (v1),1
+4.1 full transition matrix,1
+4. status transition rules,1
+3.2 state machine diagram,1
+3.1 all statuses,1
+3. vehicle status flow (16 states),1
+2.2 who does what (quick reference),1
+2.1 role hierarchy (ascending authority),1
+2. role hierarchy & access matrix,1
+1.1 design principles,1
+9. audit trail,1
+10. validation rules summary,1
+11. database indexes,1
+12. model changes required,1
+6. authentication & authorization,1
+system health (future),1
+user management,1
+engagement metrics,1
+user analytics,1
+5.3 admin dashboard,1
+5.2 user dashboard,1
+5.1 landing page sections,1
+5. pages & routes,1
+4.4 computed metrics (client-side or db views),1
+4.3 `habit_completions`,1
+4.2 `habits`,1
+4.1 `profiles` (clerk sync),1
+4. data model,1
+2. tech stack,1
+1. product overview,1
+12.3 new indexes,1
+12.2 new schema fields,1
+12.1 new status values,1
+specification: vehicle onboarding & fleet lifecycle,1
+success criteria for v1.0,1
+what is not in scope for v1.0,1
+spec: debt tracker v1,1
+constraints & targets,1
+performance requirements,1
+bug analysis,1
+technical architecture,1
+specification: live game visual synchronicity,1
+ui/routing improvements (phase 6),1
+move integration (phase 6),1
+5. $crew economy (phase 6),1
+"1-4. previous phases (automated scheduling, prediction market, vrf, ui/routing)",1
+spec: crewkill automated scheduling & prediction market,1
+6. future scope (beyond mvp),1
+5. key constraints & requirements,1
+shared services,1
+backend (python recommender),1
+frontend (android),1
+4. technical stack,1
+3. core features (python backend recommender mvp),1
+2. core features (android mvp),1
+project specification: closetai,1
+architectural mandates,1
+scope (in),1
+the three engines,1
+scope (out for v1),1
+core user flow (must work end-to-end),1
+product vision,1
+backend recommendation,1
+5. data schema highlights,1
+4. tech stack,1
+3.5 signature processing,1
+3.4 identity verification,1
+3.3 immutable audit trail (non-repudiation),1
+3.2 coordinate mapping (normalized relative positioning),1
+3.1 hash integrity (prevention of tampering),1
+3. requirements & logic,1
+2.2 three-tier storage strategy,1
+2.1 ui architecture (ref. images),1
+"2. architecture: the ""secure vault""",1
+1. executive summary,1
+as an end-game player,1
+as a returning player,1
+as a player looting,1
+as a new player,1
+test conventions,1

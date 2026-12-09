@@ -1,0 +1,36 @@
+line,number_of_proposals,number_of_repositories
+no existing specs to modify,8,8
+no existing spec level requirements are changing,5,5
+risk likelihood impact mitigation,4,4
+no new dependencies required,4,4
+affected specs none new capability,3,3
+no existing spec level behavior is changing,3,3
+affected code none documentation only,12,2
+clean separation of concerns,9,2
+out of scope explicit,3,2
+this section is the contract between proposal and specs phases,2,2
+no api or schema changes,2,2
+that creates two bad outcomes,2,2
+1 review and approve this proposal,2,2
+risk impact likelihood mitigation,2,2
+flake update script automation script for maintaining flake nix,2,2
+maintainer workflow version bumps now include running scripts update flake sh,2,2
+script extracts version from package json and determines correct pnpm dependency hash automatically,2,2
+dependencies script requires node js already a dependency and nix for maintainers using nix,2,2
+add scripts readme md documenting all maintenance scripts,2,2
+add scripts update flake sh to automatically update flake nix version and dependency hash,2,2
+maintaining the nix flake requires manual updates to version and dependency hash when releasing new versions or updating dependencies this is error prone and requires maintainers to understand nix internals automating this process ensures consistency and reduces friction for releases,2,2
+new files scripts update flake sh scripts readme md,2,2
+no external packages required,2,2
+dependencies no new dependencies,2,2
+web interface new capability,2,2
+_none no existing spec level requirements are changing _,2,2
+no existing spec level requirements change,2,2
+no new runtime dependency expected,2,2
+no new npm packages required,2,2
+no backend api changes,2,2
+none this is additive,2,2
+out of scope deferred to later changes,2,2
+no api changes no dependency changes no breaking changes,2,2
+no new external dependencies,2,2
+out of scope for this change,2,2

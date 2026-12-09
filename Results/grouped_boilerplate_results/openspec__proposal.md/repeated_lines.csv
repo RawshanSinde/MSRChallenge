@@ -1,0 +1,53 @@
+line,number_of_proposals,number_of_repositories
+risk likelihood impact mitigation,3,3
+track material updates via openspec proposals no functional code changes,8,1
+affected code none documentation only,8,1
+affected specs project documentation,8,1
+describe the background and motivation,7,1
+openspec specs orchestration state spec md,3,1
+add a documentation governance requirement for docs project_clarification md under the project documentation capability,3,1
+ensure docs project_clarification md is governed by openspec so material updates are reviewed and stay consistent with project standards,3,1
+docs architecture 08 cross cutting concepts md,3,1
+src tui state rs,3,1
+openspec specs tui resolve spec md,3,1
+_add steering notes here as the loop runs _,2,1
+affected specs parallel execution,2,1
+docs architecture 10 quality requirements md,2,1
+apps sva studio react,2,1
+docs architecture 06 runtime view md,2,1
+docs architecture 05 building block view md,2,1
+docs architecture 04 solution strategy md,2,1
+implement multi mode architecture with mode switching,2,1
+multiple learning modes within a single interface,2,1
+add progressive difficulty within each mode,2,1
+implement mode persistence save progress per mode,2,1
+implement unified scoring system across all modes,2,1
+add mode specific logic and audio synthesis,2,1
+new dependencies none uses existing web audio api react tailwind,2,1
+add comprehensive test coverage for all modes,2,1
+bundle size impact 30 40kb per game lazy loaded includes all modes,2,1
+client src app tsx add route,2,1
+reduced cognitive load through consistent ui ux,2,1
+efficient implementation and maintenance,2,1
+performance target 60 fps on modern browsers 100ms audio latency,2,1
+implement shared game component following existing patterns,2,1
+progressive difficulty from beginner to advanced,2,1
+replaces 15 30 individual game proposals,2,1
+client src config games ts add consolidated game registration,2,1
+add state management for multi mode gameplay,2,1
+implement accessibility features aria keyboard nav screen reader,2,1
+implement mode selection ui,2,1
+affected specs mobile gui client,2,1
+affected code python deepresearch_flow paper web app py readme md,2,1
+testing strategy tdd write failing tests before each implementation unit,2,1
+affected specs none refactor only expected no user facing behavior change,2,1
+affected code src mcp tools rs,2,1
+approved by leo leonardoacosta dev,2,1
+approved at 2026 05 17t20 26 38z,2,1
+src parallel orchestration rs,2,1
+src parallel queue_state rs,2,1
+src tui command_handlers rs,2,1
+openspec specs parallel execution spec md,2,1
+list the proposed changes at a high level,2,1
+docs architecture 09 architecture decisions md,2,1
+docs architecture 11 risks and technical debt md,2,1

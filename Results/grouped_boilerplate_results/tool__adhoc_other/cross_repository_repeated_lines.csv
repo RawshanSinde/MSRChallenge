@@ -1,0 +1,331 @@
+line,number_of_proposals,number_of_repositories
+data that must not be stored,3,3
+version 1 0 0,3,3
+content type application json,3,3
+coverage remains 80 after any fixes,3,2
+directory structure standard paths for page component logic and api routes,3,2
+pure state tick functions game logic uses immutable state objects updated by pure tick functions,3,2
+text size 16px readability minimum,3,2
+game registry registered in src lib gamecards ts with correct type sentence and status playable,3,2
+accessibility settings consumes shared accessibility assist layer,3,2
+fix tasks completed and re verified,3,2
+touch targets 44 44px minimum size for all interactive elements,3,2
+fullscreen uses usegamefullscreen hook during gameplay,3,2
+game loop uses requestanimationframe with delta time clamped to 50ms,3,2
+i18n session uses usescopedi18n usecurrentlocale and usesession hooks,3,2
+off screen indicators required when camera is used,3,2
+all 25 compliance items audited and marked pass fail,3,2
+any failing items have associated fix tasks created,3,2
+test coverage 80 jest react testing library strict tdd,3,2
+performance target 30 fps on mobile delta time clamping,3,2
+difficulty tiers easy medium hard with standardized spawn rates word counts and speed presets,3,2
+shared screens uses gamestartscreen and gameendscreen,3,2
+no unused variables imports clean lint passes,3,2
+hook dependencies complete useeffect usecallback dependency arrays,3,2
+react konva canvas game renders via react konva stage layer,3,2
+no any types proper typescript typing,3,2
+camera system if world 500px uses scrolling camera centered on player,3,2
+xp scoring 1 10 scale consistent xp calculation with accuracy speed survival bonuses,3,2
+mobile first portrait 390 844 reference viewport responsive scaling,3,2
+field type required description,2,2
+field type default description,2,2
+important user stories should be prioritized as user journeys ordered by importance,2,2
+version 0 1 0,2,2
+import z from zod,2,2
+import defineconfig from vite,2,2
+grade decision rationale scores,2,2
+name string display name,2,2
+be used to tell if we ve attempted to write to the remaining space in the,2,2
+in addition the crc tag s chunk field contains a set of flags which can,2,2
+pairs grow every time the root pair is compacted in order to prolong the,2,2
+not stored in little endian tags stored in commits are actually stored,2,2
+associates the id with a file name and file type,2,2
+are stored in a skip list in reverse with a pointer to the head of the,2,2
+each metadata block contains a 32 bit revision count followed by a number of,2,2
+before the actual data,2,2
+tag bxc xor tag c tag bxc xor tag b,2,2
+containing all metadata pairs the chunk field contains the type of the tail,2,2
+contain valid commits only the block with the most recent revision count,2,2
+successive commits may supersede the metadata in previous commits only the,2,2
+3 block size 32 bits size of the logical block size used by the,2,2
+provides delta bits for the global move state,2,2
+littlefs is a block based filesystem the disk is divided into an array of,2,2
+should be used sequence comparison must be used to avoid issues with,2,2
+1 attr type 8 bits type of the user attributes,2,2
+but this may change if additional metadata pair state is added,2,2
+the dir struct tag contains only the pointer to the first metadata pair in the,2,2
+complicated than just storing the tag in big endian,2,2
+introspection and tooling this document assumes you are familiar with the,2,2
+the metadata pair s tail pointer is used in littlefs for a linked list,2,2
+layout of the inline struct tag,2,2
+how exactly ctz skip lists work is a bit complicated a full explanation can be,2,2
+a note about the metadata pair linked list normally this linked list contains,2,2
+in this case the next metadata pair is not a part of our current directory,2,2
+block pointers are stored in 32 bits with the special value 0xffffffff,2,2
+attaches a user attribute to an id,2,2
+any files neighboring this id similar to a deletion from an imaginary,2,2
+8 categories that facilitate bitmasked lookups,2,2
+covers the technical details of how the littlefs is stored on disk for,2,2
+each user attribute is uniquely identified by an 8 bit type which is stored in,2,2
+superblock pairs root directory,2,2
+2 attr data the data associated with the user attribute,2,2
+last but not least the crc tag marks the end of a commit and provides a,2,2
+provides delta bits for global state entries,2,2
+littlefs on the device must be the string littlefs,2,2
+into a 3 bit abstract type and an 8 bit chunk field note that the value,2,2
+change the behaviour of commits currently the only flag in use is the lowest,2,2
+don t necessarily need a create tag all a create does is move over any,2,2
+because of this the tag format contains some densely packed information note,2,2
+1 file head 32 bits pointer to the block that is the head of the,2,2
+but because none of the fields are byte aligned this would be more,2,2
+by default all values in littlefs are stored in little endian byte order,2,2
+dir b dir b dir c,2,2
+the superblock entry is a special entry used to store format time configuration,2,2
+cause to filesystem to go out of sync if the power is lost the operations,2,2
+the first commit this includes the revision count for the metadata block,2,2
+1 file type 8 bits type of the file,2,2
+here s a more complete example of metadata block containing 4 entries,2,2
+all metadata since the previous crc tag including the crc tag itself for,2,2
+aligned to our program block size this means each commit may have padding for,2,2
+which is described below,2,2
+entries themselves are stored as a 32 bit tag followed by a variable length,2,2
+creates a new file with this id note that files in a metadata block,2,2
+files using this id in this sense a create is similar to insertion into,2,2
+the data contains the file name stored as an ascii string may be expanded to,2,2
+abstract types type1 chunk id form a unique identifier for each tag in the,2,2
+unwritten storage more commits,2,2
+file a file d,2,2
+data b data b,2,2
+note that storing globals this way is very expensive in terms of storage usage,2,2
+forward iteration backward iteration,2,2
+operations to the filesystem,2,2
+2 crc 32 bits detects corruption from power loss or other write,2,2
+currently the name tag must precede any other tags associated with the id and,2,2
+5 name max 32 bits maximum size of file names in bytes,2,2
+can not be reassigned without deleting the file,2,2
+1 valid bit 1 bit indicates if the tag is valid,2,2
+which indicates if the following metadata pair is a part of the directory,2,2
+by a 32 bit crc,2,2
+associates the id with an on disk data structure,2,2
+exactly this flag is stored is described below,2,2
+variable number of commits commits can be appended to the metadata log in,2,2
+2 move type 11 bits type of move being performed must be either,2,2
+another thing to note is that both the tags 0x00000000 and 0xffffffff are,2,2
+directory the directory size is not known without traversing the directory,2,2
+6 file max 32 bits maximum size of files in bytes,2,2
+if the sync flag is set the threaded linked list must be checked for these,2,2
+1 11 10 10 32 32,2,2
+an imaginary array of files,2,2
+the name is a bit of a misnomer while the superblock entry serves the same,2,2
+1 revision count 32 bits incremented every erase cycle if both blocks,2,2
+is encoded in a 32 bit value with the upper 16 bits containing the major,2,2
+which is outlined below,2,2
+the move state in littlefs is used to store info about operations that could,2,2
+errors before it can be used reliably note that the threaded linked list can,2,2
+0x3ff indicates that this tag has been deleted,2,2
+name max file max attr max,2,2
+1 11 10 10 32 32 32,2,2
+are not necessarily sequential and may be anywhere on disk so a pointer to a,2,2
+c f i l o,2,2
+2 version 32 bits the version of littlefs at format time the version,2,2
+as be the first entry written to the block this means that the superblock,2,2
+0x000 is invalid and not assigned a type,2,2
+does not get a dedicated block instead the superblock entry is duplicated,2,2
+a d g j m p,2,2
+version and the lower 16 bits containing the minor version,2,2
+replaced in the filesystem,2,2
+this specification describes version 2 0 0x00020000,2,2
+7 attr max 32 bits maximum size of file attributes in bytes,2,2
+the source of the ongoing move if this tag is non zero that means that power,2,2
+3 padding padding to the next program aligned boundary no guarantees,2,2
+layout of the user attr tag,2,2
+size 8 metadata pair,2,2
+global state even the crcs used to mark the end of commits get their own tag,2,2
+reliably the exact cases to check for are described above in the tail tag,2,2
+padding 0 metadata pair,2,2
+entry can be read from a device using offsets alone,2,2
+the pointer to the next metadata pair in the directory is stored in a tail tag,2,2
+1 inline data file data stored directly in the metadata pair,2,2
+0x000 indicating no move or 0x4ff indicating the source file should,2,2
+itself in byte 4 we could restructure the tag to store the valid bit lower,2,2
+1 tail type 8 bits type of the tail pointer,2,2
+utf8 in the future,2,2
+implementation should work with any user attributes missing,2,2
+provides the tail pointer for the metadata pair itself,2,2
+is in sync if set the threaded linked list should be checked for errors,2,2
+superblock type and an inline struct tag the name tag contains the magic,2,2
+purpose as a superblock found in other filesystems in littlefs the superblock,2,2
+gives the id an inline data structure,2,2
+checksum for any commits to the metadata block,2,2
+and identify the filesystem,2,2
+across a linked list of metadata pairs rooted on the blocks 0 and 1 the last,2,2
+32 32 32 32,2,2
+be ignored if littlefs is mounted read only,2,2
+threaded linked list will need to be checked for errors before it can be used,2,2
+the contents of the superblock entry are stored in a name tag with the,2,2
+so in littlefs 32 bit tags describe every type of metadata and this means,2,2
+metadata pair should only contain filenames greater than any filename in the,2,2
+each pair containing any number of files in alphabetical order,2,2
+initializes the id as a superblock entry,2,2
+metadata pair is stored as two block pointers,2,2
+should be completed the source should be deleted before any other write,2,2
+note also that entries aren t necessarily word aligned this allows us to,2,2
+32 32 variable length,2,2
+out design md design md,2,2
+the create and delete tags allow littlefs to keep files in a directory,2,2
+in this case the next metadata pair belongs to the current directory note,2,2
+tags this is used to guarantee that unwritten storage in a metadata block,2,2
+larger to pad the commit to the next program aligned boundary,2,2
+when this happens littlefs sets the sync flag in the global state how,2,2
+currently any type supersedes any other preceding tails in the metadata pair,2,2
+any type of struct supersedes all other structs associated with the id for,2,2
+this is the technical specification of the little filesystem this document,2,2
+note that the maximum number of pointers in a block is bounded by the maximum,2,2
+1 sync bit 1 bit indicates if the metadata pair threaded linked list,2,2
+as their name suggests a metadata pair is stored in two blocks with one block,2,2
+first bit in a commit and when converted to little endian the valid bit finds,2,2
+the filesystem starts with only the root directory the superblock metadata,2,2
+representing a null block address,2,2
+littlefs has a concept of user attributes these are small user provided,2,2
+version block size block count,2,2
+gives the id a ctz skip list data structure,2,2
+0x04c11db7 initialized with 0xffffffff this crc provides a checksum for,2,2
+a quick summary for every _n_ zwj th block where _n_ is divisible by,2,2
+1 valid state 1 bit indicates the expected value of the valid bit for,2,2
+that there are multiple levels of types which break down into more info,2,2
+information to read the file,2,2
+layout of the crc tag,2,2
+2 crc 32 bits crc 32 with a polynomial of 0x04c11db7 initialized,2,2
+this without duplicating the space for each tag neighboring entries have their,2,2
+1 11 10 10 size 8,2,2
+file b file e file h file k file n,2,2
+can be updated by a commit to _any_ metadata pair in the filesystem,2,2
+will be detected as invalid,2,2
+file such as directory and global metadata,2,2
+1 11 10 10 64,2,2
+2 file size 32 bits size of the file in bytes,2,2
+block 0 block 1 block 2 block 3 block 4 block 5,2,2
+chunk field and can be one of the following,2,2
+invalid and can be used for null values,2,2
+1 skip 2 skips 1 skip 3 skips 1 skip,2,2
+layout of the tail tag,2,2
+in the case of operations to the threaded linked list a single sync bit is,2,2
+1 magic string 8 bytes magic string indicating the presence of,2,2
+revision count tag a,2,2
+tags xored together starting with 0xffffffff,2,2
+issues uses a crc 32 with a polynomial of 0x04c11db7 initialized,2,2
+valid this valid bit is the first bit found in the tag and the commit and can,2,2
+in addition to the logical block size which usually matches the erase,2,2
+3 move id 10 bits the file id being moved,2,2
+the size and format of each piece of global state depends on the type which,2,2
+the high level layout of a metadata block is fairly simple,2,2
+that because directories in littlefs are sorted alphabetically the next,2,2
+special value 0x3ff is used for any tags that are not associated with a,2,2
+metadata blocks support both forward and backward iteration in order to do,2,2
+file size divided by the block size with 32 bits for file size this results,2,2
+size 8 magic string littlefs,2,2
+1 11 10 10 1 11 10 10 64,2,2
+attributes that can be used to store things like timestamps hashes,2,2
+1 11 10 10,2,2
+providing a backup during erase cycles in case power is lost these two blocks,2,2
+one last thing to note before we get into the details around tag encoding each,2,2
+2 type3 11 bits type of the tag this field is broken down further,2,2
+used to indicate that a modification is ongoing if this sync flag is set the,2,2
+commits each commit contains a variable number of metadata entries followed,2,2
+the chunk field in this tag indicates an 8 bit file type which can be one of,2,2
+ctz skip lists store files that can not fit in the metadata pair these files,2,2
+the first 32 bits of the data contain a crc 32 with a polynomial of,2,2
+so any global state should be kept very small,2,2
+string littlefs while the inline struct tag contains version and,2,2
+file c file f file l,2,2
+these pointers are stored in increasing order of _x_ in each block of the file,2,2
+the way this works is that the global state is stored as a set of deltas,2,2
+layout of the name tag,2,2
+case the file data is stored directly in the tag s data area,2,2
+4 metadata pair 8 bytes pointer to the metadata pair containing,2,2
+4 block count 32 bits number of blocks in the filesystem,2,2
+before we go further there s one important thing to note these tags are,2,2
+found in the design md design md ctz skip lists,2,2
+block block block block file c,2,2
+little bit of craziness comes from the fact that the valid bit must be the,2,2
+tag axb xor tag b tag axb xor tag a,2,2
+the directory is stored in the struct tag which is described below,2,2
+file a file d file g file i file j file m,2,2
+most recent metadata should be considered valid,2,2
+1 3 8 10 10 32 size 8 32,2,2
+where this could occur is moves of files between metadata pairs and any,2,2
+file s ctz skip list,2,2
+can cause this linked list to become out of sync if a power loss were to occur,2,2
+metadata pairs form the backbone of littlefs and provide a system for,2,2
+_every_ type of metadata including file entries directory fields and,2,2
+layout of the superblock name tag and inline struct tag,2,2
+layout of the dir struct tag,2,2
+and should only be followed when traversing the entire filesystem,2,2
+initializes the id name as a regular file,2,2
+gives the id a directory data structure,2,2
+how each file is stored depends on its struct tag which is described below,2,2
+1 metadata pair 8 bytes pointer to the first metadata pair,2,2
+tag a xor tag a tag a xor 0xffffffff,2,2
+2 metadata pair 8 bytes pointer to the next metadata pair,2,2
+what follows is an exhaustive list of metadata in littlefs,2,2
+to be consistent for portability,2,2
+hard tail or only used to traverse the filesystem soft tail,2,2
+2 the linked list may contain a metadata pair with a bad block that has been,2,2
+is stored in the chunk field currently the only global state is move state,2,2
+operation that changes metadata pairs on the threaded linked list,2,2
+distributed across the filesystem such that the global state can be found by,2,2
+revision count revision count,2,2
+when the sync flag is set,2,2
+the superblock must always be the first entry id 0 in a metadata pair as well,2,2
+in a minimum block size of 104 bytes,2,2
+provides a tail pointer that points to the next metadata pair in the,2,2
+evenly sized blocks that are used as the logical unit of storage,2,2
+littlefs has a concept of global state this is a small set of state that,2,2
+in big endian and is the only thing in littlefs stored in big endian this,2,2
+0x00 xor xor xor gstate 0x12,2,2
+life of the device exponentially,2,2
+data a data a,2,2
+b e h k n q,2,2
+data c data c,2,2
+any tags in the next commit,2,2
+distributed atomic updates even the superblock is stored in a metadata pair,2,2
+tag contains a valid bit used to indicate if the tag and containing commit is,2,2
+block size littlefs also uses a program block size and read block size,2,2
+however the size of the data is not limited to 32 bits the data field may,2,2
+on top of this each metadata block behaves as an appendable log containing a,2,2
+tag crcxa data a,2,2
+block gets a unique id which is used to associate tags with that file the,2,2
+the xor sum of these deltas,2,2
+metadata pair doubles as the root directory of the filesystem,2,2
+layout of the move state,2,2
+2 file name file name stored as an ascii string,2,2
+the exact layout of the data depends on the data structure type stored in the,2,2
+the chunk field and the user attribute itself can be found in the tag s data,2,2
+design of the littlefs for more info on how littlefs works check,2,2
+order to update the metadata without requiring an erase cycles note that,2,2
+deletes the file with this id an inverse to create this tag moves over,2,2
+skip list note that the head of the skip list and the file size is enough,2,2
+super super super super file b,2,2
+1 3 8 10 10 64,2,2
+every metadata pair in the filesystem however there are some operations that,2,2
+happens the source of the move should be considered deleted and the move,2,2
+blob of data but exactly how these tags are stored is a little bit tricky,2,2
+are made about the contents,2,2
+each pair containing any number of files in alphabetical order a pointer to,2,2
+these determine the alignment of block device operations but don t need,2,2
+directories in littlefs are stored on disk as a linked list of metadata pairs,2,2
+layout of the ctz struct tag,2,2
+in the case of moves the move state contains a tag metadata pair describing,2,2
+initializes the id name as a directory,2,2
+bit which determines the expected state of the valid bit for any following,2,2
+store metadata more compactly however we can only write to addresses that are,2,2
+1 3 8 10 10 size 8,2,2
+example appending a ctz struct replaces an inline struct on the same file,2,2
+there are currently no standard user attributes and a portable littlefs,2,2
+1 the linked list may contain an orphaned directory that has been removed in,2,2
+was lost during a move and the file exists in two different locations if this,2,2
+2 zwj _ 739 _ that block contains a pointer to block _n_ 2 zwj _ 739 _,2,2
+ordered alphabetically by filename,2,2
+tag axb data b,2,2
+inline structs store small files that can fit in the metadata pair in this,2,2
+status ready for implementation,2,2

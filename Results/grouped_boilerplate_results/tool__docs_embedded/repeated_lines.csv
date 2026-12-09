@@ -1,0 +1,412 @@
+line,number_of_proposals,number_of_repositories
+spec md this file,4,4
+version 0 1 draft,3,3
+field type required description,3,3
+variant m3 m3 expressive,3,2
+date yyyy mm dd,2,2
+content type application json,2,2
+2 project structure 2 project structure,2,2
+4 api design 4 api design,2,2
+see migration md migration md,2,2
+list cases when focus needs to be moved programatically if parts of the ui are appearing disappearing or other cases,2,2
+base accessibility information is included in the design document after the spec is filled and review outcomes from it need to be communicated to design and incorporated in the design document,2,2
+list cases when focus needs to be trapped in sections of the ui for dialogs and popups or for hierarchical navigation,2,2
+decide whether to use native element or folow aria and provide reasons,2,2
+identify the aria https www w3 org tr wai aria practices 1 2 pattern and if the component is listed there follow its specification as possible,2,2
+specify texts for state change announcements aria live regions,2,2
+_include background research done for this component_,2,2
+https developer mozilla org en us docs web accessibility aria aria_live_regions number of available items in dropdown error messages confirmations,2,2
+describe the keyboard navigation tab oder and arrow key navigation describe any other keyboard shortcuts used,2,2
+_describe what will need to be done to upgrade from the existing implementations _,2,2
+_link to open ui research_,2,2
+_link to comparison of v7 and v0_,2,2
+_list the props and slots proposed for the component ideally this would just be a link to the component s types ts file_,2,2
+_describe visual or functional variants of this control if applicable for example a slider could have a 2d variant _,2,2
+identify ui parts that appear on hover or focus and specify keyboard and screen reader interaction with them,2,2
+_provide some representative example code that uses the proposed api for the component_,2,2
+_description and use cases of this component_,2,2
+_link to github epic issue for the converged component_,2,2
+_explain how the component will behave in use including _,2,2
+_ dom how the component will be rendered as html elements_,2,2
+identify accessibility variants the role aria roles https www w3 org tr wai aria 1 1 role_definitions of the component its slots and aria props,2,2
+tooluse input via tooluse input role mixing server controlled,2,2
+const key bookslug chapterslug,2,2
+corpus content is static markdown bundled with the deployment in memory caching,2,2
+neg tool 2 all pre existing 182 tests continue to pass 213 total after adding tool architecture tests,2,2
+get all registered tool names,2,2
+get_section getsectioncommand corpusrepository auth only fs read none,2,2
+pattern gof category where purpose,2,2
+definitions sent to anthropic but createtoolresults executes any tool the,2,2
+tool calls can take seconds with no visibility,2,2
+getschemasforrole role rolename anthropictool,2,2
+1 loggingmiddleware log tool name role timing success error,2,2
+src core use cases tools set theme tool ts core set theme descriptor,2,2
+no caching filesystemcorpusrepository reads the entire filesystem on every,2,2
+tool reg 5 pass test reg 06 anon get_chapter toolaccessdeniederror,2,2
+search_corpus 104 sections 200 400ms full fs read 1ms cached after first call,2,2
+cache test cache 01 04 4 tests cached book repository test ts,2,2
+private allchapterscache chapter null null,2,2
+integration test mock used wrong method names getbookbyslug getchapterbyslug vs getbook getchapter low fixed to match bookrepository interface,2,2
+src core tool registry tooldescriptor ts core tooldescriptor toolcategory anthropictoolschema types,2,2
+src adapters cachedbookrepository ts,2,2
+src core use cases tools calculatortool ts calculator command core clean pure domain entity,2,2
+single responsibility tools ts has 4 jobs searchbookscommand mixes data rbac formatting medium,2,2
+tool obs 1 every tool execution is logged with tool name role duration success error,2,2
+tool reg 3 pass anon 6 tools auth staff admin 11 tools verified in core policy test ts integration,2,2
+4 remove the old code tools ts god file toolaccesspolicy,2,2
+src core use cases tools search corpus tool ts core search corpus descriptor factory needs corpusrepo,2,2
+the pattern should be formalized so new ui tools follow the same contract,2,2
+getschemasforrole replaces gettoolsforrole gettoolnamesforrole,2,2
+the command that executes this tool,2,2
+total new all 27 spec scenarios 13 supplementary 40,2,2
+src adapters repositoryfactory ts return cachedcorpusrepository wrapping filesystemcorpusrepository,2,2
+server lifecycle caching is safe with no invalidation needed,2,2
+rbac enforcement at the dispatch level,2,2
+tool type 2 pass zero as any as unknown in toolregistry ts,2,2
+tool sec 1 toolexecutioncontext is never merged with llm input,2,2
+server executes it anyway this is a security gap,2,2
+toolresultformatter strategy the command returns full data the formatter,2,2
+file responsibility layer issues,2,2
+getbook getchaptersbybook delegate similarly,2,2
+input_schema record string unknown,2,2
+get_checklist causing 3 full traversals of 104 section files,2,2
+neg tool 4 tools ts is 50 lines thin re export wrapper or deleted,2,2
+list_practitioners listpractitionerscommand corpusrepository auth only fs read none,2,2
+tools ts plus a new command class file and optionally the,2,2
+wiring and the dispatch function 231 lines 4 responsibilities,2,2
+qa date 2026 03 11,2,2
+tool reg 1 pass 11 descriptor files 1 register call each in composition root,2,2
+open closed adding a tool requires 5 edit points across 2 3 files high,2,2
+this keeps searchbookscommand focused on search logic srp and makes the,2,2
+get anthropic tool schemas filtered by role,2,2
+call a single agent loop can trigger search_corpus get_section,2,2
+5 file heavy tools use a cached repository,2,2
+registry unit test reg 01 07 7 tests tool registry test ts,2,2
+tool srp 2 tool schemas live alongside their command not in a separate god file,2,2
+private tools new map string tooldescriptor,2,2
+files in src core tool registry 9,2,2
+export const calculatortool tooldescriptor,2,2
+toolexecutioncontext passed separately to commands,2,2
+when forking this codebase for a new project,2,2
+6 the architecture is reusable swap domain tools per project keep the,2,2
+formatter test fmt 01 03 3 tests tool result formatter test ts,2,2
+test cache 01 getallchapters called twice inner getallchapters called once,2,2
+tool reg 5 toolregistry execute throws toolaccessdeniederror for disallowed combinations,2,2
+src core use cases tools calculator tool ts,2,2
+return this chaptercache get key,2,2
+src core use cases toolaccesspolicy ts logic absorbed into toolregistry via per descriptor roles,2,2
+toolcommand uses any toolcommand tinput any toutput any,2,2
+constructor private readonly inner bookrepository,2,2
+the refactoring is backward compatible at every step the approach,2,2
+src core tool registry toolregistry ts,2,2
+src core use cases tools uitools ts commands accept optional toolexecutioncontext,2,2
+this allchapterscache await this inner getallchapters,2,2
+move the anonymous truncation out of searchbookscommand into a separate,2,2
+interface toolcommand tinput unknown toutput unknown,2,2
+composable middleware that wraps toolregistry execute,2,2
+src core tool registry tooldescriptor ts,2,2
+src core use cases tools calculator tool ts core calculator descriptor,2,2
+5 add caching and formatting as final steps,2,2
+import calculatortool from core use cases tools calculator tool,2,2
+class roleawaresearchformatter implements toolresultformatter,2,2
+if context role anonymous,2,2
+tool perf 1 pass cachedbookrepository allchapterscache test cache 01,2,2
+layer 2 dispatch guard new,2,2
+remove any defaults commands that need execution context declare it explicitly,2,2
+type toolcategory content ui math system,2,2
+src core use cases tools corpustools ts searchcorpuscommand drops inline rbac formatting all commands accept optional toolexecutioncontext,2,2
+each tool file exports a function that registers itself with the registry no,2,2
+test cache 04 getallbooks cached independently from getallchapters,2,2
+any in tool registry 0,2,2
+src core use cases toolaccesspolicy ts gettoolnamesforrole anon whitelist core function not composable not consulted at dispatch,2,2
+src lib chat orchestrator ts use registry execute instead of createtoolresults,2,2
+adjust_ui adjustuicommand none anon returns string client adjusts ui,2,2
+factory method creational descriptor factories searchbookstool repo tools with dependencies use factory functions,2,2
+tool srp 1 pass zero role references in booktools ts searchbookscommand,2,2
+layer 1 schema filtering existing,2,2
+class cachedbookrepository implements bookrepository,2,2
+sprint 3 cb21f76 cachedbookrepository toolresultformatter srp extraction 8 files 208 18,2,2
+date 2026 03 11,2,2
+scale as the platform is reused across projects,2,2
+this allbookscache await this inner getallbooks,2,2
+tool sec 2 rbacguardmiddleware blocks execution before command runs,2,2
+import tooldescriptor from core tool registry tooldescriptor,2,2
+src core use cases tools calculatortool ts accept optional toolexecutioncontext,2,2
+execute passes context as a separate argument to command execute,2,2
+strip matchcontext bookslug chapterslug,2,2
+formats sse stream format and client side behavior remain unchanged,2,2
+neg tool 4 pass tools ts exactly 50 lines,2,2
+private chaptercache new map string chapter,2,2
+tool reg 4 toolregistry execute succeeds for allowed role tool combinations,2,2
+tool reg 2 toolregistry register throws on duplicate tool names,2,2
+is safe with no invalidation needed for the server lifecycle,2,2
+middleware test mw 01 05 5 tests tool middleware test ts,2,2
+src core tool registry toolcommand ts,2,2
+tool type 2 tool dispatch does not use as any or as unknown type casts,2,2
+1 keep src core tool registry entire directory calculator tool,2,2
+src core use cases tools uitools ts 5 ui commands core zero dependencies return static strings no shared contract,2,2
+neg tool 3 pass toolaccesspolicy ts deleted zero references in src,2,2
+test sec 03 tool descriptor with roles admin only admin can execute,2,2
+role value wins it appears after the spread but the merge itself,2,2
+operation type string enum add subtract multiply divide,2,2
+src core tool registry toolexecutioncontext ts core context type role userid conversationid,2,2
+tool reg 1 adding a new tool requires only a descriptor file and one composition root line,2,2
+generate_audio generateaudiocommand none auth only returns string client triggers tts,2,2
+3 wire routes to use the registry instead of createtoolresults,2,2
+test sec 02 anonymous execute generate_audio rejected at middleware command never runs,2,2
+a single composition root collects all descriptors,2,2
+adding a new tool,2,2
+role context mixed with llm input the role field is spread into,2,2
+3 registry execute actual dispatch,2,2
+2 create tool descriptors that reference existing command classes,2,2
+which roles can execute this tool all no restriction,2,2
+private allbookscache book null null,2,2
+tool type 1 pass toolcommand defaults are unknown zero any in tool registry,2,2
+tool srp 2 pass 11 tool ts files each co locates schema command ref,2,2
+god file tools ts holds tool schemas the command registry dependency,2,2
+ui tools are stubs set_theme navigate generate_chart,2,2
+violates trust boundary separation llm controlled input should never,2,2
+src core use cases tools list practitioners tool ts core list practitioners descriptor,2,2
+neg tool 1 pass grep r from lib from adapters src core tool registry nothing,2,2
+this chaptercache set key await this inner getchapter bookslug chapterslug,2,2
+src core use cases tools corpustools ts 5 corpus commands core clean di via corpusrepository booktools ts is a compatibility re export,2,2
+type safety toolcommand any any defaults medium,2,2
+platform tools calculator ui auth,2,2
+2 replace domain specific corpus tools search corpus tool ts get section tool ts,2,2
+performance file system corpus reads still rely on repository caching for scale high,2,2
+1 create my tool tool ts with descriptor command,2,2
+format toolname string result unknown context toolexecutioncontext unknown,2,2
+src lib chat tool composition root ts,2,2
+src core tool registry toolresultformatter ts core result formatting strategy role aware search,2,2
+has zero logging timing or error tracking in a streaming agent loop,2,2
+neg tool 5 pass zero anthropic sdk imports in src core,2,2
+src lib chat anthropic stream ts streaming tool loop lib same role pass through,2,2
+tool perf 2 getsection hits filesystem at most once per unique document section key,2,2
+commands can make role aware decisions without mixing auth into llm input,2,2
+tool perf 2 pass cachedbookrepository chaptercache map test cache 02 03,2,2
+second request in same process same as above near instant memory cache,2,2
+tool anon auth staff admin,2,2
+the current tool system works but violates multiple solid principles and will not,2,2
+src core tool registry toolmiddleware ts core middleware interface composemiddleware function,2,2
+register descriptor tooldescriptor void,2,2
+get_corpus_summary getcorpussummarycommand corpusrepository anon fs read none,2,2
+src core use cases tools generate audio tool ts core generate audio descriptor,2,2
+sprint 4 7f0e1eb qa hardening integration security tests 1 file 178,2,2
+strategy behavioral toolresultformatter role aware result shaping swappable per project,2,2
+tool sec 3 pass zero spread merge patterns in route files,2,2
+registry getschemasforrole role only send allowed tool schemas to anthropic,2,2
+src adapters cachedcorpusrepository ts adapter caching decorator,2,2
+decorator structural cachedbookrepository toolmiddleware add caching logging rbac guard without modifying originals,2,2
+set_theme setthemecommand none anon returns string client sets theme,2,2
+input record string unknown,2,2
+sprint 2 9e83235 composition root route wiring cleanup 9 files 175 265,2,2
+execute checks canexecute before dispatching belt and suspenders,2,2
+calculator calculatorcommand none pure entity anon arithmetic none,2,2
+in tools ts all_tools array entry commands registry entry all in,2,2
+anthropic json schema for the llm,2,2
+import calculatorcommand from calculatortool,2,2
+src core tool registry loggingmiddleware ts core structured logging tool name role duration success error,2,2
+src core use cases toolcommand ts remove any defaults unknown,2,2
+security no rbac check at dispatch only at schema filtering high,2,2
+scope refactor the llm tool system to a solid gof aligned registry based,2,2
+interface tooldescriptor tinput unknown toutput unknown,2,2
+test mw 02 loggingmiddleware logs tool name error on failure,2,2
+test fmt 01 searchbooks result for anonymous stripped of matchcontext slugs,2,2
+if this chaptercache has key,2,2
+rbac matrix supplementary 9 tests core policy test ts,2,2
+a tool architecture where,2,2
+share an object with server controlled auth context,2,2
+architecture with first class rbac observability caching and extensibility,2,2
+even if llm hallucinates a tool name execution is blocked,2,2
+auditor automated qa pass,2,2
+2 rbac is enforced at dispatch belt and suspenders with the schema filter,2,2
+3 server context role userid is never mixed with llm input,2,2
+1 adding a new tool one new file one register call zero edits to,2,2
+tool reg 3 toolregistry getschemasforrole returns only allowed tools for the role,2,2
+test mw 03 rbacguardmiddleware blocks anonymous from get_section toolaccessdeniederror,2,2
+no observability auth interactors have loggingdecorator tool execution,2,2
+etc with the equivalents for the new domain,2,2
+adding a new tool requires 5 edit points across 2 3 files schema constant,2,2
+integration security test reg 01 07 full stack test sec 01 03 logging 12 tests tool registry integration test ts,2,2
+test reg 04 getschemasforrole authenticated all 11 tools,2,2
+first request after cold start same as above same cache cold,2,2
+src lib chat tools ts schemas registry wiring dispatch lib infra god file 4 responsibilities 231 lines eagerly constructs all commands at module load,2,2
+test cache 03 getchapter with different keys inner called for each unique key,2,2
+registry register searchbookstool bookrepo,2,2
+src app api chat route ts build toolexecutioncontext pass to registry,2,2
+src core use cases tools get section tool ts core get section descriptor,2,2
+src app api chat stream route ts build toolexecutioncontext pass to registry,2,2
+since book content is static at runtime markdown files don t change during a,2,2
+gof registry pattern single source of truth for all tools,2,2
+the unit of tool registration bundles everything needed to define authorize,2,2
+test reg 05 spec said result 5 but calculatorcommand returns operation a b result low spec test scenario updated to match actual calculatorresult type,2,2
+const registry new toolregistry,2,2
+4 done rbac logging caching infrastructure and the middleware stack,2,2
+src core tool registry toolexecutioncontext ts,2,2
+src core use cases tools get checklist tool ts core get checklist descriptor,2,2
+tool reg 4 pass test reg 05 calculator via full middleware stack,2,2
+new tests tool architecture 40,2,2
+prerequisite rbac sprints 0 5 complete all 182 tests passing,2,2
+gof decorator on bookrepository,2,2
+src core tool registry toolmiddleware ts,2,2
+test reg 03 getschemasforrole anonymous 6 tools calculator search_corpus,2,2
+description performs arithmetic mandatory for every math calculation,2,2
+src core use cases tools adjust ui tool ts core adjust ui descriptor,2,2
+src lib chat orchestrator ts non streaming tool loop lib passes role to createtoolresults,2,2
+src lib chat anthropic stream ts use registry execute instead of createtoolresults,2,2
+descriptor files tool ts 11,2,2
+the tool registry acts as the plugin system for domain specific capabilities,2,2
+infra imports in core tool registry 0,2,2
+src core use cases tools get corpus summary tool ts core corpus summary descriptor,2,2
+neg tool 1 src core tool registry has zero imports from src lib or src adapters,2,2
+get_checklist getchecklistcommand corpusrepository auth only fs read none,2,2
+registry creational toolregistry single source of truth for tools open closed registration,2,2
+command behavioral toolcommand encapsulated tool execution already exists refined,2,2
+async getallchapters promise chapter,2,2
+src core use cases toolcommand ts toolcommand tinput toutput interface core any defaults,2,2
+tool srp 1 searchcorpuscommand does not contain role conditional formatting logic,2,2
+command toolcommand tinput toutput,2,2
+toolaccesspolicy whitelist every extension requires modification,2,2
+import searchbookstool from core use cases tools search books tool,2,2
+result all 37 requirements pass 213 tests passing zero failures,2,2
+3 update tool composition root ts register new domain tools remove,2,2
+tool obs 2 loggingmiddleware uses structured log format matching existing loggingdecorator,2,2
+tools ts line count 50,2,2
+llm can only see tools it s allowed to call,2,2
+sprint 1 ba44591 tool descriptors toolcommand refactor 15 files 249 16,2,2
+shapes it based on role,2,2
+test mw 01 loggingmiddleware logs tool name duration on success,2,2
+tool sec 2 pass rbacguardmiddleware checks before calling next,2,2
+happens on the client via sse parsing this is fine architecturally but,2,2
+src core use cases tools generate chart tool ts core generate chart descriptor,2,2
+1 build the new toolregistry middleware alongside the existing code,2,2
+src core tool registry errors ts core toolaccessdeniederror unknowntoolerror error classes,2,2
+src core use cases tools navigate tool ts core navigate descriptor,2,2
+tool sec 3 role override via llm input is impossible no spread,2,2
+anthropic sdk imports in core 0,2,2
+src core use cases toolaccesspolicy ts deprecated logic moves into toolregistry canexecute,2,2
+tool reg 2 pass toolregistry ts l14 16 test reg 02 unit integration,2,2
+central manifest to edit,2,2
+observability zero logging timing on tool execution medium,2,2
+test reg 01 register calculator gettoolnames includes calculator,2,2
+src core tool registry toolregistry ts core registry class register getschemasforrole execute,2,2
+register a tool throws if name already taken,2,2
+no api contract changes no client changes the sse stream format tool result,2,2
+get_corpus_summary set_theme navigate adjust_ui,2,2
+src adapters repositoryfactory ts getcorpusrepository singleton adapter returns the cached corpus repository,2,2
+test reg 02 register duplicate name throws,2,2
+execute a tool by name with rbac enforcement,2,2
+defeats type safety at the dispatch boundary,2,2
+return result as any map r,2,2
+search_corpus searchcorpuscommand corpusrepository anon truncated output fs read search none,2,2
+src lib chat tools ts gutted thin wrapper re exporting from tool composition root,2,2
+rbac formatting reusable testable and swappable,2,2
+generate_audio and adjust_ui return static strings their real effect,2,2
+tool obs 2 pass matches usecase name pattern from loggingdecorator,2,2
+chain of responsibility behavioral middleware stack composable pre post processing of tool execution,2,2
+all ui tools toolmiddleware stack,2,2
+2 add one registry register mytool line in the composition root,2,2
+carry over without modification,2,2
+tool command class dependencies rbac real work client effect,2,2
+get_section get_checklist in same loop 100ms 200ms 1ms 1ms cached,2,2
+navigate navigatecommand none anon returns string client navigates,2,2
+src core tool registry rbacguardmiddleware ts core reject execution if role not in descriptor s roles,2,2
+tool sec 1 pass context and input are separate arguments never merged,2,2
+neg tool 2 pass 213 tests passing 182 pre existing 31 new,2,2
+required operation a b,2,2
+neg tool 5 no tool command class imports anthropic sdk types,2,2
+test sec 01 toolexecutioncontext role cannot be overridden by llm input field named role,2,2
+export function createtoolregistry bookrepo bookrepository toolregistry,2,2
+tool perf 1 getallsections hits filesystem at most once per process lifecycle,2,2
+llm calls if the llm hallucinates a tool name not in the filtered set the,2,2
+async getallbooks promise book,2,2
+execute input tinput context toolexecutioncontext promise toutput,2,2
+src core tool registry toolresultformatter ts,2,2
+implicit any in console spy map callbacks low added explicit type annotations,2,2
+layer 3 command level context new,2,2
+test group test ids tests file,2,2
+unique tool name matches anthropic tool name,2,2
+3 done no other files change,2,2
+composition root architectural tool composition root ts single place where all tools and middleware are wired,2,2
+separates server controlled auth data from llm controlled tool input these are,2,2
+dependency inversion composition must stay injected through the corpus first registry instead of import time repository creation medium,2,2
+2 rbacguardmiddleware reject if role not in descriptor s roles,2,2
+never merged with llm input,2,2
+neg tool 3 removed toolaccesspolicy ts no orphan imports,2,2
+format and anthropic api integration remain identical,2,2
+security role merged into llm input object trust boundary violation medium,2,2
+async getchapter bookslug string chapterslug string promise chapter,2,2
+src lib chat tool composition root ts lib wires registry middleware cached repo,2,2
+generate_chart generatechartcommand none auth only returns string client renders mermaid,2,2
+test fmt 03 non search tool results pass through unchanged,2,2
+canexecute name string role rolename boolean,2,2
+tool obs 1 pass loggingmiddleware logs tool name start success error with timing,2,2
+if toolname search_books return result,2,2
+test reg 05 execute calculator op add a 2 b 3 ctx operation add a 2 b 3 result 5,2,2
+check if a role can execute a tool,2,2
+test mw 05 middleware chain logging rbac execute logs include rbac rejection,2,2
+import toolregistry from core tool registry toolregistry,2,2
+src adapters filesystemcorpusrepository ts reads sections from disk adapter canonical repository implementation,2,2
+none this refactoring is entirely internal the api endpoints request response,2,2
+sprint 0 e85c742 core types toolregistry middleware stack 10 files 426 lines,2,2
+tool type 1 toolcommand interface has no any type parameters,2,2
+test reg 06 execute get_section input role anonymous toolaccessdeniederror,2,2
+and execute a tool,2,2
+test reg 07 execute unknown_tool input ctx unknowntoolerror,2,2
+test fmt 02 searchbooks result for authenticated full data preserved,2,2
+middleware stack applied outer inner,2,2
+src core tool registry toolcommand ts core updated toolcommand interface no any,2,2
+rbacguardmiddleware checks descriptor roles before execution,2,2
+test mw 04 rbacguardmiddleware allows authenticated to get_section passes through,2,2
+test cache 02 getchapter x y called twice inner getchapter called once,2,2
+4 every tool call is logged with timing and outcome,2,2
+auth context with llm controlled data in the same object the server s,2,2
+status complete v1 1 implemented qa verified all requirements pass,2,2
+no rbac enforcement at dispatch gettoolsforrole filters tool,2,2
+action_type text not null,2,2
+data transformations and invariants,2,2
+implementation scope what changes not sequencing,2,2
+id text primary key,2,2
+version 0 1 0,2,2
+content text not null,2,2
+updated_at text iso 8601,2,2
+created_at text iso 8601,2,2
+the repository must include,2,2
+identifier a za z_ a za z0 9_,2,2
+cd extension bun run build,2,2
+launchd helper planned follow up,2,2
+hook execution with cooldown min_chars timeout prefix env vars,2,2
+foreground serve later launchd helper for start stop restart,2,2
+macos 26 swift 6 2 speech framework with on device assets,2,2
+hook executor async hookexecutor spawns process with configured args prefix substitution hostname enforces cooldown timeout injects env swabble_text swabble_prefix plus user env map,2,2
+hook redaction pii parity with brabble placeholder boolean no implementation yet,2,2
+audio speech pipeline speechpipeline wraps avaudioengine input speechanalyzer with speechtranscriber module emits partial final transcripts via async stream requests audiotimerange when transcripts enabled handles speech permission and asset download prompts ahead of capture,2,2
+model management speech handles assets,2,2
+local only no network calls during transcription,2,2
+config swabbleconfig codable fields audio device name index wake enabled word aliases sensitivity placeholder hook command args prefix cooldown min_chars timeout env logging level format transcripts enabled max kept speech locale enableetiquettereplacements flag stored json default written by setup,2,2
+swabblekit target multi platform providing wake word gating helpers that can use speech segment timing to require a post trigger gap,2,2
+advanced wake word detector segment aware gate now lives in swabblekit cli still text only until segment timing is plumbed through,2,2
+logging simple structured logger to stderr respects log level,2,2
+simple config at config swabble config json json codable no toml,2,2
+cli implemented with commander swiftpm package steipete commander core types are available via the swiftpm library product swabble for embedding,2,2
+cli layer commander root command swabble with subcommands serve transcribe test hook mic list set doctor health tail log runtime flags from commander v verbose json output log level custom config path applies everywhere,2,2
+whether to expose a unix control socket for status health currently planned as stdin out direct calls,2,2
+basic status health surfaces and mic selection stubs,2,2
+wake gate cli currently uses text only keyword match shared swabblekit gate can enforce a minimum pause between the wake word and the next token when speech segments are available no wake disables gating,2,2
+transcripts store in memory ring buffer optional persisted json lines under library application support swabble transcripts log,2,2
+file transcription command emitting txt or srt,2,2
+goal brabble style always on voice hook for macos 26 using apple speech framework speechanalyzer speechtranscriber instead of whisper cpp local only wake word gated dispatches a shell hook with the transcript shared wake gate utilities live in swabblekit for reuse by other apps ios macos,2,2
+agents agents md agents md,4,1
+id 상태 verify command 작업 항목,4,1
+c 체크리스트가 완료되고 검증 명령이 통과한다,4,1
+now i have enough information to write the specification,3,1
+readme readme md readme md,3,1
+parent readme md readme md,3,1
+repository root readme md readme md,3,1
+back to table of contents index md,2,1
+details summary interface code summary,2,1
+name type optional description,2,1
+copy link link copied,2,1
+category configuration m3 m3 expressive,2,1
+imagetransform x 0 y 0 scale 1 rotation 0,2,1
+x api key your_api_key,2,1

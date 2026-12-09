@@ -1,0 +1,732 @@
+line,number_of_proposals,number_of_repositories
+version 1 0 0,62,20
+version 0 1 0,76,11
+_tbd describe any new pages or views that do not exist in the current product _,6,6
+feature page current status in scope,6,6
+_tbd list all features and pages in the current product that are in scope for redesign _,6,6
+_tbd rank frames by implementation priority high medium low _,6,6
+_populated by human specification or moai design flow_,6,6
+_tbd define the empty state experience for key views first run no results error _,6,6
+_tbd define what done looks like for this design specification _,6,6
+view empty state message cta,6,6
+_tbd define the top level navigation structure and page hierarchy _,6,6
+_tbd complete this file with ia and frame by frame specs before running moai design _,6,6
+_tbd for each page frame in scope describe the redesign goals and key interactions _,6,6
+version 0 2 0,43,5
+version 0 1 1,14,5
+version 0 3 0,9,5
+risk likelihood impact mitigation,13,4
+author moai manager spec,12,4
+created 2026 05 04,10,4
+created 2026 07 03,5,4
+버전 날짜 작성자 변경 내용,4,4
+version date author description,40,3
+version date author change,25,3
+created 2026 06 23,9,3
+version date author changes,8,3
+updated 2026 06 23,8,3
+created 2026 04 24,8,3
+updated 2026 07 01,6,3
+created 2026 04 21,6,3
+created 2026 07 01,5,3
+updated 2026 07 03,4,3
+version 1 1 0,4,3
+status ready for implementation,3,3
+createdat datetime default now,3,3
+id int id default autoincrement,3,3
+updated 2026 07 05,3,3
+created 2026 07 05,3,3
+updated 2026 05 16,27,2
+updated 2026 05 13,15,2
+updated 2026 07 06,8,2
+updated 2026 05 05,7,2
+created 2026 05 05,7,2
+created 2026 07 06,7,2
+risk probability impact mitigation,6,2
+created 2026 04 23,6,2
+updated 2026 05 04,5,2
+version 0 4 0,5,2
+created 2026 04 01,5,2
+created 2026 05 25,4,2
+created 2026 05 07,4,2
+updated 2026 05 07,4,2
+버전 날짜 변경 내용,4,2
+created_at timestamptz not null default now,4,2
+created_at 2026 04 25,4,2
+version 0 1 2,4,2
+created 2026 03 11,4,2
+updated 2026 07 02,4,2
+created 2026 06 17,3,2
+created 2026 06 25,3,2
+created 2026 02 17,3,2
+created 2026 07 02,3,2
+날짜 버전 변경 내용,3,2
+created 2026 06 22,3,2
+id spec auth 002,2,2
+id spec ui 001,2,2
+id spec refactor 001,2,2
+from pydantic import basemodel,2,2
+from pathlib import path,2,2
+assumption confidence risk if wrong,2,2
+created 2026 02 25,2,2
+app app router pages,2,2
+다른 ai 서비스 gpt gemini 등 통합,2,2
+x security headers csp hsts x frame options,2,2
+when a user runs moai adk rank register,2,2
+get api users username public user profile,2,2
+no code content collection,2,2
+api uptime 99 9 vercel analytics,2,2
+hmac signed request with timestamp prevents replay attacks,2,2
+rankings period based rankings,2,2
+rate limiting 100 sessions hour 30 leaderboard requests minute,2,2
+spec id spec rank 001,2,2
+failed submissions are queued for retry max 3 attempts,2,2
+the system shall display current rank total tokens and recent session summary,2,2
+user dashboard with charts,2,2
+privacy mode users shown as anonymous with score visible,2,2
+graceful degradation if database unavailable,2,2
+the system shall calculate composite scores using the following weighted formula,2,2
+shared shared types schemas,2,2
+backend vercel serverless functions edge runtime,2,2
+유료 기능 또는 구독 모델,2,2
+status and leaderboard cli views,2,2
+x api key regeneration mechanism,2,2
+approved by goos 2026 01 11,2,2
+moai token rank는 moai adk 사용자들의 claude code 토큰 사용량을 수집하고,2,2
+session submissions 1000 sessions week database count,2,2
+3 github oauth 인증을 통한 사용자 식별,2,2
+session submission 1 second,2,2
+security review report security review md 12 findings addressed,2,2
+current user highlighted if authenticated,2,2
+x request signing hmac with timestamp 5 minute window,2,2
+x security audit logging,2,2
+only moai projects moai folder exists trigger collection,2,2
+rankings recalculated after each score update,2,2
+shows rank position and percentile,2,2
+composite score calculation job,2,2
+코드 내용 또는 프롬프트 응답 수집 개인정보 보호,2,2
+domain configuration rank mo ai kr,2,2
+method endpoint auth description,2,2
+session submission endpoint with hmac validation,2,2
+2 복합 점수 기반 공정한 랭킹 시스템 토큰량 40 효율성 25 세션 수 20 일관성 15,2,2
+daily_aggregates pre computed daily stats,2,2
+post api me regenerate key session regenerate api key,2,2
+leaderboard query with period filters,2,2
+post api v1 sessions api key hmac submit session,2,2
+streak days consecutive usage 15,2,2
+x api key generation 256 bit entropy hmac sha256,2,2
+moai adk rank commands in moai adk repo,2,2
+2 badges achievements add gamification elements later,2,2
+3 team rankings support for organization team leaderboards,2,2
+x rate limiting with burst protection,2,2
+os secure storage keychain libsecret credential manager for local api key,2,2
+upstash redis for rate limiting,2,2
+x local storage os secure keychain integration,2,2
+shows last 5 sessions summary,2,2
+created 2026 01 11,2,2
+nextauth js github oauth,2,2
+design document design md full architecture details,2,2
+get api v1 rank api key current rank,2,2
+the system shall display a real time leaderboard with user rankings based on composite scores,2,2
+no prompt response collection,2,2
+복합 점수 기반 랭킹을 제공하는 서비스입니다,2,2
+when an authenticated user visits their dashboard,2,2
+api keys stored as sha 256 hash only never plaintext,2,2
+hmac signature required for all cli to api requests,2,2
+active users 100 in first month weekly active users,2,2
+sessions server calculated hash anonymous project id,2,2
+when a claude code session ends in a moai project containing moai folder,2,2
+auth nextauth js v5 github oauth,2,2
+page load time 2s lighthouse score,2,2
+score updates within 1 minute of session submission,2,2
+token efficiency output input ratio 25,2,2
+4 실시간 리더보드 및 개인 통계 대시보드,2,2
+shows this week s token usage,2,2
+user receives confirmation with rank mo ai kr profile link,2,2
+project paths hashed with user specific salt,2,2
+1 moai 프로젝트 moai 폴더 존재 에서의 토큰 사용량 자동 수집,2,2
+leaderboard page with real time updates,2,2
+total tokens 40 log10 scale,2,2
+hosting vercel rank mo ai kr,2,2
+the system shall open a browser for github oauth authentication and generate a unique api key,2,2
+1 leaderboard reset should rankings reset periodically monthly,2,2
+domain full stack frontend backend cli,2,2
+session end hook executes within 5 seconds,2,2
+see design document for full schema key tables,2,2
+current rank and percentile,2,2
+api response time 500ms p95,2,2
+get api leaderboard public get rankings,2,2
+cli python moai adk package,2,2
+claude code leaderboard https github com grp06 claude code leaderboard reference implementation,2,2
+rate limiting upstash redis,2,2
+token_usage input output cache token counts,2,2
+web next js 16 application,2,2
+user profile and dashboard apis,2,2
+title moai token rank leaderboard service,2,2
+session count 20 log10 scale,2,2
+api key is stored securely os keychain or encrypted file,2,2
+api key regeneration option,2,2
+leaderboard page load 2 seconds,2,2
+when a user visits rank mo ai kr,2,2
+daily aggregates computed at midnight utc,2,2
+period filters available daily weekly monthly all time,2,2
+token usage chart daily weekly monthly views,2,2
+frontend next js 16 react 19 tailwind css shadcn ui,2,2
+x input validation with zod schemas,2,2
+neon db setup schema migration,2,2
+99 9 uptime target,2,2
+get api me session user dashboard data,2,2
+the system shall automatically collect token usage data input output cache tokens and submit to the rank mo ai kr api,2,2
+moai rank moai moai rank,2,2
+x session timeout and re authentication,2,2
+x server side hash recalculation don t trust client,2,2
+leaderboard shows rank username avatar composite score total tokens session count,2,2
+when a user runs moai adk rank status,2,2
+offline first cli queue submissions for later,2,2
+next js 16 project initialization,2,2
+privacy mode hides username from leaderboard,2,2
+x row level security in postgresql,2,2
+users github info api key hash user salt,2,2
+the system shall display personal statistics including token usage trends ranking history and api key management,2,2
+github oauth flow completes in browser,2,2
+database neon postgresql serverless,2,2
+id spec search 001,2,2
+updated 2026 06 25,2,2
+id uuid primary key,2,2
+updated 2026 07 04,2,2
+updated 2026 04 25,2,2
+updated 2026 06 20,2,2
+created 2026 06 14,2,2
+메트릭 목표값 측정 방법,2,2
+created 2026 04 27,2,2
+updated_at 2026 04 26,2,2
+author moai orchestrator manager spec,2,2
+updated 2026 05 14,2,2
+created 2026 05 14,2,2
+created 2026 03 03,2,2
+updated 2026 04 24,2,2
+created 2026 04 16,2,2
+updated 2026 04 16,2,2
+created 2026 02 20,2,2
+created 2026 05 16,2,2
+then the system shall,2,2
+updated 2026 02 27,2,2
+created 2026 03 30,2,2
+id spec api 001,2,2
+created 2026 03 01,2,2
+n a legacy spec,55,1
+phase v3 0 0,47,1
+phase v2 x legacy,33,1
+updated 2026 05 25,20,1
+version 1 0 2,16,1
+1 0 1 2026 05 16 manager develop run phase lint skip statusgitconsistency 회피책 제거 spec v3r4 lint status chore skip 001 walker filter 머지로 불필요해짐,14,1
+1 0 2 2026 05 16 manager develop run phase status downgrade completed implemented git implied status 정합성 복원 spec v3r4 status drift followup 001 wave 2,13,1
+req id group priority ears type acceptance ref,11,1
+author hchsa77 gmail com,7,1
+1 1 req ac mapping each requirement has exactly one acceptance entry in acceptance md detailed,6,1
+plus nfrs section 8 and risks section 9,6,1
+updated 2026 05 23,6,1
+updated 2026 06 03,5,1
+implementation date 2026 02 03,5,1
+development methodology hybrid tdd for new code ddd for existing code,5,1
+created 2026 02 03,5,1
+project context users hansangho desktop kikoai ai claude md,5,1
+var required default description,5,1
+ruff check ruff format check passes,5,1
+1 1 req ac mapping each requirement has exactly one acceptance entry in acceptance md,5,1
+created 2026 05 22,5,1
+created 2026 05 23,5,1
+parent master plan 002,5,1
+created 2026 06 03,4,1
+created 2026 04 11,4,1
+an end to end manual test against the dev telegram bot exercises,4,1
+updated 2026 04 22,4,1
+updated_at 2026 05 16,4,1
+file seam change detail,4,1
+updated 2026 06 27,4,1
+author moai adk go,4,1
+created 2026 04 19,4,1
+updated_at 2026 04 30,4,1
+see acceptance md for given when then scenarios and definition of done,4,1
+created_at 2026 04 30,4,1
+metric target measurement method,4,1
+adr 006 hooks as binary subcommands,4,1
+id assumption confidence risk if wrong,4,1
+adr 012 hook execution contract,4,1
+updated 2026 06 17,3,1
+예상 loc 1 200,3,1
+구현 완료일 2026 05 07,3,1
+merge pr 12 https github com endurance ai ai server pull 12 commit 26faa32 on dev,3,1
+id bigserial primary key,3,1
+roadmap docs architecture retrieval improvements roadmap md,3,1
+req id 패턴 요구사항 한국어 영문 보조,3,1
+created 2026 02 13,3,1
+app pipeline enhance_query py app pipeline search py,3,1
+created 2026 04 07,3,1
+hard this spec explicitly excludes the following,3,1
+updated 2026 05 22,3,1
+created 2026 02 21,3,1
+when evaluator active is invoked,3,1
+completed 2026 05 13,3,1
+moai specs spec portal connector wizard extract 001 spec md,3,1
+claude rules klai projects portal frontend md file organization for shared types and helpers,3,1
+created 2026 05 13,3,1
+updated 2025 10 29,3,1
+2026 07 06 v0 1 0 initial design plan draft no code this pass occupying the next free,3,1
+created 2026 05 24,3,1
+updated 2026 06 13,3,1
+created 2026 06 13,3,1
+org_id text not null,3,1
+tracker spec sec audit 2026 04 spec sec audit 2026 04 spec md,3,1
+tracker spec sec audit 2026 04,3,1
+2026 05 16 v1 0 2 status downgrade completed implemented git implied status 정합성 복원 spec v3r4 status drift followup 001 wave 2,3,1
+2026 05 16 v1 0 1 lint skip statusgitconsistency 회피책 제거 spec v3r4 lint status chore skip 001 walker filter 머지로 불필요해짐,3,1
+file line anchors per d5 traceability requirement,3,1
+updated 2026 04 30,3,1
+created 2026 04 30,3,1
+updated 2026 07 08,3,1
+created 2026 07 08,3,1
+phase v2 15 utility performance backlog,3,1
+related_theme v2 15 utility performance,3,1
+author moai v2 15 backlog writer,3,1
+author hrn 001 ac fixture,3,1
+created 2026 05 18,3,1
+production usage this is a hrn 001 ac fixture only,3,1
+created 2026 04 15,3,1
+spec v3r2 con 001,3,1
+wave 1 2 sources,3,1
+created 2026 04 25,3,1
+req id acceptance criteria source,3,1
+전체 acceptance md 참조 핵심,3,1
+released_in v2 15 0,3,1
+affected modules in kikoai ai this spec,3,1
+affected modules in kikoai ai,3,1
+given when then scenarios for the load bearing requirements edge cases are in acceptance md section b,3,1
+hard this spec must not re specify fork or weaken any sibling requirement where it needs a,3,1
+milestones ms 1 ms 2 ms 3,3,1
+detailed given when then scenarios for the load bearing requirements are in acceptance md,3,1
+0 1 0 2026 02 04 goos initial spec creation,3,1
+adr 012 hook execution contract 실행 환경 보증 비보증 사항 명세,3,1
+python script go handler status,3,1
+updated 2026 05 18,3,1
+created 2026 02 04,3,1
+spec hook 001 internal compiled hook system,3,1
+def require_product product str,2,1
+created 2026 03 24,2,1
+date version author change,2,1
+no time estimates priority labels only critical high medium,2,1
+strategy_ref moai strategy site strategy yaml,2,1
+this is an audit and improve spec not greenfield the repository already has,2,1
+created 2026 05 19,2,1
+id criterion how to verify,2,1
+언어 go 1 22,2,1
+phase phase 4 ui and integration,2,1
+updated 2026 02 03,2,1
+모듈 경로 github com modu ai moai adk go,2,1
+env example 위 환경변수 문서화,2,1
+spec rag eval 001 precondition must measure delta,2,1
+req id 패턴 요구사항 한국어,2,1
+updated_at 2026 04 25,2,1
+depends_on spec v3 004,2,1
+crates moai studio ui src,2,1
+id 위험 영향 완화 전략 research 참조,2,1
+각 ms 는 squash 머지를 위한 단일 또는 그룹 커밋으로 분리,2,1
+main 직접 커밋 금지 claude local md 1,2,1
+rust stable 1 93 spec v3 002 carry,2,1
+id 결정 사항 default 권장 결정 시점,2,1
+moai specs spec v3 002 spec md terminal core 무변경 원칙,2,1
+ac id requirement group milestone given when then 검증 수단,2,1
+본 spec 이 명시적으로 다루지 않는 항목 별도 spec 으로 분리,2,1
+작성 2026 04 25,2,1
+updated 2026 05 06,2,1
+created 2026 05 06,2,1
+class container containers declarativecontainer,2,1
+app channels session py,2,1
+app channels vision py,2,1
+app graphs routing py,2,1
+created 2026 04 26,2,1
+spec radio core 001,2,1
+0 1 0 2026 06 25 initial draft,2,1
+composed consumed concepts by file line deliberately,2,1
+implementation and contribute the verified approach back per the agents md memory protocol,2,1
+quizattempt attemptnumber startedat submittedat score maxscore percentage passed studentid quizid,2,1
+lessonprogress status not_started in_progress completed startedat completedat timespentseconds studentid lessonid,2,1
+enrollment enrolledat status active dropped completed studentid courseid,2,1
+given a deployed moai adk project,2,1
+created 2026 05 01,2,1
+internal hook session_end go,2,1
+위험 확률 영향 완화 전략,2,1
+버전 날짜 변경사항 작성자,2,1
+claude rules klai projects portal frontend md file,2,1
+parent spec portal connector wizard extract 001 god component follow ups carved out,2,1
+scale the answer own spec,2,1
+organization for shared types and helpers,2,1
+updated 2026 03 11,2,1
+아키텍처 패턴 mvvm model view viewmodel,2,1
+created 2025 10 29,2,1
+리스크 심각도 내용 대응,2,1
+when go vet and golangci lint run timeout 2m are invoked post fix the baseline 0 issue state shall be preserved no new vet warnings no new lint findings introduced,2,1
+plan md is the derived implementation artifact edit map tier annotation when the edit map conflicts with spec md req wording spec md wins l48 discipline,2,1
+this spec qualifies for the tier s minimal section a e variant per claude rules moai development manager develop prompt template md applicability,2,1
+phase spec id tier scope status,2,1
+progress md is the runtime evidence log 4 phase lifecycle status table audit ready signal,2,1
+module internal template templates claude,2,1
+updated 2026 06 02,2,1
+투기적 추상화 speculative abstraction 단순성 강제 trust 5 readable,2,1
+variable scope local value source prod value source required,2,1
+in scope 이 spec에서 구축,2,1
+user_id str none none,2,1
+created 2026 03 26,2,1
+module claude rules moai workflow,2,1
+phase v3 0 0 round 5,2,1
+confirmed with the user encoded here verbatim in intent,2,1
+위 항목들이 필요해질 경우 명시적으로 후속 spec에서 다루어야 하며 본 spec range를 확장하지 않는다,2,1
+status draft awaiting plan auditor user approval,2,1
+종속성 없음 다른 슬라이스의 선행,2,1
+상세 given when then scenarios는 acceptance md 참조,2,1
+pnpm tsc noemit 0 error,2,1
+pnpm test packages core 통과,2,1
+종속성 slice a 완료,2,1
+본 spec의 acceptance는 별도 파일 acceptance md 에 given when then 형식으로 상세 기술된다 핵심 4개,2,1
+본 spec은 모든 요구사항을 ears easy approach to requirements syntax 형식으로 기술한다,2,1
+본 spec은 다음을 명시적으로 빌드하지 않는다,2,1
+본 spec 작성 시점에 미해결인 항목들 해결 없이도 slice a는 진행 가능,2,1
+자세한 out of scope은 본 spec 마지막의 exclusions 절 참조,2,1
+verifieert dat session user org_id int org_id of widget public allowlist of partner api key matches,2,1
+cache headers cache control private max age 86400,2,1
+klai garage proxy feature spec ti 009 garage proxy,2,1
+2 caddy update caddyfile block voor kb images behoud cache control headers,2,1
+ac 1 nieuwe portal api route get kb images org_id kb_slug filename,2,1
+ac 3 garage bucket klai images website mode uit s3 api blijft authenticated,2,1
+vervang anonieme caddy garage kb images proxy door auth proxy via portal api eliminate gelekte url permanent cross tenant lees risico,2,1
+audit ref finding b 4,2,1
+1 portal api nieuwe route in app api kb_images py of bestaande images module s3 client via klai_image_storage lib,2,1
+test_widget_public_image_works 200 voor widget allowlist,2,1
+ssh core 01 docker exec klai core garage 1 garage bucket website deny klai images,2,1
+ac 4 bestaande urls blijven werken url format ongewijzigd alleen achterkant wisselt,2,1
+architectuur keuze gemaakt optie a auth proxy via portal api endpoint optie b presigned urls met ttl bewaard als fallback indien latentie throughput issue,2,1
+streamt content vanuit garage s3 api private authenticated niet website mode,2,1
+ac 2 caddy caddyfile handle_path kb images reverse proxy naar portal api 8000 ipv garage 3902,2,1
+4 streaming gebruik streamingresponse met content type uit garage object metadata,2,1
+standards ref standards md section 13,2,1
+3 garage switch website mode off via garage cli api of via deploy time config,2,1
+ac 5 geen cross tenant access tenant a user die url voor tenant b image kopieert krijgt 403,2,1
+stub created from spec sec audit 2026 04 cornelis audit 2026 04 22,2,1
+created_at 2026 04 21,2,1
+module claude rules moai,2,1
+id risk likelihood impact mitigation,2,1
+updated 2026 06 24,2,1
+claude rules moai development spec frontmatter schema md status transition ownership matrix none draft owned by manager spec,2,1
+1 spec steering align rule scoping 001 completed origin ab81e7f42 path scope file touch triggered always loaded rules,2,1
+created 2026 06 27,2,1
+author moai gap analysis,2,1
+문서 버전 1 0 0,2,1
+생성일 2026 02 22,2,1
+tag 관련 요구사항 구현 위치 예상,2,1
+위험 영향도 발생 확률 대응 전략,2,1
+created 2026 03 21,2,1
+requirement plan reference acceptance reference,2,1
+updated 2026 04 19,2,1
+module internal hook security,2,1
+hrn 001 ac 03 test fixture contains security keywords in requirements to trigger force_thorough,2,1
+title oauth authentication system test ac 03 fixture,2,1
+req test auth 001 003 ubiquitous 암호화 the system shall encrypt sensitive data using approved encryption algorithms,2,1
+req test auth 001 001 ubiquitous oauth 인증 구현 the system shall implement oauth authentication flow with jwt token validation,2,1
+req test auth 001 002 ubiquitous 세션 관리 the system shall manage session lifecycle with proper session invalidation,2,1
+id spec test auth 001,2,1
+module claude rules moai internal template templates claude rules moai,2,1
+moai evolution changelog md is created with header template,2,1
+symlinks created as claude skills moai evolved xxx moai evolution new skills moai evolved xxx,2,1
+symlink creation fails on windows new skills not discovered fall back to file copy instead of symlink on windows,2,1
+3 compose evolved content at runtime,2,1
+no runtime composition needed claude code loads files directly,2,1
+id attribute is mandatory and must be unique within the file,2,1
+html comment markers in skill md files,2,1
+the system shall maintain moai evolution manifest yaml as an index of all evolved content,2,1
+when moai update encounters a file with moai evolvable start markers the 3 way merge engine shall preserve content within evolvable zones using user wins strategy,2,1
+id spec evo 001,2,1
+internal merge three_way go register evolvablezonemerge for md files with markers,2,1
+layer 2 marker based in place evolution skill files,2,1
+memento skills 2603 18743 skills as persistent evolving memory requiring preservation across updates,2,1
+moai evolution new skills is tracked team shares evolved skills,2,1
+entire directory excluded from moai update deployment,2,1
+stores telemetry learnings new skills manifest,2,1
+learn yyyymmdd nnn md auto captured learnings spec reflect 001,2,1
+moai evolved xxx completely new skills created by evolution,2,1
+concurrent moai update session race condition on manifest atomic write temp rename file level lock on manifest,2,1
+addyosmani agent skills anti rationalization tables as evolvable additions that should persist,2,1
+internal template templates gitignore add moai evolution telemetry exclusion,2,1
+the system shall exclude moai evolution from template deployment during moai update,2,1
+internal template templates moai evolution manifest yaml default manifest template,2,1
+cross project evolution sharing future spec,2,1
+internal cli update go add moai evolution to ismoaimanaged line 957,2,1
+automatic conflict resolution for evolvable zones user wins is sufficient,2,1
+none this is the foundation spec,2,1
+when moai init creates a new project the system shall scaffold the moai evolution directory structure with empty subdirectories and a default manifest yaml,2,1
+internal template templates moai evolution changelog md default changelog template,2,1
+changelog md evolution history log,2,1
+moai evolution telemetry is in gitignore local only usage data,2,1
+existing projects running moai update also get moai evolution scaffolded if missing,2,1
+currently moai update deploys templates from internal template templates to user projects any local modifications to claude skills are subject to 3 way merge but there is no mechanism to,2,1
+the moai evolution directory shall be git tracked by default,2,1
+title skill evolution preservation infrastructure,2,1
+existing symlinks are verified not recreated if valid,2,1
+internal cli init go add evolution directory scaffolding in init flow,2,1
+ismoaimanaged in internal cli update go line 957 includes moai evolution prefix check,2,1
+when template updates content outside evolvable zones merge applies template changes normally,2,1
+when a session starts and moai evolution new skills contains skill directories the sessionstart hook shall create symlinks in claude skills for claude code discovery,2,1
+moai evolvable start id unique section id,2,1
+internal merge evolvable_zone_test go new zone parser merge tests,2,1
+1 mark specific sections of a skill as user evolved do not overwrite,2,1
+each evolved_skills entry tracks skill_name zone_ids last_modified generation_count,2,1
+origin memento skills paper analysis addyosmani agent skills analysis,2,1
+internal cli update_test go add evolution preservation test cases,2,1
+when template updates content inside evolvable zones user content is preserved user wins,2,1
+runtime skill composition claude code loads files directly,2,1
+blocks spec skill enhance 001 spec core behav 001 spec telemetry 001 spec reflect 001 spec thin cmds 001,2,1
+moai update t template only also preserves moai evolution,2,1
+moai init testproject creates moai evolution telemetry learnings new skills,2,1
+moai update 3 way merge treats marker zones as user wins on conflict,2,1
+manifest is updated atomically write to temp rename,2,1
+moai evolution is not in gitignore,2,1
+nested evolvable zones are not supported parser rejects nested markers,2,1
+content that survives moai update,2,1
+establish infrastructure that allows moai adk skill content to evolve over time via user corrections reflective write graduation protocol while surviving moai update without data loss this is the foundational layer that all subsequent evolution related specs depend on,2,1
+malformed markers missing id unclosed produce warnings not errors,2,1
+manifest yaml index of all evolved content,2,1
+when template removes evolvable zones user content is preserved with a warning,2,1
+default manifest yaml is created with schema version and empty sections,2,1
+internal cli update go add evolution directory scaffolding in update flow,2,1
+two research sources identified this gap,2,1
+moai evolution learnings is tracked team shares learnings,2,1
+internal manifest defs go add evolutionsubdir constant,2,1
+symlinks are added to gitignore they re project local,2,1
+large evolution directory slows git repository bloat gitignore telemetry document evolution pruning in changelog,2,1
+wave 0 foundation must complete before all other specs,2,1
+usage jsonl skill usage statistics spec telemetry 001,2,1
+malformed markers corrupt merge file content loss parser validates before merge fall back to full user wins on error,2,1
+broken symlinks are cleaned up with warning,2,1
+sessionstart hook internal hook session_start go checks for new skills directories,2,1
+when template adds new evolvable zones not in user file they are added,2,1
+new merge strategy evolvablezonemerge implemented in internal merge,2,1
+schema includes schema_version evolved_skills new_skills learnings_count last_evolution_date,2,1
+moai update on a project with moai evolution learnings learn 001 md preserves the file unchanged,2,1
+markers themselves are part of the template added by spec skill enhance 001,2,1
+git tracked for team sharing,2,1
+internal merge evolvable_zone go new evolvable zone parser and merge strategy,2,1
+internal hook session_start_test go add symlink creation tests,2,1
+2 store evolution metadata learnings telemetry new skills in a protected location,2,1
+internal hook session_start go add new skill symlink creation,2,1
+each new_skills entry tracks skill_name created_date origin reflective write manual,2,1
+layer 1 directory protection moai evolution,2,1
+3 way merge recognizes markers and preserves zone content,2,1
+content between markers is owned by the user evolution system,2,1
+evolution ui dashboard future spec,2,1
+verified by re audit see spec sec audit 2026 04 v1 0 0 mission 1 results,2,1
+all reqs merged to main as part of spec sec audit 2026 04 closure sweep,2,1
+updated 2026 04 28,2,1
+req cron 013 the catalog shall not auto register any routine without explicit user action,2,1
+req cron 006 when a routine fails 3 consecutive runs the routine shall be paused and the orchestrator shall surface the failure on next session via natural language status announcement,2,1
+moai routines history 자동 retention 도구 사용자 책임,2,1
+a5 정책은 living document 사용자가 자기 패턴 추가 가능,2,1
+croncreate cronlist crondelete 도구가 이미 존재하나 표준 routine 패턴 카탈로그가 부재 하다 본 spec은 5개 검증된 routine 패턴 backlog triage documentation drift dependency notifier ci failure aggregator memory hygiene 을 카탈로그화하여 사용자가 즉시 활용할 수 있도록 한다,2,1
+req cron 014 the catalog shall not include patterns that bypass plan tier limits,2,1
+a4 moai routines history 디렉토리는 git ignored 권장 사용자 선택,2,1
+end of spec md spec cron pattern 001 v0 1 0,2,1
+2026 04 30 v0 1 0 최초 작성 wave 4 tier 3 anthropic introducing routines in claude code 권고를 본 프로젝트의 표준 routine 패턴 카탈로그로 변환 5 패턴 신설,2,1
+req cron 012 where a routine uses external connectors linear slack the pattern documentation shall note that connector configuration is user organization responsibility,2,1
+5개 표준 패턴 p1 p5 명시 schedule prompt output rationale,2,1
+런타임 claude code v2 1 111 cron 도구 croncreate cronlist crondelete,2,1
+c1 go 코드 변경 없음 정책 카탈로그 문서만,2,1
+plan tier 자동 detection enforce,2,1
+connectors 옵션 linear slack github 사용자 organization별 customization,2,1
+req cron 008 while a routine is paused due to consecutive failures the routine shall not be re triggered until user explicitly resumes via croncreate re registration,2,1
+패턴별 4 항목 명시 schedule prompt output rationale 100,2,1
+template first sync make build diff clean,2,1
+cross ref grep 2,2,1
+자동 패턴 추천 시스템 사용자가 직접 선택,2,1
+moai routines history 자동 cleanup 도구,2,1
+5 패턴 자동 등록 plan tier limit 위반 위험 사용자 선택,2,1
+plan pro max team enterprise 각각 5 15 25 unlimited per day,2,1
+req cron 016 the catalog shall not mandate moai routines history retention policy user responsibility,2,1
+사용자가 매주 매일 수행하는 반복 작업 5종 식별 research md 2 2,2,1
+c2 croncreate 도구 자체는 변경 없음,2,1
+cron 실행 엔진 자체 변경,2,1
+영향 파일 claude rules moai workflow claude skills moai workflow project moai routines claude md,2,1
+anthropic blog introducing routines in claude code a routine is a claude code automation you configure once including a prompt repo and connectors and then run on a schedule from an api call or in response to an event,2,1
+req cron 001 the file claude rules moai workflow routine patterns md shall exist and document at least 5 standard routine patterns,2,1
+req cron 007 when a routine completes execution the routine shall append a jsonl entry to moai routines history routine id yyyy mm dd jsonl with timestamp exit status and summary,2,1
+history schema jsonl 정의 exists,2,1
+c4 moai routines history 디렉토리는 git ignored 권장 gitignore 안내만,2,1
+labels routine cron automation pattern catalog wave 4 tier 3,2,1
+req cron 011 if a routine prompt exceeds 500 tokens the pattern authoring guide shall warn against potential token cost amplification,2,1
+plan tier limit 표 pro 5 day max 15 day team 25 day enterprise unlimited,2,1
+3회 연속 실패 pause 정책,2,1
+a3 사용자가 plan tier limit를 자기 plan에서 확인 orchestrator는 정보 제공만,2,1
+본 프로젝트의 cron 도구는 정상 작동 그러나 사용 예시 0건 학습 자료 부재,2,1
+req cron 003 the catalog shall include a plan tier limits table for pro max team and enterprise,2,1
+req cron 002 each standard pattern shall specify schedule prompt output target and rationale,2,1
+req cron 004 the catalog shall define routine execution history schema at moai routines history routine id yyyy mm dd jsonl,2,1
+req cron 010 where moai routines history directory does not exist the first routine execution shall create the directory automatically,2,1
+moai workflow project skill md cross ref,2,1
+req cron 009 where a user s plan tier limit is reached for the day the catalog shall warn the user about further routine creation impact,2,1
+카탈로그 문서 존재 file existence exists,2,1
+실행 이력 영속화 schema moai routines history routine id yyyy mm dd jsonl,2,1
+a2 5개 패턴이 80 이상 use case 커버,2,1
+title routines cron pattern catalog,2,1
+표준 패턴 수 패턴 카운트 5,2,1
+scope claude rules moai workflow claude skills moai workflow project moai routines claude md,2,1
+claude rules moai workflow routine patterns md 신규 작성,2,1
+패턴 prompt 작성 가이드 200 500 tokens 권장,2,1
+failure pause 정책 3 consecutive 명시 exists,2,1
+plan tier 표 4 plan 명시 exists,2,1
+a1 croncreate 도구는 v2 1 111 에서 안정 유지,2,1
+req cron 005 when a user invokes croncreate for a standard pattern the pattern shall be referenced by id p1 p5 in the cron job description,2,1
+c5 template first rule 준수,2,1
+moai routine create pattern cli 명령어,2,1
+c3 패턴 prompt 200 500 tokens 권장 hard limit 아님,2,1
+id spec cron pattern 001,2,1
+req cron 015 the pattern prompts shall not include hardcoded credentials api keys or secrets,2,1
+claude md cross ref,2,1
+사용자 자기 패턴 contribution 자동화,2,1
+cron 실행 도구 자체 변경 croncreate 는 그대로 사용,2,1
+moai routine create pattern cli 신규 구현 별도 spec 후보,2,1
+created 2026 01 10,2,1
+tag id 요구사항 테스트 케이스,2,1
+1 0 0 2026 01 10 developer 초기 spec 작성,2,1
+refactoring_spec_v5 md 전체 리팩토링 명세,2,1
+updated 2026 01 10,2,1
+버전 날짜 작성자 변경사항,2,1
+updated 2026 04 23,2,1
+phase v3 0 0 consolidation,2,1
+created 2026 04 09,2,1
+moai design tools의 figma 섹션이 가상 api를 사용하고 있어 팩트 오류 심각,2,1
+mcp 자동 설정 수동 mcpservers 불필요 반영,2,1
+2026 03 11 1 0 0 goos initial spec creation,2,1
+the system shall moai design tools로의 상호참조로 대체하여 중복을 제거한다,2,1
+로컬 claude skills 디렉터리 동기화,2,1
+purpose tone constraints differentiation 프로세스,2,1
+2026 03 10 세션에서 top 3 외부 ui ux 스킬 anthropic frontend design vercel web design guidelines accesslint 과 비교 분석 완료,2,1
+10 modules icon libraries md hugeicons 추가,2,1
+moai domain uiux 모듈 yaml frontmatter 추가 별도 spec으로 분리,2,1
+nova 프리셋 상호참조 추가,2,1
+make build 임베디드 템플릿 재생성,2,1
+hugeicons 아이콘 라이브러리 추가 nova 프리셋 기본값,2,1
+modules accessibility wcag md,2,1
+ui kit 4종 shadcn ui halo lunaris nitro 선택 가이드 추가,2,1
+8 modules design system tokens md pencil 중복 제거,2,1
+pen files are encrypted 문구 삭제,2,1
+where moai design tools reference pencil code md가 사용될 때,2,1
+moai domain uiux와 moai design tools 스킬을 최신 외부 생태계 변화에 맞게 업데이트한다,2,1
+설치 claude plugin install figma claude plugins official,2,1
+the system shall 가상 export api pencil export_to_react pencil config js 를 제거하고 실제 prompt 기반 워크플로우로 교체한다,2,1
+금지 패턴 inter roboto arial 폰트 보라색 그라데이션 예측 가능한 레이아웃,2,1
+핵심 변경 figma mcp 공식 api 전환 pencil mcp 팩트 수정 anti ai slop 디자인 방향성 프레임워크 추가,2,1
+moai domain uiux에 디자인 방향성 ai slop 방지 가이드 부재,2,1
+검증된 도구 generate_figma_design get_design_context get_screenshot get_variable_defs get_metadata get_code_connect_map add_code_connect_map get_figjam generate_diagram create_design_system_rules whoami,2,1
+where moai domain uiux가 ui 디자인 가이드로 사용될 때,2,1
+4 reference pencil code md 가상 api 제거 재작성,2,1
+미검증 pencil 도구 search_all_unique_properties replace_all_matching_properties 포함하지 않음,2,1
+the system shall ai slop 방지를 위한 디자인 방향성 프레임워크를 제공한다,2,1
+3 reference pencil renderer md pen 형식 수정 mcp 설정,2,1
+where moai domain uiux skill md가 참조될 때,2,1
+pencil mcp의 pen 파일 형식에 대한 잘못된 정보 수정 필요,2,1
+the system shall figma 공식 remote mcp 서버 mcp figma com 의 검증된 도구 목록을 제공한다,2,1
+where moai domain uiux design system tokens md의 pencil mcp 섹션이 로드될 때,2,1
+modules component architecture md,2,1
+where moai design tools reference pencil renderer md가 사용될 때,2,1
+1 skill md allowed tools 버전 업데이트,2,1
+figma mcp allowed tools를 moai design tools frontmatter에 추가하지 않음 별도 mcp 서버,2,1
+대안 제시 스타일 극단 brutally minimal maximalist chaos 등,2,1
+6 skill md 버전 기술 스택 트리거 업데이트,2,1
+모션 공간 구성 가이드,2,1
+the system shall pen 파일이 순수 json 형식 git diff merge 가능 임을 정확히 안내한다,2,1
+id spec update 002,2,1
+2 reference figma md 전체 재작성,2,1
+date version author description,2,1
+7 modules web interface guidelines md anti ai slop 모션 모바일 추가,2,1
+9 modules theming system md nova 상호참조 tailwind v4,2,1
+the system shall typescript 5 9 tailwind css 4 x 등 최신 버전을 반영한다,2,1
+where moai design tools reference figma md가 사용될 때,2,1
+5 reference comparison md figma pencil 변경 반영,2,1
+code to canvas generate_figma_design v1 제한사항 문서화,2,1
+title moai domain uiux 및 moai design tools 스킬 전체 업데이트,2,1
+make build 가능 환경,2,1
+target_release v2 20 0 rc1,2,1
+kb_slug text not null,2,1
+런타임 moai adk go go 1 23,2,1
+항목 목표 측정 방법,2,1
+documented in plan md,2,1
+mirrors non goals explicit list for spec checker compliance,2,1
+license apache 2 0,2,1
+compatibility designed for claude code,2,1
+implementation and contribute back per agents md,2,1
+created 2026 06 19,2,1
+created_at 2026 04 20,2,1
+2026 04 20 v0 1 0 spec 최초 작성,2,1
+updated_at 2026 04 21,2,1
+updated 2026 06 15,2,1
+per the outofscoperule lint this section uses out of scope topic h3 sub headings with bullets,2,1
+era v3r6 modern 3 phase close plan run sync,2,1
+created 2026 07 09,2,1
+updated 2026 07 09,2,1
+updated_at timestamptz not null default now,2,1
+id serial primary key,2,1
+harness_pillar p3 verification loop,2,1
+created 2026 03 31,2,1
+given when then scenarios for the load bearing requirements are in acceptance md section b,2,1
+these are surfaced not silently assumed for an explicit ruling before within the run phase,2,1
+hard this spec explicitly excludes the following a consolidated restatement of section 4 2 the,2,1
+metric current target measurement,2,1
+date version change author,2,1
+klai portal backend app services provisioning infrastructure py,2,1
+persona definitions claude skills rag quality local modules personas md,2,1
+spec rag quality 004 completed retrieval quality improvements,2,1
+evaluation report data evaluations rag_quality_full_report_20260217 md,2,1
+chromadb vector store access,2,1
+llm api access for evaluation,2,1
+nfr h 5 non functional high ubiquitous ac nfr h 5,2,1
+nfr h 2 non functional high ubiquitous ac nfr h 2,2,1
+nfr h 1 non functional high ubiquitous ac nfr h 1,2,1
+nfr h 4 non functional high ubiquitous ac nfr h 4,2,1
+phase v2 12 cc adoption,2,1
+continuous operation the inherited continuous operation behavior wins,2,1
+consumed core 001 concepts,2,1
+app api recommend py app api health py,2,1
+search empty search with results taste only off topic shall all,2,1
+app api webhooks telegram py api surface unchanged,2,1
+app channels telegram app channels adapter py,2,1
+replacing spec msg 001 channel transport telegram adapter webhook,2,1
+a unit test against a langfuse mock asserts the metadata dict on the,2,1
+tuning is via env vars,2,1
+consistent with the rest of workingstate req state 002 from,2,1
+a unit test captures the logger output via caplog and asserts the,2,1
+app providers llm py app providers embedding py,2,1
+metadata key value source,2,1
+defaulted to true for at least one release with no rollbacks,2,1
+app pipeline diversify py search pipeline unchanged,2,1
+app providers database py providers unchanged,2,1
+a unit test parameterized over the flag asserts,2,1
+parser secret token verification is reused unchanged,2,1
+these do not block spec approval but should be answered before code is,2,1
+vision fail vision empty result multi pick sent only ask clarify,2,1
+app pipeline runner py app pipeline embed py,2,1
+spec msg 001 telegram channel transport kept unchanged,2,1
+replacing spec pipeline 001 the embed enhance_query search,2,1
+app core config py new env vars,2,1
+id string json id,2,1
+uv run python run_rag_quality_eval py quick summary,2,1
+updated 2026 06 19,2,1
+created 2026 06 28,2,1
+updated 2026 06 28,2,1
+success bool json success,2,1
+line int json line,2,1
+file string json file,2,1
+message string json message,2,1
+duration time duration json duration,2,1
+phase phase 2 quality integration,2,1
+spec hook 001 registry protocol contract 재사용,2,1
+phase v3 0 0 phase 3 agent cleanup,2,1
+detailed given when then scenarios are in acceptance md,2,1
+0 1 0 2026 04 23 goos initial draft wave 4 spec writer round 2,2,1
+module internal hook quality,2,1

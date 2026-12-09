@@ -1,0 +1,4 @@
+line,number_of_proposals,number_of_repositories
+verification programmatic human judgment,5,4
+when 访问 health 端点,2,2
+content text not null,2,2

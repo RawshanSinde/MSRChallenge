@@ -1,0 +1,2625 @@
+heading,number_of_proposals
+overview,58
+acceptance criteria,44
+out of scope,30
+functional requirements,25
+dependencies,25
+non-goals,21
+requirements,21
+scope,19
+purpose,19
+constraints,18
+non-functional requirements,15
+assumptions,13
+success criteria,13
+problem,12
+architecture,12
+navigation,11
+design principles,11
+api,11
+open questions,11
+edge cases,11
+problem statement,10
+structure,10
+goals,10
+version,10
+error handling,8
+intent,8
+goal,8
+testing strategy,7
+background,7
+components,6
+references,6
+key entities,6
+in scope,6
+testing,6
+1. purpose,5
+known limitations,5
+configuration,5
+accessibility,5
+outputs,5
+summary,5
+functions,5
+objective,4
+implementation details,4
+implementation notes,4
+the corresponding openapi spec,4
+risks,4
+design decisions,4
+objetivo,4
+overview & purpose,4
+user scenarios & testing,4
+spec,4
+title,4
+maintenance notes,4
+abstract,4
++ dn - the distinguished name of the entry,4
+inputs,4
+technical constraints,4
+errors,4
+measurable outcomes,4
+user stories,4
+notes,4
+data format,4
+ears requirements,4
+security considerations,4
+signature,4
+architecture overview,3
+1. overview,3
+project integration,3
+vision,3
+done when,3
+future enhancements,3
+code quality & testing,3
+2. scope,3
+bdd traceability,3
+game systems,3
+example,3
+tech stack,3
+ordering,3
+3. structure,3
+input & accessibility,3
+4. field definitions,3
+5. provenance and dating,3
+6. update workflow,3
+7. invariants,3
+8. anti-patterns,3
+10. worked example,3
+11. out-of-band notes,3
+12. open questions,3
+users and trigger context,3
+runtime contract,3
+source and evidence model,3
+reference architecture,3
+ui,3
+data & api integration,3
+success metrics,3
+architecture & platform,3
+requirements *(mandatory)*,3
+detailed architecture and implementation,3
+technical implementation,3
+added requirements,3
+behavior,3
+user scenarios & testing *(mandatory)*,3
+kcl schema,3
+prerequisites,3
+non-requirements,3
+interface contracts,3
+file structure,3
+success criteria *(mandatory)*,3
+response 200,3
+fehlercodes,3
+controls,3
+context,3
+contracts,3
+services,3
+user scenarios,3
+terminology,3
+game under audit,3
+approach,3
+compliance checklist,3
+features,3
+api contract,2
+feature: create course entity,2
+cli commands,2
+observability,2
+bounded contexts,2
+regions,2
+database schema,2
+`0x002` lfs_type_dir,2
+user flows,2
+process,2
+styling,2
+browser support,2
+documentation,2
+validation,2
+output,2
+as a {user type},2
+technical requirements,2
+status,2
+hooks,2
+root cause,2
+use cases,2
+non-goals (out of scope),2
+ui components,2
+the corresponding kcl schemas,2
+agent rules,2
+key features,2
+the openapi spec,2
+akzeptanzkriterien,2
+reference,2
+`0x5xx` lfs_type_crc,2
+deployment,2
+current state,2
+file changes,2
+9. acronym glossary,2
+`0x4ff` lfs_type_delete,2
+simple statement,2
+compound statement,2
+`0x0xx` lfs_type_name,2
+request,2
+status of this document,2
+enumerations,2
+`0x7ff` lfs_type_movestate,2
+strategic context,2
+`0x7xx` lfs_type_gstate,2
+`0x601` lfs_type_hardtail,2
+`0x600` lfs_type_softtail,2
+`0x6xx` lfs_type_tail,2
+`0x3xx` lfs_type_userattr,2
+`0x202` lfs_type_ctzstruct,2
+`0x201` lfs_type_inlinestruct,2
+`0x200` lfs_type_dirstruct,2
+`0x2xx` lfs_type_struct,2
+`0x0ff` lfs_type_superblock,2
+`0x001` lfs_type_reg,2
+`0x401` lfs_type_create,2
+candidates,2
+metadata types,2
+files,2
+data model,2
+data flow,2
+technical design,2
+integration points,2
+technology stack,2
+changes to existing behavior,2
+design goals,2
+open decisions,2
+lifecycle,2
+required issue categories,2
+implementation plan,2
+beschreibung,2
+state model,2
+modules,2
+littlefs technical specification,2
+responsibilities,2
+some quick notes,2
+user story,2
+directories / metadata pairs,2
+contexto,2
+deprecated requirements,2
+decisions,2
+metadata tags,2
+why,2
+versioning,2
+3.1 top-level ports,2
++ scope - the scope of the search,2
+3. interface,2
+2. module diagram,2
+specifications,2
+executive summary,2
+1. introduction,2
+input,2
+data structures,2
+8. constraints,2
+external libraries,2
+typography,2
+public api,2
+loading,2
+plan,2
+key entities *(include if feature involves data)*,2
+evaluation,2
+"+ attributes - optional array of attribute names to retrieve. if not provided, attributes are determined based on the target type",2
++ filter - the filter to be used in the search,2
++ targettype - default parameter use to infer the user specified type,2
++ basedn - the base distinguished name of the entry,2
+spec: dsgvo-konforme google-analytics-integration mit rechtstexten,1
+"test the reusable workflow, not the composite action",1
+fork pr safety is load-bearing,1
+codomyrmex root specification,1
+architectural constraints,1
+spec: add-csv-export,1
+purpose/goal,1
+1. consent-management,1
+cross-links,1
+to do,1
+2. google-analytics-integration,1
+favnir v2.5.0 language specification,1
+"test against a real companion repo, not an emulation",1
+phases,1
+specification: compress-projectmd-sections-that-restate-adrs,1
+mission,1
+risks / mitigations,1
+proposed adr,1
+artifacts expected,1
+cost / time / cell,1
+falsifiers,1
+task-031: human-gated flag-not-overwrite reconciliation flow,1
+eval,1
+verification plan,1
+recipe,1
+hypothesis,1
+lesson q reconciliation,1
+rollback plan,1
+feature 002 (spm) creates tag,1
+3. datenschutzerklaerung,1
+risks and mitigations,1
+2. update qencode webhook url to ngrok url,1
+3. trigger transcoding,1
+4. verify webhook received in terminal,1
+screenshot checkpoints,1
+interfaces,1
+config module (netter),1
+spec: react interactive graphing platform,1
+key user flows,1
+db (postgres; $database_url auto),1
+http client,1
+http (server),1
+control flow,1
+operators,1
+bindings,1
+values & types,1
+component architecture (top-level),1
+comments,1
+open questions / blocking points,1
+out-of-scope,1
+rechtstext-bausteine,1
+9. validation errors,1
+spec: cypress-e2e-amplify-ci,1
+datenschutzerklaerung,1
+impressum / anbieterkennzeichnung,1
+provided legal content inputs,1
+5. ui-integration,1
+4. impressum,1
+fixtures are minimal and adopter-shaped,1
+7.3 range schema,1
+why the generated-workflow mechanism,1
+scenario: invalid configuration,1
+scenario: reset on stopped connector,1
+scenario: reset on non-stopped connector,1
+scenario: connector missing,1
+requirement: list available connector plugins,1
+scenario: plugins requested,1
+requirement: validate connector configuration against a plugin,1
+scenario: valid configuration,1
+scenario: entering the connect area,1
+requirement: secret masking in connector configurations,1
+scenario: config with secrets returned,1
+requirement: permission-gated connector actions,1
+security model,1
+scenario: unauthorized action,1
+scenario: read-only cluster mode,1
+requirement: reset connector offsets,1
+scenario: task restart confirmed,1
+requirement: restart individual task,1
+scenario: restart failed tasks,1
+scenario: restart all tasks,1
+requirement: restart all or failed tasks,1
+threat: drive-by attack via fork pr,1
+scenario: restart connector,1
+scenario: resume a paused or stopped connector,1
+scenario: pause or stop a running connector,1
+requirement: connector lifecycle state changes,1
+scenario: deletion confirmed,1
+requirement: delete connector,1
+scenario: config updated,1
+scenario: masked secrets warning,1
+scenario: config viewed and edited,1
+requirement: update connector configuration,1
+requirement: connect navigation structure,1
+scenario: connector topics tab,1
+8.1 enum semantics (exact equality),1
+6.4 `struct_ref` (reserved),1
+5.1 shapes and selector legality,1
+6. selectors,1
+6.1 `a1`,1
+6.2 `name`,1
+6.3 `layout`,1
+6.3.1 `header_contiguous_v1`,1
+6.5 `table` (reserved),1
+requirement: loading and error states,1
+7. schemas,1
+7.1 scalar schema,1
+7.2 record schema,1
+webhook testing (with ngrok),1
+7.4 table schema,1
+"why a tag push, not a branch push",1
+5. ports,1
+why the `0.0.0-pr.<n>.<run-id>` tag shape,1
+4.2 `full-v0` (reserved),1
+4.1 `core-v0`,1
+4. profiles,1
+3.5 `ports`,1
+why `push`-only (not `push` + `pull_request`),1
+3.4 `manifest` (metadata),1
+3.3 `capabilities` (optional),1
+3.2 `spec_version`,1
+3.1 `spec`,1
+3. top-level fields,1
+2. document format,1
+1. manifest overview,1
+fio manifest specification (sheetport),1
+ownership boundary,1
+scenario: fetch failure with retry,1
+1. start ngrok,1
+4. processing status api,1
+steps,1
+complexity estimate,1
+polish & micro-interactions,1
+sprints,1
+sprint 1: complete build,1
+strip comments,1
+capabilities,1
+actions,1
+host-db extensions needed,1
+cross-harness association flow (agm session associate [session-name]),1
+suggested implementation notes,1
+specification,1
+ck-edit-array taghelper spec# ck-edit-array taghelper: wrap web component (developer-focused spec),1
+new session flow (agm new [session-name]),1
+smart default command (removed),1
+command execution flow,1
+footer & cta,1
+technical details,1
+social proof & features,1
+installation,1
+multi-client support,1
+product lifecycle,1
+session initialization sequence (automatic),1
+problem & solution,1
+hero & navigation,1
+design direction,1
+product spec: mnemo website,1
+hints,1
+dafny spec,1
+contract fidelity,1
+resume session flow (agm resume [identifier]),1
+he109: move one ball,1
+specification: reviewsession component tests & accessibility,1
+session creation options,1
+integrations & contracts,1
+story-2: preserve attributes and forward original markup,1
+sessionservice,1
+approval model,1
+feature spec: dsr approval/audit slice,1
+track 2: weighted readiness,1
+development,1
+nfr5: usability,1
+data structure,1
+nfr6: configuration management,1
+superpoweredcv browser extension specification,1
+command structure,1
+technical requirements (optional),1
+root command,1
+command hierarchy,1
+user stories (optional),1
+resourceservice,1
+profileservice,1
+command context,1
+authservice,1
+global flags,1
+angular service operations,1
+rls policies,1
+fr-resource: resource library,1
+fr-session: support sessions,1
+fr-profile: user profiles,1
+fr-auth: authentication,1
+completion notes,1
+file output (created by this spec generation),1
+how to use the taghelper (developer quick reference),1
+nfr summary (not already in stories),1
+quality gates,1
+story-3: docs + discovery & toggling,1
+archive session flow (agm session archive [session-name]),1
+doctor health check flow (agm admin doctor),1
+visual verification steps,1
+tmux socket security,1
+json / env / log,1
+cron,1
+queue,1
+time,1
+spec: pr reviewer dashboard route,1
+outcome,1
+existing capability discovery,1
+open questions for council,1
+route decision,1
+technical plan,1
+flow,1
+file system security,1
+gherkin,1
+qa plan,1
+ai (llm; $ai_key auto),1
+version information,1
+compatibility matrix,1
+internal packages,1
+v1.0 completion checklist,1
+task 04: qencode integration + inngest jobs,1
+what to build,1
+files to create,1
+files to modify,1
+1. qencode client,1
+2. inngest functions,1
+3. qencode webhook handler,1
+scenario: duplicate name,1
+5. processingstatustimeline component,1
+6. shortplayer component,1
+7. publishing status page,1
+8. publish server action,1
+projection,1
+api key handling,1
+progress spinner,1
+subagent authoring,1
+technical architecture,1
+error categories,1
+error presentation format,1
+scope boundaries,1
+mvp for monday,1
+spec: clean architecture rebuild,1
+must not,1
+then,1
+when,1
+ui/ux patterns,1
+given,1
+fixture: javascript_js_preview,1
+out of scope (further follow-ups),1
+tests,1
+shell wiring,1
+the problem,1
+install primitive,1
+interactive session picker,1
+"fuzzy match ""did you mean"" prompt",1
+consolidated spec,1
+opencode native subagent support (phase 1 pilot),1
+subsystem scope,1
+spec: torrentmanager corner cases,1
+notes for the implementer,1
+3. `src/features/dashboard/dashboard-view.tsx`,1
+"b. the ""missing"" status chip in checklist rows",1
+"a. the ""missing"" kpi tile",1
+2. `src/features/document-intake/document-intake-view.tsx`,1
+1. `src/components/layout/app-shell.tsx`,1
+the new color contract,1
+scenario: creation form validation,1
+requirement: connector tasks with status,1
+scenario: successful creation,1
+3. game flow,1
+phase 2 (future),1
+development workflow,1
+key gotchas,1
+inspiration / prior art,1
+game design document: village guardian,1
+2. platform requirements,1
+4. core gameplay loop,1
+8.3 trailing line,1
+5. win/lose conditions,1
+files changed,1
+6. xp & scoring system,1
+7. vocabulary integration,1
+8. mechanics,1
+8.1 knight movement,1
+phase 1 scope,1
+generic / multi-agency design,1
+vehicle rendering details,1
+map configuration,1
+replay data flow,1
+playback ui,1
+storage,1
+history / replay mode,1
+position interpolation (dead reckoning),1
+3d vehicle models,1
+next steps,1
+data / backend,1
+front end,1
+feature: submission templates (meldungskategorien als vorlagen),1
+supported vehicle types (phase 1),1
+data dictionary,1
+anti-scenario,1
+8.2 villager system,1
+8.4 monster ai,1
+structural migration is behavior-neutral for existing data,1
+2. flexible path resolution,1
+13. future scope (post-mvp),1
+presentation,1
+retrieval package - specification,1
+tool api change,1
+card size system,1
+1. simplified search interface,1
+3. graceful api degradation,1
+8.5 town square sanctuary,1
+layout engine change,1
+4. access tracking integration,1
+high-level design,1
+solution,1
+exploration: canvas grid layout + agent prompt for proactive cards,1
+key design decisions,1
+before:,1
+"card_type: ""table"" | ""document"" | ""notes""",1
+12. configuration,1
+11. technical approach,1
+10. visual style,1
+after:,1
+"size: ""small"" | ""medium"" | ""large"" | ""full""",1
+opponent choice: invader type,1
+"default: ""medium"" (agent can omit for auto)",1
+agent system prompt addition,1
+canvas,1
+text replies,1
+creating cards,1
+composing blocks,1
+difficulty choice: raid size,1
+9. difficulty/progression,1
+updating cards,1
+vision (elevator pitch),1
+interactions,1
+requirement: create connector,1
+2. one-line pitch,1
+foreign codes (6+),1
+concurrency,1
+user story 3 - podspec validates successfully (priority: p1),1
+user story 2 - maintain version parity with spm (priority: p1),1
+wrdn-pii specification,1
+1. app name,1
+3. expanded vision,1
+8. file structure,1
+user story 1 - ios/macos developers can install via cocoapods (priority: p1),1
+4. tech stack,1
+session 2025-12-09,1
+5. core features (mvp),1
+6. monetization strategy,1
+clarifications,1
+user story 4 - cocoapods release automation (priority: p1),1
+user story 5 - documentation shows both installation methods (priority: p2),1
+json encoding (code 4),1
+serialization / value_type codes,1
+eviction order,1
+ttl semantics,1
+column semantics,1
+tables,1
+file,1
+lytecache file format spec (schema version 1),1
+xcode-native package creation approach,1
+podspec structure,1
+related documentation,1
+package.swift minimal structure,1
+developer workflow: xcode native,1
+release workflow integration,1
+single source of truth: git tags,1
+7. skip if saturated,1
+9. tests (jest),1
+domain events,1
+submit flow (unchanged for the user),1
+what it is (and is not),1
+honesty rails (non-waivable),1
+core entities,1
+permissions & tenant/institution,1
+business rules,1
+states & transitions,1
+migration / rollout sequence (strict),1
+10. implementation steps,1
+flows,1
+ui states,1
+repeating groups are deferred (phase e),1
+centralization to admin,1
+fk repoint integrity,1
+multi-group composition + conditional visibility (core),1
+manual verification,1
+cli (`sniff/cli`),1
+library (`sniff/lib`),1
+affected code,1
+i18n keys,1
+"2. the report is rendered flat, not hierarchically",1
+1. worker-thread metrics are silently dropped (data loss),1
+performance,1
+w4: `fanout_fanin` (scaffold),1
+w3: `mixed_pipeline` (scaffold),1
+w2: `io_files` (scaffold),1
+w1: `cpu_hash` (implemented),1
+common inputs,1
+offline behavior,1
+workload specification,1
+feature specification: cocoapods release,1
+11. verification,1
+primary metrics,1
+secondary metrics,1
+what this spec doesn't cover,1
+requirement: multiple connect clusters per kafka cluster,1
+mvp (current spec),1
+prohibited patterns,1
+open questions / future work,1
+required permissions per build type,1
+kafka connect integration,1
+companion repo secrets,1
+scenario: multiple connect clusters configured,1
+requirement: connect clusters overview page,1
+scenario: unknown connect cluster referenced,1
+requirement: list connect clusters,1
+scenario: list without statistics,1
+scenario: list with statistics,1
+scenario: connect cluster unreachable,1
+scenario: access filtering,1
+iteration plan,1
+companion repo layout,1
+`test-wrangle.yml.template`,1
+10-ride pass,1
+`cleanup-integration.yml`,1
+fixture requirements,1
+recommendation,1
+dispatch flow,1
+what this tests,1
+value options worth flagging,1
+example agent output,1
+agent prompt skeleton,1
+fare preference rules,1
+10-ride pass condition,1
+per-day classification,1
+"scoring logic (computed in script, not by agent)",1
+coverage by reusable workflow,1
+trust asymmetry between wrangle and the companion repo,1
+scenario: navigate from cluster row to its connectors,1
+assumptions & constraints,1
+scenario: details requested,1
+scenario: empty result,1
+scenario: statistics tiles reflect the filtered view,1
+requirement: csv export,1
+scenario: export connectors,1
+scenario: export connect clusters,1
+requirement: connector details,1
+scenario: status endpoint missing the connector,1
+scenario: no connect clusters,1
+scenario: failed connector trace,1
+scenario: overview metrics,1
+feature 003 (cocoapods) consumes same tag,1
+scenario: tasks listed,1
+scenario: long trace display,1
+scenario: connector without tasks endpoint data,1
+requirement: connectors table presentation,1
+scenario: no sort specified,1
+scenario: sort by status descending,1
+defense: github's baseline fork-pr secret exclusion,1
+requirement: connector listing sort order,1
+scenario: search input in the ui,1
+scenario: full-text mode toggled,1
+scenario: search term supplied,1
+requirement: connector search and full-text search,1
+scenario: access filtering per connector,1
+scenario: topics unavailable on old connect versions,1
+what internal prs can reach,1
+scenario: one connect cluster failing,1
+scenario: aggregation across clusters,1
+requirement: aggregated connector listing across connect clusters,1
+scenario: names requested,1
+requirement: list connector names of a connect cluster,1
+coverage guarantees and gaps,1
+guardrail for new event-name conditionals,1
+failure contract,1
+priority detector,1
+9. post-v2 backlog (not blocking ingest),1
+"10. training-corpus accumulator (added 2026-04-24, d18)",1
+schema reference,1
+invariants,1
+projected scale,1
+"11. no-cpu invariant (added 2026-04-24, d17)",1
+requirement: booking agent tool and re-offer restriction,1
+`data/price_log.csv`,1
+functional contract,1
+scenario: slot locked state hint injection,1
+signal categories,1
+requirement: buffer task state hint injection,1
+ui and accessibility expectations,1
+security and performance expectations,1
+8. execution order (once probes green),1
+7. known risks,1
+4. refusal logic (gate 4),1
+"3.1 selective context compression (post-rerank, pre-llm)",1
+3.5 embed-stack invariants (added 2026-04-23),1
+scenario 1: user asks about insurance during slot lock,1
+scenario 2: user provides name but no dni during slot lock,1
+scenario 3: user provides ambiguous validation instead of dni digits,1
+3. router & retrieval,1
+1. definition of 95% trust (four gates),1
+version history,1
+integration tests,1
+unit tests,1
+methods,1
+types,1
+api reference,1
+internal dependencies,1
+testing expectations,1
+metadata-only field boundary,1
+library,1
+valid train windows,1
+fork pr behavior,1
+relationship to other wrangle testing,1
+delta for booking and slot-locking system,1
+`data/price_cache.json`,1
+invocation modes,1
+script: `scripts/fetch_prices.py`,1
+cron strategy,1
+data source,1
+file paths,1
+notification,1
+commute pattern,1
+route,1
+valid outbound-return pairings,1
+requirement: supervisor slot lock bypass routing,1
+scenario: routing to booking during slot lock,1
+reference model,1
+scenario: human handoff exception during slot lock,1
+route & schedule,1
+4. guardrails & safety,1
+3. success metrics (kpis),1
+2. scope of operation,1
+1. core mission & purpose,1
+agent specification: saudi market analyst,1
+redux store,1
+`authservice.ts`,1
+`useauth.ts`,1
+profile query hook,1
+composes with,1
+example use case,1
+data needs,1
+audit model,1
+future features,1
+destructive-action boundary,1
+dual approval planning,1
+`wxt.config.ts`,1
+`tsconfig.json`,1
+core entrypoints,1
+`entrypoints/background.ts`,1
+`entrypoints/content.ts`,1
+`components/dictionary-panel.ts`,1
+utility modules,1
+`utils/api.ts`,1
+`utils/utils.ts`,1
+`utils/themes.ts`,1
+`assets/styles/chrome-extension.css`,1
+development & deployment,1
+commands,1
+backend,1
+endpoint: post /api/projects/[id]/plan,1
+spec: post-merge-integrity-check,1
+requirement: post-merge integrity command is configurable,1
+`package.json`,1
+configuration files,1
+file structure & functionality,1
+asymmetric.py,1
+interest space keyword section,1
+common spec,1
+case / moment,1
+ods mapping,1
+crypto graphy -- functional specification,1
+key classes and functions,1
+symmetric.py,1
+hashing.py,1
+framework & build system,1
+signatures.py,1
+kdf.py,1
+mac.py,1
+certificates.py,1
+problema,1
+specification: workflow-branch-entity,1
+dpd wxt extension - complete specification,1
+scenario: absent config preserves legacy behavior,1
+scenario: valid command list passes validation,1
+scenario: invalid command list is rejected,1
+`idgen` package,1
+`fixengine/crypt` package,1
+`fixengine/state` package,1
+`fixengine/network` package,1
+`fixengine/store` package,1
+`fixengine/handler` package,1
+`fixengine/heartbeat` package,1
+`fixengine/scheduler` package,1
+logging,1
+`fixmsg/spec` package,1
+concurrency model,1
+o4: fix alerting rules for monitoring system,1
+monitored services,1
+sla definitions (source of truth),1
+alert grouping rules,1
+alert routing rules,1
+files to fix,1
+`fixengine/config` package,1
+`fixmsg/codec` package,1
+requirement: integrity check runs on the merge result of this execution,1
+scenario: resume after an integrity failure converges via cleanup,1
+scenario: commands run against the merged base after this execution's merge,1
+scenario: passing check completes archive as before,1
+scenario: resume path does not re-run the integrity check,1
+scenario: merge that occurred during wait is not attributed to this execution,1
+requirement: failed integrity check escalates without rollback and reports the merge honestly,1
+scenario: failing check produces an attributed escalation,1
+scenario: merge is not rolled back on failure,1
+requirement: infrastructure failures do not block or falsely pass,1
+`fixmsg` package,1
+scenario: fetch failure warns and continues,1
+scenario: ephemeral worktree cleanup is best-effort,1
+{{title}},1
+next step,1
+module,1
+package structure,1
+core types,1
+spec: wf-42+wf-43 review workflow critical fixes,1
+bias conditions,1
+lc tank components,1
+siext_32_64 (50),1
+fpow (43),1
+flog (44),1
+fmod (45),1
+fptrunc (47),1
+fpext (46),1
+siext_8_64 (48),1
+siext_16_64 (49),1
+ziext_8_64 (51),1
+fmul (41),1
+ziext_16_64 (52),1
+ziext_32_64 (53),1
+itrunc_64_8 (54),1
+itrunc_64_16 (55),1
+itrunc_64_32 (56),1
+exit (57),1
+allocate (58),1
+fdiv (42),1
+fsub (40),1
+load_rel (60),1
+sitofp (30),1
+flt (23),1
+fle (24),1
+fgt (25),1
+fge (26),1
+not (27),1
+fptosi (28),1
+fptoui (29),1
+uitofp (31),1
+fadd (39),1
+add (32),1
+sub (33),1
+mul (34),1
+udiv (35),1
+sdiv (36),1
+umod (37),1
+smod (38),1
+store_rel_const_offset (59),1
+push_val (61),1
+device sizing,1
+what it means,1
+stack,1
+feature: test,1
+scenarios,1
+scenario: test,1
+plainly (skeptic-audited 2026-06-28),1
+question,1
+"result: it composes. 6/6, no new primitive.",1
+falsifier,1
+audio,1
+run,1
+lc cross-coupled vco design specifications,1
+target specifications,1
+detailed performance data,1
+frequency tuning response,1
+phase noise performance,1
+circuit parameters,1
+persistencia,1
+interconnects,1
+discard (62),1
+call (70),1
+memcmp (63),1
+stack_cmd (64),1
+push_tlm_val_and_time (65),1
+push_time (66),1
+get_field (67),1
+peek (68),1
+store_rel (69),1
+return (71),1
+failure modes,1
+load_abs (72),1
+store_abs (73),1
+store_abs_const_offset (74),1
+pop_event (75),1
+set_seed (76),1
+push_rand (77),1
+worked example (given/when/then),1
+hard requirements,1
+trap design (tni pattern c+d),1
+1. the idea,1
+4. api integration details,1
+component breakdown,1
+frontend (react pwa),1
+backend (firebase),1
+3. data schema,1
+tour object,1
+stop object,1
+user object,1
+mapbox integration,1
+2. system architecture,1
+elevenlabs tts (optional),1
+stripe payments,1
+5. ui/ux flow diagrams,1
+user flow: first-time visitor,1
+user flow: active tour mode,1
+admin flow: content creation,1
+6. four-phase implementation plan (8 weeks),1
+high-level architecture diagram,1
+us-012: view analytics,1
+phase 2: core features (weeks 3-5),1
+us-003: purchase/unlock tour,1
+phase 5: distribution + dx polish,1
+next.js template,1
+ci/cd,1
+1. user stories & acceptance criteria,1
+visitor stories,1
+us-001: browse available tours,1
+us-002: preview tour content,1
+us-004: start tour & navigate,1
+us-011: manage tour stops,1
+us-005: gps-triggered audio playback,1
+us-006: audio player controls,1
+us-007: offline mode,1
+us-008: track tour progress,1
+content admin stories,1
+us-009: admin dashboard login,1
+us-010: create/edit tour,1
+phase 1: foundation (weeks 1-2),1
+phase 3: commerce & polish (weeks 6-7),1
+phase 3: actions + mcp surface,1
+architecture decision records,1
+4. ownership model,1
+5. transfer rules,1
+6. economic neutrality,1
+7. immutability,1
+8. scope limits,1
+9. finality,1
+technical spec: render managed db deploy readiness,1
+adr-001: render postgres es el target productivo de datos,1
+2. native units,1
+adr-004: el rate limiting productivo inicial usa cache local por proceso,1
+component design,1
+render blueprint,1
+config layer,1
+database bootstrap,1
+runtime bootstrap,1
+deploy documentation,1
+3. supply rules,1
+why mapbox over google maps?,1
+phase 4: launch prep (week 8),1
+business metrics,1
+7. cost estimates & pricing,1
+development costs (one-time),1
+ongoing operational costs (monthly),1
+pricing strategy,1
+revenue projection,1
+8. success metrics & kpis,1
+product metrics,1
+content metrics,1
+why firebase?,1
+technical metrics,1
+9. future roadmap,1
+phase 2 enhancements (months 4-6),1
+phase 3 expansion (months 7-12),1
+long-term vision (year 2+),1
+10. appendix: technical decisions,1
+why pwa vs. native app?,1
+phase 4: delegated auth + callerobjectid + persistent cache,1
+phase 2: mutations + fetchxml + batch,1
+"2. what counts as a ""real trophy""",1
+decision: documentation-only adoption (no code churn),1
+autonomous execution with parallel task agents,1
+our current approach,1
+constraints from `.claude` rules,1
+senior's remark,1
+pros / cons,1
+decision,1
+findings (step 1 analysis),1
+key files,1
+unresolved questions,1
+catch-up: monitoring,1
+synctraversal:,1
+boundaries,1
+azure storage - specification,1
+planned api,1
+provider-specific services,1
+sprint plan (priority order),1
+execution model,1
+owner clarifications,1
+methodology,1
+5. ranking logic,1
+3. core features,1
+3.1 hero count-up,1
+3.2 facts grid,1
+3.3 explorer (club + competition selector),1
+3.4 leaderboard / ranking,1
+3.5 share,1
+4. data,1
+6. brand & copy voice,1
+external dependencies,1
+7. non-goals (for now),1
+8. tech notes,1
+9. open questions for the user,1
+affected areas,1
+applicable adrs,1
+must rules,1
+existing patterns to follow,1
+top 10 most impactful gaps,1
+role,1
+phase 1: auth + schema discovery + basic query,1
+"input hardening (from justin's article, applied to dataverse context)",1
+entity schema cache entry,1
+batch operation,1
+mcp tool definition (generated),1
+api design,1
+dataverse web api endpoints used,1
+auth token acquisition,1
+business logic,1
+paging strategy,1
+data models,1
+batch size limits,1
+callerobjectid impersonation,1
+dataverse web api,1
+entra id (azure ad),1
+mcp protocol,1
+skill.md files,1
+implementation phases,1
+auth profile,1
+[maps](https://developers.google.com/protocol-buffers/docs/proto#maps),1
+task,1
+[basic types](https://developers.google.com/protocol-buffers/docs/proto#scalar),1
+inputs & outputs,1
+step 1: determine the specification topic,1
+step 2: gather context and extract known information,1
+step 3: interactive drafting and clarification,1
+step 4: final review,1
+step 5: file generation,1
+protobuf <-> moonbit mapping,1
+[oneof](https://developers.google.com/protocol-buffers/docs/proto#oneof),1
+[nested types](https://developers.google.com/protocol-buffers/docs/proto#nested),1
+[optinoal](https://developers.google.com/protocol-buffers/docs/proto#specifying-field-rules),1
+[repeated] and [packed](https://developers.google.com/protocol-buffers/docs/proto#repeated),1
+[default values](https://developers.google.com/protocol-buffers/docs/proto#optional),1
+[message](https://developers.google.com/protocol-buffers/docs/proto#simple),1
+recursive message,1
+[package](https://developers.google.com/protocol-buffers/docs/proto#packages),1
+[extensions and custom options](https://developers.google.com/protocol-buffers/docs/proto#extensions),1
+fne (22),1
+feq (21),1
+sge (20),1
+fr-003: error handling for pdf downloads,1
+grading criteria,1
+specification: fix public pdf download links,1
+feature description,1
+scenario 1: lead downloads accepted quote pdf from tracking page,1
+scenario 2: lead downloads pdf after accepting quote on proposal page,1
+fr-001: public tracking page pdf download,1
+fr-002: no authenticated direct links on public pages,1
+fr-004: blob-based download on tracking page,1
+2. `results.json`,1
+sc-001: tracking page download works without auth,1
+sc-002: no login redirects from public pages,1
+sc-003: clear error messages,1
+product specifications,1
+expected artifacts,1
+quality signals,1
+ac artifact shapes,1
+3. `report.md`,1
+1. `analysis.py`,1
+adding a column to an existing table,1
+semantics,1
+instance tracking,1
+lookup indexes (json-quoted values),1
+participation (role index),1
+smart events spec,1
+event name,1
+payload,1
+bus api,1
+signals (escape hatch),1
+required deliverables,1
+helpers,1
+registration,1
+rds5: retail customer lifetime value,1
+research question,1
+dataset,1
+analysis type,1
+your task,1
+variant-based ac structure,1
+updating an existing column with a tooltip,1
+11. alternatives considered,1
+structure of this document,1
+4. environment vars    - codomyrmex_* prefix (highest priority),1
+example config.yaml,1
+performance slos,1
+design constraints,1
+pai algorithm integration,1
+usetimer,1
+contribute your own schemas!,1
+abstract data models,1
+2. config.yaml         - project-level config,1
+formatting conventions:,1
+spezifikation,1
+funktionsbeschreibung,1
+akteure,1
+lebenszyklus einer session,1
+verhaltensdiagramm,1
+openapi-schnittstelle,1
+3. config.{env}.yaml   - environment-specific overrides,1
+1. defaults.yaml       - package defaults (lowest priority),1
+referencing a modal from an action,1
+`get_config` signature and output,1
+settings card with a toggle that reveals a configuration section,1
+variant-based component placement (canonical multi-state shape),1
+cross-reference conventions,1
+inline code values,1
+config_management - functional specification,1
+error conditions,1
+data contracts,1
+"output: the resolved config value (str, int, float, bool, list, dict)",1
+supported config file formats and merge order (later overrides earlier),1
+type depends on schema definition for the key,1
+`set_config` signature,1
+raises validationerror if value does not match schema,1
+raises permissionerror if key is marked read-only,1
+`validate_config` signature and output,1
+output schema,1
+config file schema,1
+store original for rollback,1
+10. open questions,1
+post /verify/{session_id},1
+reset,1
+audit mode,1
+warn mode,1
+disabled mode,1
+budget definition,1
+arena api,1
+create,1
+allocate,1
+usage,1
+runtime modes,1
+bounded containers,1
+bounded list,1
+bounded map,1
+bounded queue,1
+bounded channel,1
+bounded buffer,1
+definition,1
+strict mode,1
+overflow,1
+tracking,1
+goal 1,1
+dependency gates,1
+stop signals,1
+userpromptsubmit state reporter hook specification,1
+spec: fix critical orchestrator bugs,1
+spec.md,1
+fzbounds,1
+core philosophy,1
+goal 2,1
+capacity,1
+goal 3,1
+goal 4,1
+goal 5,1
+budget,1
+region,1
+arena,1
+freeze,1
+nested regions,1
+freeze model,1
+9. rollout plan,1
+track: the abyssal well compliance audit,1
+allocation heatmaps,1
+track: asset quality metrics dashboard,1
+technical notes,1
+yaml,1
+palette (tokens),1
+spacing + rhythm,1
+motion tokens,1
+specification: $arguments,1
+compiler integration,1
+2. problem statement,1
+3. goals & non-goals,1
+4. proposed solution,1
+5. api design (if applicable),1
+6. data model (if applicable),1
+7. user experience,1
+8. testing strategy,1
+escape analysis,1
+nfr3: backward compatibility,1
+boot phase,1
+overflows,1
+runtime phase,1
+validation apis,1
+assert no heap growth,1
+assert capacity,1
+validate region,1
+telemetry,1
+memory,1
+allocations,1
+fzrealtime integration,1
+error model,1
+boundsexceeded,1
+heapgrowthviolation,1
+regioncapacityexceeded,1
+fzweb integration,1
+fzjobs integration,1
+fzauth integration,1
+post /session,1
+delete /session/{session_id},1
+sgt (19),1
+cenarios verificaveis,1
+testing requirements,1
+escopo,1
+incluido,1
+fora de escopo,1
+requisitos funcionais,1
+requisitos nao funcionais,1
+casos de erro,1
+cenario 1: primeira run pelo caminho minimo atual,1
+goal tracking,1
+cenario 2: boundary entre doctor e preflight,1
+cenario 3: troubleshooting essencial do doctor,1
+observacoes,1
+crawls domain specification,1
+http contract,1
+post /api/crawls,1
+get /api/crawls/active,1
+trade journaling integration,1
+insights & recommendations engine,1
+get /api/crawls/last-run/workflow-stats,1
+data processing,1
+7. psychology & discipline tracking,1
+8. advanced analytics,1
+machine learning insights (if applicable),1
+monte carlo simulation,1
+9. comparative analysis,1
+10. custom reports builder,1
+technical implementation requirements,1
+visualization libraries,1
+additional features,1
+filtering & customization,1
+export & sharing,1
+performance optimization,1
+ui/ux requirements,1
+interactive elements,1
+visual hierarchy,1
+data validation & error handling,1
+get /api/crawls/activity-summary,1
+get /api/crawls/workflow-cumulative-jobs,1
+position sizing & risk,1
+and (10),1
+goto (3),1
+if (4),1
+no_op (5),1
+push_tlm_val (6),1
+push_prm (7),1
+const_cmd (8),1
+or (9),1
+ieq (11),1
+wait_rel (1),1
+ine (12),1
+ult (13),1
+ule (14),1
+ugt (15),1
+uge (16),1
+slt (17),1
+sle (18),1
+wait_abs (2),1
+directives,1
+get /api/crawls/stream,1
+openclaw - functional specification,1
+get /api/scoring/active,1
+get /api/scoring/stream,1
+queue and channel contracts,1
+queue: `crawler_trigger_queue`,1
+channel: `crawler_progress_channel`,1
+channel: `scoring_progress_channel`,1
+implementation,1
+modularity,1
+api usage,1
+functionality,1
+core capabilities,1
+goal of the demo,1
+reduced ruleset,1
+visual language,1
+failure modes to handle,1
+containerization - functional specification,1
+stop loss & take profit analysis,1
+6. risk management analysis,1
+trust- und threat-model,1
+requirement: single runner with just recipes,1
+scenario: package without prior build,1
+requirement: clean build artifacts,1
+scenario: clean up after build,1
+ci workflow: github actions release,1
+requirement: tag-triggered workflow,1
+scenario: tag push triggers workflow,1
+scenario: non-tag push does not trigger,1
+scenario: full ci release,1
+requirement: package kit archives,1
+requirement: workflow steps,1
+scenario: workflow has required permissions,1
+release script: fab-release.sh,1
+requirement: simplified release script,1
+scenario: standard release,1
+scenario: minor release,1
+scenario: backport release,1
+scenario: package after successful cross-compilation,1
+scenario: build all release targets,1
+scenario: dirty working tree,1
+performance-messung,1
+analyse: beobachtbare metadaten,1
+restvertrauen in den server,1
+schutzversprechen,1
+fhe-designentscheidungen,1
+verwendete tfhe-rs-typen,1
+verwendete homomorphe operationen,1
+verworfene alternativen,1
+limitationen,1
+requirement: cross-compile all targets,1
+feature: add email field to student entity,1
+spec: ci releases with justfile,1
+build recipes: justfile,1
+requirement: local go build,1
+scenario: developer builds locally,1
+requirement: cross-compile for target,1
+scenario: cross-compile for a specific platform,1
+requirement: retained pre-flight checks,1
+scenario: no arguments,1
+pattern analytics,1
+core requirements,1
+supuestos,1
+criterios de exito,1
+trazabilidad,1
+integracion con speckit,1
+trading journal reports page - development specification,1
+project context,1
+primary objective,1
+1. page architecture,1
+alcance no funcional,1
+2. dashboard overview section,1
+3. performance analytics section,1
+time-based analysis,1
+trade metrics deep dive,1
+4. currency pair & instrument analysis,1
+5. setup & pattern recognition reports,1
+setup performance,1
+restricciones,1
+alcance funcional,1
+`--no-latest` flag in fab-release.sh,1
+scheduling,1
+go toolchain check in fab-release.sh,1
+`gh` cli check in fab-release.sh,1
+"cross-compilation, archive packaging, and release creation in fab-release.sh",1
+what it is,1
+two modes,1
+trigger phrases (manual),1
+what abaddon checks,1
+file permissions enforced by abaddon findings,1
+especificacion de equipo: team-06 coderstmnt,1
+clawhub publishing,1
+pipeline terminal widget,1
+proposed approach,1
+1. add a terminal section to the homepage (`site/index.html`),1
+2. build `renderterminal()` in `site/js/renderer.js`,1
+3. add `.terminal` component styles to `site/css/components.css`,1
+4. wire up in homepage script,1
+nfr4: testability,1
+returns a list of entries that match the given search parameters.,1
+nfr2: reliability,1
+clone readiness and fetch policy,1
+fetch before branch operations,1
+startup reconciliation,1
+draft branch collisions,1
+draft cleanup,1
+future: clockworks events,1
+future state,1
+draft persistence via stacks,1
+per-codex sealing lock,1
+clockworks event emission,1
+1. technical context,1
+2. architecture approach,1
+2.1 preserved from next.js boilerplate,1
+2.2 layer model (preserved),1
+2.3 dependency direction (preserved),1
+3. file structure,1
+initial clone,1
+sealing strategy detail,1
+3.2 `src/` structure,1
+why bare clones?,1
+`draft-open`,1
+`draft-list`,1
+`draft-abandon`,1
+`draft-seal`,1
+session integration,1
+composition pattern,1
+the `draftrecord` as handoff object,1
+why not tighter integration?,1
+interim dispatch pattern,1
+!/usr/bin/env bash,1
+1. open a draft binding (branch auto-generated),1
+2. run the session in the draft,1
+3. seal the draft into the codex,1
+4. push the sealed binding to the remote,1
+bare clone architecture,1
+3.1 root files,1
+4. core layer adaptation,1
+`codex-remove`,1
+8. routing structure,1
+8.2 root layout,1
+8.3 data loading pattern,1
+9. di composition root (tanstack start),1
+9.1 composition point,1
+9.2 usage in server functions,1
+9.3 no edge composition root,1
+10. testing infrastructure adaptation,1
+10.1 changes to test setup,1
+10.2 better auth test mocking,1
+10.3 vitest config changes,1
+10.4 e2e (playwright) changes,1
+11. vite / tanstack start config,1
+12. observability,1
+12.1 sentry integration,1
+12.2 pino logging (simplified),1
+8.1 tanstack router conventions,1
+7.3 bootstrap route (simplified),1
+5. security layer redesign,1
+7.2 what remains,1
+5.1 overview,1
+5.2 request middleware (global gate),1
+5.3 server function middleware (per-action),1
+5.5 route-level auth guard (beforeload),1
+5.6 security context (adapted),1
+5.7 security pipeline composition,1
+6. auth module redesign (better auth),1
+6.1 better auth instance,1
+6.2 auth client (browser side),1
+6.3 session server function,1
+6.4 auth api route handler,1
+6.5 auth module di registration (simplified),1
+6.6 identity mapping (simplified),1
+7. provisioning module (simplified),1
+7.1 what changes vs next.js version,1
+`codex-push`,1
+`codex-show`,1
+13.1 commands (updated),1
+scenario: terminal page fills available height,1
+scenario: long session list scrolls in content zone,1
+chromeprovider context,1
+requirement: slot injection via react context,1
+scenario: page sets breadcrumbs on mount,1
+scenario: page sets line 2 content,1
+scenario: context cleanup on unmount,1
+topbarchrome component,1
+requirement: fixed two-line top bar,1
+scenario: line 2 always rendered,1
+scenario: connection status display,1
+requirement: icon-driven breadcrumbs,1
+scenario: dashboard breadcrumb,1
+scenario: terminal breadcrumb with navigation,1
+requirement: topbarchrome reads connection status from context,1
+scenario: isconnected value drives indicator,1
+requirement: body uses fixed height,1
+scenario: page navigation preserves layout dimensions,1
+requirement: pages remove own topbar and container,1
+requirement: root layout owns chrome skeleton,1
+end condition,1
+fixtures,1
+success criteria (scored by metrics),1
+feature 006: recommendation engine,1
+inputs / outputs,1
+boundaries & non-goals,1
+prd references,1
+feature specification: add room check-in check-out schedule.,1
+1. objective,1
+2. scope & boundaries,1
+3. architecture & context,1
+4. acceptance criteria,1
+5. handoff & status notes,1
+spec: fixed chrome architecture,1
+layout architecture,1
+page rewiring,1
+scenario: dashboard rewiring,1
+`codex-list`,1
+`forge/std/cache`,1
+metricsbackend trait,1
+`forge/std/event`,1
+`forge/std/config`,1
+`forge/std/pipeline`,1
+lynxburn spec,1
+explicit non-goals for now,1
+vocabulary mapping,1
+kit interface,1
+support kit,1
+`scriptoriumapi` interface (`provides`),1
+supporting types,1
+settings,1
+registered codexes,1
+tool definitions,1
+`codex-add`,1
+`forge/std/metrics`,1
+`forge/std/retry`,1
+scenario: project rewiring,1
+`forge/std/random`,1
+scenario: terminal rewiring,1
+kill button visibility,1
+requirement: always-visible kill button,1
+scenario: kill button visible without hover,1
+topbar component (`src/components/top-bar.tsx`),1
+`forge/std/env`,1
+`forge/std/log`,1
+logger trait,1
+`forge/std/process`,1
+`forge/std/io`,1
+`forge/std/json`,1
+`forge/std/fs`,1
+`forge/std/string`,1
+`forge/std/regex`,1
+`forge/std/uuid`,1
+13. ci/cd,1
+13.2 github actions workflows,1
+nfr1: performance,1
+4.3 pinia stores,1
+5.1 route definitions,1
+5.2 navigation guards,1
+6. cloud functions (api),1
+6.1 user management functions,1
+6.2 firestore triggers,1
+6.3 utility functions,1
+7. security,1
+7.1 firebase app check,1
+7.2 firestore security rules,1
+7.3 storage security rules,1
+7.4 authentication security,1
+7.5 html sanitization (xss prevention),1
+8. google maps integration,1
+8.1 features,1
+8.2 configuration,1
+5. pages & routes,1
+4.2 backend (serverless),1
+9.1 capabilities,1
+4.1 frontend (spa),1
+event callbacks,1
+spec conformance,1
+1. project overview,1
+1.1 core concepts,1
+2. user roles & authentication,1
+2.1 authentication,1
+2.2 roles,1
+2.3 role permissions matrix,1
+3. data model,1
+3.1 firestore collections,1
+3.2 user document,1
+3.3 trip document,1
+3.4 line document,1
+3.5 calculated fields,1
+4. application architecture,1
+9. pdf export,1
+10. line input methods,1
+props / variants,1
+embedding model selection,1
+system context,1
+request flow,1
+entity relationship diagram,1
+row level security (rls),1
+api endpoints,1
+rag search,1
+direct lookup,1
+hierarchical browse,1
+achi procedures,1
+environment variables,1
+postgresql extensions,1
+import pipeline,1
+step 1: import icd-10 codes,1
+step 2: generate embeddings (required for rag search),1
+generate embeddings for all codes (takes ~30-60 minutes),1
+recommended: medembed-large-v1,1
+2. standard lookup,1
+11. key ui features,1
+1. rag search (primary feature),1
+11.1 trip editing,1
+11.2 line display,1
+11.3 responsive layout,1
+12. environment configuration,1
+13. development & deployment,1
+13.1 local development,1
+13.2 production deployment,1
+13.3 seed data,1
+search configuration specification,1
+configuration schema,1
+cli,1
+icd-10 microservice specification,1
+country-agnostic design,1
+what is icd-10?,1
+data sources,1
+state & interactions,1
+rendering,1
+14. delivery phases,1
+html rewrite strategy,1
+statement,1
+decorator,1
+parameter,1
+argument,1
+expression,1
+atom,1
+target architecture / approach,1
+files expected to change (non-exhaustive),1
+open questions to resolve in planning,1
+validation strategy,1
+"naux language spec (core, 0.2 snapshot)",1
+program structure,1
+statements,1
+expressions,1
+values,1
+javascript: keep existing application logic verbatim,1
+fonts: keep google fonts cdn,1
+graph stdlib,1
+"asset delivery: embed in binary (not cdn, not filesystem)",1
+15. risks and tradeoffs,1
+spec: guard the anatrace-core load and emit the first real attestation records,1
+output mockups,1
+packages/cli/src/utils/compliance.ts (modify),1
+packages/cli/tests/utils/compliance.test.ts (modify),1
+gotchas,1
+build brief,1
+rules that apply,1
+pattern extracts,1
+proof context,1
+checkpoint commands,1
+build baseline,1
+spec: sneat ui redesign,1
+reference template location,1
+current state (2026-05-03),1
+collections stdlib,1
+actions -> runtimeevent,1
+task list,1
+routes,1
+dog route,1
+rabbit route,1
+project structure:,1
+flask application setup:,1
+43-hashtag-index,1
+feature: midnight,1
+built-in features,1
+b1: activation,1
+b2: buffer cleanup,1
+b3: customization,1
+properties to verify,1
+p1: midnight mode active,1
+agm hook utility specification,1
+table,1
+domain subcomponents,1
+cat route,1
+application requirements,1
+track: castle defense compliance audit,1
+complexity assessment,1
+task_02_fix_test spec,1
+success,1
+"goal extension enhancement: verification, widget collapse, esc pause",1
+fr-1: subtask auto-collapse in widget,1
+fr-2: task verification mechanism,1
+fr-2.4: complete_goal constraint update,1
+fr-2.5: verification templates in tool description,1
+fr-2.6: widget rendering,1
+fr-3: esc key pause,1
+fr-3.1: pending pause flag,1
+fr-3.2: signal abort detection,1
+fr-3.3: agent end pause check,1
+ac-1: subtask collapse,1
+ac-2: verification mechanism,1
+ac-3: esc pause,1
+how you respond,1
+what you ask,1
+your role,1
+9. conformance gates,1
+agent gateway protocol (agp) specification (v1),1
+1. data structure: capability announcement,1
+capabilityannouncement object schema,1
+example announcement payload,1
+2. data structure: intent payload,1
+intent object schema,1
+example intent payload,1
+3. core routing and table structures,1
+a. routeentry object schema,1
+b. agptable object,1
+4. agent declaration and role,1
+agentcard agp declaration,1
+5. extension error reference,1
+6. conclusion,1
+spec: validated step-name cast,1
+pr writer specification,1
+7. symbol governance,1
+personas,1
+6. abi versioning,1
+system.memory,1
+system.gc,1
+system.runtime,1
+system.process,1
+system.node,1
+system.cluster,1
+system.raft,1
+system.lock,1
+system.supervisor,1
+nirs4all-io binding specification (normative),1
+1. scope and layers,1
+2. canonical-json contract (the wire format),1
+3. status and error model (c abi),1
+4. memory ownership (never free across the boundary),1
+5. opaque handles,1
+spec: per-step / per-phase quality reviews (retire the loc review throttle),1
+vocabulary,1
+11. change log,1
+known issues (current remaining risks),1
+7. required runtime contracts,1
+7.1 active world contract,1
+7.2 bounds contract,1
+7.3 player contract,1
+7.4 anchor contract,1
+7.5 camera contract,1
+7.6 input contract,1
+7.7 navigation contract,1
+8. failure cases to guard against,1
+9. acceptance criteria,1
+world handoff,1
+camera,1
+operator,1
+anchors,1
+feel,1
+6. core runtime principle,1
+already implemented,1
+jobs to be done,1
+5. current runtime reality,1
+"req-001: add(a, b)",1
+"req-002: subtract(a, b)",1
+"req-003: multiply(a, b)",1
+"divide(a, b)",1
+core flag management -- technical specification,1
+key classes,1
+`flagdefinition`,1
+`featuremanager`,1
+symphony spec.md map,1
+priority sections to read first,1
+conformance checklist,1
+practical rule,1
+2. why this must happen first,1
+3. goals,1
+4. non-goals,1
+system,1
+6. soft objectives (3),1
+inbox-declutter,1
+4.3 clocking mode and serial timing,1
+5. implementation details,1
+5.1 architectural blocks,1
+5.2 control and datapath interaction,1
+5.3 fifo behavior in this design,1
+6. submodule list,1
+6.1 `fifo4`,1
+7. clock and reset,1
+track: marketing pages redesign,1
+pages to update,1
+design system (authoritative),1
+colors,1
+spacing & radius,1
+shadows & effects,1
+animations,1
+cta standard,1
+"4.4 status, interrupt, and exceptional conditions",1
+4.2 transfer initiation and data flow,1
+1. standardize all ctas to button component,1
+4.1 overview,1
+"the `lifecycle-management` walkable discipline (`skills` slot, spec 078/081)",1
+`lifecycle.resume` (the phase/state bridge),1
+what this slice does not do,1
+acceptance (gherkin),1
+specification for issue #65,1
+issue summary,1
+simple_spi_top design specification,1
+3.2 bus access semantics,1
+3.3 register map,1
+3.4 register definitions,1
+"3.4.1 spcr (control register, reset `0x10`)",1
+"3.4.2 spsr (status register, reset `0x05`)",1
+"3.4.3 spdr (data register, reset value undefined)",1
+"3.4.4 sper (extension register, reset `0x00`)",1
+4. function description,1
+section labels (wayfinding),1
+2. standardize card border radius,1
+4. decision variables,1
+definitions and mechanics,1
+documentation status,1
+composition spec,1
+the spec format,1
+per-surface template,1
+surface: <name>,1
+composition,1
+layout skeleton,1
+component inventory,1
+state lattice,1
+acceptance bar,1
+how the spec gets used,1
+when to update,1
+file location and git,1
+1. business context,1
+2. sources (ref traceability),1
+adddocs,1
+llm context,1
+3. standardize text colors,1
+baseoptions,1
+4. add glassmorphism to cards on dark/colored sections,1
+5. add uppercase wayfinding labels,1
+6. remove hard-coded english strings,1
+7. remove emoji icons,1
+8. remove inline styles,1
+9. make stats i18n-compatible,1
+10. apply asymmetric layouts where appropriate,1
+props (typescript-ish),1
+sender admin ui,1
+redeemer page,1
+states,1
+vietnamese ux considerations,1
+zalo oa card spec,1
+component reuse,1
+docubot,1
+10. files likely to modify,1
+11. exit condition,1
+feature specification: [feature name],1
+the file structure of the kcl openapi,1
+schema type,1
+schema attribute,1
+"the kcl schema pet defines two attributes: name, id",1
+schema index signature,1
+"the kcl schema pet. besides the pre-declared attributes name and id, it allows to add attributes with key in string type and value in bool type",1
+schema inherit,1
+inline schema,1
+kcl doc,1
+"the kcl schema pet, with doc following the kcl document specification",1
+basic data types,1
+plugin: session-report,1
+skills,1
+**app name: crediflow**,1
+**one-line pitch**,1
+**expanded vision**,1
+schema name,1
+kcl openapi spec,1
+**core features (mvp)**,1
+feature: create teacher entity,1
+paid content handling,1
+chat page,1
+nowplaying page,1
+contact page,1
+search icon / search,1
+footer,1
+internationalization,1
+seo,1
+crowd master arcade level vs code extension specification,1
+file type,1
+token classes,1
+build,1
+ci,1
+preflight,1
+hand off,1
+**tech stack**,1
+**monetization strategy**,1
+user story 1 - [brief title] (priority: p1),1
+rendering in the revise lifecycle,1
+template schema versioning,1
+heading-coverage and doctor-static rewiring,1
+explicitly rejected alternatives,1
+revision loop,1
+sub-command lifecycle,1
+`revise` skill-prose responsibilities,1
+`propose-change` skill-prose responsibilities,1
+`prune-history` skill-prose responsibilities,1
+contract + reference implementations architecture,1
+pruning history,1
+proposed-change and revision file formats,1
+author identifier resolution,1
+prior art,1
+subdomain routing,1
+self-application,1
+multi-diagram-per-source accommodation,1
+per-kind behavior axes,1
+**skip if saturated?**,1
+template manifest,1
+**file structure**,1
+**tests (jest)**,1
+**implementation steps**,1
+**verification**,1
+specification: bm2 consume core packages,1
+!/usr/bin/env sh,1
+iron_secrets - specification,1
+responsibility,1
+core concepts,1
+specification: add-characterization-tests-for-batch-runner-pre-extraction,1
+transport,1
+behaviour,1
+project intent,1
+runtime and packaging,1
+specification model,1
+blog page detail,1
+blog page list,1
+about page,1
+success criteria _(mandatory)_,1
+source hierarchy,1
+target surfaces,1
+verification matrix,1
+stop conditions,1
+exception ledger,1
+track: prompt versioning & a/b tracking,1
+meta,1
+in,1
+out,1
+uc-01 - create to-do,1
+main flow,1
+alternative flows,1
+ac-01 -> uc-01,1
+ac-02 -> uc-01,1
+api-01 post /todos,1
+agent pipeline velocity spec,1
+requirements _(mandatory)_,1
+home page,1
+a. super admin - tenant & user management,1
+user story 2 - [brief title] (priority: p2),1
+user story 3 - [brief title] (priority: p3),1
+testing requirements *(mandatory)*,1
+test strategy,1
+fr to test mapping,1
+edge case coverage,1
+gui module specification,1
+core,1
+key exports,1
+requirement: <!-- requirement name -->,1
+rules / invariants,1
+state transitions,1
+scenario: <!-- scenario name -->,1
+feature specification: saas admin portal - tenant management,1
+user scenarios & testing _(mandatory)_,1
+todoservice,1
+operations,1
+op-01 - createtodo,1
+data flows,1
+stretch clusters & witness nodes,1
+troubleshooting,1
+failure scenarios,1
+sources,1
+spec: nested scenario folders and folder filtering,1
+picoclaw traffic guardian specification,1
+required architecture,1
+finding schema,1
+profile fragment schema,1
+minimum detection set,1
+safety requirements,1
+tests required before release,1
+site specification,1
+navigation header,1
+body,1
+building new clusters,1
+key changes from 1.2,1
+hvm 1.3 cluster layouts documentation,1
+0.4. entity mirror ([device-user-mapping.entity.ts](../../../../src/modules/iot/entities/device-user-mapping.entity.ts)),1
+df-01 - uc-01,1
+database,1
+todos,1
+changelog & revision history,1
+0.2. datasource cli ([data-source.ts](../../../../src/database/data-source.ts)),1
+0.3. pattern migration mirror ([1716800000000-createiotdevicestable.ts](../../../../src/database/migrations/1716800000000-createiotdevicestable.ts)),1
+1. scope (setup-0),1
+track: sorcerer ziggurat compliance audit,1
+trong scope,1
+3. entity `vehicleregistrationentity`,1
+4. module `anpr` + wiring,1
+5. requirements (ears),1
+7. constitution,1
+9. residuals / known-gaps,1
+or generate in batches for large datasets,1
+runtime architecture,1
+setup (one-time),1
+prompt title,1
+clients section specification,1
+screens,1
+clientslist,1
+clientdetail,1
+overview tab,1
+meddpicc tab,1
+stakeholders tab,1
+opportunities tab,1
+projects tab,1
+activity tab,1
+opportunitydetail,1
+clientonboarding,1
+flow 1: add new client with opportunity,1
+flow 2: log activity from client,1
+flow 3: move opportunity through pipeline,1
+frontmatter,1
+format,1
+clientcard (for kanban),1
+prompt spec,1
+new components,1
+system analysis,1
+inferred requirements,1
+gaps & assumptions,1
+requirements discovery,1
+solicitation phase,1
+the world (ground your design in this),1
+data,1
+"what the page must do (functionality is required, not optional)",1
+deliverable,1
+data specification,1
+1. description,1
+2. core capabilities,1
+specification: monorepo tooling shell,1
+conventions,1
+flow 5: update meddpicc fields,1
+stakeholderchip,1
+after,1
+dependencies & risks,1
+ui requirements,1
+id,1
+metadata,1
+revision,1
+current context,1
+relevant areas,1
+dependencies / blockers,1
+proposed behavior,1
+user flow,1
+system behavior,1
+failure / edge behavior,1
+acceptance examples,1
+verification strategy,1
+task generation notes,1
+change log,1
+assets library specification,1
+backlog updates,1
+healthindicator,1
+tech debt integration,1
+stageprogressbar,1
+keyboard shortcuts,1
+responsive behavior,1
+design notes,1
+feature spec: phase discipline (navigate completion + partnership model),1
+date: 2026-04-02,1
+built on: context.md (2026-04-02),1
+decisions made by: rob,1
+key decisions,1
+work slices,1
+slice 1: lean collaboration stance,1
+slice 2: navigate behavioral integration + per-slice gearing,1
+slice 3: merge step 5 into step 4,1
+slice 4: phase completion gate check + gear-linked check-ins,1
+slice 5: state.md field requirements (conditional),1
+changes summary,1
+before,1
+4.7 other fields,1
+5.1 component a,1
+6. implementation notes,1
+7. drawbacks & alternatives,1
+document history,1
+sport_top design specification,1
+3.2 serial-side signal semantics,1
+3.3 wishbone-side semantics,1
+4. register and address model,1
+4.1 data fifo address,1
+"4.2 rx configuration register (`wb_cnfg_rx`, default `0x0a` on reset)",1
+"4.3 tx configuration register (`wb_cnfg_tx`, default `0x00` on reset)",1
+5. function description,1
+5.1 receive path operation,1
+5.2 transmit path operation,1
+5.3 secondary-channel behavior,1
+5.4 host configuration and data movement,1
+5.2 component b,1
+5. detailed design,1
+6.1 clock-domain structure,1
+4. invariant compliance (layer 2 only),1
+posttool context monitor hook specification,1
+documentation fetcher specification,1
+core features,1
+package discovery,1
+url management,1
+directory management,1
+documentation fetching,1
+metadata format,1
+performance considerations,1
+security measures,1
+{specification name},1
+related specifications,1
+1. motivation,1
+2. constraints & assumptions,1
+3. core invariants (layer 1 only),1
+6. implementation details,1
+6.2 tx/rx control organization,1
+specs directory changes,1
+fr-7: card archive,1
+fr-9: card deletion,1
+fr-10: personal image library,1
+app router pages,1
+`users`,1
+`invites`,1
+`cards`,1
+`images`,1
+`sharelinks`,1
+s3 structure,1
+meme flow (client-side),1
+effect registry,1
+domain model,1
+entities,1
+relationships,1
+glossary,1
+fr-8: card duplication,1
+fr-6: share links,1
+6.3 fifo and bus interface organization,1
+fr-5: effect registry,1
+7. submodule list,1
+7.1 `wb_interface_sport`,1
+7.2 `fifo_sport`,1
+8. clock and reset,1
+9. constraints,1
+mvp foundation,1
+auth & invites,1
+card creation,1
+sharing,1
+archive & reuse,1
+image library,1
+fr-1: invite-only registration,1
+fr-2: authentication,1
+fr-3: admin invite management,1
+fr-4: card creation,1
+spec: 027-m5-git-co-change-analysis-hardening,1
+requirement traceability,1
+specification: ballerina ldap library,1
+creating new specs,1
+2. create spec file,1
+3. follow format,1
+4. update index,1
+5. reference in jsonl,1
+adding new categories,1
+1. create directory,1
+2. create index,1
+3. add category specs,1
+4. update task templates,1
+best practices,1
+user profile api [hab.api.user],1
+entry points,1
+minimal profile fields,1
+get current user [hab.api.user.get-current],1
+scenario: get authenticated user profile [hab.api.user.get-current.success],1
+1. choose category,1
+manual reading (cursor),1
+update user profile [hab.api.user.update],1
+in jsonl context files,1
+spec categories,1
+frontend (`cli/frontend/`),1
+backend (`cli/backend/`),1
+guides (`guides/`),1
+index files,1
+example: `frontend/index.md`,1
+frontend specifications,1
+quick reference,1
+spec file format,1
+[spec title],1
+guidelines,1
+1. [guideline name],1
+2. [another guideline],1
+related specs,1
+using specs,1
+scenario: return null when not authenticated [hab.api.user.get-current.not-authenticated],1
+scenario: update user name [hab.api.user.update.name],1
+introduction,1
+fr2: smart session resolution,1
+fr4: tmux integration,1
+fr5: session discovery and search,1
+fr6: health checks and diagnostics,1
+fr7: backup and migration,1
+fr8: workflow automation,1
+fr9: interactive ui components,1
+fr10: session association,1
+fr11: message sending and queueing,1
+fr12: bulk session operations,1
+fr13: send command reorganization,1
+fr14: multi-recipient support,1
+fr15: permission approval command,1
+fr16: session output capture,1
+fr17: claude code skills,1
+fr18: test session isolation and management,1
+fr3: multi-agent support,1
+fr1: session lifecycle management,1
+scenario: update profile image [hab.api.user.update.image],1
+agm cli - technical specification,1
+scenario: clear profile image [hab.api.user.update.clear-image],1
+scenario: name validation [hab.api.user.update.name-validation],1
+scenario: partial update [hab.api.user.update.partial],1
+scenario: only update own profile [hab.api.user.update.ownership],1
+spec: session auto-rotation threshold fix,1
+infrastructure,1
+dockerfile,1
+github repo,1
+gcube workload.yaml,1
+[arrow],1
+habitflow: mco 1 technical specification,1
+habitentity,1
+habitlogentity,1
+spec: resolve api-search import cycle and commitsearchquery deduplication,1
+notes / constraints,1
+directory structure,1
+spec system,1
+rules,1
++ return - a boolean value indicating the connection status,1
+2.5 ldap data types,1
+2.5.1 the `ldap:entry` type,1
+ldap entry type.,1
+attribute type of an ldap entry.,1
+2.5.2 the `ldap:ldapresponse` type,1
+2.5.3 the `ldap:error` type,1
+3. operation types,1
+3.1 add operation,1
+creates an entry in a directory server.,1
++ entry - the information to add,1
++ return - a `ldap:error` if the operation fails or `ldap:ldapresponse` if successfully created,1
+3.2 modify operation,1
+updates information of an entry.,1
++ entry - the information to update,1
++ return - a `ldap:error` if the operation fails or `ldapresponse` if successfully updated,1
+2.4 dns and rdns,1
+determines whether the client is connected to the server.,1
+anti-criteria,1
+2.3.2 connection availability operation,1
+contents,1
+2. ldap client,1
+2.1 configurations,1
+provides a set of configurations to connect with a directory server.,1
++ hostname - the host name of the active directory server,1
++ port -  the port of the active directory server,1
++ domainname -  the domain name of the active directory,1
++ password - the password of the active directory,1
+2.2 initialization,1
+gets invoked to initialize the ldap client.,1
++ config - the configurations to be used when initializing the client,1
++ return - a `ldap:error` if client initialization failed,1
+2.3 connection handling,1
+2.3.1 close operation,1
+unbinds from the server and closes the ldap connection.,1
+3.3 modifydn operation,1
+renames an entry in a directory server.,1
++ currentdn - the current distinguished name of the entry,1
++ newrdn - the new relative distinguished name,1
+scope of the search operation.,1
+3.7.2 search filter,1
+3.8 delete operation,1
+removes an entry in a directory server.,1
++ dn - the distinguished name of the entry to remove,1
++ return - a `ldap:error` if the operation fails or `ldap:ldapresponse` if successfully removed,1
+2026 mercedes-benz c-class sedan specs,1
+core specs,1
+workflow,1
+<spec name>,1
+happy path,1
+edge cases & error handling,1
+effort & quality,1
+ideal state criteria,1
+core functionality,1
+3.7.1 search scope,1
++ return - an array of entries with the given type or else `ldap:error`,1
+design,1
+"+ return - a `boolean` value indicating whether the values match, or an `ldap:error` if the operation fails",1
++ deleteoldrdn - a boolean value to determine whether to delete the old rdn,1
++ return - a `ldap:error` if the operation fails or `ldap:ldapresponse` if successfully renamed,1
+3.4 compare operation,1
+determines whether a given entry has a specified attribute value.,1
++ attributename - the name of the target attribute for which the comparison is to be performed,1
++ assertionvalue - the assertion value to verify within the entry,1
+3.5 get operation,1
+3.7 search with type operation,1
+gets information of an entry.,1
++ return - an entry result with the given type or else `ldap:error`,1
+3.6 search operation,1
+returns a record containing search result entries and references that match the given search parameters.,1
+"+ attributes - optional array of attribute names to retrieve. if not provided, all attributes are retrieved",1
+"+ return - an `ldap:searchresult` if successful, or else `ldap:error`",1
+9. acronym and term glossary (selective),1
+"4.6 `tone advice:` (required, exactly two strings)",1
+runtime,1
+`generate` command,1
+workflow example,1
+vendor workflow,1
+create schema for chart,1
+distribute schema.json alongside helm chart,1
+customer workflow,1
+initial setup,1
+generate values for deployment,1
+deploy with any cd system,1
+plugin structure,1
+plugin.yaml,1
+install.sh,1
+!/bin/bash,1
+documentation requirements,1
+dev-loop resilience: decoupled knowledge layer,1
+solution: three changes,1
+`validate` command,1
+`values set-secret` command,1
+derived from schema.md parsing in refresh step 3b:,1
+`schema add` command,1
+list all schema entries,1
+show details of specific schema entry,1
+values management,1
+set or update a value,1
+configure environment variable secret (interactive),1
+get specific value,1
+list all values for an environment,1
+remove a value,1
+core operations,1
+validate schema and all values files,1
+generate values.yaml (includes validation),1
+show schema changes between versions (future feature),1
+global options,1
+command behaviors,1
+`init` command,1
+knowledge layer,1
+vault_types is set by the parent skill before invoking research agent,1
+update existing schema entry,1
+ui-layout,1
+out of scope (slice 2),1
+vnet,1
+providers,1
+resources,1
+workflow builder - workflow,1
+"step 1 - ask ai agent (cursor, claude, copilot,...) (**ask** mode/high think model) research a workflow",1
+"step 2 - ask ai agent (cursor, claude, copilot,...) (**plan** mode/high thinking model) for a plan to create subagents",1
+"step 3 - ask ai agent (cursor, claude, copilot,...) (**agent** mode/high thinking model) to write the plan first and then build the agents",1
+"step 4 - ask ai agent (cursor, claude, copilot,...) to create a (**agent** mode/high thinking model) readme.md file project",1
+step 5 - test test and test the workflow,1
+1. objectif,1
+2. lectorat cible,1
+4. nomenclature,1
+5. structure et budget (20 p),1
+5.7. annexes (1 p),1
+api-endpoints,1
+fr-8: stats-dashboard,1
+hot-reload blocker: plugin cache sync,1
+backend-logik,1
+one-liner to sync and reload,1
+then: /reload-plugins in claude code,1
+spec: dragon flight track,1
+housekeeping requirements,1
+1. static site build (github actions),1
+2. game covers on the main menu / choice screen,1
+3. magic defense asset swap,1
+dragon flight game requirements,1
+core loop,1
+boss fight (end of run),1
+xp + progression,1
+visual/ux notes,1
+rune api,1
+fr-7: task als erledigt markieren,1
+datenfluss,1
+remove entry from schema,1
+add new value to schema (interactive),1
+"4.5 `stakeholder engagement notes:` (required, list of strings)",1
+1. burning pain point,1
+3. winnable market share,1
+4. referral potential,1
+how it works,1
+step 1: list potential segments,1
+step 2: research pain points,1
+step 3: assess willingness to pay,1
+step 4: evaluate winnability,1
+step 5: identify referral pathways,1
+step 6: select beachhead,1
+input format,1
+framework,1
+tips,1
+further reading,1
+why websocket over polling,1
+server,1
+2. willingness to pay,1
+key evaluation criteria,1
+quality bar,1
+when to use,1
+target user,1
+monetization,1
+mvp checklist,1
+multi-graph support in exercises - specification,1
+fr-001: multi-graph support,1
+fr-002: graph labels (individual titles),1
+fr-003: global explanatory text positioning,1
+fr-004: desktop layout - side-by-side horizontal,1
+fr-005: mobile layout - 2-per-row grid,1
+fr-006: single graph full width,1
+fr-007: graph ordering,1
+fr-008: end-user presentation,1
+guardrails,1
+technical implementation notes,1
+beachhead segment,1
+client,1
+reserved message-type namespace,1
+create initial schema.json in current directory,1
+3. blog post (`/blog/[slug]`),1
+what success looks like,1
+comparison version,1
+plugin: statusline,1
+spec: word frequency analysis,1
+processing,1
+stdout,1
+readme,1
+what it should do,1
+how we'll know it's done,1
+what's not included,1
+m2.4 -- xgboost tabular risk model,1
+helm-values-manager: technical specification,1
+schema file format (schema.json),1
+values file format (values-prod.json),1
+schema management,1
+content to include (verbatim copy),1
+2. blog (`/blog`),1
+downstream consumers,1
+1. home (`/`),1
+internal doc: consensus policy,1
+inputs and grouping,1
+low-participants vs dispute,1
+block-head leader behaviors,1
+preferences,1
+threshold winners and ties,1
+dispute cases (below threshold),1
+all infrastructure errors,1
+short-circuits (early exits),1
+error normalization,1
+configuration summary,1
+skill writer specification,1
+who this is for,1
+personality & aesthetic,1
+pages,1
+6. stack technique,1
+7. livrables,1
+8. hors-scope explicite,1
+6.3 archive,1
+7.1 ideas.md,1
+7.2 decisions sections,1
+7.3 other sections,1
+7.4 root logbook.md,1
+8. date format,1
+9. markdown and encoding,1
+9.1 format,1
+9.2 em-dash prohibition,1
+9.3 other markdown rules,1
+10. reading order,1
+11. index.md (optional),1
+"12. candidate ideas (required, auto-surfaced)",1
+12.1 purpose,1
+12.2 file location and presence,1
+12.3 bootstrap and presence,1
+7. append-only files and sections,1
+6.2 permitted transitions,1
+12.5 entry format,1
+6.1 allowed status values,1
+3. file and directory layout,1
+3.1 required files,1
+3.2 optional directory,1
+3.3 aliases,1
+3.4 forbidden modifications,1
+4. frontmatter,1
+4.1 where frontmatter applies,1
+4.2 required fields,1
+4.3 additional fields,1
+4.4 parsing,1
+5. filename grammar,1
+5.1 feature filenames,1
+5.2 slug grammar,1
+5.3 other logbook file naming,1
+6. status lifecycle,1
+12.4 auto-surface triggers,1
+yyyy-mm-dd,1
+objectives,1
+links,1
+ideas,1
+2026-04-12,1
+2026-05-02,1
+appendix c. example alias file,1
+appendix d. example candidates.md entry,1
+2026-05-09,1
+2026-05-10,1
+appendix e. reference regular expressions,1
+acknowledgments,1
+m3.1 -- smart on fhir authorization,1
+indentation rules (strict),1
+4.1 organisation name,1
+4.2 person name,1
+"4.3 `title:` (required, one)",1
+"4.4 contact fields (optional, zero or more, in this order)",1
+appendix b. example ideas.md entry,1
+2026-03-04,1
+12.6 append-only,1
+rate limiting on the public api,1
+12.7 triage (human),1
+12.8 session-end summary,1
+12.9 reading,1
+12.10 carried-over constraints,1
+13. implementation requirements,1
+13.1 version declaration,1
+13.2 read behavior,1
+13.3 write guardrails,1
+13.4 frontmatter handling,1
+13.5 date handling,1
+13.6 em-dash handling,1
+13.7 project override,1
+13.8 candidate handling,1
+14. versioning of this spec,1
+appendix a. example feature file,1
+2. terminology,1
+1.3 conformance language,1
+1.2 audience,1
+6.2 addon validation step (run after applying),1
+8. references,1
+app shell platform,1
+owned paths,1
+repository shape,1
+backend contribution,1
+frontend contribution,1
+validation and testing,1
+generated docs,1
+compatibility,1
+greenfield jetv3 integration notes,1
+feature specification: customer portal - integrazione documentale sf/apim/spe/team center,1
+user story 1 - trasferimento documento da team center a salesforce/portale (priority: p1),1
+user story 2 - gestione commentsheet bidirezionale (priority: p1),1
+user story 3 - visualizzazione documento via identificativo (priority: p2),1
+"user story 4 - governance, test e readiness al go-live (priority: p2)",1
+"7. reconcile, don't clobber",1
+6.1 validation runs inside the container,1
+1.1 scope,1
+6. validation-in-container rule + validation step,1
+multi-tenant scoping spec,1
+default behavior,1
+plugin-enabled behavior,1
+isolation guarantees,1
+non-isolated node surfaces,1
+api key provisioning,1
+tenant naming,1
+1. conventions,1
+2. the common skeleton (the stable ~85%),1
+2.1 compose-based `.devcontainer/devcontainer.json`,1
+2.2 `docker/local/{service}/` layout,1
+2.4 shared external network,1
+2.6 `custom_commands.sh` validation + agent helpers,1
+4. project-identity precedence (standardized),1
+5. public-oss variant,1
+scope boundaries (assunzioni ed esclusioni consolidate),1
+momentum 13612 universe study spec,1
+rule,1
+data policy,1
+authentication provider (`src/providers/authprovider.tsx`),1
+route protection components,1
+**protectedroute** (`src/components/routes/protectedroute.tsx`),1
+**publicroute** (`src/components/routes/publicroute.tsx`),1
+**unverifiedroute** (`src/components/routes/unverifiedroute.tsx`),1
+services layer,1
+authentication service (`src/services/authservice.ts`),1
+api communication,1
+key components,1
+development commands,1
+api integration notes,1
+server alignment,1
+spec for interface-10,1
+"logbook convention, v0.3",1
+1. introduction and conformance,1
+authentication pages,1
+authentication & route management,1
+server state management (tanstack query),1
+caveats,1
+br postgres defaults,1
+validation diagnostics,1
+rolling relative equity dominance,1
+initial commands,1
+2026-06-16 etf staggered verdict,1
+2026-06-16 us stocks finalist evolution verdict,1
+track specification: testing infrastructure improvements,1
+sidebar navigation system,1
+1. end-to-end cli tests,1
+2. api contract tests,1
+3. mutation testing,1
+4. integration test fixes,1
+catalock - frontend specification,1
+project structure,1
+brownfield annotations,1

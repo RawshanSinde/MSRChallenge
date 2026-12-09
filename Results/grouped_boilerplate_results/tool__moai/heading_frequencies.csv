@@ -1,0 +1,2531 @@
+heading,number_of_proposals
+history,198
+out of scope,99
+acceptance criteria,39
+requirements,38
+goal,37
+scope,35
+exclusions (what not to build),33
+assumptions,29
+implementation notes,28
+environment,26
+overview,25
+requirements (ears),24
+requirements (ears format),24
+summary,23
+dependencies,20
+risks,20
+background,19
+in scope,18
+specifications,17
+2.1 in scope,17
+references,17
+1. overview,14
+traceability,14
+constraints,14
+non-goals,14
+1. overview & background,14
+cross-references,13
+non-functional requirements,13
+2. requirements (ears format),13
+motivation,13
+3. acceptance criteria,12
+metadata,12
+technical approach,12
+4.1 in scope (requirement groups),11
+4. scope,11
+success criteria,11
+2. dependencies,11
+3. glossary,11
+"5. constraints (confirmed, fixed)",11
+problem statement,10
+modified files,10
+4.2 out of scope (explicitly deferred / owned elsewhere),10
+ubiquitous requirements,9
+status: draft,9
+5. design doc reference,8
+4. files to create,8
+risks & mitigations,8
+state-driven requirements,8
+event-driven requirements,8
+context,8
+tests,8
+bhive memory seam,8
+files to modify,8
+ears requirements,7
+risks and mitigations,7
+implementation priority,7
+2.1 technical assumptions,7
+5. traceability,7
+stakeholders,7
+exclusions,7
+1.1 project context,7
+5.2 event-driven requirements,6
+1.1 goal,6
+risk assessment,6
+open questions,6
+frame: _tbd_,6
+frame-by-frame redesign,6
+5.1 ubiquitous requirements,6
+new frames,6
+empty state design,6
+new frame: _tbd_,6
+1.4 dependencies,6
+1. goal,6
+5.3 state-driven requirements,6
+information architecture,6
+ubiquitous,6
+event-driven,6
+2.2 out of scope,6
+acceptance criteria (ears),6
+functional inventory,6
+design specification,6
+files created,6
+2.2 business assumptions,6
+definition of done,5
+7. references,5
+operator-step,5
+implementation,5
+2. scope,5
+new files,5
+decisions restated (authoritative),5
+6. risks,5
+1.2 problem statement,5
+4. requirements,5
+unwanted behavior requirements,5
+1.1 background,5
+definition of done (p0),5
+files affected,5
+7. open questions,5
+2.2 exclusions (what not to build),5
+11. exclusions (what not to build),5
+5. requirements (ears format),5
+implementation summary,5
+1. environment,5
+expected: 0 for both files,5
+1.3 target module,4
+2. assumptions (a),4
+4. specifications,4
+3. requirements,4
+2. assumptions,4
+3. scope,4
+4. specifications (s),4
+3. requirements (r),4
+1. environment (e),4
+traceability matrix,4
+4.1 interface definitions,4
+architecture snapshot (informative),4
+10. delta / brownfield impact map,4
+5.1 requirements to files,4
+see also,4
+1.5 architecture reference,4
+sources,4
+1. goal & audience,4
+success metrics,4
+9.1 blocked by,4
+9.3 related,4
+current state,4
+1.2 non-goals,4
+optional requirements,4
+unwanted behavior,4
+9. dependencies,4
+8. risks,4
+v0.1.0 (2026-04-19),4
+7. constraints,4
+meta,4
+objective,4
+architecture,4
+5. constraints,4
+5.4 conditional (where / if) requirements,4
+5.5 unwanted (negative) requirements,4
+7. acceptance references,4
+8. constraints,4
+9.2 blocks,4
+test coverage,4
+8. non-functional requirements,4
+worktree,4
+@mx annotation targets (high fan_in),4
+open items (do not guess),4
+findings addressed,4
+test results,4
+12. traceability index,4
+problem analysis,4
+10. exclusions (what not to build),4
+phase: 3 (ui),3
+1.5 what this spec owns vs. composes (boundary discipline),3
+5. requirements (ears),3
+3. ears requirements,3
+2. goals,3
+4. exclusions (what not to build),3
+open questions (to resolve during plan.md / implementation),3
+3. environment,3
+4. assumptions,3
+1. purpose,3
+"future scope (post-mvp, separate spec)",3
+environment variables (introduced or modified by this spec),3
+priority: p1 (high),3
+1.6 fixed engineering rails (the only hard constraints),3
+goals,3
+10. traceability,3
+9. non-functional requirements,3
+"1.5 the creative autonomy principle (inherited, cross-cutting)",3
+"design summary (what, not how)",3
+8. references,3
+implementation scope,3
+verification,3
+commits,3
+4. ears requirements,3
+5.5 unwanted behavior,3
+design decisions,3
+6. requirements,3
+9. open questions / risks,3
+2. why,3
+6. risks & mitigations,3
+v0.2.0 (2026-04-24),3
+v0.1.0 (2026-04-24),3
+threat model,3
+scope boundary,3
+target files,3
+a. context / background,3
+b. requirements (gears notation),3
+3. requirements (ears format),3
+6. expert consultation recommendations,3
+mx tag plan,3
+approach,3
+in,3
+motivation metrics,3
+!/usr/bin/env bash,3
+expected: 1 for both files,3
+5.3 integration points,3
+python reference,3
+estimated loc,3
+technology stack,3
+templates,3
+5.2 python hook mapping,3
+1.2 audience,3
+3. assumptions,3
+c. requirements (gears),3
+affected files,3
+7. exclusions (what not to build),3
+error handling,3
+estimated effort,3
+8. traceability,3
+15. traceability index,2
+output,2
+out,2
+12. exclusions (what not to build),2
+2. environment,2
+13. open questions / risks,2
+go code,2
+quality gates,2
+root cause,2
+6. constraints,2
+learnings to apply,2
+epic context,2
+target,2
+11. references,2
+user story,2
+aggregate defect claim,2
+requirements (gears notation),2
+14. exclusions (what not to build),2
+spec-cron-pattern-001: routines/cron pattern catalog,2
+2. deploy caddy + portal-api atomically (ci handles),2
+documentation,2
+why now,2
+gap analysis,2
+4. requirements (ears format),2
+13. traceability index,2
+e. cross-references,2
+gate criteria (phase 1 -> phase 2),2
+technical design,2
+scope definition,2
+1.3 non-goals,2
+3. stakeholders,2
+v0.0.1 (2025-10-29),2
+1. background,2
+11. non-functional requirements,2
+v0.0.2 (2025-10-29),2
+implementation notes (for `/moai run`),2
+goal / why,2
+or,2
+timeline,2
+1. problem statement,2
+key implementation details,2
+related specs,2
+priority: p2 (medium),2
+1. disable garage website-mode,2
+observability,2
+open decisions / risks,2
+expected: 1 match line,2
+3.3.1 out of scope,2
+a. context,2
+go code (must `make build && make install`),2
+expert consultation recommendations,2
+r6: git integration [ubiq],2
+r5: new skill symlink [event],2
+r4: manifest schema [ubiq],2
+v0.2.0 (2026-04-21),2
+1.3 what this spec owns vs. references (boundary discipline),2
+5. specifications,2
+r3: evolvable zone merge [event],2
+security,2
+r2: directory scaffolding [event],2
+r1: directory protection [ubiq],2
+section title,2
+3.1 out of scope,2
+evolvable zone markers,2
+spec-evo-001: skill evolution preservation infrastructure,2
+directory layout,2
+new,2
+b. problem statement,2
+hybrid preservation (user-confirmed choice),2
+8. milestone,2
+spec-test-auth-001: oauth authentication (ac-03 fixture),2
+6. acceptance criteria,2
+4. risks,2
+performance,2
+phase: 4 (polish),2
+10. acceptance criteria,2
+15.2 future spec roadmap,2
+15.1 user-provisioned prerequisites,2
+15. user-provisioned prerequisites & future spec roadmap,2
+4.5 performance requirements,2
+13. exclusions (what not to build),2
+12. open questions / risks,2
+11. relationships to sibling specs,2
+1.5 fixed engineering rails (the only hard constraints),2
+7. open questions (none blocking),2
+5.2 rsc vs client component,2
+5. technical approach,2
+2. ears requirements,2
+1. context,2
+2. domain model,2
+open questions (deferred to plan.md / implementation),2
+non-goals (out of scope for this spec),2
+3. ears format requirements,2
+3. slices,2
+6. file impact,2
+open questions (resolve in /plan),2
+4. security measures,2
+12. references,2
+6. out of scope,2
+4.1 critical (must have),2
+4.2 high priority,2
+4.3 standard,2
+5. implementation phases,2
+phase 1: infrastructure (week 1),2
+phase 2: backend api (week 2),2
+phase 3: frontend (week 3),2
+phase 4: cli integration (week 4),2
+phase 5: polish & launch (week 5),2
+6. success metrics,2
+root cause analysis (five whys),2
+7. user-provisioned prerequisites (the real user must provide / decide),2
+10. design decisions needing the orchestrator's ruling,2
+system context,2
+environment variable matrix,2
+out of scope (what not to build),2
+3.4 api endpoints,2
+3.3 database schema,2
+3.2 repository structure,2
+fr-005: composite score calculation,2
+"1.3 what this layer is, concretely",2
+spec-rank-001: moai token rank service,2
+2.1 functional requirements,2
+fr-001: token collection hook,2
+fr-002: user registration,2
+fr-003: leaderboard display,2
+fr-004: user dashboard,2
+fr-006: cli status commands,2
+3.1 technology stack,2
+1.4 what this spec owns vs. references (boundary discipline),2
+2.2 non-functional requirements,2
+nfr-001: security,2
+nfr-002: performance,2
+nfr-003: privacy,2
+nfr-004: availability,2
+3. technical architecture,2
+related documents,2
+1. executive summary,2
+"1.6 the creative autonomy principle (inherited, cross-cutting)",2
+h. cross-references,2
+partial and gapped buckets,2
+goals (ears-format requirements),2
+f.3 residual risk,2
+f.2 gaps (explicitly not observed at plan-phase),2
+f. evidence (verification-claim-integrity),2
+source-interval discovery,2
+trigger and precedence,2
+e. acceptance criteria reference,2
+2. problem statement,2
+"pass = zero output lines (every matched file printed `:0`, all filtered away)",2
+next steps,2
+lifecycle note,2
+phase: 1 (engine + worker),2
+g. spec id pre-write self-check (recorded per protocol),2
+d. out of scope / exclusions,2
+!/bin/bash,2
+2. requirements,2
+3.1 functional requirements,2
+c. constraints,2
+priority: p0 (critical),2
+11. risks,2
+"1.4 what this spec is, concretely (the four requirement groups)",2
+3.2 non-functional requirements,2
+4. technical approach,2
+referenties,2
+a.1 the doctrine being applied,2
+req-001: strict context-only prompt engineering,1
+8. milestones,1
+6.3 color contrast compliance,1
+c.3 state-driven (while ...),1
+"ms-3: linux aur + appimage readme (req-dist-020 ~ 024, rg-dist-3)",1
+orphan / missing-source scan:,1
+critical issue: faithfulness regression,1
+4. interaction patterns,1
+5.3 touch optimization,1
+c.1 ubiquitous,1
+drift comparison (per-entry old vs new sha256):,1
+a.4-amended (v0.1.1): post-atr-001 m8 actual ground truth,1
+a.4 verified ground truth (plan-phase pre-flight),1
+spec-rag-quality-008: faithfulness enhancement for rag system,1
+5.2 adaptive components,1
+sample failure analysis,1
+"ms-1: macos homebrew cask + readme (req-dist-001 ~ 004, req-dist-030 ~ 031, rg-dist-1, rg-dist-4)",1
+10. user-decision,1
+9. acceptance criteria,1
+6. accessibility plan,1
+a.3 predecessor context,1
+6.1 aria labels,1
+6.2 keyboard navigation,1
+c.2 event-driven (when ...),1
+"ms-2: windows scoop bucket (req-dist-010 ~ 013, rg-dist-2)",1
+b.1 in scope,1
+spec-cleanup-001: code quality improvements,1
+a.2 origin and trigger,1
+req-lms-045: teacher dashboard lms summary (event-driven),1
+completed: 2026-02-21,1
+new components,1
+files modified,1
+new route,1
+commit,1
+req-lms-049: analytics utility module (ubiquitous),1
+req-lms-048: at-risk detection (state-driven),1
+req-lms-047: engagement heatmap (event-driven),1
+req-lms-046: admin lms overview (event-driven),1
+req-lms-043: student progress view (event-driven),1
+a.1 spec id decomposition (l51 pre-write self-check),1
+existing route access,1
+existing data sources (lms models),1
+existing dashboard widget pattern,1
+existing utility pattern,1
+existing heatmap pattern,1
+existing chart patterns,1
+spec-lms-005: lms analytics dashboard,1
+5.1 breakpoint system,1
+changes summary,1
+milestone 4: integration & testing (secondary goal),1
+server components,1
+client components,1
+milestone 3: regeneration loop (secondary goal),1
+implementation deviations,1
+4.1 bet sizing interface,1
+4.2 quick action placement,1
+4.3 keyboard shortcuts,1
+req-002: post-generation faithfulness validation,1
+req-003: answer grounding with citations,1
+req-004: fallback response for insufficient context,1
+4.4 sound effects plan,1
+5. responsive strategy,1
+scope reduction,1
+recharts chart specifications,1
+phase 1: prompt engineering enhancement,1
+phase 2: post-generation faithfulness validation,1
+phase 3: answer regeneration loop,1
+phase 4: citation grounding enforcement,1
+implementation plan,1
+milestone 1: prompt enhancement (primary goal),1
+analytics utility module,1
+milestone 2: faithfulness validation (primary goal),1
+req-lms-044: teacher course analytics (event-driven),1
+check 1: caddy upstream,1
+3.3 hand strength meter (optional),1
+7. out of scope,1
+1.1 color palette,1
+1.2 typography scale,1
+3.3 persistence requirements,1
+req-shuffle-03: option order randomization,1
+1.3 spacing system,1
+req-shuffle-02: question order randomization,1
+1.4 elevation system,1
+req-shuffle-01: fisher-yates shuffle utility,1
+3.2 shuffle requirements,1
+req-fix-03: display results in attempt order,1
+req-fix-02: replace biased shuffle with fisher-yates,1
+req-fix-01: remove client-side option re-sorting,1
+3.1 bug fix requirements,1
+2. table layout redesign,1
+2.3 constraint assumptions,1
+1.4 affected components,1
+2.1 desktop layout (ascii wireframe),1
+1.3 technical environment,1
+2.2 mobile portrait layout (ascii wireframe),1
+spec-quiz-002: question randomization,1
+d. requirements (gears),1
+c. goal,1
+12. risks,1
+11. open questions / decisions needing the orchestrator's ruling,1
+10. non-functional requirements,1
+"sibling / overlap note (explicit, to prevent duplication)",1
+1.4 fixed editorial/safety rails (the only hard constraints),1
+"1.3 the creative autonomy principle (inherited, cross-cutting)",1
+1.2 what this spec owns vs. references (boundary discipline),1
+1. visual design system,1
+spec-ui-006: modern ui/ux design plan,1
+req-persist-01: store question order per attempt,1
+3.7 security requirements,1
+7.5 deployment prerequisites,1
+7.4 scope divergences from plan,1
+7.3 files modified (15),1
+7.2 files created (3),1
+7.1 implementation summary,1
+7. implementation notes,1
+4.4 files affected,1
+4.3 order persistence flow,1
+4.2 shuffle utility,1
+quizattempt model additions,1
+quiz model addition,1
+4.1 database changes,1
+3.8 performance requirements,1
+req-i18n-01: translation keys for new ui elements,1
+req-persist-02: store option order per attempt,1
+3.6 i18n requirements,1
+req-ui-03: pool size display on quiz overview,1
+req-ui-02: pool size validation in form,1
+req-ui-01: pool size configuration input,1
+3.5 ui requirements,1
+req-pool-05: score calculation based on selected pool,1
+req-pool-04: pool selection stored per attempt,1
+req-pool-03: full question set when pool size is null,1
+req-pool-02: question selection at attempt start,1
+req-pool-01: pool size database field,1
+3.4 pool selection requirements,1
+req-persist-04: backward compatibility for existing attempts,1
+req-persist-03: restore order on page refresh,1
+9. references,1
+req-7: out-of-scope inventory + audit attestation,1
+c.4 where (capability gate),1
+req-6: migration / rollout,1
+check 5: victorialogs recent traffic,1
+check 4: depends-on,1
+check 3: tenant pattern,1
+check 2: compose git history,1
+7. micro-interactions,1
+parse danger patterns,1
+reads tool-call json from stdin; exit 1 = block.,1
+.claude/hooks/klai/container-hygiene-preflight.sh,1
+3. information architecture,1
+pre-cleanup hook script outline (req-1),1
+req-2b post-deploy orphan-check,1
+3.1 information priority by phase,1
+f.4 implementation files reference (read-only at plan-phase),1
+f.3 future follow-up spec anchors,1
+f.1 ssot cross-references,1
+3.2 hud design (optional),1
+expected: 0 (no test-error references to the 12 archived names),1
+expected: 0,1
+expected: empty diff (zero file modifications),1
+expected: 1 match line (the sub-test's failure message surfaces in test output),1
+expected: 1 match line; the timing value should be < 1.000s,1
+expected: 0 matches (no skip detected),1
+expected: 1 match line (pass marker),1
+or whichever package + test name manager-develop chose,1
+all three commands: exit code 0,1
+expected output: 38,1
+d.2 should constraints,1
+d.1 hard constraints,1
+c.5 unwanted (shall not ...),1
+hard-block always-dangerous patterns,1
+`.claude/settings.json` hook registratie,1
+deploy-wrapper (req-3),1
+req-003: edge case test expansion,1
+req-3: ast-grep rule glob extension,1
+5. requirements,1
+addendum-2: klai-connector jwt path trust boundary,1
+addendum-1: retrieval-api jwt path trust boundary,1
+4. threat-model addendum,1
+3. goals,1
+2. why retire the claim from these two services,1
+a-12 auth-resolver,1
+2.3 table visual design,1
+a-10 rls,1
+phase 3: edge case testing,1
+phase 2: citation extraction,1
+phase 1: staff regulation enhancement,1
+req-002: citation extraction improvement,1
+/opt/klai/deploy/scripts/compose-up.sh,1
+req-001: staff regulation coverage enhancement,1
+spec-rag-quality-005: staff coverage & citation enhancement,1
+"live verification (v0.4.0, 2026-05-04)",1
+implementation notes (voor `/moai run`),1
+"operator-acties op core-01 (geen git, runtime)",1
+klai-infra (cross-repo),1
+klai (deze repo),1
+/etc/systemd/system/docker-cleanup.timer,1
+/etc/systemd/system/docker-cleanup.service,1
+"systemd unit-files (req-6, ongewijzigd t.o.v. v0.1.0)",1
+detectie 1: orphan (geen van beide legitieme label-klasses),1
+"audit-stream event-emit (req-5, fragment)",1
+post-deploy orphan snapshot (req-2b),1
+6.4 screen reader game events,1
+moai-domain-db-docs skill,1
+"rg-dist-5: release-time automation (ms-1, ms-2, ms-3)",1
+vitest configuration,1
+1. referenceservice.type.test.js,1
+2. ripgrepsearchservice.type.test.js,1
+3. referenceroutes.type.test.js,1
+4. reversereferenceroutes.type.test.js,1
+type-check integration,1
+typescript configuration for tests,1
+ac-01: test file creation with tag,1
+spec-ui-002: table & card components,1
+expected: 4 matches (one per test file),1
+ac-02: vitest test execution success,1
+"expected output: tests: xx passed, xx total",1
+expected exit code: 0,1
+ac-03: code coverage threshold,1
+ac-04: type-check integration,1
+test file structure,1
+ubiquitous requirements (baseline),1
+coverage expectations,1
+test design principles,1
+implementation constraints,1
+development environment,1
+testing framework,1
+runtime environment,1
+v0.1.0 (2025-10-29),1
+@spec:test-server-type-001: comprehensive unit tests for server-type-001 type system,1
+r5: table background,1
+r4: dealer button,1
+r3: pot display,1
+r2: community card display,1
+r1: svg card components,1
+"dependencies: spec-ui-001, spec-engine-001",1
+test-suite integrity (highest risk),1
+"expected output: ""found 0 errors""",1
+ac-05: spec traceability update,1
+ac-06: tag system health improvement,1
+b.2 out of scope (exclusions),1
+r4: batch/headless mode,1
+core removal,1
+r3: interactive mode,1
+r2: message protocol,1
+r1: worker entry point,1
+dependencies: spec-engine-001 through spec-engine-006,1
+spec-engine-007: web worker,1
+"b.6 derived target (range, not a hard number)",1
+b.4 template-mirror parity + neutrality preservation,1
+b.3 @import token-neutrality honesty (the load-bearing constraint),1
+b.2 rule-ssot pointer-ization (m-pointer),1
+b.1 per-line-test body diet (m-delete),1
+a.5 epic steering-align context,1
+traceability (audit findings provenance),1
+b.1 in-scope,1
+compare before/after tag health metrics,1
+14.2 future spec roadmap,1
+14.1 user-provisioned prerequisites,1
+14. user-provisioned prerequisites & future spec roadmap,1
+build + catalog integrity,1
+"1.3 build stays default-on, but rebuilding an existing image now confirms first",1
+14. exclusions,1
+1.3 v2 spec-m3-001 cross-reference,1
+coverage tools,1
+type system documentation,1
+testing best practices,1
+test files (to be created),1
+implementation files (from server-type-001),1
+parent spec,1
+expected: no broken @tag references,1
+router + cross-reference integrity,1
+wave 1 foundation complete,1
+r6: state serialization,1
+goals and non-goals,1
+req-ciif-004 (state-driven),1
+req-ciif-005 (unwanted),1
+spec-sec-009: servers.md documentation drift,1
+req-1: complete and accurate caddy state section,1
+req-2: internal-vs-public boundary documentation,1
+spec-db-sync-002: migration file parser backends for db schema sync,1
+goals (in scope),1
+quality gates (final),1
+non-goals (out of scope),1
+package layout,1
+consumers,1
+package foundation,1
+prisma parser,1
+alembic parser,1
+req-ciif-003 (ubiquitous),1
+req-ciif-002 (event-driven),1
+req-ciif-001 (ubiquitous),1
+1.2 v2.20.0-rc1 release gate,1
+spec-rag-taxonomy-001: query-time taxonomy filtering,1
+api contracts,1
+data model,1
+module m5: portal frontend,1
+module m4: portal backend proxy,1
+module m3: personal knowledge delete endpoint,1
+module m2: personal knowledge list endpoint,1
+module m1: save confirmation in chat,1
+spec-know-004: knowledge management - save confirmation & personal items browser,1
+acceptance tests,1
+phase 4: monitor (ongoing),1
+phase 3: enforce (half day),1
+phase 2: build allowlist infrastructure (1 day),1
+rails parser,1
+raw sql parser,1
+serialization,1
+per-component env var schema,1
+divergence summary (planned vs actual),1
+capability preservation,1
+rules,1
+code reference,1
+files to modify / create,1
+9. backward compatibility (unwanted behavior),1
+7. hash stability (state-driven),1
+5. audit suite (ubiquitous),1
+3. pack definitions (ubiquitous),1
+1. manifest existence and schema (ubiquitous),1
+spec-v3r4-catalog-001: 3-tier catalog manifest,1
+3.1 theme.config.tsx,1
+semgrep rule (req-4),1
+service-by-service rollout,1
+spec-infra-redis-split-001: replace `redis_url` with `redis_host` + `redis_password` across klai services,1
+common schema representation,1
+spec-db-cmd-001: /moai db thin wrapper with subcommand router skill,1
+dependency graph,1
+parent spec traceability,1
+benchmark,1
+integration test,1
+coverage target,1
+table-driven test pattern,1
+test strategy,1
+parser registration order (deterministic),1
+dialect strategy,1
+regex-first rationale,1
+library recommendations,1
+registry lookup,1
+file size limit,1
+r5: error isolation,1
+spec-wb-006: runtime auto-quote engine,1
+rg-dist-4: readme documentation (ms-1),1
+hook configuration,1
+5.2 business constraints,1
+5.3 quality constraints,1
+r-rps-003: template mirror drift (medium / medium),1
+4.2 cache key generation,1
+spec-db-sync-001: posttooluse hook + moai-domain-db-docs skill + db drift verification,1
+migration file detection,1
+debounce,1
+5.4 bounded concurrency (imp-v3u-006),1
+go hook handler (`moai hook db-schema-sync`),1
+user approval flow,1
+quality assurance,1
+drift verification (`/moai db verify`),1
+spec-hook-005: git operations manager,1
+`/moai db refresh`,1
+5.1 technical constraints,1
+4. stakeholders,1
+3.3 out of scope,1
+2. user stories,1
+1.4.1 pre-existing template mirror drift baseline (blocking b1 mitigation),1
+1.2 motivation,1
+10.4 exclusions (what not to build),1
+10.3 spec cross-references,1
+10.2 decision traceability,1
+10.1 audit source traceability,1
+9.3 no dependencies,1
+9.2 external dependencies,1
+9.1 internal dependencies,1
+5.9 non-breaking enforcement,1
+5.8 test coverage,1
+5.7 5-language rule seeding (d7),1
+5.6 suppression policy (d6),1
+skill frontmatter template,1
+hook script skeleton,1
+confirmed user intent (not re-litigated),1
+"1.3 retention is a plain config scalar, mirroring `decisions_retain_days`",1
+rg-dist-3: linux aur + appimage (ms-3),1
+rg-dist-2: windows scoop bucket (ms-2),1
+rg-dist-1: macos homebrew cask (ms-1),1
+7. requirement groups,1
+6. user stories,1
+5. non-goals,1
+4. goals,1
+1.2 scope,1
+12. dependencies & relationships,1
+1.4 the six requirement groups,1
+7.1 card dealing sequence,1
+7.2 chip animation,1
+7.3 win celebration,1
+7.4 turn timer (optional),1
+future scope (apart spec),1
+spec-lai-001: lint-as-instruction pattern,1
+spec-ingest-alembic-001: bootstrap alembic in knowledge-ingest,1
+implementation roadmap,1
+design document status,1
+10.1 consolidation destiny table (all 22 current agents),1
+post-r5 additions (not in original 22-agent baseline),1
+1.2 the boundary that makes this spec safe (the load-bearing idea),1
+req-lai-008 (event-driven),1
+req-lai-007 (ubiquitous),1
+req-lai-006 (state-driven),1
+req-lai-005 (ubiquitous),1
+req-lai-004 (ubiquitous),1
+req-lai-003 (state-driven),1
+req-lai-002 (ubiquitous),1
+req-lai-001 (event-driven),1
+5.5 version detection,1
+5.3 sarif propagation,1
+implemented apis,1
+req-2: add role profiles to workflow.yaml,1
+req-gate-009 (event-driven),1
+req-gate-010 (ubiquitous),1
+req-gate-011 (event-driven),1
+4.4 performance requirements,1
+spec-team-001: agent teams dynamic generation architecture,1
+req-1: remove static team agent definitions,1
+req-3: dynamic team spawning in team/run.md,1
+5.2 metadata propagation,1
+req-4: update documentation,1
+req-5: template synchronization,1
+dynamic team generation architecture,1
+role profile schema,1
+spec-ingest-login-wall-detect-001: anonymous-crawl login-wall detection at ingest,1
+incident summary (2026-05-06),1
+req-gate-008 (ubiquitous),1
+req-gate-007 (state-driven),1
+req-gate-006 (state-driven),1
+req-gate-005 (ubiquitous),1
+req-gate-004 (ubiquitous),1
+req-gate-003 (ubiquitous),1
+req-gate-002 (ubiquitous),1
+req-gate-001 (event-driven),1
+spec-gate-001: deterministic quality gate,1
+get /api/widget/orders/:ordercode,1
+post /api/widget/orders,1
+get /api/widget/products/:productkey/init,1
+post /api/widget/quote,1
+5. api endpoints,1
+4. db schema,1
+new services,1
+db tables added,1
+why this slipped past existing safeguards,1
+retrieval-side gap,1
+reliability,1
+req-cov001-009 (event-driven),1
+5.1 rule metadata data model (imp-v3u-004),1
+spec-util-002: ast-grep integration hardening + suppression policy + 5-language rule seeding,1
+context note,1
+audit output,1
+templates (minor or no changes expected),1
+r5: audit test [ubiq],1
+r4: thin command pattern documentation [opt],1
+r3: skill invocation pattern [ubiq],1
+r2: frontmatter consistency [ubiq],1
+r1: command loc audit [ubiq],1
+spec-thin-cmds-001: verify and optimize slash commands,1
+req-cov001-012 (unwanted),1
+req-cov001-011 (unwanted),1
+req-cov001-010 (optional),1
+req-cov001-008 (event-driven),1
+spec-onboard-cards-001: 3-stage card onboarding + multi-mode pinterest bootstrap for telegram fashion bot,1
+req-cov001-007 (ubiquitous),1
+req-cov001-006 (ubiquitous),1
+req-cov001-005 (ubiquitous),1
+req-cov001-004 (ubiquitous),1
+req-cov001-003 (ubiquitous),1
+req-cov001-002 (ubiquitous),1
+req-cov001-001 (ubiquitous),1
+spec-v3r3-cov-001: mobile native coverage,1
+4.3 parallel execution pattern,1
+cross-spec amendments,1
+taste profile seeding (req-onboard-seed-*),1
+pininput is a tagged union:,1
+pinterest bootstrap (req-onboard-pinterest-*),1
+affected modules in kikoai/ai (informative),1
+7.6 test coverage,1
+1.2 target platform,1
+3. constitution alignment,1
+"phase 2: query coverage expansion (req-004, req-005)",1
+req-004: professor/faculty query coverage (medium),1
+req-005: international student query coverage (medium),1
+req-006: response post-processing hardening (medium),1
+1.4 the failure-direction principle (which way the soft control errs),1
+3. technical approach,1
+"phase 1: reranker overhaul (req-001, req-002, req-003)",1
+phase 3: response hardening (req-006),1
+req-002: adaptive relevance threshold (high),1
+4. dependencies,1
+5. success metrics,1
+"1.2 what ""a live cut"" means here (reusing dedup-014, not inventing a detector)",1
+7. implementation order,1
+8. validation plan,1
+9. implementation notes (as-implemented),1
+req-003: korean reranker model evaluation (high),1
+req-001: reranker score normalization fix (critical),1
+requirements status,1
+req-1: partner api key model and lifecycle,1
+non-goals / exclusions (what not to build),1
+validation,1
+scope (proposed),1
+spec-api-001: partner api,1
+v0.2.0 (2026-04-11),1
+v0.1.0 (2026-04-10),1
+1.5 the two-density separation (airplay vs acquisition),1
+problem summary,1
+req-2: partner api authentication and authorization,1
+req-3: openai-compatible chat completions with rag,1
+req-4: knowledge append and listing,1
+req-5: feedback integration,1
+req-6: admin integrations management,1
+spec: rag reranker strategy overhaul & query coverage enhancement,1
+completed: 2026-02-26,1
+implementation details,1
+4. requirements (ears),1
+ai components architecture,1
+5. settings,1
+6. technical design,1
+7. traceability,1
+8. implementation notes,1
+4. community placeholder,1
+status summary,1
+payment integration details,1
+5.1 in scope,1
+quality & safety,1
+known constraints,1
+files modified/created,1
+testing status,1
+5. new file: `brain/llm_counter.py`,1
+7. security notes,1
+5.2 out of scope,1
+5. scope,1
+deferred items,1
+phase: 2 (ai + tournament),1
+3. non-goals / exclusions,1
+5. acceptance criteria,1
+6. file layout,1
+7. test strategy,1
+spec-v3r2-orc-003: effort-level calibration matrix for 17 agents,1
+spec-ai-002: preflop decision engine,1
+"dependencies: spec-ai-001, spec-engine-004",1
+4.2 revenuecat payments,1
+r6: re-raise sizing,1
+r7: positionawareness interpolation,1
+r8: stack/tournament adjustments,1
+r9: global clamp,1
+spec-mobile-006: ai features + revenuecat payments,1
+4.1 ai features,1
+13. dependencies & relationships,1
+11. non-goals (explicit),1
+10. scope,1
+d. acceptance criteria,1
+task 2 (p2): fix audience keyword classification,1
+staff/admin topics (korean) - spec-rag-quality-014 ears-u-001,1
+"c.2 consumer is agent prose, not go runtime",1
+c.3 optional prmerger connection (deferred scope candidate),1
+c.4 gitflow per-branch-type override (deferred scope candidate),1
+c.5 edge cases,1
+e. exclusions (what not to build),1
+c. design considerations and risks,1
+e.1 out of scope,1
+spec-ui-003: player seats & action panel,1
+"dependencies: spec-ui-001, spec-ui-002",1
+r1: player seat component,1
+r2: seat layout,1
+task 1 (p1): expand regulation_keywords,1
+c.1.1 why all 3 lifecycle rows are widened (not just the sync row),1
+b.5 template neutrality,1
+1.4 what this spec owns vs composes vs references (boundary discipline),1
+a.2 verified ground-truth (read against current `main` working tree),1
+phase 3: answer relevancy (priority: p2),1
+completed features (2026-02-18),1
+known issues,1
+ms-4: ci matrix (phase 1),1
+9. exclusions (what not to build in this spec),1
+a.1 problem statement,1
+a.3 relationship to the prepush dead-config line,1
+b.4 frozen rule reconciliation,1
+a.4 in-scope module boundary,1
+b. requirements (gears),1
+b.1 config schema,1
+b.2 validation,1
+b.3 template / agent honoring,1
+"task 3 (p3, optional): low-relevance retrieval fallback",1
+ears-e-003: regression prevention,1
+r3: action panel,1
+r4: raise slider,1
+9. risks,1
+eval usage,1
+4.4 scan output format,1
+4.1 ubiquitous requirements,1
+spec-v3r3-project-harness-001: project harness activation,1
+11. design decisions needing the orchestrator's ruling,1
+10. out-of-scope / future roadmap,1
+6. requirements (ears),1
+r5: action panel disabling,1
+spec-glm-001: glm compatibility automation,1
+req-1: auto-inject compatibility env vars in glm modes,1
+req-2: auto-remove compatibility env vars on cc mode,1
+req-3: add glm-4.5 to supported model defaults,1
+req-4: tests pass,1
+1.3 the six requirement groups,1
+insecure random,1
+hardcoded secrets,1
+xss,1
+sql injection,1
+4.3 owasp default rules,1
+4.2 supported languages,1
+4.2 event-driven requirements,1
+4.3 state-driven requirements,1
+module 5: language support,1
+4.4 unwanted behavior requirements,1
+4.5 optional requirements,1
+5. acceptance criteria summary,1
+spec-rag-quality-014: rag query classification bottleneck fix,1
+failing queries,1
+ears-u-001: self-rag keyword coverage,1
+spec-hook-003: security & scanning,1
+r6: eliminated players,1
+8. non-goals,1
+spec-hook-001: compiled hook system,1
+"module 3: contract (hook execution contract, adr-012)",1
+agent training materials,1
+7. traceability & mapping,1
+requirements to deliverables,1
+8. glossary & definitions,1
+9. references & links,1
+internal references,1
+external references,1
+supersede footprint (req-aa2-017),1
+integration success,1
+cross-cutting,1
+5. references,1
+management endpoints,1
+4. traceability matrix,1
+3.4 security considerations,1
+3.3 technology stack,1
+performance success,1
+quality success,1
+purpose,1
+1.5 the allow-list executor is the primary safety boundary (group sx),1
+parameters,1
+execution,1
+notes,1
+"1.8 the creative autonomy principle (inherited, cross-cutting)",1
+4.4 workflow distribution (15+ toon+md pairs),1
+1.7 what this spec owns vs. references (boundary discipline),1
+4.5 auto-nesting rules,1
+functional success,1
+4.6 builder agent training specifications,1
+5. constraints & boundaries,1
+technical constraints,1
+operational constraints,1
+scope boundaries,1
+6. success criteria,1
+3.2 firestore collections structure,1
+3.1 system components,1
+3. architecture overview,1
+ci-guard,1
+"implementation notes (sync-time, 2026-04-22)",1
+v0.1.0 (2026-04-21),1
+achtergrond,1
+buiten scope (what not to build),1
+exhaustieve scan,1
+per-verb motivatie en reductie,1
+documentatie-sync,1
+2.3 state-driven requirements (if condition then action),1
+smoke-test (deploy-time),1
+permanente monitoring (vervangt de 24u-window),1
+succescriteria (samenvatting),1
+spec-util-005: walksourcefiles incremental scan,1
+spec-webrtc-001: webrtc-lite hybrid server,1
+1.1 context,1
+spec-sec-024: docker-socket-proxy compliance-audit (portal-api + runtime-api),1
+req-003: integration with phase 2.8a,1
+req-002: conditional activation,1
+req-001: playwright/claude-in-chrome mcp integration,1
+playwright active testing,1
+edge cases (summarized; full behavior in acceptance.md),1
+1.3 assumptions,1
+load-bearing premise (no read-path change required),1
+2. system requirements (ears format),1
+problem (why),1
+"pagination, validation, errors, precision",1
+versioning and document,1
+openapi v3.1,1
+error model,1
+pagination contract,1
+read endpoints,1
+2.2 event-driven requirements (when event then response),1
+phases,1
+workflow: {descriptive name},1
+4.1 sessionstart handler,1
+3. analysis,1
+req-001: consistent model usage (ubiquitous),1
+req-002: no silent fallback (unwanted behavior),1
+req-003: informative error handling (event-driven),1
+req-004: dimension validation (state-driven),1
+req-005: backward compatibility (optional),1
+specs-001: error handling strategy,1
+specs-002: embeddingfunctionwrapper default model,1
+using paraphrase-multilingual-minilm-l12-v2 (384 dims) for compatibility,1
+try to get from config,1
+specs-003: dimension mismatch detection (optional enhancement),1
+generate test embedding,1
+1.3 nickname,1
+1.2 daily limit,1
+this would require collection metadata access,1
+impact,1
+fallback to multilingual model if config is unavailable,1
+4.3 toon+md workflow pair pattern,1
+4.3 sentinel errors,1
+4.2 pretooluse handler,1
+4.3 posttooluse handler,1
+4.4 sessionend handler,1
+4.5 stop handler,1
+4.6 precompact handler,1
+4.2 data structures,1
+4.4 settings.json integration,1
+spec-embed-001: embedding function consistency fix,1
+4.5 exit code semantics,1
+4.6 file-to-python replacement mapping,1
+4.7 performance requirements,1
+5.2 adr references,1
+5.3 issue resolution mapping,1
+finished.emit(process_list),1
+implementation depends on chromadb api support,1
+changes implemented,1
+1.1 country selection,1
+a.1 the defect (issue #1064),1
+fr-5: missing adb-bypass skill.md creation,1
+fr-6: auto-nesting infrastructure,1
+fr-7: builder agent training,1
+nfr-1: toon v4.0 specification compliance,1
+nfr-2: backwards compatibility,1
+nfr-3: scalability,1
+1.9 fixed engineering rails (the only hard constraints),1
+1. onboarding,1
+nfr-4: documentation quality,1
+nfr-5: code quality,1
+nfr-6: naming consistency,1
+system architecture,1
+4.1 directory hierarchy,1
+4.2 skill.md template with workflows section,1
+a.2 root cause (confirmed via git archaeology + live tree),1
+fr-4: skill.md enhancement,1
+fr-3: toon+md workflow pairs,1
+a.3 why the other out-of-scope sections survive,1
+"a.4 scope discipline (regression fix, not redesign)",1
+fr-2: skill structure standardization,1
+b.1 primary isolation requirement,1
+b.2 no-regression of the save-wiring feature,1
+b.3 cross-caller safety,1
+b.4 verification surface,1
+fr-1: directory structure organization,1
+functional requirements,1
+spec-v3r6-session-id-attribution-repair-001,1
+project constraints,1
+1. environment & context,1
+spec-adb-ecosystem-001: unified adb workflow ecosystem restructuring,1
+spec-v3r6-orch-interrupt-ledger-001,1
+phase 2: context relevance (priority: p1),1
+phase 1: citation enhancement (priority: p0),1
+req-003: answer relevancy enhancement,1
+estimated effort: 3-4 days (excluding a/b evaluation runtime),1
+req-005: default behavior preserved,1
+req-004: fast network error recovery,1
+req-003: rate-limit aware delays,1
+gate criteria (phase 2 -> phase 3),1
+acceptance criteria (phase 3),1
+risk assessment (phase 3),1
+architecture fit,1
+r3.6 -- monitoring dashboard,1
+dependency: spec-evidence-001,1
+what is explicitly not in scope,1
+summary timeline,1
+spec-cc2122-hook-001: claude code v2.1.119-121 hook feature integration,1
+status: completed,1
+req-cc2122-hook-001-001,1
+new code,1
+r3.5 -- a/b evaluation (depends on spec-evidence-001),1
+gate criteria (phase 0 -> phase 1),1
+r2.4 -- backfill for existing episodes,1
+risk assessment (phase 1),1
+estimated effort: 3-5 days (includes manual review),1
+phase 2 -- near-duplicate detection (after phase 1 passes),1
+r2.1 -- semhash integration at ingest time,1
+r2.2 -- source cluster id on episodes,1
+r2.3 -- distinct source count computation,1
+acceptance criteria (phase 2),1
+r3.4 -- shadow scoring,1
+risk assessment (phase 2),1
+estimated effort: 2-3 days,1
+phase 3 -- corroboration boost with safeguards (after phase 2),1
+r3.1 -- capped corroboration boost formula,1
+r3.2 -- minimum kb size threshold,1
+r3.3 -- feature flag,1
+req-cc2122-hook-001-002,1
+req-002: no-retry for permanent errors,1
+req-001: error classification function,1
+search request enrichment (req-vision-search-*),1
+spec-mem-scope-001: memory scope architecture,1
+spec-vision-unify-001: unify telegram vision schema with kikoai/app web vision,1
+schema unification (req-vision-unify-*),1
+phase 1: data collection (2 days),1
+1.4 fixed engineering/safety rails (the only hard constraints),1
+state plumbing (req-vision-state-*),1
+weak-vision re-evaluation (req-vision-weakvision-*),1
+issue: all errors use identical retry strategy,1
+backwards compatibility (req-vision-compat-*),1
+observability (req-vision-obsv-*),1
+spec-logging-extract-001: extract `setup_logging()` + `requestcontextmiddleware` naar `klai-libs/log-utils`,1
+spec-core-001: foundation methodologies,1
+"spec-infra-005: stateful service persistence, backup, and observability hardening",1
+v0.7.0 (2026-04-22),1
+4.2 out of scope (explicitly deferred),1
+"req-cci-010 (hardcoding-prevention conformance, ubiquitous)",1
+spec-v3r6-cli-config-integrity-001,1
+14. out-of-scope / future spec roadmap,1
+12. non-functional requirements,1
+"11. production-and-toolchain note (recommendation, not a hard rail)",1
+local-generation infrastructure note,1
+1.6 fixed engineering/safety rails (the only hard constraints),1
+1.2 the honest capability ceiling (the dossier is decisive),1
+req-cc2122-hook-001-008,1
+req-cc2122-hook-001-007,1
+req-cc2122-hook-001-006,1
+req-cc2122-hook-001-005,1
+req-cc2122-hook-001-004,1
+req-cc2122-hook-001-003,1
+9. decisions needing the orchestrator's ruling,1
+spec-stability-005: smart retry strategy,1
+acceptance criteria (phase 1),1
+r1.2 -- er quality metrics,1
+v0.5.0 (2026-04-22),1
+4.1 out of scope,1
+3. requirements (ears),1
+a. pre-existing state survey (req-wtl-000),1
+b. decision matrix (req-wtl-001 to req-wtl-005),1
+"c. detection logic (req-wtl-006, req-wtl-009)",1
+"d. safety and invariants (req-wtl-007, req-wtl-008, req-wtl-010 to req-wtl-013)",1
+4. acceptance criteria summary,1
+5. hard constraints,1
+req-005: evaluator intervention modes,1
+spec-orch-001: orchestration pattern enhancement,1
+changes,1
+spec-ui-001: project setup & layout,1
+priority: p0 (foundation),1
+dependencies: spec-engine-007,1
+r1: project scaffold,1
+spec-v3r6-worktree-team-launch-001: worktree `--team` contextual session launch,1
+req-004: mode-specific deployment,1
+r1.1 -- er validation protocol,1
+5. non-functional requirements,1
+error classification behavior,1
+req-pipeline-001 (ubiquitous),1
+req-pipeline-002 (event-driven),1
+req-pipeline-003 (unwanted behavior),1
+req-pipeline-004 (state-driven),1
+req-pipeline-005 (optional),1
+7. state schema changes,1
+req-003: phase 2.8a/2.8b split,1
+8. files to modify,1
+completed changes,1
+13. implementation notes (sync phase),1
+evaluator-active agent & sprint contract,1
+req-001: evaluator-active agent definition,1
+req-002: phase 2.0 sprint contract negotiation,1
+r2: responsive layout shell,1
+r3: layout zones,1
+r4: theme system,1
+r0.1 -- source document id on episodes,1
+performance considerations,1
+spec-sec-003: volledige rls coverage voor multi-tenant isolatie,1
+background / motivation,1
+req-5: documentatie-update,1
+spec-evidence-003: corroboration scoring for knowledge graph retrieval,1
+phase 0 -- data collection (actionable now),1
+r0.2 -- episode count observability,1
+r5: performance targets,1
+"[derive(debug, partialeq)]",1
+r0.3 -- metadata passthrough for source_document_id,1
+acceptance criteria (phase 0),1
+risk assessment (phase 0),1
+estimated effort: 1-2 days,1
+phase 1 -- entity resolution validation (actionable when voys data is loaded),1
+read-only access pattern,1
+updated retry decision,1
+grafana dashboard organization,1
+data retention,1
+event naming convention,1
+r8: dashboard provisioning,1
+app/services/events.py,1
+r7: event emission implementation,1
+r6: system health dashboard,1
+r5: product metrics dashboard,1
+r4: business metrics dashboard,1
+r3: grafana data source configuration,1
+r2: event emission from portal backend,1
+r1: events table schema,1
+spec-grafana-metrics: grafana product & business metrics dashboards,1
+dependency ordering & parallelism,1
+doc sync,1
+v0.6.0 (2026-04-22),1
+v0.4.0 (2026-04-21),1
+req-002: context relevance improvement,1
+rollout,1
+v0.1.1 (2025-10-28),1
+v0.1.0 (2025-10-24),1
+v0.0.1 (2025-10-24),1
+spec-rag-personal-scope-001: server-side enforcement of persoonlijk-kb narrowing,1
+test plan,1
+implementation references,1
+spec-test-orc-like-001: agent roster consolidation (ac-02 fixture),1
+r2: hand detail view,1
+spec-cc297-001: claude code 2.1.97 feature adoption,1
+req-1: userpromptsubmit session title (priority: high),1
+req-2: statusline refreshinterval (priority: high),1
+req-3: statusline worktree segment (priority: high),1
+req-4: minimum version documentation (priority: medium),1
+go source (implementation),1
+v0.1.2 (2025-10-29),1
+expected outcomes,1
+drops every file whose count is 0. pass predicate: the piped command prints nothing,1
+collection-queue worker,1
+target existence guards:,1
+(a) corrected token present in the template source (not a non-existent embedded.go):,1
+no internal spec id / commit sha / internal date introduced into edited template files:,1
+expected: no output (no introduced spec-id tokens),1
+ci neutrality gate passes (the canonical guard):,1
+live-quote poller,1
+backfill worker,1
+related specifications,1
+enqueue and cadence,1
+exactly-once persistence and pacing,1
+lifecycle,1
+spec-tool-001: ast-grep & performance ranking integration,1
+r3: player statistics,1
+tag,1
+r1: hand history list,1
+documentation (templates),1
+estimation,1
+cost & feature flag (req-critique-cost-*),1
+`critiquedelta` (refinement description),1
+evaluator node (req-critique-eval-*),1
+retry loop (req-critique-retry-*),1
+methodology,1
+empty-result fast-path (req-critique-empty-*),1
+loop safety (req-critique-loop-safety-*),1
+observability (req-critique-obsv-*),1
+spec-trading-005: testnet environment support,1
+backwards compatibility (req-critique-compat-*),1
+out-of-scope (req-critique-out-of-scope-*),1
+spec-rag-quality-006: citation & context relevance enhancement,1
+current state (2026-02-17 evaluation),1
+root cause analysis,1
+req-001: citation quality enhancement,1
+`critiquescore` (evaluator output contract),1
+spec-polish-002: hand history & stats,1
+spec-agentic-critique-001: self-critique loop for telegram bot search pipeline,1
+danger zones,1
+"dependencies: spec-polish-001, spec-ui-004",1
+high fan-in functions,1
+mx tag targets,1
+mock client for testnet,1
+mode selector,1
+di container modification,1
+mockupbitclient,1
+service interface,1
+testnetconfig,1
+mockbalance,1
+tradingmode enum,1
+domain models,1
+desired state,1
+correct paths present at the two referrer sites (deployed):,1
+`grep -rc` prints one `<file>:<count>` line per file; piping through `grep -v ':0$'`,1
+v0.3.0 (2026-04-21),1
+"6 (`.moai/planning/feature-backlog-2026-06-23.md`): ""completely redesign the website",1
+req-def007-008 (unwanted),1
+req-def007-009 (unwanted),1
+spec-sec-internal-001: internal-secret surface hardening,1
+v0.4.0 (2026-04-28) -- implemented,1
+v0.3.0 (2026-04-24),1
+req-1: constant-time internal-token comparison everywhere,1
+req-2: flushall replacement with targeted delete,1
+req-def007-006 (event-driven),1
+4.4 data structures,1
+req-3: bff proxy header-injection blocklist,1
+"req-4: response-body sanitization utility (shared library, service-wide)",1
+req-5: rate-limit fail-mode configuration,1
+req-6: ast-grep regression rule,1
+req-7: dependency on spec-sec-005,1
+req-def007-007 (state-driven),1
+req-def007-005 (event-driven),1
+wrong paths fully eliminated across deployed + template rules trees.,1
+upgrade playbook integration,1
+mount correctness (pre-merge guard),1
+backup coverage,1
+healthcheck,1
+post-deploy smoke test,1
+alerting on absence,1
+retention policies (new in v0.2.0),1
+implementation plan (phased),1
+req-def007-004 (ubiquitous),1
+rollback plan,1
+spec-v3r3-def-007: convention compliance sweep,1
+"1.2 what ""redesign"" means here (and what it does not)",1
+req-def007-001 (ubiquitous),1
+req-def007-002 (ubiquitous),1
+req-def007-003 (ubiquitous),1
+req-8: no upstream response body echoed to a user-facing response,1
+req-9: fail-closed startup on empty outbound secrets,1
+req-10: sanitize error-body persisted columns,1
+prose-rewrite guard: the line must not retain the 'see skill:' label (target is a reference file):,1
+expected: unchanged from pre-edit baseline (6 distinct tool rows intact),1
+prohibition phrasing present:,1
+r4: stats display,1
+inverted phrasing removed:,1
+tail meaning preserved:,1
+expected: 1,1
+expected: 0 (the 'skill:' label was removed in the prose rewrite),1
+/rag-quality command,1
+(note: 'see skill:' may legitimately appear elsewhere in this file for real skills;,1
+target existence guard:,1
+new reference points at the real skill.md handoff marker (both copies):,1
+expected: >=1 for both files,1
+"prose-rewrite guard: the new text references the bold marker by its correct label,",1
+target existence guard (the bold marker literal exists in the skill at l97):,1
+the 6 correct sibling tools unchanged (regression guard):,1
+r5: deterministic replay,1
+live names present in both copies:,1
+r6: action log,1
+spec-hook-002: code quality automation,1
+module 5: cross-platform compatibility,1
+inverted names fully removed in both copies:,1
+quick start,1
+execute evaluation...,1
+advanced,1
+targeting,1
+mode selection,1
+!/usr/bin/env python3,1
+execution flow,1
+4.2 language support matrix,1
+usage,1
+4.3 skip patterns,1
+what not to build (exclusions / not in scope),1
+1.3 the format contract (the operator's locked decision),1
+v0.2.0 (2026-04-22),1
+"req-tmd-008 (state-driven, mandatory)",1
+"req-tmd-002 (ubiquitous, mandatory)",1
+"req-tmd-003 (ubiquitous, mandatory)",1
+"req-tmd-004 (ubiquitous, mandatory)",1
+"req-tmd-005 (event-driven, mandatory)",1
+"req-tmd-006 (unwanted behavior, mandatory)",1
+"req-tmd-007 (unwanted behavior, mandatory)",1
+"req-tmd-009 (state-driven, mandatory)",1
+f. cors,1
+"req-tmd-010 (event-driven, l46 attribution discipline)",1
+"req-tmd-011 (optional, may)",1
+verified evidence index (all confirmed against head `0ef553617`),1
+b. backend config + prisma + supabase,1
+c. local supabase cli stack,1
+d. openapi client,1
+"req-tmd-001 (ubiquitous, mandatory)",1
+[remove],1
+implementation outline,1
+spec-sec-portal-rls-001: rls coverage voor `portal_join_requests` + `portal_org_allowed_domains`,1
+12. traceability,1
+9. open questions,1
+8. assumptions,1
+6. non-functional requirements (nfr-jb),1
+"1.3 why the replacement is a client-swap, not a redesign",1
+1.2 what this spec changes,1
+1.1 what exists today (the grounded footprint),1
+traceability (@tag),1
+technical risks & mitigations,1
+type safety specifications,1
+implementation specifications,1
+architecture changes,1
+v0.0.3 (2025-10-29),1
+e. frontend env injection (web + mobile),1
+g. health endpoint,1
+a.4 what this spec is not,1
+nfr-hal-01: data transfer latency,1
+fr-hal-04: hvg communication protocols,1
+fr-hal-05: command queuing with timeout and retry,1
+fr-hal-06: real-time status callback and alarm events,1
+fr-hal-07: aec interface,1
+fr-hal-08: table and collimator position feedback,1
+fr-hal-09: dma ring buffer management,1
+nfr-hal-02: hvg command response latency,1
+i. ci / eas skeleton,1
+nfr-hal-03: mockability,1
+nfr-hal-04: iec 62304 traceability,1
+nfr-hal-05: thread safety,1
+nfr-hal-06: error isolation,1
+4.1 directory structure,1
+4.2 standard interface definitions,1
+fr-hal-03: plugin architecture for device drivers,1
+fr-hal-02: vendor hvg sdk standard interface,1
+fr-hal-01: vendor detector sdk integration interface,1
+2.3 architectural assumptions,1
+2.2 regulatory assumptions,1
+1.3 scope boundaries,1
+1.2 deployment context,1
+1.1 product context,1
+spec-hal-001: hnvue hardware abstraction layer,1
+"implementation notes (v0.3.0, 2026-06-02)",1
+j. cors for auth,1
+h. local gotrue / config,1
+c. protected route `get /me`,1
+phase 3,1
+2.2 phase 2 (out of scope),1
+spec-pinch-001: pinch mvp,1
+d1. prisma 7 vs prisma 6.x,1
+v0.0.4 (2025-10-29),1
+v0.0.5 (2025-10-29),1
+v0.0.6 (2025-10-29),1
+existing data models referenced,1
+modify (existing files),1
+delete (5 review workflows),1
+"preserve (unchanged, audit-only)",1
+6. references,1
+"spec-lms-006: lms gamification system with xp, streaks, badges, and leaderboards",1
+existing system context,1
+existing utilities referenced,1
+v0.1.0 (2025-10-29) - implementation complete,1
+existing ui patterns referenced,1
+xp system,1
+streak system,1
+badge system,1
+leaderboard,1
+level system,1
+5. affected files,1
+3. non-goals,1
+1.3 impact,1
+1.2 why now,1
+ci/cd fast track for single-developer workflow (path-filter + review bot consolidation),1
+req-003: iterative improvement workflow,1
+req-002: frontend anti-ai-slop criteria,1
+req-001: evaluator profile directory,1
+evaluator prompt library,1
+implementation deviations from spec,1
+s-16: admin dashboard integration,1
+s-15: parent dashboard integration,1
+s-14: teacher dashboard integration,1
+s-13: student dashboard integration,1
+dashboard integration points,1
+s-12: lmsadoptionmetrics,1
+admin dashboard component,1
+dashboard integration,1
+admin badge management,1
+new prisma models,1
+spec-polish-003: ai tuning & settings ui,1
+v0.1.1 (2025-10-29) - execution order refinement,1
+v0.1.2 (2025-10-29) - race condition fix,1
+spec-fix-column-pin-001: fix column freeze state leakage across tabs,1
+special note: security-critical area,1
+already done (pr #313),1
+spec-sec-edge-csp-001: site-wide csp hardening + edge-rate-limit + permissive cors fix,1
+r7: pre-game setup screen,1
+r6: per-player ai assignment,1
+r5: settings persistence,1
+r4: game options,1
+r3: tournament settings,1
+r2: fine-tune panel (tier 2),1
+r1: ai preset selector (tier 1),1
+"dependencies: spec-ai-001, spec-ui-001, spec-polish-001",1
+why spec-001 was incomplete,1
+new relations on student model,1
+req-lsp-flaky-002-004,1
+req-lsp-flaky-002-003,1
+req-lsp-flaky-002-002,1
+req-lsp-flaky-002-001,1
+spec-lsp-flaky-002: lsp launcher etxtbsy eager initialization hotfix,1
+deviations from plan,1
+files modified (11),1
+new prisma models and enums (5),1
+new files created (17),1
+implementation date,1
+trigger flow,1
+level thresholds,1
+xp configuration constants,1
+enum extension,1
+4.2.1 hvg standard interface (protobuf),1
+4.2.2 detector integration interface (protobuf),1
+4.3 c++ driver interface specifications,1
+3.2 out of scope (req-gm-005 dogfooding scope guard),1
+req-gm-004 (state-driven),1
+req-gm-007 (ubiquitous),1
+req-gm-008 (event-driven),1
+req-gm-009 (state-driven),1
+3.1 out of scope (req-gm-001 scope guard),1
+3.1.1 out of scope,1
+3.2.1 out of scope,1
+philosophy tension (explicit),1
+3.3 out of scope (req-gm-009 backward-compatibility scope guard),1
+4. non-goals (spec-wide),1
+5. open questions (resolved at run-phase entry),1
+6. stakeholders + impact,1
+7. acceptance criteria,1
+8. risks + mitigations,1
+req-gm-003 (event-driven),1
+req-gm-002 (event-driven),1
+req-gm-001 (ubiquitous),1
+2.5 references (industry + blueprint),1
+2.4 wave 6 position + dependency,1
+2.3 cross-cutting surface,1
+2.2 distribution audit (pre-flight grep),1
+"read route (`/v1`), pagination, and openapi parity",1
+materialisation and recompute on the collector tick,1
+"edge cases (incomplete history, gaps, in-progress cycle)",1
+normalization (both baselines),1
+halving cycles and the x-axis,1
+"source, price basis, and no-scrape boundary",1
+read route,1
+materialisation and refresh,1
+per-point quantities,1
+halving cycles,1
+9. implementation approach (pointer),1
+10. cross-references,1
+e.0 out of scope items (canonical bullet list for spec-lint),1
+spec-sec-imap-001: imap listener dkim/spf/arc enforcement,1
+a.2 the omission (verified by direct comparison),1
+a.1 what spec-simplicity-ladder-001 shipped (the baseline),1
+conclusion,1
+enhancement: url validation (2026-03-01),1
+verification results,1
+req-2: improve completeness,1
+req-1: reduce hallucinations,1
+description,1
+spec-rag-q-001: prevent hallucination in rag responses,1
+req-5: no tenant lookup on unauthenticated mail,1
+req-4: structured logging for every rejection,1
+req-3: arc validation for legitimately forwarded mail,1
+req-2: spf alignment with from domain,1
+req-1: dkim=pass enforcement aligned to from domain,1
+worktrees,1
+slice a: domain model + prisma alignment,1
+"findings: b-6, b-7, b-8, c-11",1
+sub-pakket c: identity-assertion uitbreiding + remainders (4 findings),1
+"findings: b-2, b-5, b-9, b-10",1
+"findings: a-9, c-3, c-4, c-5, c-6, c-7, c-8",1
+sub-pakket a: cross-org markers + scribe org_id (5 findings),1
+"req-tmc-007 (optional, may)",1
+"req-tmc-006 (event-driven, l46 attribution discipline)",1
+"req-tmc-005 (state-driven, mandatory)",1
+"req-tmc-004 (unwanted behavior, mandatory)",1
+"req-tmc-003 (state-driven, mandatory)",1
+"req-tmc-002 (unwanted behavior, mandatory)",1
+"req-tmc-001 (ubiquitous, mandatory)",1
+slice c: themes/default + apps/web integration,1
+slice b: render pipeline + layoutcontext,1
+"domain model (what, not how)",1
+brownfield anchors (delta map),1
+4.3.1 igenerator interface,1
+new: `enrichment_tasks.py` -- procrastinate task definitions,1
+d6: one combined llm call per chunk with structured json output,1
+d7: batch llm calls with semaphore,1
+d8: collection migration for named vectors,1
+changes to `knowledge-ingest`,1
+new: `enrichment.py` -- llm enrichment service,1
+knowledge_ingest/enrichment.py,1
+knowledge_ingest/enrichment_tasks.py,1
+environment & context,1
+same signature,1
+new: `org_config.py` -- per-org configuration,1
+knowledge_ingest/org_config.py,1
+updated: `config.py` -- new settings,1
+add to settings:,1
+updated: `ingest.py` -- enqueue procrastinate task,1
+"d5: per-org enrichment config in postgresql, not env vars",1
+"d4: enrichment via procrastinate task queue, not asyncio.create_task",1
+d3: dual-index fusion with named vectors (qdrant),1
+d2: contextual prefix is prepended to chunk text before embedding,1
+"d1: enrichment runs through internal litellm proxy, not direct api",1
+what this spec builds,1
+what exists today,1
+spec-kb-005: contextual retrieval and hype enrichment,1
+4.9 packaging and distribution,1
+4.8 error codes,1
+4.7 performance constraints summary,1
+4.6 dma ring buffer specification,1
+4.5 command queue specification,1
+4.4 devicemanager lifecycle,1
+4.3.4 additional interface sketches,1
+4.3.3 plugin abi contract,1
+4.3.2 idetector interface,1
+after existing upsert (raw vectors already in qdrant),1
+updated: `qdrant_store.py` -- support named vectors and enriched upserts,1
+updated: `retrieve.py` -- dual-index fusion retrieval,1
+1.4 the promotion pipeline (the kp idea),1
+6. constitution alignment,1
+5. edge cases,1
+3.2 future work (referenced but not in this spec),1
+3. out of scope (exclusions),1
+1.5 brownfield state inventory,1
+1.4 backward-compat strategy (d1),1
+1.3 disposition matrix (v2 audit applied 2026-05-22),1
+1.1 mission statement,1
+10. design decisions (resolved by the orchestrator),1
+7. user-provisioned prerequisites & tunable config (the real user must provide / decide),1
+1.8 fixed engineering rails (the only hard constraints),1
+"1.7 the creative autonomy principle (inherited, cross-cutting)",1
+1.6 what this spec owns vs. references (boundary discipline),1
+1.5 the epistemic-status taxonomy (the it state machine),1
+1.3 the six source trust tiers (the tt idea),1
+new: `migrate_collection.py` -- collection migration script,1
+3. bootstrap mappings voor bestaande gitea-connectors:,1
+2. apply migration:,1
+1. verify sops:,1
+tenant-spoof fix (deel 2),1
+fail-closed (deel 1),1
+beslissing: document context first-2000-tokens scope bevestigd,1
+pitfall: procrastinate 2.x api-breuk,1
+wat werkte precies als spec beschreven,1
+implementation notes (sync 2026-03-26),1
+operational monitoring,1
+measuring retrieval quality improvement,1
+validation approach,1
+what is not in scope,1
+create new collection with named vectors,1
+s-11: childlearningactivity,1
+s-10: childlmsprogresscard,1
+parent dashboard components,1
+3.2.1 api documentation,1
+3.1.2 error handling,1
+3.1.3 logging system,1
+3.1.4 performance optimization,1
+3.1.5 security,1
+3.1.6 testing,1
+3.2 p1 requirements - short-term (important),1
+3.2.2 health check,1
+implementation phases (three prs),1
+3.2.3 containerization,1
+3.2.4 ci/cd,1
+3.3 p2 requirements - long-term (nice-to-have),1
+3.3.1 monitoring,1
+3.3.2 database integration,1
+4.1 file structure (target architecture),1
+3.1.1 architecture refactoring,1
+3.1 p0 requirements - immediate (critical),1
+2.3 implementation effort adjustments,1
+2.2 devops expert recommendations (expert-devops),1
+2.1 security expert findings (expert-security),1
+2. expert consultation results,1
+1.3 constraints,1
+1.2 current architecture analysis,1
+spec-improve-001: dashboard project comprehensive improvement,1
+...,1
+... runtime steps,1
+... build steps,1
+dockerfile,1
+after,1
+before,1
+after (async),1
+before (sync),1
+4.2 configuration schema,1
+environment variables,1
+external apis (if any),1
+code quality metrics,1
+current state analysis,1
+tag block,1
+spec-chunk-001: hwpx direct parser chunk enhancement,1
+10.9 completion summary,1
+10.8 recommendations for future work,1
+10.7 lessons learned,1
+10.6 quality gates (trust 5),1
+10.5 documentation status,1
+10.4 p0 requirements status,1
+bug #3: configuration validation,1
+bug #2: empty results handling,1
+bug #1: etf flows keyerror,1
+10.3 bug fixes applied,1
+10.2 new test files added (second run),1
+test statistics,1
+4.3 error response schema,1
+coverage achievement,1
+10.1 final results,1
+10. implementation notes (second run - coverage improvement),1
+9. approval,1
+8.2 cross-references,1
+8.1 tag references,1
+7.2 process risks,1
+7.1 technical risks,1
+7. risk assessment,1
+6.3 p2 items (long-term - optional),1
+6.2 p1 items (short-term - 6-8 hours),1
+6.1 p0 items (immediate - 15-20 hours),1
+6. priority matrix,1
+4.4 success response schema,1
+out of scope (explicit),1
+three-tier scan model,1
+target file,1
+req-hnc-005: regression prevention via go integration test (event-driven),1
+mx tag strategy,1
+cross-spec dependencies,1
+spec-v3r6-harness-namespace-cleanup-001,1
+req-hnc-001: template cleanliness invariant (ubiquitous),1
+req-hnc-002: local dev project cleanup (event-driven),1
+req-hnc-004: audit verification mechanism (event-driven),1
+req-hnc-006: no template modification in this spec (ubiquitous),1
+spec-ci-trivy-policy-001: industry-standard trivy cve scanning policy (three-tier: strict / warn / skip),1
+req-hnc-007: backup before cleanup (event-driven),1
+track decomposition (3 tracks),1
+b.1 in-scope axis,1
+b.2 explicit non-overlap with 3 existing specs,1
+b.3 explicit non-overlap with track 3 (d4),1
+req-sha-007 (byte-parity preservation) [must],1
+alembic migrations,1
+plan change flow,1
+seat enforcement flow,1
+zitadel action: jwt enrichment,1
+api endpoints,1
+fastapi dependencies,1
+database schema,1
+plan-to-products mapping,1
+r9 -- optional: product summary endpoint,1
+r8 -- ubiquitous: seat limit enforcement,1
+r7 -- state-driven: jwt product claims,1
+r6 -- event-driven: plan downgrade,1
+r5 -- event-driven: plan upgrade,1
+r4 -- unwanted behavior: plan ceiling enforcement,1
+r3 -- state-driven: product gate,1
+r2 -- event-driven: auto-assignment on invite,1
+r1 -- ubiquitous: plan-to-products mapping,1
+anti-pattern self-check for this spec,1
+d. exclusions (what not to build),1
+e. affected artifacts,1
+graceful degradation,1
+ms-4 acceptance criteria,1
+"ms-2: url navigation + history + devtools + sandbox (rg-wb-2, rg-wb-3, rg-wb-5)",1
+spec-rag-parent-child-001: parent-child chunking,1
+future scope,1
+env vars,1
+schema reference,1
+architecture snapshot,1
+spec-clarify-cards-001: inline-keyboard clarify cards (telegram weak-vision ux),1
+compatibility,1
+manager (multi-server coordinator),1
+capability negotiation,1
+lifecycle state machine,1
+document synchronization,1
+subprocess isolation,1
+configuration,1
+authoritative classification record (corrected 9-command matrix),1
+spec-lsp-core-002: multi-language lsp client core (powernap-based),1
+r7: bba routing,1
+r6: award_pot atomic move,1
+r5: pot distribution (showdown),1
+r4: uncalled bet return,1
+r3: side pot creation,1
+r2: collectbets(),1
+r1: 3-bucket chip accounting,1
+dependencies: spec-engine-001,1
+spec-engine-003: pot manager,1
+spec-ui-001: terminal ui framework,1
+the public page set,1
+cross-cutting constraints,1
+axis-a merit findings (grounded in the actual skill bodies),1
+supported chunk types,1
+technical assumptions,1
+s-09: classquizanalyticscontainer + classquizanalytics,1
+5.7 tests (2),1
+5.1 skills (5),1
+5.2 agents (1),1
+5.3 commands (2),1
+5.4 go cli (2),1
+5.5 output directory templates (2),1
+5.6 workflow integration patches (3),1
+5.8 documentation (deferred to `/moai sync`),1
+12. delta / brownfield impact map,1
+8. acceptance criteria,1
+9. definition of done,1
+10. dependencies and sequencing,1
+spec-lms-004: lms progress tracking and analytics,1
+existing models (no schema changes required),1
+existing components to build upon,1
+5. files to create / modify,1
+4.5 negative requirements (unwanted behavior),1
+4.4 constraints,1
+4.3 downstream integration,1
+4.2 artifact contracts,1
+4.1 workflow execution,1
+3. output directory layout,1
+2. phase structure,1
+1.2 cardinality,1
+1.1 workflow chain (post-shipping),1
+5.1 out of scope items,1
+5. out of scope,1
+4. binary acceptance criteria,1
+spec-v3r6-harness-learner-fix-001: moai-harness-learner subagent boundary fix,1
+17. traceability index,1
+16. roadmap / future spec candidates,1
+15. open questions / risks,1
+existing dashboard layouts,1
+existing architecture patterns,1
+student dashboard analytics,1
+req-lms-063: color coding consistency (ubiquitous),1
+s-08: atriskstudentsalert,1
+s-07: preclassengagementreport,1
+s-06: courseengagementoverviewcontainer + courseengagementoverview,1
+teacher dashboard components,1
+s-05: learningactivityheatmapcontainer + learningactivityheatmap,1
+s-04: quizperformancetrendcontainer + quizperformancetrend,1
+s-03: enrolledcoursesenhanced,1
+s-02: lmsprogressoverview,1
+student dashboard components,1
+s-01: lms analytics utility functions,1
+new utility module,1
+no new prisma models,1
+req-lms-065: no write operations from analytics (unwanted),1
+req-lms-064: no cross-role data leakage (unwanted),1
+req-lms-062: empty state handling (ubiquitous),1
+req-lms-050: student lms progress overview widget (event-driven),1
+req-lms-061: dashboard load performance (ubiquitous),1
+req-lms-060: school-wide lms adoption metrics (event-driven),1
+admin dashboard analytics (optional/lower priority),1
+req-lms-059: parent child learning activity feed (event-driven),1
+req-lms-058: parent child lms progress card (event-driven),1
+parent dashboard analytics,1
+req-lms-057: teacher class quiz analytics (event-driven),1
+req-lms-056: teacher at-risk students alert (event-driven),1
+req-lms-055: teacher pre-class engagement report (event-driven),1
+req-lms-054: teacher course engagement overview (event-driven),1
+teacher dashboard analytics,1
+req-lms-053: student learning activity heatmap (event-driven),1
+req-lms-052: student quiz performance trend chart (event-driven),1
+req-lms-051: student course progress detail (event-driven),1
+13. relationships to sibling specs,1
+2.1 new spec vs. a spec-radio-voice-002 amendment (decision + justification),1
+business assumptions,1
+spec-kb-image-002: shared `klai-libs/image-storage` package to eliminate image-pipeline code duplication across klai-connector and knowledge-ingest,1
+state design (req-state-*),1
+llm pattern (req-llm-*),1
+observability (req-obsv-*),1
+migration / rollout (req-migr-*),1
+backwards compatibility (req-compat-*),1
+environment variables (introduced by this spec),1
+why not a bigger refactor,1
+1.3 what this spec does not do,1
+klai-libs (new),1
+klai-connector (refactor),1
+klai-knowledge-ingest (refactor),1
+ci,1
+delta markers (brownfield),1
+[delta] klai-libs (new),1
+graph structure (req-agent-*),1
+spec-agent-001: langgraph agent migration for telegram fashion bot,1
+proposed extension,1
+current,1
+chunk_level_map extension,1
+proposed depth calculation,1
+hierarchy depth implementation,1
+proposed patterns for chunk_level_map extension,1
+chunk type detection patterns,1
+req-007: no llm dependency (unwanted behavior),1
+req-006: backward compatibility (unwanted behavior),1
+req-005: chunk count increase (event-driven),1
+req-004: hierarchy depth support (state-driven),1
+req-003: subsection type detection (optional),1
+req-002: section type detection (ubiquitous),1
+req-001: chapter type detection (ubiquitous),1
+constraint assumptions,1
+[delta] klai-connector,1
+[delta] klai-knowledge-ingest,1
+acceptance summary,1
+slskd web auth flow (v0.3),1
+"1.2 the three (four) components, in ranked build order",1
+activate persistent mode (called by moai orchestrator via bash tool),1
+workflow integration,1
+lifecycle api,1
+block output,1
+stop handler decision tree,1
+state file (`.moai/state/persistent-mode.json`),1
+req-persist-006 (event-driven),1
+req-persist-005 (event-driven),1
+req-persist-004 (state-driven),1
+req-persist-003 (state-driven),1
+req-persist-002 (state-driven),1
+req-persist-001 (state-driven),1
+7. non-goals,1
+phase skip logic,1
+`req-wag-001` (ubiquitous),1
+wizard state,1
+colour helpers (v0.3),1
+splash removal (v0.3),1
+5. implementation notes,1
+in scope (v0.3 amendment),1
+6. history,1
+4.2 out of scope,1
+4.1 in scope,1
+`req-wag-007` (unwanted behavior),1
+`req-wag-006` (optional feature),1
+`req-wag-005` (state-driven),1
+`req-wag-004` (ubiquitous),1
+`req-wag-003` (event-driven),1
+`req-wag-002` (event-driven),1
+a.3 why the missing rung is load-bearing for moai specifically,1
+"b.1 edit-target line locations (live + template, byte-identical)",1
+spec-sec-022: vexa-bots network egress allowlist,1
+spec-restore-001: end-to-end restore runbook + maandelijks test-restore in ci,1
+"ears-e-004: never ""nothing to improve""",1
+spec-crawler-006: fire-and-forget web_crawler delegation,1
+why the current architecture is the problem,1
+non-requirements,1
+out-of-band cleanup,1
+spec-tool-audit-001: tool minimalism audit,1
+rg-m2-1: pane splitting (nssplitview binary tree),1
+rg-m2-9: m1 carry-over resolution,1
+rg-m2-2: tab ui,1
+rg-m2-3: command palette,1
+rg-m2-4: surface protocol + filetree surface,1
+rg-m2-5: markdown surface,1
+rg-m2-6: image surface,1
+rg-m2-7: browser surface,1
+ears-e-003: result persistence,1
+ears-e-002: performance budget,1
+ears-e-001: backward compatibility,1
+ears-u-015: quality trend analysis,1
+improvement roadmap (generated: {date}),1
+ears-u-014: prioritized improvement roadmap,1
+ears-u-013: failure pattern clustering,1
+module 5: improvement roadmap engine,1
+ears-u-012: automatic difficulty escalation,1
+ears-u-011: difficulty tier system,1
+module 4: adaptive difficulty progression,1
+ears-u-010: configuration drift detection,1
+ears-u-009: test coverage delta,1
+ears-u-008: code quality scan,1
+module 3: system health radar,1
+ears-u-007: answer readability score,1
+ears-u-006: citation existence verification,1
+rg-m2-8: ci/cd pipeline,1
+5. exclusions (what not to build),1
+b.2 framing-prose distinction (the one-clause assessment),1
+req-cbd-002 (ubiquitous): lint baseline restoration,1
+pii handling (req-obs-pii-*),1
+metadata (req-obs-metadata-*),1
+cost & latency (req-obs-cost-*),1
+fallback (req-obs-fallback-*),1
+"environment variables (consumed, not introduced)",1
+req-cbd-001 (ubiquitous): teststatus golden alignment with version sot,1
+req-cbd-003 (event-driven): configmanager race elimination,1
+spec-ingest-ratelimit-001,1
+req-cbd-004 (unwanted): behavior preservation,1
+req-cbd-005 (state-driven): scope-deferred unused entries,1
+req-cbd-006 (optional): race reproducer test,1
+req-cbd-007 (unwanted): no new lint debt,1
+spec-auth-002: product entitlements,1
+1.4 the three requirement groups,1
+node-level tracing (req-obs-trace-*),1
+decorator (req-obs-decorator-*),1
+callback handler (req-obs-callback-*),1
+"library & migration (req-obs-lib-*, req-obs-migration-*)",1
+req index,1
+requirements & acceptance criteria,1
+clarify cards spans (req-obs-trace-clarify-001),1
+child spans (12 nodes),1
+root trace,1
+cost,1
+spec-observability-002: langfuse v3 activation for langgraph telegram fashion bot,1
+status,1
+req-5: product event emission,1
+req-4: http 429 response with retry-after header,1
+req-3: fail-closed on redis unavailability,1
+req-2: redis-based state management,1
+req-1: per-tenant rate limit enforcement,1
+ears-u-005: answer consistency check,1
+ears-u-004: response latency measurement,1
+module 2: extended quality metrics,1
+b. out of scope (what not to build),1
+klai patterns,1
+a. background and problem statement,1
+a.1 symptom,1
+a.2 verified decomposition into 5 mechanisms,1
+a.3 the policy inconsistency (the heart of the defect),1
+a.4 the combined-scope dual remediation (binding user decision),1
+c.1 functional requirements (false-positive elimination),1
+ears-u-003: adversarial query generation,1
+c.2 regression-preservation requirements,1
+c.3 verification requirements,1
+pass requires: (combined|abbreviated scope) and (must use individual full-id | prohibited | disallowed) in the same amendment block.,1
+change surface (brownfield delta markers),1
+bucket alignment and folding,1
+preconditions,1
+"reference implementation (indicatief, niet letterlijk overnemen)",1
+klai architecture & rules,1
+project documents,1
+add (docs),1
+modify,1
+files to create / modify,1
+state-driven,1
+afbakening t.o.v. spec-chat-guardrails-001,1
+"hoe (summier, implementatiedetails in plan.md)",1
+wat,1
+waarom,1
+req-arch007-012 (complex / unwanted),1
+req-arch007-011 (optional),1
+req-arch007-010 (unwanted),1
+req-arch007-009 (unwanted),1
+req-arch007-008 (event-driven),1
+req-arch007-007 (state-driven),1
+currency isolation and the `vs_currency` parameter,1
+pagination and serialisation,1
+ohlcv folding,1
+inbound control-endpoint contract (d-1 detail),1
+ears-u-002: cross-regulation query generation,1
+ears-u-001: regulation-based query synthesis,1
+module 1: dynamic query universe,1
+spec-rag-eval-002: perpetual quality discovery engine,1
+r5: proposal presentation [event],1
+proposed change,1
+evidence,1
+observation,1
+learn-20260411-001,1
+r4: learning entry schema [ubiq],1
+r3: graduation protocol [event],1
+r2: 5-layer safety architecture [ubiq],1
+r1: session-end analysis [event],1
+spec-reflect-001: reflective write hook,1
+out of scope (toekomstige specs),1
+labelling and currency isolation,1
+`crawled_pages` als bron voor toekomstige herberekening,1
+waarom geen alembic?,1
+waarom pre-crawl dedup in `crawled_pages` naast de bestaande dedup in `ingest_document`?,1
+technische beslissingen,1
+module 4: kb cleanup,1
+module 3: single-url crawl dedup (crawl.py),1
+module 2: bulk crawler dedup (crawler.py),1
+module 1: database schema,1
+spec-crawler-002: crawl registry,1
+10. glossary,1
+6. acceptance coverage map,1
+1.2 user-locked operational decisions (from idea-004 phase 1 discovery),1
+`vs_currency` filtering,1
+carried-over contracts (restated for the aggregated path),1
+14. traceability index,1
+req-2: widget bootstrap endpoint [new],1
+req-3: klai chat widget js build [new],1
+req-atr-019 (ubiquitous),1
+req-atr-010 (state-driven `while`),1
+req-atr-011 (state-driven `while`),1
+req-atr-012 (state-driven `while`),1
+req-atr-013 (capability-gate `where`),1
+req-atr-014 (capability-gate `where`),1
+req-atr-018 (ubiquitous),1
+a.1 the upstream behavior change (verified),1
+5.2 skill structure: moai-workflow-mx-tag,1
+target end state,1
+out (explicit),1
+backend changes summary,1
+beslissingen (resolved during analysis),1
+functional (behavior-preservation),1
+structural,1
+req-atr-009 (event-driven `when`),1
+req-atr-008 (event-driven `when`),1
+req-atr-007 (event-driven `when`),1
+req-atr-006 (event-driven `when`),1
+req-atr-005 (event-driven `when`),1
+req-atr-004 (ubiquitous),1
+req-atr-003 (ubiquitous),1
+req-atr-002 (ubiquitous),1
+req-atr-001 (ubiquitous),1
+16. traceability index,1
+14. open questions / risks,1
+12. relationships to sibling specs,1
+1.7 fixed engineering rails (the only hard constraints),1
+"1.3 two retrieval legs, one grounded candidate contract",1
+5.6 interaction with existing moai workflow,1
+5.5 comment syntax mapping,1
+5.4 fan-in analysis method,1
+quality,1
+learnings to apply (carried over from spec-portal-connector-wizard-extract-001),1
+overview (why),1
+1. identity,1
+boost factor (0.2) and cold start threshold (3),1
+quality score formula design,1
+why model_alias is stored,1
+privacy design: no persistent user identifier,1
+why redis for retrieval logs (not postgresql),1
+design rationale,1
+module 6: analytics,1
+module 5: quality score integration in retrieval,1
+module 4: qdrant quality score updates,1
+module 3: feedback endpoint and correlation,1
+module 2: librechat feedback bridge,1
+module 1: retrieval log capture,1
+6.1 out of scope,1
+1.2 goal,1
+9. exclusions (what not to build),1
+scope (what),1
+ms-5 (medium): time-travel ux,1
+ac-m3-5.x (time-travel),1
+ac-m3-4.x (tri-pane diff),1
+ac-m3-1.x (syntax highlighting),1
+rg-m3-4: tri-pane diff (head | working | pending),1
+rg-m3-1: syntax highlighting (swifttreesitter),1
+dependencies and references,1
+non-functional constraints,1
+"ko `/moai feedback` content accuracy (new finding, ko-first)",1
+version label bump (new finding),1
+robots.txt domain correction (d7),1
+maintainer-path-leak fixes (d6 + new finding),1
+h1 heading restoration (d2),1
+requirements (gears),1
+5.3 tag syntax grammar (formal),1
+5.1 implementation architecture,1
+req-4: admin portal integratie-type en widget configuratie [modify],1
+req-tag-001: @mx:note -- context and intent delivery,1
+1.3 prior art,1
+1.4 scope,1
+2.1 platform,1
+2.2 integration points,1
+2.3 dependencies,1
+4.1 tag types,1
+req-tag-002: @mx:warn -- danger zone,1
+req-edge-010: stale note after refactoring,1
+req-tag-003: @mx:anchor -- invariant contract,1
+req-tag-004: @mx:todo -- incomplete work,1
+4.2 spec-id optionality,1
+req-spec-001: spec references are fully optional,1
+4.3 author attribution,1
+req-author-001: auto prefix for agent-generated tags,1
+1.2 solution,1
+1.1 problem statement,1
+spec-mx-001: @mx tag system -- moai extension code annotation system,1
+req-captcha-003: cloudflare turnstile captcha,1
+9. implementation notes (2026-07-05),1
+8. expert consultation,1
+6. exclusions (what not to build),1
+5. non-functional requirements (nfr),1
+the re-visit surface,1
+visuele css editor (v2+),1
+meerdere widgets per integratie (v2+),1
+widget analytics dashboard (v2+),1
+escalatie naar menselijke live-chat (v2+),1
+toekomstige uitbreidingen,1
+internationalisatie,1
+browser compatibility,1
+"req-5: security, session tokens en rate limiting [modify]",1
+4.4 tdd workflow integration,1
+req-tdd-001: red phase tag protocol,1
+req-tdd-002: green phase tag protocol,1
+@mx tag report -- [phase] -- [timestamp],1
+req-edge-009: broken spec links,1
+req-edge-008: team environment,1
+req-edge-007: auto-generated file exclusion,1
+req-edge-006: multi-language comment syntax,1
+req-edge-005: anchor + todo coexistence,1
+req-edge-004: anchor security exception,1
+req-edge-003: stale tag detection,1
+req-edge-002: over-warn prevention,1
+req-edge-001: over-anchor prevention,1
+4.10 edge cases,1
+attention required,1
+tags updated (n updated),1
+tags removed (n removed),1
+tags added (n new),1
+req-report-001: tag change report,1
+req-tdd-003: refactor phase tag protocol,1
+4.9 agent report,1
+req-config-001: .moai/config/sections/mx.yaml configuration file,1
+4.8 configuration,1
+req-life-004: note lifecycle,1
+req-life-003: warn lifecycle,1
+req-life-002: anchor lifecycle,1
+req-life-001: todo lifecycle,1
+4.7 tag lifecycle state machine,1
+req-scan-001: legacy codebase bootstrap scan,1
+4.6 3-pass fast tagging algorithm,1
+req-ddd-003: improve phase tag protocol,1
+req-ddd-002: preserve phase tag protocol,1
+req-ddd-001: analyze phase tag protocol,1
+4.5 ddd workflow integration,1
+req-arch007-006 (event-driven),1
+req-arch007-005 (event-driven),1
+req-arch007-004 (event-driven),1
+3. requirements (eisen),1
+"b.5 derived target (range, not a hard number)",1
+1. environment (omgeving),1
+1.1 huidige situatie,1
+1.2 technische omgeving,1
+1.3 afhankelijkheden,1
+2. assumptions (aannames),1
+3.1 ubiquitaire eisen (altijd geldig),1
+req-sf-003 [event-driven],1
+3.2 event-driven eisen (when ... then ...),1
+3.3 state-driven eisen (if ... then ...),1
+3.4 unwanted-eisen (het systeem zal niet ...),1
+3.5 optionele eisen (waar mogelijk),1
+4. specifications (specificaties),1
+4.1 frontend: $kbslug.tsx -> $kbslug/ directory,1
+b.4 dev-local-unique knowledge preservation,1
+b.2 stale cross-reference correction (correction + m-pointer),1
+b.1 verified external-ssot pointer-ization (m-pointer),1
+a.7 epic steering-align context,1
+a.3 the conservative diet bound (user-confirmed this session),1
+4.3 prisma schema,1
+req-ui-009 [unwanted],1
+req-ui-008 [event-driven],1
+req-ui-007 [ubiquitous],1
+req-ui-006 [ubiquitous],1
+req-ui-005 [state-driven],1
+req-ui-004 [state-driven],1
+req-ui-003 [state-driven],1
+req-ui-002 [ubiquitous],1
+req-ui-001 [ubiquitous],1
+req-sf-006 [ubiquitous],1
+req-sf-005 [state-driven],1
+4.2 backend: provisioning.py -> services/provisioning/ package,1
+bestaande import blijft werken:,1
+4.3 backend: admin.py -> api/admin/ package,1
+known limitations,1
+r7.5.1 - minimap,1
+1.4 parent requirement,1
+1.3 current state,1
+1.2 technical environment,1
+spec-ovl-001: information overlay - minimap and conversation bubbles,1
+tag system,1
+4. restoration phase,1
+2. backup phase,1
+1. detection phase,1
+5. phased delivery plan,1
+4. implementation priority summary,1
+migration & deploy,1
+sparring decisions (v0.2.0),1
+spec-portal-rbac-001: industry-standard product gating,1
+key implementation decisions (v1.1.0 amendments),1
+__init__.py,1
+completion summary,1
+9.1.1 shared contract (co-signed with spec-v3r2-mig-001),1
+5.5 complex requirements (unwanted behavior / composite),1
+5.4 optional requirements,1
+out of scope (deferred to sprint 7 cli-integration-001),1
+"dead-command candidates (preliminary, requires m2 verification)",1
+"scope discovery (preliminary, from plan-phase pre-flight)",1
+why research-only (no code changes),1
+why now (sprint 2 p2 position),1
+qdrant payload (`qdrant_store.py`),1
+ingest pipeline change (`routes/ingest.py`),1
+new module: `content_labeler.py`,1
+6. traceability (traceerbaarheid),1
+5. constraints (randvoorwaarden),1
+req-sf-004 [event-driven],1
+req-sf-002 [optional],1
+4.1 component architecture,1
+example cases,1
+9. cross-references,1
+three-skill split (confirmed),1
+defensive-only subset (confirmed),1
+spec-rag-q-003: deadline information enhancement,1
+current issue,1
+evidence from evaluation,1
+req-001: period information retrieval,1
+req-sf-001 [event-driven],1
+req-002: deadline completeness,1
+req-003: academic calendar integration,1
+ac-001: improved completeness score,1
+ac-002: keyword query pass rate,1
+ac-003: response quality,1
+components implemented,1
+8. acceptance criteria reference,1
+7.1 milestone sequence,1
+"7. implementation plan (inline, tier s lean)",1
+5. stakeholders,1
+"req-rc-007 (ubiquitous, mandatory)",1
+"req-rc-006 (unwanted, mandatory)",1
+"req-rc-005 (ubiquitous, mandatory)",1
+"req-rc-004 (event-driven, mandatory)",1
+"req-rc-003 (event-driven, mandatory)",1
+"req-rc-002 (event-driven, mandatory)",1
+"req-rc-001 (ubiquitous, mandatory)",1
+3.3 out of scope (exclusions),1
+3.2.3 `verification-batch-pattern.md`,1
+3.2.2 `context-window-management.md`,1
+3.2.1 `session-handoff.md`,1
+3.1 in scope,1
+b.4 template neutrality precedent,1
+integration points,1
+option a: academic calendar database (recommended),1
+"return registration period, course add/drop, etc.",1
+req-dm-010 [unwanted],1
+req-ad-008 [ubiquitous],1
+req-ad-007 [ubiquitous],1
+req-ad-006 [unwanted],1
+req-ad-005 [event-driven],1
+req-ad-004 [event-driven],1
+req-ad-003 [event-driven],1
+req-ad-002 [event-driven],1
+req-ad-001 [event-driven],1
+req-cr-006 [state-driven],1
+req-cr-005 [state-driven],1
+req-cr-004 [event-driven],1
+req-cr-003 [ubiquitous],1
+req-cr-002 [event-driven],1
+req-cr-001 [event-driven],1
+req-dm-009 [unwanted],1
+add calendar info to context if relevant,1
+req-dm-008 [unwanted],1
+req-dm-007 [event-driven],1
+req-dm-006 [event-driven],1
+req-dm-005 [event-driven],1
+req-dm-004 [event-driven],1
+req-dm-003 [event-driven],1
+req-dm-002 [ubiquitous],1
+req-dm-001 [ubiquitous],1
+phase 3: llm enhancement (5-7 days),1
+phase 2: data integration (3-5 days),1
+phase 1: quick wins (1-2 days),1
+implementation phases,1
+option c: llm prompt enhancement,1
+option b: regulation metadata enhancement,1
+r7.5.2 - agent conversation bubbles,1
+4.2 data flow,1
+req-arch007-003 (ubiquitous),1
+c.5 subagent boundary & human gate preservation,1
+b.2 why an observer-side capture (not a lineage-only record),1
+b.3 the `lineage_id` correlation-key reality (ground-truth),1
+c.1 outcome record type,1
+c.2 observer recording path,1
+c.3 non-interference with the apply contract,1
+c.4 backward compatibility,1
+c.6 honest framing,1
+spec-sec-identity-assert-001: verify caller-asserted identity on service-to-service calls,1
+d. hard constraints,1
+preservation tests required green (run in acceptance),1
+explicitly dropped (not merely deferred),1
+permanently rejected,1
+spec-v3r2-rt-004: typed session state + phase checkpoint,1
+5.4 optional features,1
+b.1 self-harness roadmap context,1
+b. background,1
+a.4 cycle_type (run-phase),1
+a.3 tier classification,1
+a.2 honest framing (must-pass quality bar),1
+a.1 purpose,1
+a. overview,1
+4.1.4 projectvalidator,1
+4.1.3 methodologydetector,1
+4.1.2 detector,1
+4.1.1 initializer,1
+req-7: shared library + contract documentation,1
+"req-6: `emit_event` uses verified identity, not caller-supplied body",1
+req-1: portal-api identity-assertion endpoint,1
+explicit non-goals for the threat model,1
+scenario 3: cross-tenant write via knowledge-mcp (m1 only),1
+scenario 2: stolen internal-secret (s1 + r1),1
+5.6 complex requirements,1
+internal/session/ (typed state layer),1
+internal/cli/ (cli layer),1
+module 4: portal-frontend wizard,1
+req-arch007-002 (ubiquitous),1
+req-arch007-001 (ubiquitous),1
+spec-v3r3-arch-007: token circuit breaker,1
+dependencies / open items,1
+spec-agent-002: agent definition optimization - token efficiency with workflow preservation,1
+6. acceptance hooks,1
+spec-util-006: analyzefile tree-sitter parse cache,1
+microsoft documentatie,1
+klai intern,1
+open vragen,1
+module 9: refresh-token rotation support (portalclient uitbreiding),1
+module 8: quality & observability,1
+module 7: tests,1
+module 5: configuratie,1
+module 3: klai-connector registratie,1
+internal/config/ (configuration layer),1
+module 2: klai-connector adapter implementatie,1
+module 1: portal oauth-provider registratie,1
+d10: `frontend_url` is het redirect-uri anchor,1
+d8: `source_url` is `weburl` uit de driveitem response,1
+"d7: office-binaries direct doorzetten, geen pdf-conversie in v1",1
+"d5: `site_url` tekstveld, geen site-picker in v1",1
+"d3: delegated permissions, multi-tenant azure ad app in klai-eigen m365 tenant",1
+relatie tot spec-kb-025,1
+spec-kb-ms-docs-001: microsoft sharepoint / onedrive connector,1
+spec-stt-001: phase 5 - stt (speech-to-text) service,1
+merge & next steps,1
+quality & verification,1
+other,1
+internal/template/ (audit layer),1
+scenario 1: malicious internal-secret holder (m1 + d1),1
+f. cross-references,1
+minimap data flow,1
+ac-4: multi-workspace same-domain picker,1
+discriminated response,1
+r7: free-email enforcement on signup,1
+data flow,1
+ac-1: self-serve signup sets primary_domain,1
+ac-2: free-email signup is rejected,1
+ac-3: same-domain picker shows existing workspaces,1
+ac-5: auto-accept toggle skips approval,1
+e. self-verification (plan-phase),1
+ac-6: default toggle keeps approval gate,1
+ac-7: picker entry-kind integrity (server-side),1
+ac-8: promote / demote happy path,1
+ac-9: last-admin demote refused,1
+ac-10: last-admin leave refused,1
+ac-11: non-last-admin leave succeeds,1
+r3: picker shows workspaces with matching primary_domain,1
+r2: drop `portal_org_allowed_domains`,1
+r1: workspace `primary_domain` set at creation,1
+spec-auth-009: multi-tenant workspace discovery & admin handover,1
+hostname allowlist (req-5),1
+run the smoke journeys,1
+deploy new image to staging tenant,1
+ci/cd wiring,1
+test inbox for password-reset verification (r4 + journey 4),1
+smoke journey subset (per-merge gate),1
+spec-ci-e2e-gate-001: post-deploy e2e smoke gate as a forcing function for security-allowlist regressions,1
+4.7 performance considerations,1
+4.6 conversation bubble technical design,1
+4.5 minimap technical design,1
+4.4 files to modify,1
+4.3 files to create,1
+conversation bubble data flow,1
+ac-12: spec-auth-006 allowlist artefacts gone,1
+spec-rag-low-confidence-abstain-001: low-confidence abstention + brand-bridging,1
+functional requirements (ears),1
+req-4: test coverage,1
+d. constraints,1
+c. exclusions,1
+b.5 measurable delta + guard non-regression,1
+b.4 frontmatter-only change + template parity,1
+b.3 do not scope the 5 keep rules (anti-goal guard),1
+b.2 preserve retrieval for the two consult-obligation rules (mitigation),1
+b.1 scope the 6 reference-doctrine rules,1
+a.4 epic steering-align context,1
+a.3.2 scope evidence (why each is safe to remove from always-load),1
+a.3.1 keep evidence (why each stays always-loaded),1
+a.3 per-file classification (evidence-based),1
+a.2 the make-or-break nuance (load-bearing vs reference doctrine),1
+a.1 problem,1
+spec-util-004: ast-grep scanmultiple goroutine spawn pattern alignment,1
+req-3: configuration and validation,1
+retrieval_log.py:46,1
+req-2: research-api must verify jwt audience unconditionally,1
+req-1: scribe-api must verify jwt audience unconditionally,1
+security findings addressed,1
+v0.2.0 (2026-04-19),1
+spec-sec-012: mandatory jwt audience verification,1
+toggle button,1
+actionpanel bb mode behavior,1
+component changes,1
+utility function,1
+state design,1
+spec-ui-005: bb unit display & betting,1
+operator step (after merge),1
+"deprovisioning_steps.py:222,227",1
+app_templates.py:110,1
+schema 9-field frontmatter,1

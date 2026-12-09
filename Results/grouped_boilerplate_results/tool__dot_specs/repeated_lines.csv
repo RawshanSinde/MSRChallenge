@@ -1,0 +1,242 @@
+line,number_of_proposals,number_of_repositories
+requirement id story phase status,56,32
+status values pending in design in tasks implementing verified,6,4
+requirement id story status,4,4
+risk likelihood impact mitigation,6,3
+explicitly excluded documented to prevent scope creep,4,3
+how we know the feature is successful,3,3
+assumption decision chosen default rationale confirmed,5,2
+created 2026 05 06,5,2
+created 2026 06 03,3,2
+coverage 9 total 0 mapped to tasks 9 unmapped,3,2
+created 2026 04 26,3,2
+docker compose up d,2,2
+created 2026 05 21,2,2
+coverage 7 total 0 mapped to tasks 7 unmapped,2,2
+date 2026 06 10,2,2
+created 2026 06 09,2,2
+coverage 14 total 0 mapped to tasks 14 unmapped,2,2
+coverage 5 total 0 mapped to tasks 5 unmapped,2,2
+coverage 8 total 8 mapped to tasks 0 unmapped,2,2
+and the exit code is 0,2,2
+and the exit code is 1,2,2
+and the exit code is 2,2,2
+created 2026 07 01,8,1
+api 연동 detail api md,7,1
+화면 구성 detail ui md,7,1
+사용자 흐름 detail flow md,7,1
+날짜 변경 내용 상태,7,1
+author felipe vicencio with agent rigor,5,1
+date 2026 03 30,4,1
+owner hd homey core team,4,1
+version 2 3 0,4,1
+date 2026 05 06,4,1
+open questions none all resolved or logged above,3,1
+then the execute operation is present in the stored operations set,3,1
+given an admin grants execute on workspace to a principal,3,1
+when the permission is persisted and queried,3,1
+updated 2026 04 17,3,1
+date 2026 04 17,3,1
+created 2026 04 17,3,1
+updated 2026 05 01,3,1
+created 2026 05 01,3,1
+2026 05 01 초안 작성 draft,3,1
+2026 05 01 상세 문서 작성 ui flow api detailed,3,1
+created 2026 03 21,3,1
+updated 2026 03 21,3,1
+2026 03 21 초안 작성 draft,3,1
+updated 2026 06 08,3,1
+como saberemos que a sprint foi bem sucedida,2,1
+explicitamente excluido nesta sprint para evitar desvio de escopo,2,1
+then the output is valid json,2,1
+affected app apps admin,2,1
+title verifique as atividades geradas na agenda,2,1
+nfr 002 accessibility wcag 2 2 level aa compliance minimum,2,1
+this specification does not include,2,1
+approved 2026 06 03,2,1
+risco probabilidade impacto mitigação,2,1
+date 2026 06 09,2,1
+npm run lint passa sem novos warnings,2,1
+npx vitest run passa testes existentes novos,2,1
+id story description status,2,1
+npm run typecheck passa sem erros,2,1
+the rest of this document is the original spec content preserved as written,2,1
+created 2026 06 15,2,1
+id test type description,2,1
+created 2026 06 07,2,1
+when a caller invokes the bootstrap mechanism to grant admin on to a principal,2,1
+then the ulid 01jqx is returned,2,1
+the system shall maintain a names table mapping entity identifiers uuid4 or ulid depending on the entity type s privacy classification to human friendly display names for namespaces principals and other entities,2,1
+then a permissiondeniederror is raised and the permissions table is unchanged,2,1
+given a principal with no permissions on a namespace,2,1
+and subsequent bootstrap invocations on the same namespace are rejected single use guard,2,1
+given a principal with uuid4 550e8400 and display_name agent bob,2,1
+then the write is allowed the workspace rule is more specific,2,1
+the admin operation shall grant permission management on the associated subtree,2,1
+the system shall deny all operations for a principal that has no matching permission entry,2,1
+given a principal with admin on,2,1
+when the principal attempts to read any path,2,1
+then that principal holds admin on and can subsequently grant further permissions via the normal admin gated path,2,1
+the vfs api shall expose a resolve_name entity_type display_name helper that returns the underlying identifier or none for a given display name,2,1
+the system shall enforce complete isolation between namespaces,2,1
+given principal has read only on and read write on workspace,2,1
+when that principal grants read write on workspace to another principal,2,1
+the system shall deny permission granting attempts by principals that lack admin on the target subtree,2,1
+when a name lookup for my workspace is performed,2,1
+then only public a txt appears secret b txt is invisible,2,1
+an agent shall not be able to discover or reference paths it cannot read,2,1
+the system shall support the following operation types read write delete execute and admin,2,1
+the execute operation is defined in the permission model but is not enforced by any phase 1 vfs method it is reserved for phase 3 execution providers,2,1
+the names table stores identifiers as opaque text regardless of format,2,1
+then only matches in public are returned,2,1
+cross namespace access requires an explicit permission entry for the foreign namespace,2,1
+when the principal writes to workspace file txt,2,1
+when a principal with read permission only on public lists,2,1
+when a name lookup for agent bob is performed,2,1
+given a namespace with ulid 01jqx and display_name my workspace,2,1
+then the uuid4 550e8400 is returned,2,1
+then the write is denied only the broad rule matches which is read only,2,1
+callers are responsible for translating display names to identifiers at their own boundary before invoking other vfs operations,2,1
+given a namespace with no admin principals,2,1
+the system shall provide a one time bootstrap mechanism to create the initial admin in an empty namespace since admin gated granting is otherwise unreachable from a permissionless starting state,2,1
+when the principal attempts any operation in namespace b,2,1
+then the other principal can read and write under workspace,2,1
+given files public a txt and secret b txt exist,2,1
+when that principal attempts to grant any operation on workspace to another principal,2,1
+when the principal writes to config yaml,2,1
+the system shall exclude unauthorized paths from list and stat results,2,1
+given files matching a search query exist in both public and secret,2,1
+given principal has permissions only in namespace a,2,1
+when the principal attempts a write,2,1
+then a permissiondeniederror is raised,2,1
+given a principal with read write but no admin on workspace,2,1
+given a principal with only read operations,2,1
+when a principal with read permission only on public searches,2,1
+the system shall allow principals with admin permission on a path prefix to grant or modify permissions on that subtree,2,1
+created 2025 11 16,2,1
+the oldest tier s max_age bounds the policy versions older than it fall outside all tiers and are reclaimable,2,1
+on rollback when the new version reuses a prior version s content_hash the vfs shall copy that version s search_meta rather than reindex the copy is valid because the text record is content addressed by provider_key params_hash content_hash so the copied external reference resolves to the same record without aliasing a prior version s identity,2,1
+then all three adapters yield the identical set of reclaimed version ids,2,1
+then version 12 smallest created_at is kept regardless of the order versions are enumerated,2,1
+then versions 24h old are all retained versions 24h 7d old are sampled hourly versions 7d 30d old are sampled daily versions 30d 365d old are sampled weekly and any version older than 365d would fall outside all tiers and be reclaimable except first current,2,1
+given native text search is newly activated or its params_hash changed,2,1
+when the gc library evaluates tiers via iter_versions_for_gc against each adapter,2,1
+given a file is rolled back to version 3 which has a native text external artifact,2,1
+when the vfs reads their content during straggler verification,2,1
+a keep_every of none means keep every version within the band no thinning,2,1
+given a keep_every window containing versions 12 13 14 with ascending created_at,2,1
+when the rollback creates version n 1 with the same content_hash,2,1
+native text search shall not trigger backfill itself,2,1
+given tiers 24h none 7d 1h 30d 1d 365d 1wk where none keep all and versions spanning 60 days,2,1
+when the tier evaluator selects the survivor for that window,2,1
+then all files in scope have their search_meta updated with external artifacts referencing content addressed text records,2,1
+given a bounded set of files within max_content_reads lacking the active provider key,2,1
+then search_meta is copied from version 3 and resolves to the same content addressed text record no reindex is performed,2,1
+a retentiontier max_age keep_every shall be interpreted as for versions within max_age of now keep the first version observed in each consecutive keep_every window and reclaim the rest first is the version with the smallest created_at in the window a deterministic rule independent of gc ordering,2,1
+reclamation shall always preserve the first and current versions when keep_first_version keep_current_version are set independent of tier rules so a version selected by both a tier window and the first current rule is retained once the retained set is a deduplicated union,2,1
+then native text search does not self trigger any write and the vfs may call index_text and persist the artifact under the write time cas check so later searches benefit,2,1
+the vfs may backfill opportunistically after it reads content to verify a bounded straggler set within max_content_reads it may call index_text and persist the returned artifact under the same version cas checks used on write a cold index stragglers beyond the budget is not lazily backfilled at query time it fails loud and reindex is the remedy,2,1
+when gc runs with keep_first_version true keep_current_version true and max_recent_versions 0,2,1
+tiers shall be applied newest first each tier governing the age band between the previous tier s max_age and its own,2,1
+given a file with 60 versions written over the last 6 hours 10 per hour and a tier max_age 24h keep_every 1h,2,1
+when a principal calls reindex for a namespace and scope,2,1
+given the same file version set and retentionpolicy materialized in the sqlite postgres and mongo adapters,2,1
+then exactly 7 distinct versions are retained the 6 per hour window survivors the oldest of which coincides with the first version plus the current version newest in its window so retained in addition to that window s survivor,2,1
+the system shall evaluate the time based retentionpolicy tiers field during gc,2,1
+the system shall provide a reindex operation that backfills search metadata for files written before native text search was activated or whose params_hash changed,2,1
+id criterion measurable target,2,1
+edge case expected behavior,2,1
+docs data dir md,2,1
+product requirements docs prd md,2,1
+design doc docs design_doc md,2,1
+status ready for implementation,2,1
+status values pending in design in tasks implementing verified bloqueado ambiente,2,1
+explicitamente excluído para evitar scope creep cada item é ação humana pertence a outra fase ou é uma,2,1
+item motivo onde entra,2,1
+decisão de arquitetura já fechada,2,1
+given no task named ghost exists,2,1
+status draft 2026 05 23,2,1
+risk why it matters fix strategy,2,1
+explicitly list what this feature does not include,2,1
+id historia resultado esperado,2,1
+estagiario demandas do supervisor,2,1
+servidor multiplos defensores administrativo,2,1
+then cwd is updated to workspace,2,1
+no directory existence check on cd vfs directories are implicit path prefixes,2,1
+relative paths shall be joined with cwd and normalized using posix path semantics,2,1
+resolution algorithm posixpath join cwd input_path posixpath normpath result,2,1
+given cwd is src,2,1
+the path resolution algorithm shall guarantee resolved paths cannot escape the namespace root,2,1
+given cwd is workspace,2,1
+when cd secret is called,2,1
+when pwd is called,2,1
+when a caller executes from vfs import session resolve_path,2,1
+absolute paths shall pass through unchanged after normalization,2,1
+the package shall expose session and resolve_path as top level imports from vfs so callers can construct a session without reaching into submodules,2,1
+dependencies file operations vfs operations access control permission check in cd,2,1
+a session shall maintain a current working directory cwd scoped within a single namespace,2,1
+and the vfs permission check determines whether access is allowed,2,1
+when cd workspace is called,2,1
+then permissiondeniederror is raised and cwd is unchanged,2,1
+list search versions rollback copy move each resolving path arguments,2,1
+ephemeral state cwd is in memory only resets to on session construction,2,1
+if the principal lacks read permission on the target permissiondeniederror shall be raised and cwd shall remain unchanged,2,1
+change shell context date 2026 04 04,2,1
+when cd is called,2,1
+traversal above shall be silently clamped posix normpath behavior normpath x x,2,1
+when a principal accesses etc passwd,2,1
+the path absolute or relative shall be resolved then validated for read permission,2,1
+the cwd shall default to on construction and shall always be an absolute path,2,1
+given any session state,2,1
+given the principal has no read permission on secret,2,1
+then the vfs receives src utils py,2,1
+then the vfs receives src config py,2,1
+given a new session is constructed with a namespace and principal,2,1
+the session shall provide a pwd operation that returns the current cwd string,2,1
+given cd workspace was called successfully,2,1
+then cwd is updated to workspace src,2,1
+when a principal reads utils py,2,1
+given cwd is workspace and the principal has read permission on workspace src,2,1
+then the vfs receives data file txt unchanged,2,1
+then the vfs receives list workspace src,2,1
+the session shall expose the same file operations as vfs read write delete stat,2,1
+given the vfs package is installed,2,1
+permission check alone gates cd,2,1
+when a principal writes to config py,2,1
+then workspace is returned,2,1
+then the vfs receives copy workspace a py archive a py,2,1
+then the import succeeds and both names are present in vfs __all__,2,1
+given cwd is workspace src,2,1
+when cwd is inspected,2,1
+then the resolved path is etc passwd not above,2,1
+when cd src is called,2,1
+when pwd is called immediately,2,1
+through cwd before delegating to the underlying vfs instance,2,1
+when a principal calls session list src relative,2,1
+the session shall resolve all path arguments through the current cwd before passing them to the vfs,2,1
+given cwd is src app,2,1
+the session shall provide a cd path operation that updates cwd,2,1
+then it begins with,2,1
+given the principal has read permission on workspace,2,1
+when a principal calls session copy a py archive a py,2,1
+when a principal stats data file txt,2,1
+2 create a composite unique index shape on owner_id idempotency_key,2,1
+then the second insert is rejected by the composite uniqueness constraint,2,1
+1 drop the legacy single column unique index shape on idempotency_key,2,1
+3 preserve all existing rows without rewriting idempotency_key values,2,1
+the upgrade migration shall,2,1
+then both inserts succeed,2,1
+given a database upgraded to the new schema,2,1
+when its schema is compared to sqlmodel metadata create_all output,2,1
+the migration s downgrade shall be conditional,2,1
+given a freshly migrated database upgrade to head including this migration,2,1
+when the operator invokes downgrade across this migration,2,1
+coverage 6 total all mapped to tasks 0 unmapped,2,1
+when the developer runs spec test visual,2,1
+resource type provider environment when,2,1
+post api projects project_id mail gmail analysis run_id search,2,1
+date 2026 05 22,2,1
+specs v8 features claude code panel spec md,2,1
+작성일 2026 05 07,2,1
+질문 이 전략에 100 확신이 있나요,2,1
+초기 답 아직 아니다 가능한 허점은 다음과 같다,2,1

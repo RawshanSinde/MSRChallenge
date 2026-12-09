@@ -1,0 +1,1915 @@
+line,number_of_proposals,number_of_repositories
+for agentic workers required sub skill use superpowers subagent driven development recommended or superpowers executing plans to implement this plan task by task steps use checkbox syntax for tracking,47,13
+to implement this plan task by task,16,11
+for agentic workers use superpowers subagent driven development,16,11
+expected all tests pass,30,7
+tech stack key technologies,7,7
+step 2 micro step,7,7
+step 1 micro step,7,7
+architecture 2 3 sentences,7,7
+step 2 run test to verify it fails,23,5
+gate must pass before phase 0 research re check after phase 1 design,20,5
+step 2 run tests to verify they fail,10,5
+step 4 run tests to verify they pass,7,5
+step 4 run test to verify it passes,17,4
+plan md this file,10,4
+expected all 3 tests pass,9,4
+expected all 4 tests pass,6,4
+violation why needed simpler alternative rejected because,19,3
+from pathlib import path,10,3
+step 6 run tests to verify they pass,9,3
+fill only if constitution check has violations that must be justified,9,3
+step 1 write the failing tests,6,3
+step 1 write failing tests,6,3
+step 1 run full test suite,6,3
+quickstart md phase 1 output,6,3
+research md phase 0 output,6,3
+step 4 run tests,4,3
+step 6 run tests,3,3
+step 1 write failing test,3,3
+step 5 run tests,3,3
+step 3 run all tests,3,3
+version 1 0 0,3,3
+step 6 5 commit,3,3
+except valueerror as e,3,3
+update progress tracking post design constitution check,21,2
+update progress tracking initial constitution check,21,2
+1 load feature spec from input path,20,2
+quickstart md phase 1 output plan command,20,2
+phase 3 4 implementation execution manual or via tools,20,2
+phase 4 implementation execute tasks md following constitutional principles,20,2
+if no justification possible error simplify approach first,20,2
+plan md this file plan command output,20,2
+research md phase 0 output plan command,20,2
+phase 4 implementation complete,20,2
+x initial constitution check pass,20,2
+if not found error no feature spec at path,20,2
+if violations exist document in complexity tracking,20,2
+if new violations refactor design return to phase 1,20,2
+x phase 0 research complete plan command,20,2
+phase 3 task execution tasks command creates tasks md,20,2
+x phase 1 design complete plan command,20,2
+2 fill technical context scan for needs clarification,20,2
+data model md phase 1 output plan command,20,2
+if needs clarification remain error resolve unknowns,20,2
+x phase 2 task planning complete plan command describe approach only,20,2
+phase 5 validation passed,20,2
+phase 2 tasks command creates tasks md,20,2
+set structure decision based on project type,20,2
+tasks md phase 2 output tasks command not created by plan,19,2
+phase 5 validation run tests execute quickstart md performance validation,19,2
+important this phase is executed by the tasks command not by plan,19,2
+contracts phase 1 output plan command,19,2
+important the plan command stops at step 7 phases 2 4 are executed by other commands,17,2
+x all needs clarification resolved,17,2
+phase 3 tasks generated tasks command,17,2
+output data model md contracts failing tests quickstart md agent specific file,16,2
+4 extract test scenarios from user stories,16,2
+1 extract unknowns from technical context above,16,2
+x post design constitution check pass,16,2
+2 generate api contracts from functional requirements,16,2
+5 update agent file incrementally o 1 operation,16,2
+1 extract entities from feature spec data model md,16,2
+3 generate contract tests from contracts,16,2
+state transitions if applicable,15,2
+e g 4th project current need why 3 projects insufficient,15,2
+assert request response schemas,15,2
+output openapi graphql schema to contracts,15,2
+update recent changes keep last 3,15,2
+use standard rest graphql patterns,15,2
+keep under 150 lines for token efficiency,15,2
+one test file per endpoint,15,2
+each story integration test scenario,15,2
+for each user action endpoint,15,2
+7 re evaluate constitution check section,15,2
+9 stop ready for tasks command,15,2
+e g repository pattern specific problem why direct db access insufficient,15,2
+quickstart test story validation steps,15,2
+preserve manual additions between markers,15,2
+output to repository root,15,2
+tests must fail no implementation yet,15,2
+entity name fields relationships,15,2
+output research md with all needs clarification resolved,15,2
+2 generate and dispatch research agents,15,2
+3 consolidate findings in research md using format,15,2
+if exists add only new tech from current plan,15,2
+validation rules from requirements,15,2
+5 execute phase 0 research md,15,2
+detect project type from file system structure or context web frontend backend mobile app api,14,2
+4 evaluate constitution check section below,14,2
+8 plan phase 2 describe task generation approach do not create tasks md,14,2
+task find best practices for tech in domain,14,2
+for each needs clarification research task,14,2
+3 fill the constitution check section based on the content of the constitution document,14,2
+task research unknown for feature context,14,2
+alternatives considered what else evaluated,14,2
+for each unknown in technical context,14,2
+for each dependency best practices task,14,2
+for each technology choice,14,2
+decision what was chosen,14,2
+for each integration patterns task,14,2
+6 execute phase 1 contracts data model md quickstart md agent specific template file e g claude md for claude code github copilot instructions md for github copilot gemini md for gemini cli qwen md for qwen code or agents md for opencode,13,2
+important execute it exactly as specified above do not add or remove any arguments,12,2
+generate tasks from phase 1 design docs contracts data model quickstart,10,2
+step 1 write the failing test,9,2
+load specify templates tasks template md as base,8,2
+what the human wants,7,2
+implementation tasks to make tests pass,7,2
+tdd order tests before implementation,7,2
+mark p for parallel execution independent files,7,2
+size str none none,7,2
+full suite and committed,6,2
+all spec acceptance scenarios pass both checkpoints green on the,6,2
+start from spec md this folder keep nearby roadmap md,6,2
+start from spec md,6,2
+how the user knows it worked,6,2
+what the agent needs to know,6,2
+dependency order models before services before ui,6,2
+each contract contract test task p,6,2
+each entity model creation task p,6,2
+each user story integration test task,6,2
+name entity get name,6,2
+language version rust 1 75,6,2
+except exception as e,6,2
+run order during implementation,5,2
+x complexity deviations documented,5,2
+estimated output 25 30 numbered ordered tasks in tasks md,5,2
+for entity in entities,5,2
+data model md phase 1 output,5,2
+also keep these nearby artifacts in view,4,2
+step 2 run tests,4,2
+pnpm test test commands artifact workflow test ts,4,2
+pnpm test test commands context store test ts,4,2
+pnpm test test commands store root selection test ts,4,2
+read only snapshot assertions,4,2
+x phase 3 tasks generated tasks command,4,2
+expected all 5 tests pass,3,2
+expected all 6 tests pass,3,2
+step 2 5 commit,3,2
+step 4 final commit,3,2
+import z from zod,3,2
+if not path exists,3,2
+from __future__ import annotations,3,2
+test core completions command registry test ts,3,2
+expected pass 3 tests,3,2
+expected pass 2 tests,3,2
+step 4 5 commit,3,2
+createdat datetime default now,3,2
+id string id default uuid,3,2
+path parent mkdir parents true exist_ok true,3,2
+from unittest mock import patch,3,2
+model gpt 4o mini,3,2
+step 3 5 commit,3,2
+language version python 3 11,3,2
+step 8 1 write failing test,3,2
+step 1 7 commit,3,2
+step 2 run test,3,2
+filepath tmp test pdf,3,2
+no regressions in existing functionality,3,2
+expected fail module not found,3,2
+step 2 run tests to verify they pass,2,2
+step 2 full test suite,2,2
+field omitted not empty array when no references are declared,2,2
+src commands workflow shared ts 34 commands layer edit there,2,2
+test instructions store id json with the cwd config,2,2
+generator src core artifact graph instruction loader ts 271 339,2,2
+kinds reference_root_unhealthy incl missing checkout path,2,2
+boundary byte identity test status json and new change in,2,2
+slot after the conditional project_context per store lines as,2,2
+printapplyinstructionstext same content in that file s style,2,2
+export async function assemblereferenceindex input,2,2
+renderreferencedstoressection entries apply markdown the,2,2
+safeparse unknown keys already tolerated 50kb context cap at 45,2,2
+existing consumers see byte identical output pin with a,2,2
+root selection ts 60 66 and store diagnostics,2,2
+openspec store doctor id absolute root paths referenced,2,2
+renderings stop appending spec entries once the next line would,2,2
+liststoreregistryentries foundation ts 319 332 note,2,2
+appear nothing frozen assertion edit the store spec re run,2,2
+entry lookup inline those are exactly where the assembler,2,2
+carrying different references the index must be the store s,2,2
+103 consumers instruction loader ts 292,2,2
+not registered form with the pasteable fix the comment line,2,2
+read only upstream context fetch what you need cite what you,2,2
+spec md with a self contained 15 line first purpose line,2,2
+first line extraction reads each spec file once no caching in 3 1,2,2
+store resolution pipeline resolvestoreroot,2,2
+pnpm test test core references test ts test core project config test ts,2,2
+returns artifactinstructions 71 104,2,2
+reference_unresolved corrupt file throws try catch maps every,2,2
+spec locked 2026 06 11 after two adversarial rounds tolerant summary,2,2
+line parsesections findsection are protected on the parser,2,2
+in the spec ux bare id when summary empty the,2,2
+summary changes not inlined assertion spec body text absent,2,2
+artifact instructions command at,2,2
+3 unit tests test core references test ts covering every branch,2,2
+entry absent reference_unresolved fix carries id id,2,2
+50kb budget mechanics measure on the rendered human block the,2,2
+truncation must keep valid structure no half entries,2,2
+assembly 50kb shared budget five warning codes parse raw,2,2
+inspectopenspecroot already reports healthy false for a,2,2
+pnpm test test core artifact graph test commands artifact workflow test ts,2,2
+throw rethrowing the captured metadata storeerror so every,2,2
+grammar validation here decision 8,2,2
+store s as the only noun,2,2
+validate in assembler split one level rule plan drafted 2026 06 11,2,2
+lookup unknown id error at 163 174 metadata identity check,2,2
+metadata health inspection path the existing error contract codes,2,2
+sync async boundary generateinstructions stays sync the index,2,2
+src core parsers markdown parser ts parsesections findsection,2,2
+one declaration in config one async assembler one index in every,2,2
+deliberately diverges and maps each failure kind to its existing,2,2
+generateinstructions context artifactid projectroot called,2,2
+5 full suite built binary smoke of the ux example,2,2
+result ok metadata_error captured storeerror,2,2
+class do not widen visibility unreadable unparseable empty,2,2
+await assemblereferenceindex the index passes into,2,2
+from output e2e layered flow test in test cli e2e app repo,2,2
+extraction both surfaces both modes index async command boundary,2,2
+artifact mode referenced_stores block printed in the fixed,2,2
+registered store reference instructions index run the printed,2,2
+performance one registry read per command invocation not per,2,2
+assertions verify name at implementation test cli e2e,2,2
+untouched no link metadata anywhere no recursion assertion,2,2
+skips dirs without spec md sections parsing,2,2
+path canonicalization for self reference,2,2
+present omitted human output ordering pins context references,2,2
+no references snapshot assertion,2,2
+the e2e layered flow proves the pm to dev journey against the built,2,2
+resolvestoreroot keeps stages 1 3 validate registry read,2,2
+export interface referencespecentry id string summary string,2,2
+callers tests no double read and the references list feeds,2,2
+resolved root s config once and pass it down generateinstructions,2,2
+current code and message stays byte identical,2,2
+registry read loadstoreregistry liststoreregistryentries,2,2
+tests test core project config test ts,2,2
+identical output apart from the instructions surfaces store,2,2
+fetch verbatim design artifact in app root cites the store spec,2,2
+missing registry file returns null every reference degrades to,2,2
+scanner find the purpose heading take the first non empty,2,2
+larger of the two renderings so one budget covers both surfaces,2,2
+binary including the verbatim fetch,2,2
+specs referencespecentry fetch string status diagnostic,2,2
+resolution fork risk the refactor must leave exactly one,2,2
+printapplyinstructionstext 429 484 markdown style sections,2,2
+message substrings and test commands store root selection test ts,2,2
+is assembled in the command layer and passed in direct library,2,2
+to the schema in the resilient parse keep string entries drop,2,2
+messages must stay byte identical the nets are,2,2
+json additivity references omitted when undeclared so,2,2
+validate status store untouched,2,2
+config src core project config ts projectconfigschema,2,2
+1 project config ts add references z array z string optional,2,2
+nonexistent path self reference,2,2
+normalizepathforcomparison src core store registry ts 75 81 or,2,2
+test commands artifact workflow test ts instructions output,2,2
+generateinstructions populates artifactinstructions references,2,2
+one registry read for the whole call readstoreregistrystate,2,2
+entry present the shared inspection below all its failure,2,2
+id grammar isvalidstoreid src core store foundation ts 122 128,2,2
+resolvedroot path or resolvedroot storeid id omit the,2,2
+openspec show spec id type spec store id,2,2
+referenced store s own config carries references they don t,2,2
+pnpm run build pnpm test test cli e2e,2,2
+references string resolvedroot resolvedopenspecroot,2,2
+filesystemutils canonicalizeexistingpath equality with,2,2
+apply mode referenced stores markdown section in,2,2
+inspectregisteredstore id storeroot returning a discriminated,2,2
+the stores section the config key the index behavior one example,2,2
+instructions output upstream specs become fetchable context never,2,2
+instructions ts 282 381 json at 418 human,2,2
+pnpm test full per checkpoint,2,2
+2 new src core references ts,2,2
+spec enumeration getspecids src utils item discovery ts 25 44,2,2
+187 203 root inspection via inspectopenspecroot healthy flag,2,2
+readprojectconfig omitted param keeps today s behavior for library,2,2
+exceed 50kb the reference_index_truncated warning itself is,2,2
+non strings warn like other fields dedupe order preserving no,2,2
+resolved each diagnostic self ref zero specs missing purpose,2,2
+roadmap 3 1 boxes ticked through tests pass changelog updated,2,2
+references alone apply human section symmetric declaration,2,2
+phase 3 locked decisions store rename and guidance spec md,2,2
+assembler budgets incrementally against the larger of the two,2,2
+src commands workflow instructions ts root resolved 74 sync,2,2
+test core artifact graph instruction loader test ts,2,2
+a references declared repo vs an identical repo without the key,2,2
+vocabulary and hint bars the new strings must meet,2,2
+src core store foundation registry ts,2,2
+healthy enumerate getspecids referencedroot per spec read,2,2
+exempt from the cap no oscillation the command layer prints,2,2
+diagnostic shape severity code message fix target as in,2,2
+pointer moved to 3 2,2,2
+these pre rendered strings no duplicate rendering logic,2,2
+renderreferencedstoresblock entries artifact xml and,2,2
+project config test ts additions,2,2
+3 docs cli md new referencing stores from a project subsection in,2,2
+usable without parsespec s throw on missing validation 80 86,2,2
+vocabulary error bars every fix string pasteable id id,2,2
+4 tests instructions json shape for both surfaces references,2,2
+project_context block at 171 178 conditional on context,2,2
+per id grammar check isvalidstoreid reference_invalid_id,2,2
+src core root selection ts 134 218 private async registry,2,2
+1 command layer instructions ts after root resolution read the,2,2
+the extraction cut is narrow stages 5 8 of resolvestoreroot,2,2
+callers of generateinstructions tests keep working with the param,2,2
+only metadata read identity check root inspection,2,2
+canonicalization as a new exported,2,2
+test core root selection test ts pins all six resolver codes with,2,2
+gains an optional pre read config param that suppresses its internal,2,2
+111 json emitted with root torootoutput root 117 human,2,2
+export interface referenceindexentry store_id string root string,2,2
+reference spec enumeration only for healthy resolved stores,2,2
+unparseable file dedupe invalid mix truncation and,2,2
+and into generateapplyinstructions applyinstructions lives in,2,2
+19 41 readprojectconfig 66 161 with resilient field by field,2,2
+pure renderers live here too,2,2
+do not add store selectors to core lifecycle commands,2,2
+rollback removes only ledger created files and empty directories,2,2
+re running the same command reports already registered already exists,2,2
+archive it only writes openspec store store yaml for confirmed,2,2
+expected no op behavior,2,2
+do not add clone pull push sync branch worktree dashboard apply,2,2
+setup creates config in json non interactive mode without tool selection,2,2
+path openspec config yaml,2,2
+registering a plain folder now fails,2,2
+existing valid openspec store store yaml supplies or confirms the store id,2,2
+setup preserves an existing healthy openspec root and config edits,2,2
+the command does not stage commit push create remotes or define git,2,2
+or nothing to change without mutating files,2,2
+refuses before writing metadata or registry state,2,2
+if declined register writes nothing,2,2
+human output should stay small,2,2
+context store normal openspec root openspec store store yaml,2,2
+never create openspec planning files during register,2,2
+json non interactive conversion without yes refuses,2,2
+pnpm exec vitest run test commands context store test ts,2,2
+context store register path validates the clone as a healthy openspec,2,2
+pnpm exec vitest run test core context store registry test ts,2,2
+generated agent tool setup,2,2
+context store doctor agree on one product shape,2,2
+openspec store store yaml exists parses and matches the registry id,2,2
+the local registry remembers that id and path,2,2
+a human has a normal openspec root that does not yet have,2,2
+if confirmed register writes only the identity metadata and local registry,2,2
+pnpm exec vitest run test core openspec root test ts,2,2
+the core model for this slice is,2,2
+setup accepts missing directories empty directories git only directories,2,2
+workspace yaml agents md codex claude and cursor are,2,2
+setup does not overwrite config just because the command ran,2,2
+if old beta files are the only signal in a directory setup register should not,2,2
+existing config specs changes archives and user authored content are,2,2
+openspec root inspection results,2,2
+next use normal openspec specs and changes in this store,2,2
+existing target directory that contains only git,2,2
+update test commands context store test ts,2,2
+register the store in the machine local registry,2,2
+update register so it begins by inspecting the existing path,2,2
+registry no op behavior for same id and same path,2,2
+an arbitrary non empty unmarked folder,2,2
+extend contextstoreinspection in src core context store operations ts with,2,2
+beta files are preserved,2,2
+tell me whether this store is healthy without secretly changing files,2,2
+human output says already registered already exists or nothing to change,2,2
+ensure preserves existing config and user authored files,2,2
+when setup creates config it writes openspec config yaml with the default,2,2
+register can turn a healthy openspec root into a context store only after,2,2
+setup creates or preserves the context store root for this machine,2,2
+update setup register human output and help text in src commands context store ts,2,2
+where the work lives,2,2
+setup treats the folder as safe fresh input,2,2
+existing healthy openspec root,2,2
+contract for old beta files,2,2
+interactive conversion prompt should be direct,2,2
+humans and agents should experience a context store as a normal openspec root,2,2
+2 write missing context store identity metadata,2,2
+a healthy openspec root contains openspec a config file,2,2
+old beta files inside healthy roots are ignored and preserved,2,2
+context store setup uses only root scaffolding and default config creation,2,2
+an existing healthy openspec root with valid openspec store store yaml,2,2
+with one thin identity file,2,2
+the path must exist and be a healthy openspec root,2,2
+and existing healthy openspec roots,2,2
+root users me src team context,2,2
+with confirmed conversion create openspec store store yaml and update the,2,2
+openspec store store yaml is identity metadata only it is not a planning,2,2
+create a context store i can use as a normal openspec place for specs and,2,2
+setup register do not create initiatives openspec workspace,2,2
+openspec specs openspec changes and,2,2
+full openspec init is tempting to reuse but it carries unrelated behavior,2,2
+setup register do not create initiative workspace agent slash command or,2,2
+human output names the store id and root path then points toward normal,2,2
+the cloned planning files are not created rewritten migrated or repaired,2,2
+stable no op success,2,2
+targeted tests pnpm test and pnpm run build pass,2,2
+register remembers an existing local root or clone it does not initialize,2,2
+git health where existing doctor behavior already reports it,2,2
+do not create initiative links initiative collections or workspace owned,2,2
+do not call initcommand execute from context store operations,2,2
+so the next step points toward normal openspec specs and changes,2,2
+later slice can relax it if the product direction changes,2,2
+only files directories created by the current operation,2,2
+location users me src team context,2,2
+re registering the same id and path reports that it is already registered or,2,2
+register refuses missing partial arbitrary beta only or unconfirmed roots,2,2
+intentional but tests and user facing errors need to make the new rule clear,2,2
+if old beta files exist inside an otherwise healthy root setup register should,2,2
+it is written as an implementation plan but the product contract comes first,2,2
+portable context store identity lives in openspec store store yaml,2,2
+old beta files may exist beside these files but this slice ignores them,2,2
+setup rejects arbitrary non empty unmarked folders without writing root or,2,2
+1 ensure the openspec root shape if setup is allowed,2,2
+metadata diagnostics remain metadata diagnostics,2,2
+registering a cloned context store with existing openspec store store yaml,2,2
+existing metadata validation tests still enforce the thin identity shape,2,2
+pnpm exec vitest run test core init test ts,2,2
+whether the local registry already knows this id and path,2,2
+has nothing to change,2,2
+doctor does not create missing directories or repair files,2,2
+shape must let agents distinguish root health from metadata and git health,2,2
+context store doctor json reports openspec_root separately from,2,2
+json non interactive conversion requires yes,2,2
+then perform mutations in a safe order,2,2
+healthy openspec root preserve root content add identity if missing,2,2
+check small and easy to replace,2,2
+setup creates or preserves a standalone openspec root then adds thin,2,2
+treat that directory as healthy or registered the folder is still arbitrary,2,2
+update setup json so created_files includes both openspec root paths and,2,2
+create src core openspec root ts,2,2
+same id with a different path and same path under a different id should keep,2,2
+with existing identity update local registry only when needed,2,2
+this helper should know nothing about context store registry state git policy,2,2
+prompts agents slash commands workspaces or initiatives,2,2
+missing partial arbitrary beta only invalid metadata or conflicting roots,2,2
+field but treat it as relative paths created by this operation it may list,2,2
+setup rejects nested git paths including the old interactive override path,2,2
+workspace yaml agents md codex claude or cursor,2,2
+registering a healthy root without identity prompts for conversion,2,2
+preserve existing user authored config specs changes archives and old,2,2
+an existing healthy openspec root without identity only after clear,2,2
+success with no duplicate registry entries and empty created_files,2,2
+conversion then updates the local registry,2,2
+verify or archive orchestration,2,2
+doctor json includes openspec_root separate from metadata and git,2,2
+openspec init still creates its expected files and generated assets,2,2
+add or update operation level tests around,2,2
+then run the broader repo checks,2,2
+json non interactive register refuses unless explicit confirmation is passed,2,2
+healthy root with config yml,2,2
+3 commit the local registry update,2,2
+openspec store store yaml when they were created,2,2
+keep existing init and workspace tests honest,2,2
+openspec store store yaml,2,2
+for doctor each store should include a distinct openspec_root section beside,2,2
+openspec config yaml or openspec config yml exists,2,2
+openspec config yaml or openspec config yml openspec specs,2,2
+register is for an existing local root or clone it does not scaffold,2,2
+whether the context store identity metadata exists and matches the store id,2,2
+a human or agent wants to know whether registered stores are usable,2,2
+create default openspec config yaml with schema spec driven when setup,2,2
+add focused helper coverage likely in test core openspec root test ts,2,2
+doctor reports missing archive under openspec_root without creating it,2,2
+and git and never repairs while inspecting,2,2
+doctor reports openspec_root metadata and git as separate health,2,2
+doctor is the non mutating health surface,2,2
+failure cleanup when registry commit fails after setup register created files,2,2
+json doctor output includes openspec_root,2,2
+exactly which files or directories were created by this operation,2,2
+json created_files lists the relative paths created by setup,2,2
+the normal openspec root and context store identity are created,2,2
+json output should report exact state including relative created_files,2,2
+nested git rejection is locked for this slice but may change later keep the,2,2
+ensure the root shape for setup only,2,2
+no initiative workspace agent slash command or tool files are created,2,2
+setup accepts an empty directory,2,2
+matching context store identity preserve and no op when everything is,2,2
+rollback is the easiest place to damage user trust use a ledger and remove,2,2
+setup rejects arbitrary non empty folders and nested git paths without writes,2,2
+empty path create full openspec shape,2,2
+root with valid context store identity,2,2
+register should not create openspec config yaml specs changes or,2,2
+use normal openspec specs and changes in this store,2,2
+registering a cloned healthy context store succeeds without planning file,2,2
+a human already has a standalone openspec root and wants it to become a context,2,2
+fail before registry mutation,2,2
+do not install generated agent skills slash commands onboarding files or,2,2
+context store setup register do not accidentally inherit those generated,2,2
+update src core context store operations ts so setup classifies the target,2,2
+a human or agent asks openspec to create a new context store in a missing or,2,2
+old beta files such as initiatives openspec workspace,2,2
+turn this openspec root into context store team context,2,2
+create openspec store store yaml when missing,2,2
+register remembers an existing local context store path it is not an init,2,2
+a root with invalid or conflicting openspec store store yaml,2,2
+should succeed and only update local registry state when needed,2,2
+invalid or mismatched context store identity,2,2
+a fresh setup leaves a normal openspec root plus,2,2
+track a created path ledger for files and directories,2,2
+that means durable planning state lives in normal openspec artifacts,2,2
+missing path create root and full openspec shape,2,2
+re running setup or register for the same healthy id and path is a no op,2,2
+beta only folders are rejected as unsafe or non root,2,2
+machine local registration state stays in the local context store registry,2,2
+healthy roots without identity in json non interactive mode unless yes,2,2
+setup accepts git only directories and existing healthy roots,2,2
+openspec changes and openspec changes archive,2,2
+a setup target nested inside another git repository,2,2
+do not add migration or cleanup logic for old beta files,2,2
+existing valid openspec store store yaml is preserved,2,2
+user authored config specs changes archives identity metadata and old,2,2
+do not overwrite my config specs changes archives or old local files,2,2
+existing fields where practical,2,2
+make context store setup context store register and,2,2
+json includes an info diagnostic or status entry that agents can interpret,2,2
+missing openspec store store yaml is created,2,2
+doctor never calls the root ensure scaffold helper,2,2
+model workspace model initiative model migration marker or compatibility,2,2
+nested git path refuse without writes for this slice,2,2
+declining conversion writes nothing,2,2
+openspec changes archive exists,2,2
+run targeted tests first,2,2
+setup json for a missing directory expects the full root shape and,2,2
+doctor diagnoses root health metadata health and git health as separate,2,2
+registering a healthy openspec root without context store identity should ask,2,2
+existing root with matching valid context store identity,2,2
+explicit confirmation for this slice without it json non interactive mode,2,2
+git diagnostics remain git diagnostics,2,2
+legacy cleanup tool detection and generated assets,2,2
+ensure creates root shape and default config,2,2
+roll back only ledger created files and empty directories on failure,2,2
+a healthy openspec root without identity can be converted only after user,2,2
+a teammate created a context store pushed it to github and the human cloned it,2,2
+repeating setup register produces created_files and no duplicate,2,2
+create only missing root shape files and directories,2,2
+a human has already run git init or cloned an empty repo so the target folder,2,2
+exact diagnostic wording can follow existing cli conventions but the json,2,2
+register currently accepts arbitrary folders changing that behavior is,2,2
+interactive register asks whether to turn that root into the named context,2,2
+keep these behaviors separate,2,2
+update src commands context store ts output types and printers so,2,2
+leave them byte for byte unchanged,2,2
+setup accepts a git only directory and preserves git,2,2
+use only root scaffolding,2,2
+arbitrary non empty path refuse without writes,2,2
+no duplicate registry entry,2,2
+whether the folder is a healthy openspec root,2,2
+do not rewrite public terminology or broad docs in this slice,2,2
+ignored they are not migrated deleted repaired or treated as proof of a,2,2
+message context store is already registered at this path,2,2
+the new helper where useful,2,2
+before turning it into the named context store,2,2
+doctor reports openspec root health separately from metadata and git health,2,2
+json output reports exact resulting state and relative created_files,2,2
+setup and register mutation output should keep the existing created_files,2,2
+preserve existing config yaml or config yml,2,2
+create missing openspec directories,2,2
+refactor the directory and config creation pieces from src core init ts into,2,2
+setup rejects nested git paths for this slice keep that rule isolated so a,2,2
+this store is a standalone openspec root,2,2
+setup rejects arbitrary non empty folders and creates no openspec files,2,2
+json shape changes should be explicit enough for agents while preserving,2,2
+message missing openspec changes archive,2,2
+context store register does not use root scaffolding,2,2
+re running setup register is a no op success for the same healthy id and path,2,2
+4 on failure roll back only paths created in this operation,2,2
+openspec store store yaml exists,2,2
+context store identity metadata,2,2
+whether a refusal means unsafe folder not an openspec root missing,2,2
+openspec config yaml exists with schema spec driven,2,2
+openspec changes archive exist,2,2
+register succeeds for cloned context stores with existing identity metadata,2,2
+openspec specs and changes,2,2
+register the context store my teammate already pushed and i cloned locally,2,2
+registry conflict behavior for same id different path and same path different,2,2
+the existing conflict protections unless the spec for a future replacement flow,2,2
+confirmation metadata problem or already registered,2,2
+doctor reports root health under openspec_root separate from metadata,2,2
+this plan follows the slice spec after the 2026 06 10 product review decisions,2,2
+non empty input unless the new root shape is present,2,2
+for non interactive conversion use yes on context store register as the,2,2
+json non interactive conversion with yes writes identity and registry,2,2
+do not migrate clean up preserve repair or back compat old beta planning,2,2
+registered root path exists and is a directory,2,2
+git only path preserve git create full openspec shape,2,2
+update registry and operation behavior so same id plus same root path is a,2,2
+return a healthy unhealthy result with diagnostics suitable for doctor,2,2
+openspec init may keep its current prompts non interactive config behavior,2,2
+for a no op success,2,2
+human doctor output names openspec root health separately,2,2
+define canonical relative paths for a normal openspec root,2,2
+inspect root health without mutating files,2,2
+do not call full openspec init from context store setup or register,2,2
+healthy root with config yaml,2,2
+user authored planning work lives under openspec,2,2
+missing openspec changes archive appears under openspec_root,2,2
+step 2 run tests to confirm failure,2,2
+expected pass all 5 tests,2,2
+step 4 run full test suite,2,2
+move emitstorerootbanner calls to immediately after successful,2,2
+contains no tracked files git ls files per directory clones will,2,2
+semantics hint banner changes touch a few of its expectations,2,2
+accepted an existing healthy root with empty ones and,2,2
+pnpm test test cli e2e store lifecycle test ts,2,2
+on success paths that already emit it move don t add,2,2
+context_store_git_identity_missing before any file creation exempt,2,2
+shared ts and other supported command hint sites,2,2
+refusal with empty clone hint,2,2
+the silent default path and the interactive prompt suggestion,2,2
+write test cli e2e store lifecycle test ts two checkout journey,2,2
+missing git identity fails setup before any files exist with the exact,2,2
+commit of exactly the files setup created tracked placeholders in,2,2
+git rev parse verify head has commits git status porcelain,2,2
+that following any printed hint preserves the selected store,2,2
+src commands workflow shared ts throws storeless hints at lines 148,2,2
+operations ts id mismatch error before suggesting id metadata id,2,2
+repo existence exactly one commit and committed content including,2,2
+id fix text and path is already registered as id line 110,2,2
+preflight git commit identity before creating anything,2,2
+test commands store root selection test ts hint expectations gain,2,2
+retrofit doctor git facts commitless warning and clone fragile,2,2
+the pathspecs are exactly the files setup created and the pathspec on,2,2
+command success paths the spec requires it after successful resolution,2,2
+openspec store store yaml is written inside,2,2
+the xdg data directory,2,2
+directory creation or the atomicity promise breaks keep the 1 1,2,2
+failure cleanup path working for unexpected commit failures e g,2,2
+assertion is the regression net,2,2
+update them deliberately rather than loosening the contract,2,2
+8 second change through the same lifecycle to archive in the clone,2,2
+3 from the project repo new change status instructions write,2,2
+no clone pull push sync branch worktree or orchestration behavior,2,2
+new change after the created change lines print a next step line,2,2
+work lands as a whole the old codex store root selection branch is a,2,2
+covered in test commands context store test ts not here,2,2
+openspec context store id pathspecs the commit set depends,2,2
+step the initial commit silently omits it and clones lose the,2,2
+baseline quirk out of scope here,2,2
+pre slice stores are not retrofitted and never by register which stays,2,2
+git add pathspecs followed by git commit m initialize,2,2
+openspec literals in supported command paths,2,2
+empty directory warning reworked register error texts assert,2,2
+interactive prompt whose editable suggestion is a user visible path,2,2
+rerun no ops placeholder creation is tied to setup creating or,2,2
+one chained two checkout journey test in test cli e2e,2,2
+lose those directories until they contain a tracked file this is the,2,2
+registry ts already registered error replace choose a different,2,2
+6 machine local registry write only last with the metadata write now,2,2
+order of operations inside setup replaces the current create then init,2,2
+when they end up empty whether setup created the directories or first,2,2
+repo will be empty until an initial commit exists,2,2
+human surface the same facts on the existing git line s,2,2
+editable suggestion changed from getdefaultcontextstoreroot id to a,2,2
+as the way to switch checkouts,2,2
+blurry doctor s clone fragility warning not setup covers stores that,2,2
+no public docs rewrites,2,2
+register errors live here requires an existing healthy openspec root,2,2
+decoupled from it the existing failure cleanup contract from slice,2,2
+6 git clone machine a s store context store register clone,2,2
+store root parity spec md root shape doctor setup register safety,2,2
+changes status output no longer contains planning home,2,2
+suggestion to a user visible path,2,2
+prompt instead of registering without ceremony all created files,2,2
+requirements hooks init defaultbranch prompts isolate git config in,2,2
+sites status ts line 75 shared ts lines 148 169 and any,2,2
+otherwise empty store directories,2,2
+factored into testable functions,2,2
+whether the store repo has commits uncommitted changes and a remote,2,2
+and not opted out or the target is already a git repo and a commit will,2,2
+test cli e2e basic test ts shows the e2e pattern mkdtemp fixtures,2,2
+uncommitted changes git remote remote configured all three are,2,2
+selected fall back to openspec status change id if the first,2,2
+that registers as healthy immediately proven by the journey test,2,2
+no multi checkout registration support for one store id per machine,2,2
+today the metadata file is written inside,2,2
+line 131 and the storeless hint no active changes create one with,2,2
+unit level coverage in test core context store for placeholder,2,2
+doctor reports commits dirty remote facts read only and warns on,2,2
+git commit would sweep the user s pre staged unrelated files into,2,2
+on who owns the repository when setup initialized it the pathspecs,2,2
+no ceremony register path the journey s git show name only,2,2
+git init plus one initial commit at setup is the entire git write,2,2
+no init git skips steps 3 and 5 entirely no identity requirement no,2,2
+test commands context store test ts setup now errors without path,2,2
+with a pre staged file in the repo,2,2
+when my teammate clones it register should just work,2,2
+state ending in nothing but normal openspec files,2,2
+tests for the new defaults and outputs,2,2
+openspec instructions artifact change id store id when,2,2
+user gitconfig leakage is the most likely flaky test source signing,2,2
+first accepting a root never to reruns on already registered stores,2,2
+registration after git init if it is not written before the commit,2,2
+1 resolve input non interactive or json without path fails with new,2,2
+repo clonable shareable no hidden half made state,2,2
+remove the planning home line from status audit status output for,2,2
+reruns or via register,2,2
+when the target is a git repo with no commits append the empty clone,2,2
+current behavior git on by default with commit and placeholders,2,2
+context_store_setup_path_required change the interactive prompt,2,2
+thin and commit free clone fragile converted or pre slice stores are,2,2
+change no archive browsing,2,2
+path line 99 with the circular choose a different context store,2,2
+warning status not error when has_commits false clones of this,2,2
+flip context store setup git defaults init on by default initial,2,2
+store banner on failure coverage e g instructions apply with no,2,2
+status delete the planning home human line audit status json for,2,2
+no view changes phase 4 no agent guidance or help one liners,2,2
+example and add one line sharing the store is committing and pushing it,2,2
+placeholders added when first accepting an existing root with empty,2,2
+require path non interactively,2,2
+test helpers run cli ts spawns the built dist cli index js with cwd,2,2
+like any git repo,2,2
+error s fix text must not land on another register error for the same,2,2
+post resolution failures new change names a next command status,2,2
+this path line 190 git inspection currently reports only,2,2
+reruns on an already registered store those stay strict no ops so,2,2
+with the exact fix,2,2
+non circular fix text,2,2
+update existing context store store root selection and workflow,2,2
+metadata commit ordering store yaml is currently written during,2,2
+test commands context store test ts covers setup register doctor and,2,2
+line 483 after git init so the metadata write must be decoupled,2,2
+repo local config can only matter when the target itself is a repo on,2,2
+commit json output gains nothing new beyond created_files accuracy and,2,2
+openspec store store yaml placeholders and git state no,2,2
+7 list specs show see the spec promoted by machine a s archived,2,2
+placeholders git identity preflight interactive location prompt and the,2,2
+hint banner and status surfaces,2,2
+add git identity preflight via git var,2,2
+gpgsign including removing an operation created git if the,2,2
+other supported command hint found by grepping for openspec new change,2,2
+rework register errors one checkout rule unregister escape,2,2
+context store id with the one checkout rule and the escape hatch,2,2
+the shared resolver from slice 1 2 banner emission currently happens on,2,2
+succeeds without ceremony doctor healthy,2,2
+preflight before create ordering the identity check must run before,2,2
+2 existing safety checks unsafe folder nested git unchanged,2,2
+check whether that metadata id is already registered to another path if,2,2
+setup register doctor internals,2,2
+artifact is not cheaply known,2,2
+whose tip already contains both prerequisite implementations implement,2,2
+warning when openspec specs or openspec changes archive exists but,2,2
+computes to name the missing pieces config specs changes archive,2,2
+journey against the built cli,2,2
+input initgit false line 472 is the default to flip today,2,2
+add gitkeep placeholders to empty directories setup creates or,2,2
+deprecated noun form commands stay untouched slice 1 2 boundary,2,2
+git var git_author_ident these honor config git_ _name email,2,2
+naming the first artifact s instructions command,2,2
+entry exists to clean up,2,2
+doctor operations initgitrepository line 277 runs git init,2,2
+new file test cli e2e store lifecycle test ts using runcli with two,2,2
+with a store selected every printed hint works verbatim and failures,2,2
+banner ordering emitting at resolution time must not double print,2,2
+this slice directly on that branch merge to main is deferred until the,2,2
+1 1 remove only what this operation created covers the new files a,2,2
+non interactively was silent xdg default my 2026 06 11 probe confirmed,2,2
+json and asserts it there placeholders and store yaml listed,2,2
+setup leaves a real clonable git repo and the proof is a two checkout,2,2
+make register errors terminal and explanatory one checkout per id rule,2,2
+src commands context store ts 738 lines is the command surface,2,2
+do not use git config user which is blind to env var identity,2,2
+nothing and env var identity git_author_ git_committer_ passes,2,2
+machine readable source of truth,2,2
+placeholder boundaries placeholders are created by setup when it creates,2,2
+explanation origin needs an initial commit,2,2
+extend doctor git inspection and output with has_commits,2,2
+created before this point,2,2
+index preservation git add paths followed by a bare,2,2
+still name the resolved root,2,2
+fix no init git needs no identity,2,2
+clone of a converted root is healthy when the repository pre existed,2,2
+line 555 metadata id mismatch line 569 and already registered at,2,2
+flip setup git default to on add an index preserving,2,2
+4 create all in store files the root shape a tracked placeholder file,2,2
+src commands workflow status ts prints planning home label,2,2
+setup without a location fails non interactively and prompts,2,2
+unregister escape named missing root pieces empty clone hint,2,2
+doctor s job to flag below not setup s job to repair,2,2
+setup s commit the commit itself must be pathspec limited,2,2
+that setup fails before creating anything when git identity is missing,2,2
+simulated machines separate xdg_config_home xdg_data_home etc env,2,2
+initiative or workspace planning files anywhere including both,2,2
+line 276 already prompts interactively but suggests the xdg data path,2,2
+doctor continues to mutate nothing,2,2
+test commands artifact workflow test ts or wherever status human,2,2
+the two checkout journey passes against the built cli with isolated,2,2
+otherwise reruns stop being no ops and doctor s no repair stance gets,2,2
+machine a project repo without its own root,2,2
+hint and banner continuity hints carry store id banner prints on,2,2
+diagnostic context_store_setup_path_required naming example path,2,2
+asserts current defaults silent xdg path git off these assertions,2,2
+are the full store shape openspec plus openspec store so a,2,2
+no register error s fix text leads to another register error for the,2,2
+global state ending in normal openspec files only and the full suite is,2,2
+user visible path such as openspec id setup never silently picks,2,2
+openspec specs project repo byte identical hash the tree before and,2,2
+deliberately does not retrofit,2,2
+getdefaultcontextstoreroot xdg data dir context stores used as,2,2
+names the registered path and openspec context store unregister id,2,2
+this plan implements spec md for slice 1 3 the main product move,2,2
+without committed store yaml would hit the register conversion,2,2
+require an explicit location path in non interactive json mode an,2,2
+interactively with a visible path suggestion it never silently uses the,2,2
+commit is what keeps the user s pre staged files out of setup s commit,2,2
+exact git config global user name user email commands nothing is,2,2
+the existing git block reporting initialized plus a new committed,2,2
+artifacts via the test as the simulated agent validate list,2,2
+commit fails after the registry write is reordered to last no registry,2,2
+sets and real git via execfile,2,2
+failure new diagnostic context_store_git_identity_missing naming the,2,2
+src core context store foundation ts provides,2,2
+hint helper scope only supported commands hints gain store,2,2
+src core root selection ts has emitstorerootbanner line 300 and,2,2
+be attempted verify git is available existing error and that a,2,2
+including placeholders and metadata join created_files,2,2
+extend git inspection in operations ts with read only probes,2,2
+sequencing this slice changes setup behavior from slice 1 1 and hint banner,2,2
+first accepts include them in created_files and the commit never on,2,2
+even when the command then fails,2,2
+5 commit machine a s work the test acts as the user openspec must not,2,2
+pathspec limited initial commit with a store naming message and a,2,2
+instructions command as the next step,2,2
+follow up openspec suggestion and appends store id when the,2,2
+src core context store registry ts raises already registered at,2,2
+workspace vocabulary while keeping the slice 1 2 root block as the,2,2
+set up our planning repo at a path i chose and have it actually be a,2,2
+so emit the one checkout guidance instead following any register,2,2
+in this step instead so the commit in step 5 can include it a clone,2,2
+happens before the commit move the machine local registry write to,2,2
+src commands workflow new change ts prints the created change output,2,2
+add the store aware hint helper and thread it through status ts,2,2
+the existing repo case stays staged and out of setup s commit,2,2
+surface doctor reporting is read only,2,2
+register still never commits and never initializes planning files,2,2
+commands so post resolution failures keep it,2,2
+when something is off tell me what and how to fix it don t loop me,2,2
+files or env identity vars so user gitconfig signing hooks templates,2,2
+parent safe because nested git targets are already rejected so,2,2
+drops the planning home line,2,2
+doctor facts read only,2,2
+resolution in each supported command entry point so post resolution,2,2
+spec locked 2026 06 11 including same day review findings tracked,2,2
+every test that touches git and keep setup s own git invocations free of,2,2
+unhealthy root refusal reuse the root inspection that doctor already,2,2
+store root selection spec md selector semantics root reporting,2,2
+creation staged paths commit and identity preflight if the logic is,2,2
+openspec store store yaml when missing this requires restructuring,2,2
+next steps output setup and register success keep the store usage,2,2
+probe cwd the target directory when it exists otherwise its existing,2,2
+the clone fragile empty directory warning,2,2
+on the filesystem human mode next steps and sharing line text is,2,2
+9 both checkouts contain only normal openspec artifacts,2,2
+has_uncommitted_changes has_remote plus the commitless warning and,2,2
+machines global state global state holds only registry config,2,2
+no retrofit of placeholders into stores created before this slice and no,2,2
+1 context store setup team context path tmp store json no git,2,2
+never strand me every hint you print should work if i paste it,2,2
+add sharing line to setup register next steps output,2,2
+stale ancestor of the tip,2,2
+git directory created by this operation is removed on failure too,2,2
+failures still print it,2,2
+store yaml and placeholders via git show name only are asserted,2,2
+and moved before the new commit step or the initial commit will not,2,2
+decouple the store yaml metadata write from registration so it,2,2
+test hygiene set git_config_global git_config_system to isolated,2,2
+resolvesetupinput line 287 only errors non interactively when the,2,2
+commit identity resolves via git var git_committer_ident and,2,2
+dirs no init git opt out identity preflight failure creates,2,2
+run targeted tests build full suite,2,2
+the initial commit contains store yaml a pre staged unrelated file in,2,2
+environment variables and fail exactly when git commit would fail,2,2
+json extend each store s git section with has_commits,2,2
+fresh setup leaves a git repo with one commit placeholders and a clone,2,2
+registration aware id mismatch fix text missing pieces unhealthy root,2,2
+contain store yaml and clones will hit the register conversion prompt,2,2
+it already knows the schema so it can name the first artifact s,2,2
+show archive all with store team context,2,2
+status prints no workspace era vocabulary,2,2
+the preflight rerun no op includes no new commit and no placeholder,2,2
+the directories or first accepts an existing unregistered root never by,2,2
+doctor human json mapping is_repository line 67 146 474 next steps,2,2
+and 169 no changes found create one with openspec new change,2,2
+cannot leak in configure identity explicitly for the journey and add one,2,2
+flags created_files exists only in json output so this step runs,2,2
+focused test that unsets identity to cover the preflight failure,2,2
+gitkeep inside openspec specs and openspec changes archive,2,2
+facts present no remote reported as fact not error,2,2
+assumptions about branch names,2,2
+the journey test passes against the built binary with isolated global,2,2
+machine b separate global state,2,2
+and still staged afterward old beta files outside the store shape are,2,2
+nullable when the root is not a repo or git is unavailable,2,2
+add the new change next step line,2,2
+usage interactive without path prompts existing prompt with the,2,2
+slice 1 4 no terminology renames l7 no archive browsing l11,2,2
+emit the root banner immediately after resolution in supported,2,2
+git commit created paths or built on a temporary index test,2,2
+after banners on stderr stdout payloads clean,2,2
+id is missing the path silently defaults promptcontextstorepath,2,2
+4 assert change in changes archive spec promoted into,2,2
+operations ts line 483 i e after git init write it explicitly,2,2
+output is asserted drop planning home expectations new change,2,2
+no doctor repairs or fix,2,2
+openspec new change name line 75,2,2
+created_files contract slice 1 1 tests may assert exact file lists,2,2
+a clone of a freshly set up store registers without ceremony,2,2
+change to openspec init baseline roots their clone fragility is an l9,2,2
+is being built on the single codex store root parity branch pr 1190,2,2
+src core context store operations ts 916 lines owns setup register,2,2
+resolved root came from a store thread the resolved root into the hint,2,2
+2 context store list context store doctor json healthy git,2,2
+enumerated second checkout journey plan drafted 2026 06 11 implementation,2,2
+behavior from slice 1 2 so it must stack on that work the whole roadmap,2,2
+3 git preflight only when git will be used initgit defaulted to true,2,2
+5 git init when needed then an index preserving pathspec commit,2,2
+visibility net for converted and pre slice stores that setup,2,2
+test commands store root selection test ts 32 tests covers selector,2,2
+add read only git facts to doctor commits dirty remote with a,2,2
+add a small helper likely in root selection ts that formats a,2,2
+step 5 run all tests,2,2
+const now new date,2,2
+step 2 run the test to confirm it fails,2,2
+data json load f,2,2
+step 5 run the test to confirm it passes,2,2
+step 6 run full test suite,2,2
+expected all 8 tests pass,2,2
+all needs clarification resolved,2,2
+post design constitution check pass,2,2
+create docker compose yml,2,2
+cp env example env,2,2
+2 keep a single registry snapshot per command so references and top level,2,2
+pointer wrong turn diagnostics,2,2
+3 keep doctor read only no clone sync repair or workspace launch behavior,2,2
+no reference root renders distinctly from broken references,2,2
+5 surface pointer wrong turns and registry unreadability as top level,2,2
+unresolved reference with clone register fix,2,2
+store remote divergence info,2,2
+healthy store backed root with a resolved reference,2,2
+corrupt registry top level and per reference diagnostics,2,2
+4 preserve the json failure null shape,2,2
+this slice now covers root store and referenced store health only the earlier,2,2
+code repo declaration map portion was removed before beta behavior hardened,2,2
+health mode reference index,2,2
+root null store null references status diagnostic,2,2
+1 build health from the existing root inspection store metadata facts and,2,2
+step 5 4 commit,2,2
+docker compose up d,2,2
+div classname flex items center gap 3,2,2
+run npm run build,2,2
+2 src core root selection ts,2,2
+predicate adoption must not change store behavior the,2,2
+openspec changes as directories planning shape today s path,2,2
+test commands runcli rootless app repo with pointer,2,2
+artifacts additive to the resolver taxonomy the capstone,2,2
+scaffolds openspec specs and openspec changes normally,2,2
+legacy planning home workspace branch is unaffected,2,2
+pointer resolves source declared store_id set banner hints,2,2
+nearest behavior unparseable config or non string store,2,2
+durationms bearing outputs like validate s plus exactly one,2,2
+reads the recorded doctor wording amendment plan drafted 2026 06 11,2,2
+init initcommand execute createdirectorystructure,2,2
+4 tests resolver unit cli,2,2
+invalid_store_pointer rootselectionerror naming the actual file,2,2
+phase 3 precedence lock the recorded amendment,2,2
+source keyed consumers to switch to the predicate all eight,2,2
+predicate is true for both sources every switched site already,2,2
+the e2e journey proves externalized planning end to end without,2,2
+changelog eight checks not seven,2,2
+the project root whose openspec exists and terminates at the,2,2
+guidance no filesystem changes project tree snapshot identical,2,2
+the store s own references appear per 3 1 symmetry artifact,2,2
+agent contract inventory picks it up,2,2
+readprojectconfig reuse its warnings would double fire the,2,2
+test commands store root selection test ts cli,2,2
+spec locked 2026 06 11 after two adversarial rounds the store selected,2,2
+yaml yml preference read file yaml parse in try catch,2,2
+anywhere work lands in the store pointer dir never gains,2,2
+new change status instructions references composition,2,2
+this directory is a real openspec root the declaration is,2,2
+3 docs cli md declaring a default store subsection next to the,2,2
+pointer dir is untouched invalid grammar invalid_store_id,2,2
+writes validate list show archive no store,2,2
+existing openspec the guard goes before that,2,2
+no pointer no root stores hint error byte identical,2,2
+in the nearest root arm stat openspec specs and,2,2
+both branches src commands show ts 138 and,2,2
+the both shapes warning keep it synchronous fs and tiny no,2,2
+new isstoreselectedroot root predicate storeid undefined,2,2
+stderr warning per invocation in human and json modes json stdout,2,2
+truly creates and changes nothing detection extendmode and the,2,2
+threading src commands workflow status ts 106 buildnextsteps,2,2
+emitstorerootbanner root selection ts 339 withstoreflag,2,2
+drop warning covers it,2,2
+src core init ts 144 455 487 unconditionally scaffolds under an,2,2
+pointer moved to 3 3,2,2
+specs changes snapshot banner json root block assert,2,2
+printnoninteractivehint at show ts 160 archive absolute display,2,2
+a real root is not a pointer the resilient parser s later,2,2
+root selection ts 349 new change path display,2,2
+reads the file itself,2,2
+parse in try catch pluck store and one stderr warning when a,2,2
+real root pointer stdout byte identical to a no pointer run,2,2
+private same file is the pipeline the pointer branch calls,2,2
+4 full suite built binary smoke of the ux transcript,2,2
+planning shape case full read only in the config only case or for,2,2
+readprojectconfig in project config ts reusing its,2,2
+carry store absolute paths in new change archive output and,2,2
+behaved this way for explicit stores the suite s existing,2,2
+nearest root exists one stat for the config file in the,2,2
+invalid_store_pointer is a new code document it in the slice,2,2
+src commands validate ts 136 show noun suggestion suppression in,2,2
+src commands workflow new change ts 77 status storeid,2,2
+one hop pointer store whose config has store resolves to,2,2
+invalid_store_pointer with origin and a no write assertion the,2,2
+a warning the parser s behavior is unchanged in spirit the,2,2
+appends store validate noun suggestion suppression,2,2
+openspec config yaml yml small local helper read file yaml,2,2
+rootselectionerror store error with the message prefix,2,2
+commands status json list json normalize or avoid,2,2
+store makeroot already takes source as its second arg,2,2
+one predicate a store selected root has storeid one pointer branch,2,2
+shared targeted read helper reports a string store in a,2,2
+references one the pointer precedence the init conversion note,2,2
+resolver resolveopenspecroot src core root selection ts 258 314,2,2
+store beats the pointer asserting source store,2,2
+1 src core project config ts add store z string optional to,2,2
+paths src core archive ts 446 spec amendment recorded in the,2,2
+store_identity_mismatch invalid_store_id each asserting,2,2
+both shapes warning fires only for string values a non string in,2,2
+test helpers openspec fixtures ts shared fixtures from 3 1,2,2
+1 src core init ts the guard goes immediately after validate,2,2
+planning home untouched findrepoplanningrootsync semantics,2,2
+returns extendmode init ts 111 before legacy cleanup,2,2
+checks plan review found the spec s seven missed one,2,2
+with the declared prefix all five taxonomy codes prefixed,2,2
+read a string call resolvestoreroot id globaldatadir,2,2
+store root expectations are the net,2,2
+3 command layer predicate adoption new change display status,2,2
+flags including the 3 1 composition,2,2
+stay only resolveopenspecroot classifies the found dir the,2,2
+114 which mutates project files migration 121 which,2,2
+writes global config and the interactive prompts so the refusal,2,2
+declared in abs path while preserving code target and,2,2
+predicate adopted by all seven source keyed consumers init s pointer,2,2
+resolvestoreroot gains only a source parameter default,2,2
+test core init test ts test cli e2e harness,2,2
+byte identity pins the no pointer baseline assertions must run,2,2
+binary exists to diff source nearest path is the,2,2
+store references spec md 3 1 config patterns,2,2
+config only without pointer positive assertions no today,2,2
+including the fromstoreerror pass throughs,2,2
+tests test core root selection test ts resolver unit,2,2
+store key exists openspec config yaml declares store x but,2,2
+guard malformed pointer errors one hop rule warning silent resolver,2,2
+roadmap 3 2 boxes ticked through tests pass changelog updated,2,2
+config only dir zero stderr warnings registry never consulted,2,2
+in the resolver one init guard and externalized planning needs no,2,2
+switched from source store to the shared predicate import,2,2
+3 1 recorded behavior,2,2
+same directory add remove the line in place using deterministic,2,2
+resolver read cost the targeted read happens only when the,2,2
+the schema resilient parse keeps a string drops non strings with,2,2
+the same fixture twice with without the line not rely on,2,2
+the prefixed diagnostic message and an unprefixed,2,2
+pluck store returning value malformed filepath the,2,2
+threading validate show suppression archive display paths each,2,2
+readprojectconfig it would re emit field warnings it does a,2,2
+emitstorerootbanner and withstoreflag switch to it,2,2
+declared inside a try catch that rewraps any thrown,2,2
+global data dir untouched after removing the line a rerun,2,2
+nearest ancestor planning home ts 52 77 the stores hint error,2,2
+store lifecycle proof spec md hint continuity contracts,2,2
+an unprefixed fix one wrapper covers all 7 throw paths,2,2
+the targeted read is a small exported helper host it next to,2,2
+src core project config ts the resolver does not reuse,2,2
+config only targeted read no config or no store key today s,2,2
+plus the both shapes check a targeted warning silent read of,2,2
+2 e2e externalized planning journey test cli e2e or,2,2
+the nearest root arm at 277 280 findrepoplanningrootsync returns,2,2
+resolver not the parser owns the malformed pointer error and it,2,2
+config only openspec test asserts refusal with the conversion,2,2
+malformed pointer non string unparseable yaml,2,2
+root selection ts 138 146 no per template surgery,2,2
+at 293 302 implicit at 305 313 resolvestoreroot 134 218 module,2,2
+the show nothing to show hint suppresses noun form suggestions,2,2
+id loop registerfix references ts 51 53 227,2,2
+printmutationhuman renders canonical observed today s wording,2,2
+operations ts 991 994 area human rendering store ts 500 528,2,2
+records origin test net url refreshes on re register no op,2,2
+absolute fix paths are the contract never expands outside,2,2
+touches project config tests asserting raw arrays update them with,2,2
+dedup by raw string projectconfig references string consumers,2,2
+6 full suite built binary smoke of the ux transcript,2,2
+for the trim before interpret pattern empty non zero null,2,2
+register home openspec id id id when remote present,2,2
+printmutationhuman store ts 418 436 which receives only,2,2
+byte stable doctor expectations in store lifecycle tests must keep,2,2
+6 sharing next steps thread canonicalremote observedremote,2,2
+the e2e onboarding journey executes the printed fix verbatim and,2,2
+resolvegitstorebackendconfig is already async and accepts,2,2
+1 foundation ts remote string on storemetadatastate,2,2
+metadata remote free doctor json human incl disagreement both,2,2
+store lifecycle proof spec md 1 3 setup register contracts,2,2
+preparesetupplan operations ts 438 every rerun over an existing,2,2
+the temp dir instructions print the absolute path fix the test,2,2
+doctor layout one added line nothing else moves 3 2 s,2,2
+spec locked 2026 06 11 after two adversarial rounds the setup rerun,2,2
+tomutationoutput printmutationhuman renders canonical,2,2
+neither the last already pinned at store git test ts 135 137,2,2
+git remote get url origin null on non zero exit,2,2
+referencedeclaration the id loop walks declarations,2,2
+no remote case keep it passing,2,2
+1 project config ts referencedeclaration id remote the,2,2
+map with invalid id is an assembler test not a parser test,2,2
+no new diagnostic codes anywhere the vocabulary sweep and,2,2
+backend the fresh directory path probe at the call sites,2,2
+git remote the new getoriginurl storeroot sits beside it,2,2
+4 tests parser both shapes the pinned mixed duplicate,2,2
+assert remote fails remote existing store yaml,2,2
+continues to a resolved index,2,2
+live probe in json human remote line preferring canonical,2,2
+the rerun no op is the regression magnet storebackendsmatch,2,2
+3 instructions ts loadconfigandreferences passes declarations,2,2
+registry backend remote dormant at foundation ts 24 51 171,2,2
+entry records it conversion metadata stays version id,2,2
+local path remote fresh xdg state and a scratch home in env so,2,2
+via commitstoreregistration registry ts 280 283 persistence,2,2
+strict parse reconstruction and serializer carry it,2,2
+store references spec md 3 1 reference index contracts,2,2
+os homedir in both the cli and the rendered fix point inside,2,2
+register registerexistingstore resolves the backend at,2,2
+same id path re register allowed registry ts 93 95 and updates,2,2
+strict schema constraint binding 3 4 mixed references dedup verbatim,2,2
+are the net run them against a checkout with an origin,2,2
+note store git test ts 135 137 pins today s wording for the,2,2
+z array z union z string z object or decouple the,2,2
+stops being a dead end,2,2
+include openspec store 555 the remote vs existing,2,2
+resolvegitstorebackendconfig the backend input so the registry,2,2
+reads config only disagreement via remote add origin a,2,2
+remote foundation ts 451 480 no signature change,2,2
+5 doctor metadata remote from store yaml git origin_url,2,2
+fail setup remote in the initial commit git show content,2,2
+today s wording otherwise invalid id check runs before remote use,2,2
+both backend resolution sites probe the origin fresh init,2,2
+2 git ts getoriginurl storeroot promise string null via,2,2
+not registry ts 310 registerstore no cli callers,2,2
+env so the rendered path lands in the temp dir,2,2
+flows one normalized references shape and register the store,2,2
+renders absolute paths rerun shows the resolved index,2,2
+kept dedup by id keeps the first position and the first entry,2,2
+gitprobe storeroot remote get url origin trim the,2,2
+resolution against a remote bearing store yaml behaves identically,2,2
+round trip test commands store test ts store git test ts,2,2
+registerfix renders os homedir absolute the e2e sets home in,2,2
+assemblereferenceindexinput references ts 190 194 assembler,2,2
+registerfix id remote renders the clone form with the home,2,2
+one optional field in store yaml one origin probe in both lifecycle,2,2
+rerun preserves it already_registered true no origin leaves,2,2
+git facts line 483 491,2,2
+both shapes index identically once registered e2e onboarding,2,2
+operations ts 702 await the origin probe and pass it in commits,2,2
+remote url option threaded through the input plan types,2,2
+3 3 section the recorded autonomous decisions,2,2
+unset no commits existing store yaml untouched conversion,2,2
+origin https 192 0 2 1 x git never clone from it get url,2,2
+tests test core store foundation test ts metadata,2,2
+store yaml no init git records remote without commit register,2,2
+parser accepts string map entries map without string id,2,2
+through type ripple only,2,2
+here too or it drops silently serializer 302,2,2
+the same checkout the no op tests setup rerun register rerun,2,2
+origin erasure p1 register s precise write contract the one way,2,2
+metadata storemetadatastate foundation ts 44,2,2
+passing untouched where no remote exists,2,2
+by committing and pushing it like any git repo inside,2,2
+none so the registry entry shape matches register s and reruns,2,2
+git probes gitprobe pattern in src core store git ts 158,2,2
+storebackendsmatch compares remotes registry ts 169,2,2
+metadatastateschema strict at 184 187 parse side,2,2
+clone fixes plan drafted 2026 06 11 implementation not started,2,2
+omitted when neither exists,2,2
+assembler unresolved fix with without remote map with invalid id,2,2
+storemutationoutput and decision 5 keeps that json remote free,2,2
+refusal belongs in preparestoresetup metadata already read at,2,2
+empty clean failure in resolvesetupinput prepare asserting,2,2
+and ensureopenspecroot writes 521 plumbing remote on,2,2
+test commands store references test ts helpers in,2,2
+reconstruction 265 282 rebuilds the literal adding the field,2,2
+git clone remote home openspec id openspec store,2,2
+doctor store inspection assembles metadata git sections,2,2
+resolvegitstorebackendconfig also called on hot read paths,2,2
+shown no diagnostic and the no remote no noise case store,2,2
+5 docs cli md remote on setup the store yaml field the,2,2
+test cli e2e store lifecycle test ts setup register doctor,2,2
+fails with hand edit fix setup without remote byte identical,2,2
+4 register operations ts 702 area probe origin pass into,2,2
+pointer moved to 3 4,2,2
+splits it on runs the git half via the git helper and the,2,2
+register half via runcli no shell which is exactly why the fix,2,2
+remote never overrides pin x id x remote r explicitly,2,2
+reference with remote form one onboarding example,2,2
+the normalized shape keep the 3 1 semantics pins intact,2,2
+canonicalremote observedremote populated by setup register,2,2
+hand edited store yaml remote b,2,2
+in preparestoresetup before prompts preflight writes,2,2
+dropped with warning non string remote dropped with warning id,2,2
+test helpers run cli store git openspec fixtures,2,2
+store yaml write includes remote when given existing,2,2
+tomutationoutput store ts 143 159 drops them from json,2,2
+inferred type projectconfig is z infer project config ts 60,2,2
+2 references ts assemblereferenceindexinput references,2,2
+through storemutationresult dropped from json by,2,2
+a shell and agent json consumers execute argv directly so,2,2
+carrying a remote supplies it a later duplicate fills a missing,2,2
+7 tests round trip with without remote pre 3 3 parse unknown keys,2,2
+flows through resolvegitstorebackendconfig s spread,2,2
+registration with writemetadataifmissing true at 708 712,2,2
+instructions ts 79 82 loadconfigandreferences,2,2
+roadmap 3 3 boxes ticked through tests pass changelog updated,2,2
+observed today s wording three tests canonical origin only,2,2
+compares remotes so both flows must produce the same backend for,2,2
+410 so it fires before prompts git identity preflight 512,2,2
+3 setup operations ts store ts command wiring,2,2
+at operations ts 535 before the commit at 559 561 pathspecs,2,2
+allowlist tests stay untouched,2,2
+foundation ts 478 withregisteredstore registry ts 121 133,2,2
+stdout gitprobe returns the trailing newline see git ts 152 159,2,2
+reach both or the rerun path erases the remote the spec review p1,2,2
+fixture mechanics test net pin via git init git remote add,2,2
+zod schema s references field changes too,2,2
+store yaml remote error with the hand edit fix raised,2,2
+directory and setuppreparedstore operations ts 526,2,2
+remote nonemptyoptionalstring in metadatastateschema stays,2,2
+sharing guidance the line is store ts 434 share this store,2,2
+mechanism storemutationresult operations ts gains,2,2
+references parser project config ts 172 200 string entries,2,2
+test core project config test ts test core references test ts,2,2
+directory absolute via os homedir,2,2
+references type ripple string referencedeclaration,2,2
+and pass through the existing remote input not inside,2,2
+setup backend resolution happens at two sites the probe must,2,2
+binding ts 235 305 and registry ts 307 store yaml written,2,2
+expected 3 tests pass,2,2
+expected 4 tests pass,2,2
+step 4 4 commit,2,2
+step 7 3 commit,2,2
+5 preserve deletion of old workspace initiative opening machinery,2,2
+file and require force to overwrite,2,2
+it no longer includes inferred code repos or implementation folder discovery,2,2
+resolved and unresolved references,2,2
+1 share the relationship gather between doctor and context registry snapshot,2,2
+health mode reference index root inspection,2,2
+empty reference root wording,2,2
+4 emit code workspace files only when explicitly requested write only that,2,2
+code workspace write refusal force missing parent behavior,2,2
+json human context for store nearest and declared pointer sessions,2,2
+2 build a working set brief with root and referenced store members only,2,2
+3 keep unavailable references in json human output with existing diagnostics,2,2
+openspec context assembles the resolved openspec root and referenced stores,2,2
+completed see research md,2,2
+run npx tsc noemit,2,2
+expected pass 4 tests,2,2
+for const entry of entries,2,2
+run npx vitest run,2,2
+step 2 verify build,2,2
+for i in range 10,2,2
+step 8 5 commit,2,2
+step 6 7 commit,2,2
+for const item of items,2,2
+git add prisma schema prisma prisma migrations,2,2
+if value is none,2,2
+step 5 run tests to verify they pass,2,2
+non interactive json mode and selected root filesystem paths,2,2
+normal commands will stop using,2,2
+do not write the banner to stdout this protects raw markdown from show and,2,2
+when selected by store print the root banner to stderr and use absolute paths,2,2
+test core archive test ts and command level archive tests,2,2
+update status and instructions to use the shared resolver and output,2,2
+below are the normal command diagnostic names when reusing existing,2,2
+type openspecrootsource store nearest implicit,2,2
+update successful human next steps to show normal command usage,2,2
+temporary registered context store with healthy root,2,2
+src core context store operations ts powers setup register doctor,2,2
+whether the root came from store the nearest openspec or preserved,2,2
+no root plus registered stores fails with store selection hint,2,2
+and handles goal areas per the spec,2,2
+new change store team context creates only in the store,2,2
+do not make me learn initiative or workspace planning just to put work in the,2,2
+source store nearest implicit,2,2
+large onboarding payload in this slice,2,2
+exit behavior across supported commands existing json error envelopes can,2,2
+resolve the root before selecting or validating a change,2,2
+remove or replace assertinitiativeselectorshavereference and,2,2
+decide whether src commands workflow initiative link ts is still needed,2,2
+confirmation prompts require yes or fail with a clear error instead of,2,2
+src commands workflow instructions ts already use planning home paths,2,2
+contextstoreerror codes document the mapping instead of inventing a second,2,2
+archive can run against an explicit root and json payload includes root,2,2
+would otherwise mask the deliberate rejection,2,2
+keep deprecated noun form change validate and spec validate cwd based,2,2
+keep stdout payload clean the root banner goes to stderr only,2,2
+new change areas rejects and writes no affected area metadata,2,2
+when store is selected write exactly one root banner to stderr before or,2,2
+i am in an app repo but the openspec work lives in my standalone planning,2,2
+if no nearest root exists and no stores are registered preserve each,2,2
+do not change deprecated noun form commands such as openspec change show or,2,2
+openspec spec show they remain cwd based and do not gain store,2,2
+src commands validate ts src commands change ts src commands spec ts,2,2
+openspec specs should keep failing in that no store no root case,2,2
+resolver failures should have the same message text error code and non zero,2,2
+small adapter from resolvedopenspecroot to the existing planninghome,2,2
+store path suggestions and unknown stores list registered ids,2,2
+interface with kind repo,2,2
+route those commands through one shared openspec root resolver,2,2
+src core context store registry ts resolves registered context store ids and,2,2
+json mode resolver and archive blocked failures are non interactive,2,2
+new change creates no initiative metadata rejects old initiative options,2,2
+missing or mismatched errors win before root health diagnostics,2,2
+of the normal openspec root path,2,2
+hanging on a prompt,2,2
+update top level openspec list to resolve the root before listing,2,2
+add selector options and resolve the root,2,2
+preserve deprecated noun form commands as cwd based,2,2
+test core root selection test ts or test core planning home test ts,2,2
+item pickers use the resolved root,2,2
+src commands workflow status ts and,2,2
+lets workspace specific utilities remain untouched for later cleanup,2,2
+add root selection resolver and cli tests from the matrix above,2,2
+add store id deliberate store path rejection and json,2,2
+machine readable diagnostic instead of stdout prose do not let cli wrapper,2,2
+test commands context store test ts covers setup register output,2,2
+wrap or update context store registry errors so normal commands drop,2,2
+make listcommand accept an absolute root or directories instead of assuming,2,2
+the code map come from that prerequisite work,2,2
+invalid store id format fails before registry lookup,2,2
+in json mode return the archive result and root block without human prose,2,2
+in the selected store,2,2
+blank lines or ora failure output pollute json stdout,2,2
+store_path_not_supported points to context store register plus,2,2
+initiative commands can remain tested elsewhere but normal new change and,2,2
+remove openspec set change registration and normal command completion,2,2
+leave workspace commands and old workspace utilities in place unless they are,2,2
+delete or rewrite as legacy read only coverage,2,2
+reject initiative store path and areas before creating files,2,2
+which openspec root every command resolved,2,2
+paths in selected store output are absolute,2,2
+remove setchangecommand exports and implementation if unused,2,2
+store path rejects with register guidance including,2,2
+use the registered store i named not a nearby accidental openspec folder,2,2
+option if needed so commander does not emit a generic unknown option error,2,2
+store_identity_mismatch describes registry id vs metadata id and points to,2,2
+update item discovery to accept a root path,2,2
+update supported cli command option types and parser wiring,2,2
+preserve current no store behavior per command except where the spec calls out,2,2
+currently creates initiative metadata it also calls,2,2
+a deliberate store path path rejection path use a hidden compatibility,2,2
+normal command resolver must update or wrap those errors,2,2
+whether a command wrote only the selected root s openspec artifacts,2,2
+do not let context store registry resolution create metadata or repair roots,2,2
+assertrepolocalinitiativelinkplanninghome usage so store no longer,2,2
+preserve deprecated noun form openspec change list and openspec spec list,2,2
+existing changecommand and speccommand are also used by deprecated noun,2,2
+no_registered_stores when store is used with no registry must not,2,2
+temporary app repo root with its own openspec,2,2
+commands that currently fail for missing openspec changes or,2,2
+commands avoid changing those constructors in a way that accidentally gives,2,2
+and src utils item discovery ts still contain cwd based openspec,2,2
+keep raw markdown stdout unmodified root banner goes to stderr,2,2
+store path and always includes registered ids for unknown store failures,2,2
+keep existing command specific fields stable root is additive,2,2
+update top level show to use the shared resolver while leaving noun form,2,2
+reject store path with register guidance,2,2
+update top level validate including bulk and interactive paths to use,2,2
+new change advertises store as root selection,2,2
+items before opening files make discovery root aware first,2,2
+when a store is selected any command output that names files in the store,2,2
+add root to json success for artifact and apply instructions,2,2
+test commands context store test ts,2,2
+implementation should be stacked on the slice 1 1 branch pr until it merges,2,2
+archive json without a change name fails non interactively,2,2
+set change stop importing it remove it too if it becomes orphaned,2,2
+use selected root changes specs and archive directories for validation,2,2
+stderr stdout purity tests distinguish streams by spawning the built cli or,2,2
+helper to parse json and assert root block,2,2
+directly blocking the supported command set,2,2
+pnpm test test core root selection test ts,2,2
+pull push sync branch worktree dashboard apply verify or,2,2
+wins and no root with registered stores fails with a clear hint,2,2
+src core list ts src core archive ts src commands show ts,2,2
+remove set change registration from src cli index ts,2,2
+openspec repo normal command behavior should read and write ordinary,2,2
+remove initiative link lookup and metadata creation,2,2
+should use absolute paths,2,2
+areas_option_removed tells users that workspace affected areas are not part,2,2
+human selected store output writes the root banner to stderr and leaves,2,2
+rejection before writes and remove initiative selector assertions that would,2,2
+keep goal as ordinary optional change metadata,2,2
+commander unknown option behavior can produce generic errors or for show,2,2
+such as src core root selection ts or replace the normal command parts of,2,2
+unknown store errors should name the unknown id and list registered ids,2,2
+write changes under the resolved root s openspec changes,2,2
+store id selects an openspec root,2,2
+decisions the main product move is simple,2,2
+without store leave human output unchanged,2,2
+directories up front from the same root to avoid cross root reads or writes,2,2
+resolver check order is validate store id format read registry entry verify,2,2
+selected store metadata id must match the registry id,2,2
+the shared resolver should expose enough knobs to preserve these differences,2,2
+tests cover the acceptance scenarios in spec md,2,2
+if storepath is present reject deliberately with guidance,2,2
+scaffold or repair them,2,2
+openspec workspace view yaml ancestor is not a normal command root,2,2
+status instructions list show validate and archive operate,2,2
+bulk validation and interactive pickers are easy to miss because they discover,2,2
+implemented on codex store root selection tests pass review follow up is,2,2
+store path must be registered explicitly there or it will be silently,2,2
+resolve the openspec root before validating schema or writing files,2,2
+store path rejects deliberately with register guidance,2,2
+workflow commands still expect the existing planning home shape provide a,2,2
+tell me which root was used without corrupting raw command output,2,2
+src cli index ts registers top level archive validate show,2,2
+src core planning home ts currently resolves repo roots implicit roots and,2,2
+src core completions command registry ts still advertises initiative related,2,2
+check src commands workflow initiative link ts after both new change and,2,2
+unknown store lists registered ids,2,2
+unhealthy_store_root describes missing incomplete root and points to,2,2
+fixed merge to main remains,2,2
+change top level show currently uses allowunknownoption true so,2,2
+without store preserve today s relative path style where practical,2,2
+cover the cwd based command paths that need root injection,2,2
+if no nearest root exists and registered stores exist fail with a hint naming,2,2
+with store team context commands use the registered store s root,2,2
+agent consumed text from instructions,2,2
+no supported command silently ignores store,2,2
+a context store remains local registration and identity for a standalone,2,2
+json failure cases such as validation failure incomplete task refusal,2,2
+add a focused show store path x test because allowunknownoption true,2,2
+setup register next step output shows store usage,2,2
+human mode writes using openspec root team context abs path to stderr,2,2
+commands that currently report empty or unknown items in an implicit cwd should,2,2
+without store nearest root behavior remains workspace state no longer,2,2
+new change flags and the set change command,2,2
+store root parity spec md,2,2
+resolve the root in top level openspec show,2,2
+across at least two commands,2,2
+add root to json success,2,2
+store health failures must not run setup repair,2,2
+do not start this slice from main unless store root parity has already,2,2
+using openspec root team context abs path,2,2
+the previous slice must be present first because this plan depends on healthy,2,2
+json mode must be non interactive suppress spinner ora output and,2,2
+test commands completion test ts and,2,2
+run targeted tests then build then full test suite,2,2
+update top level show delegation so change spec reads use the resolved root,2,2
+store health and metadata errors should point to openspec context store,2,2
+openspec set change is not registered not in help and not in completion,2,2
+spec updates and moving the change into archive,2,2
+use source store with store_id only for selected stores,2,2
+json validation spec update task check failures exit non zero without prose,2,2
+add store id to the supported top level commands,2,2
+json mode requires an explicit change name without one fail before the,2,2
+after new change and set change cleanup remove orphaned exports only when,2,2
+pnpm test test commands validate test ts test commands show test ts,2,2
+reject store without initiative,2,2
+use source nearest for nearest root resolution,2,2
+consistent and json mode failures must not print prose or blank lines to,2,2
+no_root_with_registered_stores names registered stores and suggests,2,2
+add a shared resolver for normal openspec commands it can live in a new module,2,2
+update direct validation type detection bulk validation and interactive,2,2
+if store is present resolve it through the context store registry,2,2
+test core planning home test ts covers workspace planning home behavior that,2,2
+test commands artifact workflow test ts updates,2,2
+keep store for root selection only,2,2
+use source implicit only for preserved implicit root behavior,2,2
+non zero and do not pollute stdout with human prose,2,2
+no root plus registered stores fails without scaffolding,2,2
+top level show needs special care because it currently uses,2,2
+if no store is selected find the nearest ancestor containing openspec and,2,2
+update the registry errors directly so this path never suggests,2,2
+selected store wins over nearby root,2,2
+openspec context store doctor,2,2
+planning home ts if that keeps the code simpler prefer a new module if it,2,2
+status instructions new change and the soon to be removed set,2,2
+no new initiative metadata is created and openspec set change is gone,2,2
+remove setchangeoptions setchangecommand exports and,2,2
+do not return kind workspace from the normal command path in this slice,2,2
+payloads for all supported commands,2,2
+landed because src core openspec root ts and the registry health behavior in,2,2
+interface resolveopenspecrootoptions extends storeselectoroptions,2,2
+openspec new change id store store id,2,2
+temporary app repo root with no openspec,2,2
+store path and unknown store errors do not enumerate registered ids the,2,2
+old initiative wording is absent from normal new change completion,2,2
+ensure file paths returned for selected stores are absolute where they point,2,2
+store id with help text like registered context store id to use as the,2,2
+hidden store path path on that command so the unsupported path selector,2,2
+use the resolved root for change discovery schema resolution and,2,2
+store root parity plan md,2,2
+src commands workflow new change ts already uses planning home resolution and,2,2
+keep that behavior unless the spec says otherwise,2,2
+on json success add top level root to every supported command s existing,2,2
+update list including specs json output to use the shared resolver,2,2
+noun commands store behavior,2,2
+cannot be silently ignored,2,2
+do not add a sticky default store for a project repo,2,2
+workflow exports if unused and tests docs references,2,2
+create focused helpers for this slice rather than copying large setup blocks,2,2
+selection is read only diagnosis plus command execution,2,2
+by separately stubbing process stdout write and process stderr write,2,2
+nearest root wins without store,2,2
+command s current implicit no root behavior,2,2
+in human and json path fields,2,2
+set change is absent,2,2
+do not add code repo relationship declarations local mapping views clone,2,2
+demote leftover workspace view state for those commands a,2,2
+ignore workspace view state,2,2
+also gets the shared root block,2,2
+spec update abort and cancelled confirmation should exit non zero and emit a,2,2
+do not rewrite public docs or rename context store terminology in this,2,2
+hidden compatibility options for store path where needed,2,2
+add or update tests,2,2
+new change store id works without initiative,2,2
+resolve the root in top level openspec validate,2,2
+initiative_option_removed tells users that normal changes no longer attach,2,2
+update json output only if there is already a next steps field do not invent a,2,2
+do not add store path selection,2,2
+leftover workspace state is ignored,2,2
+root and context store plumbing,2,2
+store stderr banner helper,2,2
+add root to json success for single item and bulk output,2,2
+validate all archive s interactive picker in human mode and other,2,2
+test commands store root selection test ts for cli end to end behavior,2,2
+test commands change initiative link test ts covers behavior this slice,2,2
+resolution failures must occur before writes,2,2
+status progress on stdout,2,2
+all supported commands accept store id and act on the selected root,2,2
+near the command payload,2,2
+assert that show and instructions stdout starts with their normal payload,2,2
+helpers to create changes specs in a chosen root,2,2
+human selected store output names the root on stderr without changing raw,2,2
+test core list test ts test core archive test ts and completion tests,2,2
+add selector options and resolve the root for both artifact instructions and,2,2
+openspec context store register path and then use store id,2,2
+src commands context store ts prints setup register human next step output,2,2
+store id or openspec init,2,2
+existing tests to update or replace,2,2
+the registered store ids plus store id or openspec init,2,2
+add shared helpers for root output,2,2
+unknown store resolver errors have matching code message exit behavior,2,2
+rather than normalizing them by accident,2,2
+src commands workflow set change ts if no remaining import needs them,2,2
+add root to json success for both change and spec output,2,2
+archive does validation spec updates task checks and movement resolve all,2,2
+remove openspec set change from cli registration help completions metadata,2,2
+new change status instructions list show validate and,2,2
+openspec store store yaml identity,2,2
+test commands show test ts test commands validate test ts,2,2
+pnpm test test commands completion test ts,2,2
+add minimal json support for list specs json in this slice so specs mode,2,2
+add shared root selection types resolver root json helper and selected,2,2
+this plan implements spec md for slice 1 2 after the 2026 06 10 locked,2,2
+workspace state alone is not a root,2,2
+unknown_store names the unknown id and lists registered ids,2,2
+assert show stdout starts with the raw markdown payload,2,2
+metadata missing or id mismatch should be reported before generic root health,2,2
+replace initiative link creation tests with removed option and legacy read,2,2
+item pickers to discover and operate within the resolved root,2,2
+no root plus no registered stores allows implicit only when requested,2,2
+json success payloads include the shared root block,2,2
+new change goal still writes ordinary metadata and does not switch schema,2,2
+update new change to root selection only with initiative and areas,2,2
+update archive to support selectors json success and failure output,2,2
+new change continues to allow an implicit root when no stores are registered,2,2
+print the selected store banner to stderr in human mode,2,2
+assertinitiativeselectorshavereference which must be removed or replaced so,2,2
+raw stdout pollution is the easiest regression keep root banners on stderr and,2,2
+remain command specific but the resolver status inside them must be,2,2
+preserve description goal schema and json,2,2
+new change initiative now rejects and writes no change,2,2
+json mode includes an additive root block with the shared shape,2,2
+selected store resolves to healthy root,2,2
+do not delete initiative commands broadly or migrate legacy initiative data,2,2
+reject areas because affected workspace links only made sense for,2,2
+detects metadata mismatches its current error fix text still mentions,2,2
+use a normal command wrapper around context store registry resolution or,2,2
+store metadata identity then inspect the openspec root shape metadata,2,2
+remove initiative link creation from new change,2,2
+allowunknownoption true explicitly register both store id and a,2,2
+whether a selected store is unknown unhealthy or mismatched with its,2,2
+add root aware item discovery helpers for changes specs and archived,2,2
+unhealthy root fails without repair,2,2
+helpers to write store metadata and registry under isolated,2,2
+test commands change initiative link test ts,2,2
+src core openspec root ts inspects healthy openspec root shape,2,2
+use existing error styles where possible but make these cases clear the names,2,2
+openspec specs openspec changes and openspec changes archive files in,2,2
+remove or deliberately reject initiative,2,2
+command specific no store behavior,2,2
+no supported command should silently ignore store or store path,2,2
+remove set change from completion metadata and command reference tests,2,2
+show instructions stdout clean,2,2
+silently ignore options because of allowunknownoption true add deliberate,2,2
+no remaining imports use them,2,2
+add root to json success and stderr banner for selected stores,2,2
+test commands artifact workflow test ts covers new change status and,2,2
+do not add a deprecated stub or replacement command in this slice,2,2
+set change linking expectations must be removed,2,2
+in human mode print selected store root banner to stderr and keep archive,2,2
+unknown or removed options should not create partial change directories,2,2
+show store path x,2,2
+registered context stores having the normal root shape,2,2
+add root to every json success shape including no active changes output,2,2
+add json to archive and include the shared root block in json success,2,2
+update context store setup and register next step output,2,2
+selected store roots must be inspected as healthy openspec roots do not,2,2
+add imports at top,2,2
+import aftereach beforeeach describe expect it from vitest,2,2
+package json 77 cross spawn 7 0 6 currently zero,2,2
+buildlaunchcommand opener members codeworkspacepath,2,2
+hand edit contract matrix with without withworksetslock lock,2,2
+no op reads builder output test core openers test ts merge,2,2
+1 src commands workset ts workset prompts ts if the 600 line,2,2
+fake tool argv cwd exact exit code 7 missing member skip,2,2
+fix updateworksetsstate updater withworksetslock fn,2,2
+mergeopenerconfig builtins raw per field override for known,2,2
+failure matrix exists members required member invalid name,2,2
+version z literal 1 259 292 parse 314 336 serialize,2,2
+getworksetcodeworkspacepath name all threading,2,2
+src commands workspace prompt theme ts 3 26 chalk prompt theme,2,2
+transcript the full wizard walk the open time tool select the,2,2
+code workspace exists with current content and the fix names,2,2
+per the locked table openerdefinition id label style,2,2
+spec d6 d7 replace the close handling honest code signal,2,2
+store registry is busy the stale lock fix alongside the,2,2
+precedent exists and commander keeps only the last value,2,2
+direct file state units,2,2
+5 full pnpm test green commit,2,2
+throws workset_not_found with saved names create command,2,2
+invalid_workset_file workset_file_busy via the shared,2,2
+derived file write without rewriting worksets yaml which the,2,2
+teammate scenario member folder byte untouched sweep,2,2
+keys win32 pathext default com exe bat cmd posix x_ok,2,2
+plan review fix a fake childprocess emitting,2,2
+old mechanics to port all at f858c19,2,2
+capstone s recorded responsibility the interactive wizard walk,2,2
+src core config schema ts 7 25 globalconfigschema is,2,2
+openers key survives round trips 147 153 malformed json,2,2
+the f858c19 open ts 21 22 shape no types cross spawn,2,2
+the lock stale steal busy errors or atomic write failure so,2,2
+spec written and dual reviewed subagent approve with fixes codex,2,2
+close null sigint pins the 130 path an error event pins,2,2
+info lockpath cause error store foundation delegates,2,2
+merge directly and route file reading coverage through the cli,2,2
+green pnpm test and a commit,2,2
+243 381 prompt idioms dynamic inquirer imports validate,2,2
+hidehelp the cli index ts 49 54 precedent parsed so,2,2
+openspec_fake_open_log resurrect as a shared helper,2,2
+in code record in the spec if it matters,2,2
+resurrect test helpers path env ts add,2,2
+parse enforces kebab names via iskebabid absolute member,2,2
+src utils interactive ts 17 28 resolvenointeractive,2,2
+corrupt worksets yaml invalid_workset_file,2,2
+unknown keys worksets add nothing here hand edit only at v1,2,2
+both checkpoints committed full suite green at each,2,2
+in process units through the d14 injectable spawn seam,2,2
+1 src core file state ts new move writefileatomically and the,2,2
+lock create failure at 428 435 and deadline timeout at,2,2
+isexecutableavailable command env platform,2,2
+member name path and tool validated against the,2,2
+covered in process cp2 test item above the remaining,2,2
+under lock offer to open skipped when no tool saved,2,2
+generated file s path as an input workspace file,2,2
+12 cases command 20 cases over fake tools e2e 1 journey the,2,2
+3 src core openers ts new spec d5 d6,2,2
+matrix availability incl the win32 pathext path tool cmd,2,2
+test helpers fake tool ts,2,2
+bar nears the four subcommands per spec d1 d8 d9 d10 d11 d13,2,2
+createrequire 175 218 launch promise error event vs close,2,2
+its emitted errors stay byte identical the existing suite does,2,2
+store pattern updater cannot express read only listworksets,2,2
+m attachflag m path cwd primary returns,2,2
+test commands workset test ts non interactive create,2,2
+116 170 getglobalconfig saveglobalconfig spread parsed so an,2,2
+src core working set ts 93 107 buildcodeworkspacejson,2,2
+research checkpoint committed research md 980b056,2,2
+src cli index ts 22 25 348 351 import registration block,2,2
+builtin_openers table code cursor claude codex rows,2,2
+interactive coverage plan review fix runcli forces,2,2
+opener config zed attach_flag override invalid style,2,2
+workset_launch_failed shell shims translate signals and a,2,2
+their open manually block always names an existing current,2,2
+store foundation extraction regression mitigated mechanical,2,2
+listopenerchoices table opts the f858c19 scan with the,2,2
+command registry ts workset entry group 4 subcommands,2,2
+os portable per the 1 3 precedent,2,2
+confirmation idiom 30 null shape failure payload pattern,2,2
+open name tool id order fixed per the converged,2,2
+platform env the fake tool cmd twins keep command tests,2,2
+duplicated at src commands config ts 91 a third copy justifies,2,2
+openspec_telemetry 0 getglobaldatadir env,2,2
+interactive flows cancellation and declined confirms are,2,2
+wrappers prefill editable plan then confirm yes,2,2
+recoverable reuse as workset prompt theme only if trivial,2,2
+green before after the new file state tests cover the shared,2,2
+dead code if the gate stubbing proves brittle in,2,2
+roadmap plan written box ticked with changelog entries spec kept,2,2
+release and the editor reading it spec d2 mandates,2,2
+storage idiom to copy extract from,2,2
+this plan two implementation checkpoints each ending with a full,2,2
+src commands store ts 222 227 ispromptcancellationerror,2,2
+withworksetslock re read regenerate code workspace,2,2
+config plumbing getglobalconfig reads process env not,2,2
+extracted to shared output third copy,2,2
+the capstone transcript explicitly,2,2
+src commands context ts 140 178 write guard stderr,2,2
+declined confirm paths in process and assign the ctrl c walk to,2,2
+60 61 the one json document failure comment 118 129 telemetry,2,2
+storeerror directly instead if nothing workset specific is,2,2
+plan review fix open needs a lock scoped read plus,2,2
+row strict per row zod,2,2
+styles remove with isolated xdg fake tools the two data dirs,2,2
+diagnostic codes are all workset_ invalid_opener_config,2,2
+path win32 join output on a posix host produces,2,2
+paragraph command table rows the opener config example,2,2
+path absent tool can never reach the spawn error branch,2,2
+lock release spawn toctou recorded a concurrent remove,2,2
+roadmap 7 1 fr1 fr2 and locked decisions owner directed,2,2
+the extraction target both privates move to src core file state ts,2,2
+the two real error sites plan review correction stale steal is,2,2
+exists shell false stdio inherit cwd surviving,2,2
+every spec acceptance scenario has an implementing test or is the,2,2
+currency json registered as a hidden option,2,2
+confirmation required not found never opened open per,2,2
+assert cancelled exit 130 nothing saved typed cancellation,2,2
+parseworksetsstate serializeworksetsstate re validates,2,2
+updatestoreregistrystate lock read updater write unlock,2,2
+decisions are the contract this plan implements,2,2
+conventions to mirror not generalized recorded in spec d14,2,2
+test core store foundation test ts registry test ts unit,2,2
+not pin this plan review correction nothing in test covers,2,2
+2 src core worksets ts new spec d2 d3 d4 d12,2,2
+label uniqueness tool is a plain string,2,2
+contention stale steal the two error kinds,2,2
+test core worksets test ts parse serialize round trip,2,2
+open_spec_interactive 0 so no cli spawned test can prompt,2,2
+confirm the spec s d12 was amended this round create has no,2,2
+src core global config ts 78 102 getglobaldatadir with,2,2
+primary fallback no members failure open of an unknown name,2,2
+src commands workspace setup prompts ts 29 160 the member loop,2,2
+optional polish not a contract,2,2
+move behavior identical contract foundation tests untouched and,2,2
+notes workset_no_members_available if none survive,2,2
+vitest the child writes nothing,2,2
+lock read fn state release no yaml write back,2,2
+attach dirs executable args pre members flatmap,2,2
+451 454 errorfor kind create failed timeout,2,2
+pure plan review fix the workspace file style needs the,2,2
+3 docs docs cli md a personal worksets section concept,2,2
+flags member tool json yes,2,2
+vi mock inquirer prompts throwing exitprompterror at,2,2
+availability check pre launch kind line spawn cross spawn,2,2
+another installed tool tool override byte unchanged yaml,2,2
+backslash bearing filenames a naive fixture never matches argv,2,2
+unconditionally existing and directory members only skip,2,2
+separator bearing commands stat directly injectable,2,2
+silent rm and continue foundation ts 441 448 the sites are,2,2
+open json flag shape hidden option hidehelp per,2,2
+matrix fixture strategy recorded per plan review the scan takes,2,2
+pure withworkset throws workset_exists withoutworkset,2,2
+unknown unavailable tool fallback block asserting the named,2,2
+executable args codeworkspacepath cwd primary,2,2
+committed formats e2e independence asserts prove it,2,2
+executable args cwd label style never a positional,2,2
+4 unit tests test core file state test ts atomic write lock,2,2
+414 460 private acquirestoreregistrylock wx open 30s,2,2
+the parent s stdio interactively stdio inherit is fine under,2,2
+unknown subcommand handler emitting one json document,2,2
+src core id ts 5 13 iskebabid kebab_id_description,2,2
+follow spec d12 s workset facet convention,2,2
+reject all findings folded 6f4ca4a the spec s 14 numbered,2,2
+vocabulary all new strings say workset the only,2,2
+consistent with anything the plan round amended,2,2
+paths non empty separator free non dot labels intra workset,2,2
+remove name plan then confirm yes under the lock,2,2
+the error rejected in the action with the typed one document,2,2
+49 54 hidden rejected option pattern for open json,2,2
+working set builder s conventions folders in member order,2,2
+emitfailure with per command null shapes cancellation helper,2,2
+src core workspace openers ts 48 108 path scan path path path,2,2
+errors workseterror extends error with diagnostic reuse,2,2
+test helpers fake tool ts recorder posix cmd shims,2,2
+the cli index ts 49 54 precedent parsed so commander never owns,2,2
+interactive only acceptance lines are enumerated to the capstone,2,2
+src core store registry ts 210 229 288 306 pure,2,2
+open json rejection unknown subcommand command level,2,2
+src commands repo ts 149 181 the minimal group registration,2,2
+key via getglobalconfig malformed file already degrades with,2,2
+editors agents path points at fakes xdg isolated windows specific,2,2
+workset_launch_failed failures all fire after regeneration so,2,2
+test commands workspace initiative open test ts 93 121,2,2
+fs snapshot openspec context doctor byte identical,2,2
+remove path 391 406 private writefileatomically,2,2
+2 registration src cli index ts import registerworksetcommand,2,2
+payload plan review settled hidden over visible help should not,2,2
+cp1 adds the pins itself the two store busy error byte shapes,2,2
+release lock resolve tool tool override saved,2,2
+interactive select typed workset_tool_required,2,2
+file the fallback test asserts the file s existence and,2,2
+spawn behavior in tests recorder fakes exit 0 quickly the,2,2
+exit 7 sigint cases use dedicated fake scripts no test inherits,2,2
+handler unknown_workset_subcommand failure plumbing through,2,2
+extraction put the helper in src commands shared output ts,2,2
+passthrough 38 67 known_top_level_keys config set rejects,2,2
+cannot create the registry lock file path code its fix,2,2
+no changes to openspec context doctor project config parsing or,2,2
+test helpers path env ts pathenvkey withprependedpathenv,2,2
+to id typed invalid_opener_config on unknown style malformed,2,2
+an injectable isexecutablefile stat seam since,2,2
+path posix extension bearing commands match as is,2,2
+acceptable recorded here so it is a decision not a discovery,2,2
+injectable readopenerconfig unit tests therefore test the pure,2,2
+layer s xdg env the globalconfig interface gains an openers,2,2
+homes they pin the store behavior the file state extraction must,2,2
+the existing stderr warning,2,2
+unknown tool list incl the empty shape remove,2,2
+advertise a mode that only rejects,2,2
+tool string members name path nonempty,2,2
+primary propagate exit code 128 signal the,2,2
+with the busy error factory parameterized foundation delegates,2,2
+test helpers run cli ts 56 91 built cli runner merges,2,2
+commander never owns the error kept out of help so a broken,2,2
+d14 sharpens platform keyed delimiter join path win32,2,2
+withregisteredstore withoutregisteredstore rebuild pattern,2,2
+plan review p1 resolve workset then under the lock via,2,2
+member is repeatable via an explicit commander collector,2,2
+pre args no positional pin plus the store busy error byte shape,2,2
+slices personal worksets research md mechanics evidence,2,2
+slices personal worksets spec md decisions 1 14 acceptance,2,2
+file state helpers absent file empty state the registry,2,2
+launch mechanics that fake executables cannot exercise run as,2,2
+workset entry follows the store shape group four subcommands,2,2
+unit file state 3 areas worksets storage 10 cases openers,2,2
+launch semantics are covered at the unit layer injected,2,2
+member the schema is already passthrough diagnostic fields,2,2
+re validates 211 237 invalidstorestateerror repair or,2,2
+675 679 cancelled exit 130 761 825 the command,2,2
+src core completions command registry ts 251 347 store group with,2,2
+env platform 144 172 available first stable sort,2,2
+subcommands 349 364 context 374 405 repo the,2,2
+create name interactive 3 step wizard non interactive,2,2
+suppressed non interactive json envelope workset status,2,2
+builder incl single member attach pair per member codex,2,2
+injectable env platform homedir 35 56 getglobalconfigdir,2,2
+readopenerconfig reads the global config file s openers,2,2
+mode is not advertised and rejected in the action with the,2,2
+544 555 no op pre read before locking,2,2
+exe not found on path notes first available default spec,2,2
+list human at a glance worksets status sorted by,2,2
+test commands context test ts 20 27 the xdg isolation block,2,2
+each compose boundary name member tool open now confirm,2,2
+implementation the fallback is recorded cover the helper,2,2
+offer to open decline next step line and the create name,2,2
+delete entry enoent tolerant derived file cleanup,2,2
+src commands shared output ts 9 48 printjson asstatus,2,2
+teammate isolation independence asserts all hermetic no real,2,2
+can delete the regenerated code workspace between open s lock,2,2
+bar workset ts has the recorded split seam,2,2
+ids full rows for new ids style required command defaults,2,2
+pure buildworksetcodeworkspacejson members mirroring the,2,2
+mkdtemp realpath xdg_data_home xdg_config_home,2,2
+group description from the completions registry command,2,2
+model group description pulled from the completions registry,2,2
+test cli e2e workset journey test ts compose list open both,2,2
+otherwise a parser test pins flag order,2,2
+schema zod strict version 1 worksets record name,2,2
+one document workset_open_json_unsupported payload,2,2
+src commands workspace open ts 21 22 cross spawn via,2,2
+createfakeexecutable recorder pattern posix shim cmd twin,2,2
+workspace bearing token is the code workspace filename flag,2,2
+module sizes worksets ts and openers ts each well under the,2,2
+value prev prev value with default no repo,2,2
+via createrequire import meta url typeof nodespawn cast,2,2
+merged table validation order name members tool write,2,2
+release before spawn single user machine local state makes this,2,2
+pins from item 1,2,2
+preaction generic no per command work,2,2
+asserted through the foundation path message,2,2
+prefer reusing storeerror to avoid a parallel class decide,2,2
+exists only on remove workset_remove_cancelled the declined,2,2
+needed asstatus duck types diagnostic so either works,2,2
+abort confirm so workset_create_cancelled was dropped as a,2,2
+the 4 1 precedent says hyphenated file references are sweep safe,2,2
+stale steal 5s deadline 25ms sleeps 462 480,2,2
+saved names absolute paths 2 space json newline,2,2
+in process units with a stubbed tty env gate and,2,2
+lock acquire loop out of store foundation verbatim parameterizing,2,2
+src core store foundation ts 188 194 strict zod state schema with,2,2
+for claude required sub skill use superpowers executing plans to implement this plan task by task,2,2
+import as fs from fs,2,2
+step 9 4 commit,2,2
+step 8 4 commit,2,2
+import as path from path,2,2
+import as os from os,2,2
+onerror error error void,2,2
+expected pass 5 tests,2,2
+headers content type application json,2,2

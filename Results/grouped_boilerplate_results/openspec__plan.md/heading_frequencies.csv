@@ -1,0 +1,3045 @@
+heading,number_of_proposals
+summary,49
+technical context,38
+project structure,37
+constitution check,36
+complexity tracking,35
+documentation (this feature),33
+source code (repository root),32
+file structure,24
+progress tracking,21
+phase 2: task planning approach,21
+phase 1: design & contracts,21
+execution flow (/plan command scope),21
+phase 0: outline & research,21
+phase 3+: future implementation,20
+add to tests/test_cache/test_db.py,19
+document filtering,18
+... existing assertions ...,16
+source of truth,16
+status,16
+done definition,14
+risks and guardrails,14
+=============================================================================,14
+implementation plan,12
+step 2: run test to verify it fails,11
+semantic search,11
+file map,11
+self-review,10
+testing strategy,10
+global constraints,9
+execution plan,9
+frontend,9
+security,9
+scope,9
+backend,9
+affected components,9
+database,9
+proposed technical design,9
+main states,9
+integrations,9
+criteria for advancing to implementation,9
+... existing mock setup ...,8
+user-facing frame,8
+non-goals,8
+test plan,8
+[feature name] implementation plan,7
+task 1: <!-- component name -->,7
+overview,7
+step 4: run test to verify it passes,7
+synchronous marqo call - run in thread pool,6
+rename and update parameter,6
+manual adjustments,6
+option 1: single project (default),6
+goals,6
+completion verification,6
+current code map (verified during spec review),6
+step 1: write test for semantic_query parameter,5
+test coverage,5
+implementation notes,5
+self-review notes,5
+add document to filters if provided,5
+... rest of implementation unchanged,5
+current code map,5
+add at module level,5
+no repository parameter!,5
+validation checklist,5
+setup test database,5
+traditional filter,5
+... existing tools,4
+... existing setup ...,4
+mock client and cache,4
+search with document filter,4
+task 3: verification,4
+current shape,4
+short-circuit for empty document list,4
+logging configuration,4
+add to tests/test_api_clients/test_base.py,4
+step 6: commit,4
+purpose,4
+store entities,4
+... existing fields ...,4
+step 4: run tests to verify they pass,4
+add to properties:,4
+architecture,4
+pre-populate cache,4
+api configuration,4
+add to imports,4
+fall back to structured search,4
+add to tests/test_tools/test_live_mcp.py,4
+implementation checklist,4
+clear cached instance,4
+"enhanced name filtering with case-insensitive, wildcard, and slug fallback",4
+src/lorekeeper_mcp/cache/schema.py,4
+post-filter by document if specified,4
+cache miss - fetch from api,4
+estimated effort,4
+build filters - all filtering at database level,4
+override required fields to be optional,4
+extract document name,4
+"change: params[""name""] = name",3
+validate entity_type to prevent sql injection,3
+troubleshooting,3
+add to src/lorekeeper_mcp/cache/db.py,3
+usage,3
+normalize description -> desc,3
+self-review checklist,3
+prerequisites,3
+build where clause,3
+normalize key -> slug,3
+"to: params[""search""] = name",3
+requirements,3
+task 9: update documentation,3
+measure latency,3
+backward compatibility,3
+ensure parent directory exists,3
+final verification,3
+cache backend configuration,3
+extract limit parameter (not a cache filter field),3
+extract name,3
+notes,3
+extract class_key as it's not a cacheable field,3
+... existing code ...,3
+create a repository,3
+required fields,3
+client-side filter by class_key if specified,3
+extract or generate slug,3
+[test],3
+verification,3
+store in cache if we got results,3
+build query parameters,3
+document name,3
+order,3
+goal,3
+legacy function - will be removed after migration,3
+risks,3
+phase 4: documentation,3
+verify exactly 20 returned (not 220),2
+error handling,2
+call repository - no client-side filtering,2
+test plan summary,2
+verify repository called with correct limit,2
+src/lorekeeper_mcp/api_clients/dnd5e_api.py,2
+plan,2
+acceptance criteria,2
+update tasks.md task statuses to [x],2
+interface,2
+architecture overview,2
+completion summary,2
+task phase mapping,2
+add srd document name,2
+crate dependency changes,2
+step 5: verify all creature tests still pass,2
+invariants,2
+implementation plan: [feature],2
+update readme.md status from draft to active,2
+build filter expression,2
+prepare entities with embeddings,2
+task 9: commit,2
+other test updates,2
+journey test plan,2
+"hint, banner, and status plan",2
+register error plan,2
+doctor implementation plan,2
+setup implementation plan,2
+query spells from multiple documents,2
+verify all results are from one of the specified documents,2
+standalone store lifecycle proof plan,2
+risk: archive auto-apply conflict,2
+task 2: validate,2
+notes for implementation,2
+tests/test_cache/test_schema.py,2
+search for fire-related spells,2
+discovery,2
+ability scores,2
+warm up,2
+search with lowercase should work,2
+milvus uses lowercase boolean literals,2
+src/lorekeeper_mcp/api_clients/open5e_v2.py,2
+call repository - all filtering at database level,2
+mock repositories,2
+create all repositories,2
+create indexes for entity-specific fields,2
+declared store fallback plan (3.2),2
+setup,2
+phase 5: verification,2
+create repository,2
+risk assessment and mitigation,2
+should not raise,2
+search with lowercase,2
+assemble working context plan (4.1),2
+source-agnostic document filtering implementation plan,2
+task 1: enhance cache layer for multi-document filtering,2
+query spells from srd-5e document,2
+task 7: verification,2
+validation,2
+database configuration,2
+user stories,2
+"in tests/test_tools/test_rule_lookup.py, find test_lookup_rule_with_document_keys",2
+2. test_search_dnd_content_empty_document_keys -> test_search_dnd_content_empty_documents,2
+1. test_search_dnd_content_with_document_keys -> test_search_dnd_content_with_documents,2
+"in tests/test_tools/test_search_dnd_content.py, update 3 tests:",2
+task 6: update search_dnd_content tool,2
+replace lines 206-208 with:,2
+update args section (around line 119),2
+implementation phases,2
+update examples (around lines 91-92),2
+replace line 72 (document_keys) with documents,2
+"in src/lorekeeper_mcp/tools/rule_lookup.py, update function signature",2
+task 5: update lookup_rule tool,2
+build normalized entity,2
+replace lines 170-172 with:,2
+replace document_keys entry (around line 109) with:,2
+replace line 67 (document_keys) with documents,2
+"in src/lorekeeper_mcp/tools/character_option_lookup.py, update function signature",2
+"in tests/test_tools/test_character_option_lookup.py, find test_lookup_character_option_with_document_keys",2
+configuration,2
+task 4: update lookup_character_option tool,2
+"for magic items (around lines 277-282), replace with:",2
+"for armor (around lines 249-254), replace with:",2
+installation,2
+3. test_search_dnd_content_document_keys_with_content_types -> test_search_dnd_content_documents_with_content_types,2
+"in src/lorekeeper_mcp/tools/search_dnd_content.py, update function signature",2
+replace line 42 (document_keys) with documents,2
+update examples (around lines 69-70),2
+create repository with test cache,2
+insert test data,2
+task 10: run full test suite and quality checks,2
+"line 45: change ""use this in document_keys"" to ""use this in documents""",2
+"line 21: change ""document_keys parameter"" to ""documents parameter""",2
+"in src/lorekeeper_mcp/tools/list_documents.py, update:",2
+task 8: update list_documents docstring,2
+around line 624:,2
+around lines 192-193:,2
+performance,2
+around line 155:,2
+update all occurrences of document_keys to documents:,2
+task 7: update integration tests,2
+line 133: post-filter in main branch,2
+line 115: post-filter in content_types branch,2
+integration tests,2
+line 94: short-circuit check,2
+replace all occurrences of document_keys with documents:,2
+current architecture,2
+relationship health plan (3.6),2
+update args section (around line 76),2
+"option 2: web application (when ""frontend"" + ""backend"" detected)",2
+"for weapons (around lines 225-230), replace with:",2
+"remove document and document_keys entries, add:",2
+modified files,2
+"remove lines 75-76 (document and document_keys), add documents parameter",2
+use temporary database,2
+"in src/lorekeeper_mcp/tools/spell_lookup.py, update the function signature",2
+"log level: debug, info, warning, error, critical",2
+change the function name and parameter usage,2
+"in tests/test_tools/test_spell_lookup.py, find test_lookup_spell_with_document_keys",2
+task 1: update lookup_spell tool,2
+global settings instance,2
+cache configuration,2
+add to docs/tools.md,2
+simplify document filtering parameter implementation plan,2
+post-design constitution re-check,2
+phase 2 preview (for `/speckit.tasks`),2
+phase 1: design & contracts output,2
+phase 0: research output,2
+pre-research gate,2
+try cache first,2
+source code,2
+reading guide,2
+task 1: openspec foundation and capability specs,2
+copy indexed fields to top level for filtering,2
+update docstring examples (around line 118-119),2
+create schema,2
+"remove lines 68-69 (document and document_keys), add documents",2
+new files,2
+"in src/lorekeeper_mcp/tools/equipment_lookup.py, update function signature",2
+"in tests/test_tools/test_equipment_lookup.py, find test_lookup_equipment_with_document_keys",2
+task 3: update lookup_equipment tool,2
+replace lines 195-200 with:,2
+"update args section (remove document and document_keys, add documents)",2
+change document_keys to documents in all examples:,2
+update docstring examples (around lines 109-114),2
+"remove lines 73-74 (document and document_keys), add documents",2
+single project structure,2
+"in src/lorekeeper_mcp/tools/creature_lookup.py, update function signature",2
+rename to test_lookup_creature_with_documents and update parameter,2
+"in tests/test_tools/test_creature_lookup.py, find test_lookup_creature_with_document_keys",2
+task 2: update lookup_creature tool,2
+replace lines 220-227 with:,2
+"update args section (remove document and document_keys entries, add documents)",2
+deviations from plan,2
+to:,2
+"srd_and_tasha = await lookup_spell(document_keys=[""srd-5e"", ""tce""])",2
+"srd_only = await lookup_spell(document_keys=[""srd-5e""])",2
+change:,2
+key design decisions,2
+apply mode override,2
+store spells with different themes,2
+build indexed field definitions,2
+determine which collections to search,2
+doctor without repair,2
+convert healthy root register,2
+teammate clone register,2
+existing healthy root setup,2
+git-only setup,2
+fresh setup,2
+user workflows,2
+locked direction,2
+multiple documents - use in clause,2
+single value - use equality,2
+context store root parity plan,2
+non-fatal - continue without caching,2
+"in src/lorekeeper_mcp/tools/spell_lookup.py, update function signature and body",2
+verify document parameter is passed,2
+task 2: add document discovery function,2
+task 16: add document_keys to lookup_character_option tool,2
+route to appropriate client and endpoint,2
+should return list of documents,2
+check structure of first document,2
+create empty database,2
+[service],2
+output:,2
+store references plan (3.1),2
+success criteria,2
+mock repository,2
+add to tests/test_tools/test_spell_lookup.py,2
+task 13: add document_keys to lookup_spell tool,2
+modify src/lorekeeper_mcp/api_clients/base.py,2
+"in src/lorekeeper_mcp/server.py, add to tool registration section",2
+should not reach here,2
+command behavior,2
+`context-store setup`,2
+`context-store register`,2
+`context-store doctor`,2
+add to src/lorekeeper_mcp/api_clients/base.py,2
+task 14: add document_keys to lookup_creature tool,2
+"in src/lorekeeper_mcp/server.py, update lookup_spell tool schema",2
+limit results to requested count,2
+fetch spells from repository with filters,2
+new document_keys parameter takes precedence,2
+"backward compatibility: document parameter (deprecated, use document_keys)",2
+extract special parameters,2
+handle semantic search if query provided,2
+build query parameters for repository search,2
+get repository from context or create default,2
+handle document field with list support (in clause),2
+validation gates (opsx-gates.yaml + change-specific),2
+filter creatures from multiple sources,2
+done when,2
+main risks,2
+regression tests,2
+core context-store tests,2
+command tests,2
+root helper tests,2
+8. keep old beta files ignored,2
+7. remove old initiative-oriented guidance,2
+6. extend doctor output,2
+5. make idempotency explicit,2
+4. rework register operations,2
+3. rework setup operations,2
+2. share root scaffolding with init safely,2
+1. add an openspec root helper,2
+agent / json contract,2
+... existing logic ...,2
+attempt to create the lock file,2
+task 12: register list_documents in mcp server,2
+risk analysis,2
+pass class_key to api for server-side filtering,2
+cache miss - fetch from api with filters and limit,2
+try cache first with valid cache filter fields only,2
+extract document parameter for cache filtering,2
+"(spells have multiple classes, not a simple scalar field)",2
+task 9: add error handling tests,2
+measure cached performance,2
+"in src/lorekeeper_mcp/repositories/spell.py, update search method",2
+return spells filtered by document,2
+add to tests/test_repositories/test_spell.py,2
+task 6: update spellrepository,2
+current code map (anchors verified 2026-06-12),2
+"in src/lorekeeper_mcp/cache/sqlite.py, update get_entities method",2
+filter by multiple documents,2
+filter by single document,2
+store some test entities with documents,2
+add to tests/test_cache/test_sqlite.py,2
+task 5: update sqlite cache implementation,2
+"in src/lorekeeper_mcp/cache/protocol.py, update get_entities method signature",2
+task 4: update repository base protocols,2
+table doesn't exist or other error - return none,2
+try to get from documents cache,2
+store canonical remote plan (3.3),2
+add to src/lorekeeper_mcp/cache/db.py after get_available_documents function,2
+assuming populated cache has srd-5e document metadata,2
+task 3: add document metadata query function,2
+sort by entity count descending,2
+aggregate by document,2
+add source_api filter if specified,2
+remove document from api filters (cache-only filter),2
+task 7: update monsterrepository,2
+... existing exports,2
+add to tests/test_repositories/test_monster.py,2
+add to src/lorekeeper_mcp/tools/__init__.py,2
+observability,2
+add useful metadata fields,2
+try to get metadata for this document,2
+optionally enrich with metadata,2
+api reference,2
+get documents from cache,2
+list only orcbrew homebrew,2
+running locally,2
+list only open5e documents,2
+add to src/lorekeeper_mcp/cache/db.py after delete_entity_type function,2
+list all available documents,2
+create src/lorekeeper_mcp/tools/list_documents.py,2
+all results should be from open5e_v2,2
+claude code setup,2
+add to tests/test_tools/test_list_documents.py,2
+mock the cache functions,2
+create tests/test_tools/test_list_documents.py,2
+task 11: create list_documents mcp tool,2
+build union all query for all entity types,2
+task 10: update rulerepository,2
+personal worksets plan (7.1),2
+task 9: update characteroptionrepository,2
+task 8: update equipmentrepository,2
+- remove from api filters on cache miss,2
+- pass to cache.get_entities,2
+- extract document from filters,2
+add document parameter handling similar to spellrepository:,2
+"in src/lorekeeper_mcp/repositories/monster.py, update search method to handle document",2
+task 15: add document_keys to lookup_equipment tool,2
+api/routes/batch_optimization_routes.py,2
+`context-store setup` and `register`,2
+add to readme.md in tools section,2
+task 22: documentation update,2
+`archive`,2
+task 19: integration testing,2
+create tests/test_tools/test_document_filtering.py,2
+task 21: run full test suite,2
+cli flag contract,2
+now search with document filter,2
+first get documents,2
+handle orcbrew 'challenge' field,2
+parse json response,2
+call tool via mcp,2
+these are optional in orcbrew models,2
+task 20: live mcp testing,2
+should complete without errors,2
+try filtering with each tool,2
+get available documents,2
+command implementation plan,2
+base schema fields that are always filterable,2
+all filtered results should match the document,2
+filter by first document,2
+`validate`,2
+get unique documents,2
+"first, get spells without filter",2
+handle components - default to empty if missing,2
+verify structure,2
+`show`,2
+approach,2
+output contract,2
+shared resolver design,2
+optional arrays,2
+cache ttl configuration,2
+`instructions`,2
+task 17: add document_keys to lookup_rule tool,2
+query with empty document list should return empty,2
+should have at least some documents in populated cache,2
+`status`,2
+entity-specific indexed fields,2
+task 18: add document_keys to search_dnd_content tool,2
+"in src/lorekeeper_mcp/server.py, update search_dnd_content schema",2
+`new change`,2
+add to tests/test_tools/test_search_dnd_content.py (create if doesn't exist),2
+this is an integration-style test that may need mocking,2
+the key is to verify post-filtering logic works,2
+all results should have document field matching filter,2
+"in src/lorekeeper_mcp/tools/search_dnd_content.py, update function",2
+"multiple searches, one per content type",2
+"in src/lorekeeper_mcp/cache/db.py, replace the query_cached_entities function",2
+validate filter keys against allowlist to prevent sql injection,2
+single unified search across all types,2
+"cache backend type: ""milvus"" (default) or ""sqlite""",2
+store root selection for normal commands plan,2
+filter spells to srd only,2
+discover available documents,2
+error and diagnostic plan,2
+api endpoints,2
+extract source book,2
+`list`,2
+insert test spell,1
+task 14: live mcp server testing,1
+database-level filtering,1
+task 13: run complete test suite,1
+enhanced database filtering,1
+case-insensitive indexes,1
+auto-fix what can be fixed,1
+task 12: code quality verification,1
+phase 5: quality assurance,1
+test case-insensitive search in all tools,1
+documentation updated,1
+setup repositories,1
+test mcp tool invocation,1
+civic index pages implementation plan,1
+note: this is a simplified test - actual mcp testing may require more setup,1
+get tool definitions,1
+track if we have a name filter for fallback logic,1
+enhanced name filtering with wildcard detection,1
+legacy exact match for all other fields,1
+build sql query,1
+log and skip invalid json,1
+automatic slug fallback if name search returned empty,1
+try slug search with exact match,1
+task 3: case-insensitive database indexes,1
+check each entity type has case-insensitive index,1
+query sqlite_master for index,1
+use explain query plan to verify index usage,1
+default: case-insensitive exact match,1
+"if ""fireball"" doesn't match a name, tries slug=""fireball""",1
+automatic slug fallback,1
+"find spells ending with ""bolt"":",1
+create cache,1
+"find spells starting with ""fire"":",1
+"find all spells containing ""fire"":",1
+wildcard partial matching,1
+"these all find ""fireball"":",1
+case-insensitive name search,1
+enhanced filtering capabilities,1
+task 15: documentation updates,1
+verify no new parameters added,1
+verify parameters unchanged,1
+test each tool,1
+verify exactly 15 returned (not 165),1
+insert test data for each entity type,1
+files modified,1
+task 8: rule lookup - enable enhanced filtering,1
+wildcard search should find all grapple-related rules,1
+phase 4: integration testing,1
+task 9: cross-tool consistency tests,1
+verify repository was called with correct limit,1
+verify exactly 20 returned (not 220 or any multiple),1
+request exactly 20 creatures,1
+mock repository to return test data,1
+create exactly 50 test creatures,1
+mock repositories for all tools,1
+test each tool with lowercase search,1
+task 4: creature lookup - remove client-side filtering,1
+phase 2: remove client-side filtering (critical performance fix),1
+store schema version,1
+create metadata table,1
+verify repository was called with name filter,1
+wildcard search should find all fire spells,1
+test wildcard patterns in each tool,1
+build filters dict - all filtering happens at database level,1
+create test equipment,1
+task 16: production readiness checklist,1
+production readiness checklist,1
+phase 6: final validation,1
+task 17: final integration verification,1
+task 6: character option lookup - remove client-side filtering,1
+test case-insensitive search,1
+request exactly 20 options,1
+changes made,1
+phase 3: enable enhanced filtering in remaining tools,1
+task 7: spell lookup - enable enhanced filtering,1
+success metrics achieved,1
+task 5: equipment lookup - remove client-side filtering,1
+call repository with all filters - no client-side filtering,1
+build cr range filters,1
+create case-insensitive name index for enhanced filtering,1
+create basic indexes,1
+setup database,1
+tests created,1
+client-side filter,1
+verify database filtering is at least 2x faster,1
+task 11: end-to-end integration tests,1
+insert test spells,1
+test 1: case-insensitive exact match,1
+test 2: wildcard partial match,1
+test 3: combined filters,1
+request exactly 15 items,1
+test 4: limit parameter,1
+insert test creatures,1
+test 1: case-insensitive name search,1
+query filtering modes,1
+test 2: wildcard search,1
+test 3: type filter,1
+test 4: cr range,1
+"test 2: simulate client-side filtering (fetch all, filter in python)",1
+test 1: database filtering (current approach),1
+create table,1
+insert large dataset,1
+add indexed field columns,1
+verify repository was called with wildcard pattern,1
+build column definitions,1
+create tables for each entity type,1
+enable wal mode,1
+check that index is used (not scan table),1
+test each tool with limit=10,1
+verify exact limit passed to repository,1
+task 10: performance benchmarking tests,1
+insert 100 test creatures,1
+test: request exactly 20 creatures,1
+verify reasonable performance (should be fast with indexes),1
+check query plan,1
+verify index is used,1
+either we see using index or we don't see scan table (both indicate index usage),1
+find lookup_spell tool,1
+step 3: count warnings before fix (baseline),1
+convert * to % for sql like,1
+implementation plan: fix-first-time-startup,1
+1. create custom exception in `src/mcp_guide/file_lock.py`,1
+2. modify `src/mcp_guide/file_lock.py`,1
+parent directory doesn't exist - try to create it,1
+retry lock creation,1
+3. modify main entry point to catch configdirectoryerror,1
+existing main logic,1
+4. add tests,1
+implementation steps,1
+hero multiclass editing implementation plan,1
+task 2: per-class list editor + footgun fix,1
+task 3: non-blocking validity + proficiency advisory,1
+task 4: view-mode all-classes + validation,1
+common imports / annotation header (reused by every controller slice test),1
+phase 1: experimental pilot (validate modern stack),1
+phase 2: other controller slices (5 classes),1
+task 2: ordercontrollerslicetest,1
+task 3: cartcontrollerslicetest,1
+changes required,1
+historical minimal vea execution issue/task stub,1
+detect wildcard characters,1
+fresh audit loop mechanics,1
+catalog comparison evidence loop plan,1
+handoff readiness summary,1
+scope and non-goals,1
+phase path,1
+first-slice vea gates,1
+vea #295 restore-first decision,1
+vea catalog snapshot provenance gate,1
+final issue #334 comparison evidence,1
+allowed and disallowed actions,1
+interpretation rules,1
+exact input and output boundaries,1
+candidate input,1
+catalog snapshot input,1
+future comparison output,1
+success conditions,1
+stop conditions,1
+future expansion order and caveats,1
+task 4: adminordercontrollerslicetest,1
+task 5: adminproductcontrollerslicetest,1
+task 6: adminrefundcontrollerslicetest,1
+"phase 3: repository slices (4 classes, all extend mongointegrationtest)",1
+task 3: create canonical spell model,1
+parse school from dict if needed (open5e v2 format),1
+parse range from number to string,1
+handle material - convert bool to none or string,1
+parse classes - extract index/key from class objects,1
+generate slug from name if not provided,1
+"task 4: create equipment models (weapon, armor, magicitem)",1
+optional fields,1
+extract damage_type name from nested object,1
+extract property names from complex structure,1
+handle nested property object,1
+task 5: create orcbrew validation models,1
+test 1/8,1
+test 1/2,1
+task 6: update tools to use creature,1
+task 7: update api clients to use canonical models,1
+re-export canonical models,1
+convert numeric challenge to string,1
+normalize challenge -> challenge_rating (orcbrew format),1
+ability scores (can exceed 30 for legendary creatures),1
+task 13: adminbfforderlistslicetest,1
+task 7: orderrepositoryslicetest,1
+task 8: productrepositoryslicetest,1
+task 9: userrepositoryslicetest,1
+task 10: refundrepositoryslicetest,1
+phase 4: bff integration (5 classes),1
+task 11: adminbffcontrollerslicetest (dashboard + productstats),1
+task 12: adminbfforderdetailslicetest,1
+task 14: adminbffproductduplicateslicetest,1
+task 2: create creature model (rename from monster),1
+task 15: adminbffbatchshipslicetest,1
+task 16: run full backend test suite + archunit + jacoco check,1
+implementation plan: metadata dictionary for result models,1
+task 1: chatrepository.deleteconversationasync (tdd),1
+task 4: full verification,1
+standardize canonical models implementation plan,1
+task 1: create canonical models package structure,1
+plan step 4: verify,1
+plan step 3: idempotent sync + docs,1
+plan step 2: phone controlmaster snippet,1
+verify milvus cache is empty (fresh start),1
+string values need quotes,1
+numeric values are unquoted,1
+list values use in clause syntax,1
+single text,1
+"returns: [0.123, -0.456, ...] (384 floats)",1
+batch encoding (more efficient),1
+"returns: [[...], [...], [...]]",1
+extract searchable text from entity,1
+task 8 complete,1
+task 9: cleanup and finalization,1
+task 9.1: code quality,1
+task 9.2: final verification,1
+test spell semantic search,1
+remove existing cache,1
+re-import data,1
+verify data is accessible,1
+"ensure sqlite cache exists (if not, create one)",1
+hybrid search,1
+structured query,1
+step 1: verify all public methods have complete docstrings,1
+find flying creatures,1
+search dnd content,1
+semantic search (default),1
+disable semantic for keyword-only search,1
+combined fuzzy + semantic,1
+semantic search (new!),1
+find fire-related spells,1
+find healing content,1
+combine semantic + filters,1
+task 8.3: code documentation,1
+- milvus: enables semantic/vector search (recommended),1
+"- sqlite: legacy backend, structured filtering only",1
+path to milvus lite database file,1
+the embedding model (~80mb) will be downloaded on first use,1
+embedding model for semantic search,1
+"default: all-minilm-l6-v2 (384 dimensions, good balance of speed/quality)",1
+legacy sqlite database path (when cache_backend=sqlite),1
+switch to milvus backend,1
+re-import for milvus,1
+plan step 1: remote notify wrapper,1
+verify both backends work by switching between them,1
+5. financial calculation logic,1
+6. data flow,1
+6.1 frontend request flow,1
+6.2 backend processing flow,1
+7. performance optimizations,1
+7.1 database query optimization,1
+7.2 client-side caching,1
+7.3 computational efficiency,1
+8. error handling,1
+8.1 backend error handling,1
+8.2 frontend error handling,1
+9. testing strategy,1
+9.1 unit tests,1
+9.2 integration tests,1
+9.3 e2e tests,1
+10. deployment checklist,1
+implementation plan: maximum relevance and minimum redundancy (mrmr) feature selection,1
+4.2 frontend structure,1
+4.1 backend structure,1
+4. component hierarchy,1
+plan complete,1
+run all live tests,1
+test various semantic queries,1
+task 9.3: archive previous proposal,1
+create archive directory if needed,1
+move the proposal,1
+remove empty directory,1
+task 9 complete,1
+key deliverables,1
+3.1 new api endpoint,1
+total steps,1
+technical design: real data for revenue analytics,1
+1. tech stack,1
+2. schema changes,1
+2.1 new type definitions,1
+2.2 query parameter schema,1
+3. api design,1
+keep basemodel for backward compatibility,1
+task 8: update repositories to use canonical models,1
+task 9: update entity mapper to use orcbrew models,1
+step 1: write failing test for string speed,1
+fix orcbrew validation errors implementation plan,1
+task 1: fix orcbrewspell components dict-to-string conversion,1
+step 1: write failing test for dict components conversion,1
+step 3: implement dict-to-string conversion,1
+"orcbrew format: {'verbal': true, 'somatic': true, 'material': true}",1
+extract material description if present,1
+step 5: verify existing spell tests still pass,1
+task 2: fix orcbrewcreature hit points dict-to-int conversion,1
+step 1: write failing test for dict hit_points conversion,1
+average hp: 10 * (8 + 1) / 2 + 20 = 10 * 4.5 + 20 = 45 + 20 = 65,1
+average hp: 2 * (6 + 1) / 2 = 2 * 3.5 = 7,1
+average hp: 20 * (12 + 1) / 2 + 100 = 20 * 6.5 + 100 = 130 + 100 = 230,1
+step 3: implement dict-to-int conversion,1
+"handle hit_points dict format from orcbrew (e.g., {'die': 8, 'die-count': 10, 'modifier': 20})",1
+try to calculate average hp from die notation,1
+average = die_count * (die + 1) / 2 + modifier,1
+step 5: verify existing creature tests still pass,1
+changed,1
+added,1
+unreleased,1
+task 3: lowercase `normalizegiturl` by default,1
+task 9: tick off `tasks.md` and run full suite,1
+task 10: functional verification with a live daemon,1
+task 11: push and open pr,1
+lowercase project ids implementation plan,1
+test helper setup,1
+task 1: add `casesensitive` field to `syncconfig`,1
+task 2: extract git helpers into `src/git-helpers.ts`,1
+task 4: lowercase `resolveprojectid` symmetrically,1
+case-insensitive project ids (default),1
+task 5: rollout fallback in `findmatchingprojectmemorydirs`,1
+task 6: create `sync-migration.ts` scaffold with marker + utility helpers,1
+task 9: implement `runsyncmigrations` orchestrator,1
+task 10: wire `runsyncmigrations` into `syncpull`,1
+task 11: export migration api from `src/index.ts`,1
+task 12: multi-device race integration test,1
+task 13: update readme and changelog,1
+task 3: fix orcbrewcreature speed type (allow string),1
+step 3: update type annotation to allow string,1
+9.1 `session.self_test`,1
+task 4: fix orcbrewcreature actions/legendary actions type (allow dict),1
+2. fix orcbrewcreature hit points validation,1
+3. fix orcbrewcreature speed type,1
+4. fix orcbrewcreature actions/legendary actions type,1
+5. integration testing,1
+step 2: commit updated tasks,1
+implementation plan: markitdown bridge contract stabilization,1
+fix mcp filtering critical issues - implementation plan,1
+phase 1: critical database layer foundation,1
+task 1: enhanced database query function - write test,1
+insert test spell with proper case,1
+query with lowercase should find it (case-insensitive),1
+insert multiple spells,1
+query with wildcard should find partial matches,1
+insert spell with slug that doesn't match name exactly,1
+query with slug value should fall back to slug search,1
+should find via slug fallback,1
+task 2: enhanced database query function - implementation,1
+1. fix orcbrewspell components validation,1
+step 1: mark all tasks as complete,1
+task 6: update tasks checklist,1
+step 5: verify specific warning types are fixed,1
+step 1: write failing test for dict actions/legendary_actions,1
+step 3: update type annotations to allow dict,1
+task 5: integration testing with megapak import,1
+step 1: run full orcbrew model test suite,1
+step 2: run all model tests to check for regressions,1
+task 2: scoped coverage loader,1
+step 4: run megapak import and verify warning reduction,1
+check for components validation errors (should be 0),1
+step 9: final commit,1
+check for hit_points validation errors (should be 0),1
+check for speed validation errors (should be 0),1
+check for legendary_actions validation errors (should be 0),1
+step 6: verify expected remaining warnings,1
+should only see unsupported entity type warnings,1
+step 7: run full test suite,1
+step 8: clean up test output file,1
+9.1.1 collaborative monitoring,1
+task 7: mcp tool description sync (conditional),1
+build base normalized entity with all fields from orcbrew (not just indexed),1
+call the spell lookup function,1
+task 1: make ollamallmclassifier testable,1
+cli hub remaining work implementation plan,1
+task 1: type cast cleanup,1
+task 2: end-to-end smoke test,1
+task 3: native file dialogs,1
+task 4: generate-cli skill finalization,1
+task 1: edit state + handlers,1
+task 2: edit form in the note card,1
+task 1: remove `read_property`,1
+task 2: remove `list_properties`,1
+task 3: remove `get_stats`,1
+task 4: scrub the server instructions string,1
+task 6: live docs + parameter dictionary,1
+task 7: agents.md keep-nudges,1
+task 8: final quality gates + release,1
+fix open5e api issues implementation plan,1
+task 1: fix spell lookup search parameter,1
+infrastructure test coverage implementation plan,1
+test 2: import via api_clients,1
+test 1: direct import,1
+task 11: update re-exports and api_clients cleanup,1
+extract all orcbrew fields to top level (comprehensive extraction),1
+"this ensures fields like concentration, ritual, components are available",1
+convert kebab-case to snake_case,1
+copy indexed fields to top level for filtering (may override some above),1
+validate through orcbrew pydantic models,1
+other types don't have orcbrew models yet - pass through,1
+task 10: update test files for monster to creature rename,1
+re-export models for backward compatibility (deprecated),1
+task 15: review monster deprecation warning stacklevel,1
+task 12: final verification and cleanup,1
+task 13: add `to_canonical()` method to orcbrew models,1
+"missing: casting_time, range, duration",1
+optional fields (relaxed from canonical spell),1
+optional fields (relaxed from canonical creature),1
+optional complex fields,1
+task 14: investigate test_cross_tool_document_consistency failure,1
+mock the api client to verify parameter usage,1
+"verify the api was called with search parameter, not name",1
+task 6: cli `--strict-human-lock` flag,1
+src/lorekeeper_mcp/tools/spell_lookup.py:77,1
+fetch all spells with supported parameters,1
+extract spell dictionaries,1
+convert to spell objects,1
+apply client-side school filtering if requested,1
+task 8: integration testing,1
+task 9: final validation,1
+task 1: `extractionsignatures` utility,1
+task 2: fold `statblocksignature` + consolidate the deduplicator and scanner,1
+task 3: `deterministictyperesolver` ladder,1
+task 4: wire the resolver into the orchestrator,1
+self_test collaborative handoff implementation plan,1
+task 1: baseline verification,1
+task 2: add lease-context helper and inject into all existing returns (no behavior change yet),1
+task 3: add `strict_human_lock` parameter and remove the default short-circuit,1
+...same setup as before...,1
+task 4: suspend / resume human interactive around the probe,1
+task 5: rpc handler reads `strict_human_lock`,1
+build api parameters (exclude unsupported school parameter),1
+add school filtering to get_spells method,1
+should only return evocation spells,1
+src/lorekeeper_mcp/tools/character_option_lookup.py:92,1
+task 2: fix creature lookup search parameter,1
+src/lorekeeper_mcp/tools/creature_lookup.py:78,1
+task 3: fix equipment lookup search parameter,1
+src/lorekeeper_mcp/tools/equipment_lookup.py:97,1
+"change: base_params[""name""] = name",1
+"to: base_params[""search""] = name",1
+task 4: fix character option lookup search parameter,1
+task 5: research open5e api v2 weapon structure,1
+mock spell data,1
+task 6: redesign weapon pydantic model,1
+sample weapon data from open5e v2 api (based on actual api research),1
+this should not raise validation error,1
+src/lorekeeper_mcp/api_clients/models/equipment.py,1
+update weapon class to match actual api response structure,1
+optional fields from api response,1
+task 7: implement spell school filtering,1
+task 1: data source audit and model skeleton,1
+first call,1
+task 3: civic index model builders,1
+lorekeeper cli usage,1
+task 8: add integration test with sample file,1
+get sample file path,1
+run import command,1
+verify spells were imported,1
+verify specific spell,1
+verify specific creature,1
+task 10: add cli entry point to pyproject.toml,1
+task 11: test with real megapak file,1
+task 12: add documentation,1
+commands,1
+bulk insert,1
+import,1
+supported entity types,1
+cli usage,1
+import content from orcbrew file,1
+show help,1
+task 13: run code quality checks,1
+task 14: add live test marker,1
+run import,1
+verify counts,1
+register import command with alternate name to avoid python keyword,1
+normalize entities,1
+edn keywords have a 'name' attribute,1
+try to generate from name,1
+simulated parsed data structure,1
+iterate through books,1
+iterate through entity type collections,1
+initialize list for this entity type,1
+extract individual entities,1
+add source book and entity key,1
+task 5: create entity type mapper,1
+mapping of orcbrew entity type keys to lorekeeper entity types,1
+unsupported types (return none to skip),1
+"orcbrew uses 'challenge', lorekeeper uses 'challenge_rating'",1
+import entities by type,1
+task 6: create cli framework,1
+ensure context object exists,1
+store options in context for subcommands,1
+configure logging,1
+check if cli mode is requested (any cli arguments),1
+run cli,1
+run mcp server (default),1
+task 7: implement import command,1
+parse file,1
+megapak should have hundreds of entities,1
+task 15: final verification,1
+multiclass character implementation plan,1
+inject via context,1
+task 1: update spell_lookup.py,1
+task 2: update creature_lookup.py,1
+task 3: update equipment_lookup.py,1
+task 4: update character_option_lookup.py,1
+task 5: update rule_lookup.py,1
+task 6: validate all tool signatures,1
+phase 2: update tool tests,1
+task 7: add context cleanup fixture,1
+task 8: update spell lookup tests,1
+task 9: update creature lookup tests,1
+task 1: per-class level model + derived flat fields,1
+task 10: update equipment lookup tests,1
+task 11: update character option lookup tests,1
+task 12: update rule lookup tests,1
+task 13: validate integration tests,1
+task 14: run all tool tests,1
+phase 3: update specs and documentation,1
+task 15: update tool-repository-migration spec,1
+task 16: update implement-repository-pattern proposal,1
+task 17: update implement-repository-pattern tasks,1
+phase 1: update tool implementations,1
+remove repository parameter from mcp tools implementation plan,1
+implementation plan: audio-to-text transcription module,1
+implementation rollout mapping,1
+task 2: tolerant legacy-json migration (round-trip),1
+task 3: herosnapshot persistence round-trip (real postgres),1
+task 6: seed the multiclass spellcaster slot table into structuredtables,1
+"task 7: resolve spell slots (single-vs-multi fork, cited)",1
+task 8: resolve spell save dc per caster class,1
+task 9: resolve multiclass validity (target-class check),1
+task 11: full validation & live check,1
+task 12: single-class vs multiclass spell-slot fork (correctness fix),1
+wikilink aliases implementation plan,1
+task 1: export `getwikilinkdisplay` helper (tdd),1
+task 2: add `displaytext` attr + update renderhtml and addnodeview,1
+task 3: extend inputrule for pipe syntax,1
+task 4: add css for `.wikilink-aliased`,1
+task 5: update `insertwikilink` + add `pendingaliasref` in noteeditor,1
+task 6: add cmd+k select-to-link,1
+task 7: add `[[`-while-selected capture,1
+implementation plan: modularize-ui-templates,1
+documentation (this change),1
+phased work plan (spec + design only),1
+task 4: add entity extraction from parsed edn,1
+convert edn data structure to plain python dicts/lists,1
+task 19: update testing documentation,1
+implementation plan: markdown output format support,1
+task 2: mcpoptions + mcpauthmiddleware,1
+task 3: dndmcptools,1
+task 4: registration in program.cs,1
+task 5: http collection updates,1
+the /mcp endpoint uses the model context protocol (streamable http transport).,1
+configure ai clients with:,1
+url:    http://localhost:5101/mcp,1
+header: x-mcp-api-key: devmcpkey,1
+"available tools: search_lore, search_entities, get_entity",1
+artifacts generated,1
+mcp retrieval tools implementation plan,1
+task 1: add test infrastructure to build.gradle.kts,1
+task 2: create the @scenario annotation for dogfooding,1
+task 3: write the first failing kotlin test (single annotation),1
+task 4: implement the kotlin provider changes,1
+task 5: write and run remaining kotlin tests,1
+task 6: write the first failing java test (single annotation),1
+task 7: implement the java provider changes,1
+task 8: write and run remaining java tests,1
+task 9: manual verification checklist,1
+task 1: nuget package + configuration,1
+plan step 4: integrate validation evidence,1
+create test edn file,1
+task 6: backfill `release-workflow-ubuntu/spec.md`,1
+implementation plan: execution envelope,1
+architecture check: `docs/architecture.md`,1
+engineering quality: `.speckit/constitution.md`,1
+backfill-spec-purposes implementation plan,1
+task 1: backfill `build-automation/spec.md`,1
+task 2: backfill `windows-vs-detection/spec.md`,1
+task 3: backfill `timing-output/spec.md`,1
+task 4: backfill `compiler-extra-args/spec.md`,1
+task 5: backfill `release-workflow-macos/spec.md`,1
+task 7: verify `spec-format-conventions` compliance for all six edited specs,1
+plan step 3: add loop-state scenarios,1
+task 8: validate the change,1
+implementation plan: tls/https reverse proxy,1
+phase 1: caddy configuration,1
+phase 2: docker compose production overlay,1
+phase 3: documentation,1
+implementation plan: core-006 persistent entity runtime,1
+implementation plan: prepare repository for python packaging,1
+plan step 1: build isolated tui harness,1
+plan step 2: add command visibility scenarios,1
+2. reportworkspacemanager,1
+llm sentiment alpha factor (mvp / path 2) implementation plan,1
+weekly-market-sentiment-recording,1
+"expected: exit 0, row overwritten",1
+task 7: prompt template,1
+populate 6 weeks of claude + codex sentiment,1
+should mention the most recent week,1
+"the last week we recorded is 2026-05-15; if 'today' is 2026-06-10 (>3 wk gap), warn",1
+diff stats,1
+task 9: claude.md / agents.md updates,1
+task 10: system docs,1
+task 11: end-to-end manual validation,1
+"expected: exit 0, no error",1
+implementation plan - role management rbac,1
+agent-specific-broadcast-alt-factor,1
+implementation plan: history and audit log ui,1
+phase 1: database schema (day 1),1
+phase 2: api endpoint (day 1),1
+phase 3: ui component (day 2),1
+phase 4: integration (day 2),1
+import orcbrew data implementation plan,1
+task 1: add dependencies,1
+task 2: create parser module structure,1
+task 3: implement edn parser - basic structure,1
+"overlayunknownfactor already exists; if not, add:",1
+keep backward compat: code that imports available_factors still works,1
+returns a pd.dataframe indexed by ts_code with factor columns,1
+already handles re-normalization of remaining weights),1
+task 2: alt_factors package skeleton + sentiment.py core,1
+header + 1 data row,1
+"after force, only one row for that week",1
+looking up as_of = 2026-05-20 should pick the 2026-05-15 row,1
+validate,1
+mvp soft validation: warn (todo: trade calendar lookup for non-trading-friday rollback),1
+load existing rows,1
+write all rows back,1
+task 3: record-sentiment cli subcommand,1
+record-sentiment,1
+task 4: sentiment-log cli subcommand,1
+sentiment-log,1
+construct synthetic candidates with classic-factor diversity,1
+"when sentiment is added, every candidate's score changes by the same amount",1
+removed pe/roe weights). check that the difference between two candidates,1
+remains the same in both scoring schemes.,1
+partition factors into classic vs broadcast,1
+compute classic-factor scores (existing logic),1
+add broadcast factors,1
+task 18: update architecture documentation,1
+task 20: validate all specs,1
+task 4: shared civic index component,1
+task 14: update persist step for deduplicated entities,1
+task 3: types & events,1
+task 4: word parser,1
+task 5: csv parser,1
+task 6: update document parser routing,1
+task 7: document chunking,1
+task 9: per-type entity extraction,1
+task 10: per-type fact extraction,1
+task 11: entity deduplication,1
+task 13: workflow orchestration,1
+task 15: update processor for partial status,1
+task 1: retry utility,1
+task 16: update annotations endpoint for partial status,1
+task 17: rewrite workflow integration test,1
+task 1: domain foundations,1
+step 1.1: add trait and lore to contentcategory,1
+step 1.2: create tocsectionentry record,1
+step 1.3: write failing tests for toccategorymap.getentry,1
+step 1.4: implement toccategorymap with getentry,1
+step 1.5: fix old toccategorymap tests,1
+step 1.6: add tocpage to ingestionrecord,1
+task 2: dependencies & constants,1
+critical disambiguation findings,1
+5etools source binding implementation plan,1
+implementation plan: auto-generated aliases,1
+task 2: ingestionrecord fivetoolssourcekey column,1
+task 3: entityenvelope srd flags,1
+task 4: qdrant srd payload fields,1
+task 5: fivetoolsmapper srd reading,1
+task 6: registration endpoint + get /admin/5etools/sources,1
+task 7: extraction source key propagation,1
+task 8: ingestion sourcebook normalisation,1
+task 9: entity search srd filter parameters,1
+task 10: http contracts,1
+phase 1: alias generator utility (day 1),1
+added beyond plan (from fact-entity-linking change),1
+phase 2: api integration (day 1),1
+phase 3: ui updates (day 2),1
+plan step 1: scaffold extension + state,1
+plan step 2: pure helpers (tdd),1
+plan step 3: judge resolution + transcript,1
+plan step 4: command surface,1
+plan step 5: agent_end loop,1
+plan step 6: failure paths + deploy verify,1
+document annotation workflow implementation plan,1
+step 1.7: add ef core migration,1
+step 1.8: commit,1
+task 2: toc map extractor,1
+step 7.5: write test for section propagation in jsoningestionpipeline,1
+step 6.2: add section constants to qdrantpayloadfields,1
+step 6.3: add section indexes in qdrantcollectioninitializer,1
+step 6.4: write section fields in qdrantvectorstoreservice,1
+step 6.5: propagate section fields in jsoningestionpipeline,1
+task 7: extractedentity propagation,1
+step 7.1: add section fields to extractedentity,1
+step 7.2: set section fields in ollamallmentityextractor,1
+step 7.3: serialize/deserialize section fields in entityjsonstore,1
+step 7.4: write tests for section field round-trip in entityjsonstore,1
+step 7.6: commit all task 6 and task 7 changes,1
+step 2.1: write failing tests for ollamatocmapextractor,1
+final commit (if there are any uncommitted changes),1
+commit anything remaining,1
+implementation plan: causal discovery dsl,1
+implementation plan - customer management crm,1
+mutation refactor implementation plan,1
+task 1: add blog post update action,1
+task 2: add action mutation adapter,1
+task 3: refactor blog post edit page,1
+task 4: verify requirements,1
+step 6.1: add section fields to chunkmetadata,1
+task 6: qdrant payload fields,1
+step 5.4: commit,1
+step 5.3: update dndmcpaicsharpfun.http,1
+step 2.2: create itocmapextractor interface,1
+step 2.3: implement ollamatocmapextractor,1
+step 2.4: delete old classifier files,1
+step 2.5: update di registration,1
+step 2.6: commit,1
+task 3: section grouper,1
+step 3.1: write failing tests for pageblockgrouper,1
+step 3.2: implement pageblockgrouper,1
+step 3.3: commit,1
+task 4: extraction pipeline changes,1
+step 4.1: update illmentityextractor interface,1
+step 4.2: add trait/lore typefields and update ollamallmentityextractor,1
+step 4.3: update ollamallmentityextractortests,1
+step 4.4: update ingestionorchestrator,1
+step 4.5: update ingestionorchestratortests,1
+step 4.6: commit,1
+task 5: registration api changes,1
+step 5.1: write failing tests for tocpage requirement and remove register-path,1
+step 5.2: update booksadminendpoints,1
+task 1: booksourceregistry,1
+not implemented (for future phases):,1
+phase 4: final validation and mcp testing,1
+4.4 render reference instructions,1
+phase 3: create export template,1
+3.1 design template context,1
+3.2 create template file,1
+3.3 implement conditional logic,1
+3.4 test template rendering,1
+phase 4: add force parameter to get_content,1
+4.1 update contentargs,1
+4.2 implement export check,1
+4.3 build template context,1
+phase 5: refactor export_content,1
+2.3 update template discovery,1
+5.1 remove hardcoded string,1
+5.2 build template context,1
+5.3 render template,1
+5.4 verify backward compatibility,1
+phase 6: review checkpoint,1
+6.1 manual verification,1
+6.2 approval gate,1
+phase 7: testing,1
+7.1 template migration tests,1
+2.4 update template references,1
+2.2 move existing templates,1
+remaining work,1
+task 5: compose root router,1
+task 21: run type checking,1
+task 22: run full test suite,1
+task 23: inspect mcp tool schemas,1
+task 24: test mcp tools functionally,1
+orpc-mutation implementation plan,1
+task 1: install orpc packages,1
+task 2: document the env override,1
+task 3: author the orpc contract,1
+task 4: implement posts.update procedure,1
+task 6: mount the next.js route handler,1
+2.1 create _system directory,1
+task 7: rewire the edit page submit path,1
+task 8: type-only import audit,1
+task 9: manual smoke verification,1
+task 10: build verification,1
+implementation plan: handle-exported-content,1
+phase 1: research & documentation,1
+1.1 research ai agents,1
+1.2 document findings,1
+phase 2: template infrastructure,1
+7.2 export template tests,1
+7.3 knowledge indexing tests,1
+7.4 force parameter tests,1
+task 4: pydantic base models,1
+task 3: base http client - cache integration,1
+add to existing test_base.py imports,1
+mock should not be called if cache works,1
+verify cache was updated,1
+mock cache to raise error,1
+should still succeed despite cache error,1
+check cache first,1
+make request (delegates to _make_request),1
+cache successful response,1
+task 5: spell model,1
+7.5 integration tests,1
+task 6: monster model,1
+"task 7: equipment models (weapon, armor)",1
+task 8: open5e v2 client - core implementation,1
+make request,1
+parse results,1
+task 9: open5e v2 client - weapons and armor,1
+task 10: open5e v1 client - core implementation,1
+task 11: client factory,1
+task 12: run full test suite,1
+task 2: base http client - request method,1
+task 1: custom exception classes,1
+build api clients implementation plan,1
+commit points,1
+phase 8: check,1
+8.1 run test suite,1
+8.2 run code quality checks,1
+8.3 manual testing,1
+8.4 verify template discovery,1
+plan step 1: pure elision helpers,1
+plan step 2: extension wiring,1
+plan step 3: tests,1
+estimate {,1
+design: persistence spi,1
+release workflow implementation plan,1
+task 1: workflow scaffolding,1
+task 2: `create-release` job,1
+task 3: `build` job header and matrix,1
+task 4: `build` job steps (build + test),1
+task 5: rename and checksum steps,1
+task 6: conditional upload steps,1
+task 7: local validation,1
+task 8: end-to-end verification on the live repo,1
+implementation plan: image vlm text description module,1
+task 15: run full test suite,1
+task 10: extractions api update,1
+task 4: instrument gcc-like path,1
+endpoint auth posture,1
+critical findings,1
+important findings,1
+minor findings,1
+coverage,1
+add timing output implementation plan,1
+task 1: timing module foundation,1
+task 2: timing serialization tests (tdd before instrumentation),1
+task 3: add --timing cli flag,1
+task 5: instrument windows paths,1
+"task 4: report, lint, finish",1
+task 6: wire timing in `main`,1
+"test files replicate source file name with _tests appended (e.g., src/errors/foo.rs -> tests/errors/foo_tests.rs)",1
+implementation plan - support and incidents,1
+vanilla js todo app implementation plan,1
+"task 1: project scaffold (tasks 1.1, 1.2)",1
+task 2: data model and persistence (task 2.1),1
+task 3: add todo (task 2.2),1
+"task 4: render, toggle, delete (tasks 2.3, 2.4, 2.5)",1
+"task 5: filtering and active count (tasks 3.1, 3.2)",1
+tooling evidence,1
+"task 3: merge, dedup, adversarial verification",1
+both should be cached,1
+task 7.1: run complete test suite,1
+task 6.1: update testing documentation,1
+live api testing,1
+running live tests,1
+performance expectations,1
+when to run live tests,1
+adding new live tests,1
+test code here,1
+task 6.2: deprecate old test script,1
+task 7: final validation,1
+live test validation - [date],1
+task 2: parallel dimension audits (agent fan-out),1
+task 1: verify sections render,1
+task 2: verify edit + snapshot behavior,1
+implementation plan - docker deployments and monitoring,1
+plan step 1: prose surfaces + test,1
+plan step 2: validation,1
+full-repo audit implementation plan,1
+critical-serena block (paste into every agent prompt verbatim),1
+finding json schema (all agents return this shape),1
+task 1: tooling pass + coverage manifest,1
+"task 6: integration and polish (tasks 4.1, 4.2)",1
+ecl platform restructuring implementation plan,1
+phase 1: extract ecl-core (foundation),1
+task 6.1: scaffold eclipse plugin project,1
+task 4.2: update server descriptor to find bundled server,1
+task 4.3: add executecommand support and dead file cleanup,1
+task 4.4: commit,1
+phase 5: build mcp server,1
+task 5.1: scaffold ecl-mcp-server package,1
+task 5.2: implement mechanical tools,1
+task 5.3: implement ecl literacy resources,1
+task 5.4: commit,1
+phase 6: build eclipse client,1
+task 6.2: implement lsp integration,1
+task 1.1: create packages/ecl-core scaffold,1
+task 6.3: commit,1
+phase 7: build claude code plugin,1
+task 7.1: create plugin descriptor with bundled server,1
+task 7.2: commit,1
+phase 8: add knowledge module to ecl-core,1
+task 8.1: create knowledge module,1
+task 8.2: integrate with lsp hover and completion,1
+task 8.3: integrate with mcp resources,1
+task 8.4: commit,1
+task 4.1: bundle server in plugin zip,1
+phase 4: fix intellij client,1
+task 3.5: commit,1
+task 3.4: create .vscodeignore and vsix build script,1
+task 1.2: define core-native types,1
+task 1.3: move parser module to ecl-core,1
+move parser module,1
+move grammar to repo root (shared between packages),1
+task 1.4: move terminology module to ecl-core,1
+task 1.5: move validation and semantic modules to ecl-core,1
+task 1.6: move formatter to ecl-core (with lsp decoupling),1
+task 1.7: move refactoring module to ecl-core (with lsp decoupling),1
+task 1.8: move completion module to ecl-core (with lsp decoupling),1
+task 1.9: final ecl-core verification,1
+phase 2: slim ecl-lsp-server,1
+task 2.1: create packages/ecl-lsp-server scaffold,1
+!/usr/bin/env node,1
+task 2.2: move server.ts to ecl-lsp-server as adapter,1
+task 2.3: clean up old server/ directory,1
+phase 3: fix vscode client,1
+task 3.1: update server path resolution,1
+task 3.2: fix textmate grammar path,1
+task 3.3: fix activation events and command registration,1
+task 6: documentation,1
+different level parameters should be cached separately,1
+task 9: catalog crud api,1
+implementation plan: service sdk,1
+todos cross-reference,1
+architecture ascii diagram,1
+eng dual voices,1
+not in scope (eng),1
+what already exists (eng),1
+failure modes,1
+decision audit trail,1
+gstack review report,1
+plan: add user authentication,1
+developer experience goal,1
+actual code analysis:,1
+technical design: serviceref proxy generation,1
+[async_trait],1
+comprehensive live mcp testing implementation plan,1
+task 1: infrastructure setup,1
+task 1.1: configure pytest markers,1
+task 1.2: create live test fixtures,1
+live_db should return a path to a temporary database,1
+import cache setup,1
+initialize test database,1
+search check,1
+step 0: scope challenge,1
+should get different results (spells vs creatures),1
+plan: fix-vercel-build-gitnexus,1
+task 5: route integration,1
+task 6: complete current and future data presentation,1
+task 7: e2e tests,1
+task 8: final validation and openspec progress,1
+implementation plan - ai inference engine,1
+reports app plan,1
+context,1
+slice list,1
+notes on verification,1
+why,1
+phase 3: eng review,1
+what changes,1
+ceo review (hold scope),1
+not in scope,1
+what already exists,1
+error & rescue registry,1
+failure modes registry,1
+ceo dual voices,1
+ceo completion summary,1
+phase 1 complete,1
+cleanup handled by tmp_path fixture,1
+cache will be cleared with temp database,1
+task 1.3: create test file skeleton,1
+"task 4: equipment, character options, and rule lookup tests",1
+check for expected fields,1
+"cr might be challenge_rating, cr, or challenge",1
+type field,1
+task 3.2: creature filtering tests,1
+"cr might be ""1"", 1, or ""1.0""",1
+task 3.3: creature cache and error tests,1
+character option lookup,1
+second call (cached),1
+should not crash,1
+task 4.1: equipment lookup tests,1
+test classes for each tool (empty for now),1
+task 4.2: character option lookup tests,1
+task 4.3: rule lookup tests,1
+d&d 5e has exactly 18 skills,1
+d&d 5e has exactly 6 ability scores,1
+task 5: cross-cutting tests,1
+task 5.1: performance validation,1
+prime cache,1
+task 5.2: cache isolation tests,1
+call both tools,1
+task 3.1: basic creature lookup tests,1
+task 3: creature lookup live tests,1
+query that should match nothing,1
+acceptable to raise validation error,1
+task 2: spell lookup live tests,1
+task 2.1: basic spell lookup tests,1
+check level is correct type,1
+task 2.2: spell filtering tests,1
+"level might be 0, ""0"", or ""cantrip""",1
+find wizard spells that require concentration,1
+note: api might not return concentration field in all cases,1
+validation depends on api response structure,1
+task 2.3: spell cache tests,1
+first call - cache miss,1
+second call - cache hit,1
+prime the cache,1
+execute two different queries,1
+verify both are cached independently,1
+task 2.4: spell error handling tests,1
+try invalid school - should return empty or handle gracefully,1
+should not crash - either empty results or filtered out,1
+negative limit should be handled gracefully,1
+"if it doesn't raise, should return empty or default",1
+implementation plan: enhanced pdf extraction with image description,1
+new integration modules (this feature),1
+remove d&d 5e api client implementation plan,1
+1. hermes engine integration,1
+task 7: docker,1
+task 8: final verification,1
+implementation plan: hermes observability system,1
+1. sink + callback architecture,1
+2. trace context explicit passing,1
+3. minimal intrusion,1
+4. external pricing table,1
+5. database schema design,1
+integration with existing infrastructure,1
+2. agentcallbacks extension,1
+task 5: blazor boilerplate components,1
+3. hermesagentresult extension,1
+4. session/topic id passing,1
+5. database migration strategy,1
+data flow,1
+trace creation flow,1
+span lifecycle,1
+real-time updates,1
+ui mockup,1
+get /api/chat/observability,1
+task 6: chat.razor page,1
+task 3: dndchatservice (tdd),1
+task 1: remove d&d 5e api client module,1
+extract single page and persist to disk,1
+task 2: tests,1
+"task 3: descriptions, instructions, docs",1
+task 4: verify and release,1
+structured pdf extraction implementation plan,1
+task 1: domain records,1
+task 2: ipdfstructuredextractor + heading inference unit tests,1
+task 3: enriched entityjsonstore,1
+task 6: qdrant pageend payload + collection index,1
+task 7: single-page extract endpoint,1
+task 9: embedding model config upgrade,1
+task 2: configuration options,1
+warning: changing qdrant:vectorsize in appsettings.json requires wiping this volume.,1
+run: docker compose down -v && docker compose up -d,1
+task 10: final test run and admin endpoint integration test,1
+implementation plan: timestamp support for audio transcription,1
+passage selection & deletion fix implementation plan,1
+task 1: fix cross-paragraph whitespace matching in `markhiddenpassages`,1
+task 2: make selection highlight visible through wikipedia link pills,1
+task 3: exclude file: wikipedia urls from the import pill,1
+task 1: project scaffold,1
+get /api/chat/traces,1
+get /api/chat/observability-stream (sse),1
+phase 1: core observability (backend),1
+current interfaces,1
+implementation plan: automated linting and testing infrastructure,1
+1. data model (data-model.md),1
+2. api contracts (contracts/),1
+3. contract tests,1
+4. integration test scenarios,1
+5. update claude.md,1
+fact-entity linking implementation plan,1
+summary by task,1
+key file paths,1
+test patterns,1
+phase 2: main project persistence & api,1
+schema notes,1
+task 1: schema migration,1
+task 2: pipeline types update,1
+task 3: entity extraction with source snippets,1
+task 4: fact extraction with source snippets,1
+task 5: dedup source preservation,1
+task 6: fact-entity linking step,1
+task 7: workflow events and wiring,1
+"task 8: persist updates (upsert, sources, links)",1
+implementation notes (2026-02-13),1
+implementation plan: shared output formatter unification,1
+phase 7: documentation & claude.md updates,1
+phase 6: cleanup & outputhandler removal,1
+phase 3: frontend,1
+plan step 1: scaffold extension + reference config,1
+plan step 2: config loading,1
+plan step 3: pure helpers + unit tests,1
+plan step 4: event wiring + delivery,1
+plan step 5: integration verification + docs,1
+implementation plan: activation ordering model for persistent entity runtime,1
+implementation plan: distributed rate limiting,1
+phase 1: redis rate limiter module,1
+phase 2: fallback and factory,1
+phase 3: integration,1
+phase 4: engine rate limiting (optional),1
+implementation plan: event bus output system,1
+source code (new and modified files),1
+phase 1: core event infrastructure,1
+phase 2: event serialization & asyncapi spec,1
+phase 3: redis listener,1
+phase 4: mcp listener,1
+phase 5: full call site migration,1
+task 1: tool restoration,1
+restore list_properties implementation plan,1
+migration,1
+task 2: civic index page rendering,1
+task 17: final verification,1
+summary of files changed,1
+deleted files:,1
+modified source files:,1
+modified test files:,1
+documentation:,1
+specs to archive:,1
+preview civic index data experience implementation plan,1
+task 1: data model and content catalog,1
+"task 3: copy, scope, and neutrality",1
+task 5: substrate swap (user-gated),1
+task 4: tests and verification,1
+implementation plan: rbac and sso authentication,1
+phase 1: role model and database,1
+phase 2: api role enforcement,1
+phase 4: sso configuration,1
+isolation and integration,1
+task 1: bootstrap crate2nix input and committed cargo.nix,1
+"task 2: crate overrides, parallel packages, and source injection",1
+task 3: migrate the test and clippy gate off crane,1
+task 16: archive completed specs,1
+task 15: update documentation,1
+task 14: run full test suite,1
+task 13: update rulerepository protocol,1
+task 2: update clientfactory,1
+read factory.py to see current implementation,1
+task 3: update factory tests,1
+task 4: delete d&d 5e api client tests,1
+task 5: update characteroptionrepository,1
+"if we have the d&d 5e api client, use open5e v2 instead for better feat data",1
+"use provided client (e.g., in tests with mocks)",1
+use provided client (open5e v2 or test mock),1
+task 6: update repositoryfactory,1
+task 7: update spellrepository,1
+check client type for api-specific mappings,1
+d&d 5e api mappings,1
+open5e mappings,1
+open5e v2 api mappings only,1
+task 8: update spell repository tests,1
+task 9: update integration tests,1
+task 10: update tool test fixtures,1
+task 11: update configuration,1
+task 12: update list_documents tool,1
+task 4: drift detection,1
+"task 6: crane removal, cache verification, and docs cleanup",1
+different sessions,1
+option c: store full + mark boundary,1
+risk 3: integration issues with `deep_causality_uncertain`,1
+plan: harden-opsx-repo-portability,1
+implementation plan: core-007 reactive scheduler & deterministic projection engine,1
+documentation,1
+plan: commit-scoped conversation history,1
+problem statement,1
+key data structures,1
+design options,1
+option a: store incremental (delta storage),1
+recommended approach: option b,1
+implementation plan: pdf text extraction module,1
+phase 1: add parent commit resolution,1
+phase 2: add transcript diff logic,1
+phase 3: modify show command,1
+phase 4: modify web api,1
+phase 5: add full history flag,1
+edge cases,1
+initial commit,1
+merge commits,1
+parent without conversation,1
+risk 2: complexity of `rng` trait migration,1
+risk 1: quality of `siphash13` as a prng,1
+implementation plan: replace rng,1
+task 11: end-to-end sanity + spec self-check,1
+plan: quiet-round-review-convergence,1
+task 1: decline outcome + gated-type set on the resolver,1
+task 2: resolve gate (isofficial + ladder insert),1
+task 3: extractiondeclinedfile writer + declinedentry,1
+"task 5: di, build, docs",1
+incremental reading module implementation plan,1
+task 1: database schema,1
+task 2: html-to-markdown and wikipedia utilities,1
+task 4: queue overview page (`/reading`),1
+task 5: add to queue page (`/reading/add`),1
+"task 8: wikipedia wikilink ""+"" chips",1
+self-review against specs,1
+hybrid search notes implementation plan,1
+task 1: parser spike + dependency,1
+task 6: `search_notes` input axes + response rename (breaking),1
+task 7: lexical leg orchestration (hybrid + lexical-only + cold corpus),1
+task 8: multi-query merge + multi-vault fan-out for the hybrid shape,1
+task 9: tool description + parameter dictionary,1
+task 10: guide restructure by intent + architecture page + changelog,1
+rule lookup,1
+copy this file to .env and customize as needed.,1
+equipment lookup,1
+next steps,1
+license,1
+contributing,1
+support,1
+task 10: final validation and cleanup,1
+!/bin/bash,1
+success validation,1
+full validation,1
+or manually:,1
+searxng web search tool implementation plan,1
+task 7: shell trait & adapters,1
+task 1: searxng client (tdd),1
+task 2: searchwebtool + service registration + config,1
+task 3: docker compose + searxng settings,1
+implementation plan: advanced qr code branding,1
+phase 1: qr library upgrade (day 1),1
+phase 2: caching layer (day 2),1
+phase 3: api updates (day 2),1
+phase 4: ui advanced panel (day 3),1
+run all pre-commit hooks,1
+format code,1
+lint code,1
+code quality,1
+run formatter,1
+task 9: update readme with setup instructions,1
+lorekeeper mcp server,1
+features,1
+clone the repository,1
+install dependencies,1
+(optional) install pre-commit hooks,1
+copy example configuration,1
+edit as needed,1
+running the server,1
+start the mcp server,1
+using with ai assistants,1
+development,1
+running tests,1
+run all tests,1
+run with coverage,1
+run specific test file,1
+task 1: router skill.md index (agentic-workflow-routing),1
+task 2: router references leaves,1
+task 3: pm hub skill.md index (project-management-hub),1
+implementation plan: centralized observability stack,1
+phase 4: alerting,1
+open-brain implementation plan,1
+"when prompted: style=default, base color=slate, css variables=yes",1
+required: at least 32 random characters,1
+sqlite (default) or postgres,1
+"database_url=""postgresql://user:password@localhost:5432/openbrain""",1
+optional: auto-create first user on boot,1
+server,1
+ctrl+c when done,1
+!/bin/sh,1
+"set password, create a note, add a flashcard",1
+prepare-devenv v1 implementation plan,1
+task 1: project bootstrap,1
+task 2: error type & result alias,1
+task 3: cli module (clap-derive),1
+task 4: discovery module,1
+task 5: capture module,1
+phase 3: grafana + loki stack,1
+task 9: verify + review,1
+task 4: pm hub references leaves,1
+task 8: admin endpoint + contracts,1
+task 5: sync overlay skill.md index (openspec-linear-sync),1
+task 6: sync overlay references leaves,1
+task 7: trigger non-overlap and cross-reference assertions,1
+task 8: stale-comment fix in crs58's home module,1
+task 9: nix verification and presence checks,1
+task 10: acceptance criteria and deferred dogfood rows,1
+post-apply lifecycle (dogfood completion),1
+fix-release-workflow-ubuntu-spec implementation plan,1
+task 1: rename the leaked delta marker,1
+task 3: commit,1
+entity grounding cascade implementation plan,1
+task 1: groundingverdict + ungrounded disposition + pure combiner,1
+task 2: tier 1 embedding grounder (scoped to own book + page window),1
+task 3: tier 2 judge behind an interface,1
+task 4: groundingcascade (compose the tiers),1
+task 6: extraction-time integration,1
+task 7: regroundservice (backlog pass),1
+run linter,1
+pre-commit hooks for code quality,1
+task 8: configure code quality tools,1
+old imports to remove:,1
+new imports to add:,1
+check marqo health,1
+initialize marqo indexes,1
+import after patching,1
+simulate lifespan context,1
+should not raise exception,1
+init_indexes should still be called,1
+phase 6: update tool functions,1
+task 6.1: update spell lookup tool,1
+add import at top,1
+update lookup_spell function,1
+"if name provided, use semantic search",1
+semantic search with filters,1
+filter by class if specified (post-search filter),1
+otherwise use structured query,1
+post-filter by class,1
+task 6.2: update other tool functions,1
+from lorekeeper_mcp.cache.db import init_db,1
+task 5.1: update server initialization,1
+phase 7: testing & documentation,1
+phase 5: server integration,1
+validate and build filter string,1
+perform semantic search,1
+task 4.2: implement find_similar_entities,1
+mock getting reference document,1
+mock search results,1
+fireball should not be in results,1
+get reference entity,1
+use reference entity's text fields to find similar documents,1
+we'll search using the reference entity's description,1
+build search query from reference entity's tensor fields,1
+search for similar entities,1
+request limit+1 to account for filtering out the reference,1
+filter out the reference entity and limit results,1
+task 4.3: update cache module exports,1
+client management,1
+schema,1
+cache operations,1
+... and so on,1
+task 7.1: write integration tests,1
+task 7: refactor existing tests to use fixtures,1
+create indexes,1
+insert expired entry directly,1
+insert valid entry,1
+check if expired,1
+task 4: implement database cache layer - part c (write operations),1
+store initial data,1
+overwrite with new data,1
+task 4: implement database cache layer - part d (cleanup operations),1
+insert expired and valid entries,1
+verify expired entry was removed,1
+task 5: initialize fastmcp server,1
+startup: initialize database,1
+shutdown: cleanup if needed (currently none),1
+create fastmcp server instance,1
+tools will be registered here in future tasks,1
+task 6: configure pytest with fixtures,1
+initialize database,1
+cleanup is automatic (tmp_path is removed by pytest),1
+task 4: implement database cache layer - part b (read operations),1
+enable wal mode for better concurrent access,1
+task 7.2: update documentation,1
+verify schema was created,1
+task 7.3: clean up sqlite code,1
+task 7.4: final validation,1
+scaffold project setup implementation plan,1
+task 1: update pyproject.toml with core dependencies,1
+task 2: create project directory structure,1
+data directory (except .gitkeep),1
+python,1
+environment,1
+ide,1
+task 3: implement configuration management,1
+path to sqlite database file for caching api responses,1
+number of days to cache successful api responses,1
+number of seconds to cache error responses (prevents hammering failed endpoints),1
+enable debug mode (more verbose logging),1
+base urls for external apis (rarely need to change),1
+task 4: implement database cache layer - part a (schema),1
+verify database file exists,1
+task 6: diff module,1
+task 8: runner module,1
+should return empty list,1
+spell-specific indexed fields,1
+task 5: rewrite `read_notes` tool tests,1
+task 6: fix other call-sites referencing the tool's `fields`,1
+task 7: docs & parameter dictionary,1
+task 8: final quality gates,1
+implementation plan: unified progress tracking system,1
+entity-based cache implementation plan,1
+phase 1: cache schema & core operations,1
+task 1.1: create entity table schema definitions,1
+monster-specific indexed fields,1
+task 9: main.rs orchestration,1
+indexed fields per entity type for filtering,1
+determine field type based on common patterns,1
+task 1.2: implement schema initialization,1
+add to tests/test_cache/test_schema.py,1
+verify database exists,1
+verify tables created,1
+check for spell indexes,1
+check for monster indexes,1
+task 4: `read_notes` handler + schema + description,1
+task 3: validation helper,1
+task 1: pure `previewbody` helper,1
+implementation plan - subscriptions and billing,1
+task 1: pre-flight state capture,1
+task 2: confirm force-overrides-status contract (tdd-lite),1
+task 3: extract dmg (force),1
+task 4: extract tasha's,1
+task 5: validate + ingest,1
+task 6: verify indexed,1
+wikipedia full-article auto-add implementation plan,1
+markdown note view/edit mode implementation plan,1
+task 1: install and remove packages,1
+task 2: create `lib/markdownextract.ts`,1
+task 3: create `lib/stripmarkdown.ts`,1
+task 4: create `noteviewer.tsx`,1
+task 5: create `notemarkdowneditor.tsx`,1
+task 6: rewrite `app/notes/[slug]/page.tsx`,1
+task 7: update server-side code,1
+task 8: update notes list excerpt in `app/page.tsx`,1
+task 9: remove tiptap files and packages,1
+add to src/lorekeeper_mcp/cache/schema.py,1
+enable wal mode for concurrent access,1
+create all entity tables,1
+get database file size,1
+phase 3: base client integration,1
+task 3.1: add parallel cache query support to basehttpclient,1
+mock cache query to take 0.1 seconds,1
+"should complete in roughly 0.1s, not block caller",1
+should return empty list on error,1
+add this method to basehttpclient class:,1
+task 3.2: implement entity caching from api responses,1
+temporarily override settings,1
+restore,1
+verify entities cached,1
+add these methods to basehttpclient class:,1
+check if paginated response,1
+check if direct entity (has slug),1
+unknown format,1
+task 3.3: implement offline fallback logic,1
+mock network error,1
+should return cached data instead of raising,1
+get table count,1
+get entity counts per type,1
+create indexes for this table,1
+add some test data,1
+task 1.3: implement entity storage operations,1
+tests/test_cache/test_db.py (rewrite completely),1
+insert initial entity,1
+update with new data,1
+verify updated,1
+modify src/lorekeeper_mcp/cache/db.py,1
+replace the entire file contents:,1
+build insert or replace query,1
+check if entity already exists to preserve created_at,1
+build row with base columns,1
+add indexed field values,1
+keep existing functions for backward compatibility,1
+task 1.4: implement entity query operations with filters,1
+phase 2: cache statistics & observability,1
+task 2.1: implement entity count statistics,1
+table doesn't exist,1
+task 2.2: implement comprehensive cache statistics,1
+plan step 4: consistency + full validation,1
+plan step 3: apply-mode reference,1
+plan step 2: openspec-loop skill,1
+plan step 4: skill surfaces,1
+plan step 6: follow-ups + full validation,1
+implementation plan - data warehouse and database operations,1
+tech stack,1
+schema changes,1
+database schema (drizzle/schema.ts),1
+typescript types (src/types/marketinfo.ts),1
+api design,1
+component hierarchy,1
+state management,1
+migration strategy,1
+security considerations,1
+integration points,1
+task 1: database migration,1
+task 7: verify manually in the browser,1
+implementation plan - etl processing,1
+helm chart version bumping implementation plan,1
+task 1: core type registration,1
+plan step 5: tests,1
+plan step 3: schema surfaces,1
+task 3: bump command validation,1
+plan step 2: worktree-mandatory enforcement (gate + sweep cli),1
+task 10: end-to-end cli tests (test_hooks feature),1
+task 11: live tests (live feature),1
+task 12: ci workflow,1
+task 13: documentation polish,1
+implementation tips,1
+implementation plan: parallelize mrmr algorithm with rayon,1
+risk 1: data races/incorrect results due to shared mutable state,1
+risk 2: performance overhead for small datasets,1
+risk 3: increased code complexity and maintainability,1
+risk 4: numerical stability/floating-point differences,1
+code security risk assessment and safe code guidelines,1
+code security risk assessment,1
+safe code guidelines for implementation,1
+"inline analyze record (scale s: checks 1, 2, 7)",1
+implementation plan: text summarizer module,1
+plan step 0: worktree ensure + locator capture,1
+plan step 1: gate design-fidelity check (committed-read core),1
+task 2: version fetching,1
+task 4: version update,1
+plan step 1: templates,1
+phase 7: cognee-cli wrapper module (deliverable e),1
+"phase 10: magnetite wiring, clan vars, deploy from the single chain tip, verification",1
+rollback,1
+implementation plan: persistent entity runtime and sdk,1
+gate 1: layer compliance,1
+gate 2: external effect isolation,1
+gate 3: cas prohibition,1
+gate 4: tdd and coverage,1
+gate 5: immutability,1
+gate 6: no implementation type leakage,1
+research (phase 0),1
+data model (phase 1),1
+contracts (phase 1),1
+quickstart (phase 1),1
+implementation plan: production secrets management,1
+phase 1: environment variable validation,1
+phase 2: production configuration,1
+phase 3: pre-flight script,1
+phase 9: terranix kb dns record + acme (deliverable f-dns),1
+phase 6: one-time per-host x-api-key mint bootstrap (user-run),1
+task 5: composite action wrapper,1
+phase 3: cli existence precondition (deliverable e precondition),1
+task 6: gateway routing,1
+task 7: test resources restructure,1
+task 8: e2e test,1
+task 9: build & verify,1
+apm-skills-marketplace implementation plan,1
+approach and sequencing,1
+restore refine mutation implementation plan,1
+task 1: dependency and api confirmation,1
+task 2: action registry,1
+task 3: adapter module,1
+task 4: custom data provider,1
+task 5: blog post call sites,1
+task 6: category call sites,1
+task 7: cleanup and validation,1
+declarative single-source cognee endpoint (comprehensive) implementation plan,1
+phase 1: source of truth (deliverable a),1
+phase 2: cross-repo cognee-nix fork prerequisite (deliverable a-frontend),1
+verify filter was applied,1
+verify semantic search was called with query,1
+task 4.1: implement search_entities for semantic search,1
+task 2: fxaa anti-aliasing,1
+1. unlock encrypted config,1
+2. start the stack,1
+health,1
+retrieval,1
+metrics,1
+task 7: commit,1
+visual-feel-pass implementation plan,1
+task 1: baseline capture,1
+task 3: baked per-vertex ao at mesh time,1
+phase 4: semantic search features,1
+[cfg(test)],1
+task 4: rock-variant mesh partitioning,1
+task 5: triplanar stone material + noise normal,1
+"[derive(asset, asbindgroup, clone, default, bevy::reflect::typepath)]",1
+[uniform(100)],1
+task 6: volumetric fog & light shafts + quality scaling,1
+task 7: loading screen gated on initial meshing,1
+"[derive(resource, default)]",1
+6. install the c# language server,1
+5. install project-scoped plugins,1
+4. install user-scoped plugins,1
+3. add the dotnet-agent-skills marketplace,1
+step 4: run full test suite,1
+step 5: commit documentation updates,1
+task 11: final integration test,1
+step 1: write end-to-end integration test,1
+all should be async callables,1
+verify they're async,1
+step 2: run end-to-end tests,1
+step 3: run full test suite with coverage,1
+step 4: run code quality checks,1
+step 5: commit end-to-end tests,1
+readme and start script implementation plan,1
+task 1: fix docker-compose.yml,1
+task 2: create start.sh,1
+!/usr/bin/env bash,1
+dndmcpaicsharpfun,1
+1. install claude code cli,1
+2. install openspec cli,1
+task 8: enhanced dig / camera juice,1
+task 9: validation & checkpoint,1
+update github actions to node 24 implementation plan,1
+http reference (modified),1
+task 1: entitytype enum,1
+task 2: provenance + spellcasting shared records,1
+"task 3: entityenvelope (open envelope, fields as jsonelement)",1
+"task 4: classfields, monsterfields, spellfields (the three with full schemas)",1
+task 5: remaining 17 per-type field records,1
+task 6: entityidslug generator,1
+task 7: canonicaljsonfile envelope record,1
+task 8: hand-written test fixture canonical json,1
+"task 9: canonicaljsonloader (read + validate envelope, dispatch fields per type)",1
+task 10: reference resolver (warn on dangling cross-entity references),1
+"task 11: canonical text renderers (class, monster, spell)",1
+task 12: entitypayloadfields constants + qdrantoptions update,1
+task 13: extend qdrantcollectioninitializer to bootstrap dnd_entities + indexes,1
+task 14: ientityvectorstore + qdrantentityvectorstore impl,1
+task 15: extend ingestionworktype with ingestentities,1
+task 16: ientityingestionorchestrator + entityingestionorchestrator,1
+task 17: ingestionstatus extension,1
+conventions,1
+tests (new),1
+task 1: bump action versions in `.github/workflows/release.yml`,1
+test fixtures (new),1
+task 2: add `.github/dependabot.yml`,1
+task 3: validate the openspec change,1
+task 4: smoke-test the workflow,1
+task 5: archive after merge,1
+plan: simplify-and-parallelize-opsx-workflow,1
+implementation plan: utm parameter management ui,1
+phase 1: utm builder component (day 1),1
+phase 2: utm templates (day 1),1
+phase 3: integration with link forms (day 2),1
+phase 4: testing (day 2),1
+domain types (new),1
+slug + id (new),1
+canonical json loading (new),1
+qdrant entity collection (new),1
+ingestion (modified + new),1
+retrieval (new),1
+config (modified),1
+step 3: run documentation validation,1
+available tools,1
+step 2: update readme.md with complete tool list,1
+step 1: write failing import test,1
+step 4: run test to verify new failure,1
+step 5: create stub tool files,1
+step 6: run test to verify it passes,1
+step 7: commit module structure,1
+task 2: implement `lookup_spell` tool,1
+step 1: write failing test for spell lookup,1
+step 3: implement spell lookup tool,1
+step 5: commit spell lookup implementation,1
+task 3: implement `lookup_creature` tool,1
+step 1: write failing test for creature lookup,1
+step 3: implement creature lookup tool,1
+step 5: commit creature lookup implementation,1
+task 4: implement `lookup_character_option` tool,1
+step 1: write failing test for character option lookup,1
+step 3: implement character option lookup tool,1
+step 5: commit character option lookup implementation,1
+task 5: implement `lookup_equipment` tool,1
+step 3: create tool module structure,1
+task 1: create tool module foundation,1
+should merge results from all three endpoints,1
+mcp tools implementation plan,1
+task 2: verify chat empty state,1
+tolerant tool arguments implementation plan,1
+task 1: stringified-array coercion for plain `zodarray`,1
+task 2: `read_notes` boundary tests for stringified `fields`,1
+task 3: `inputaliases` on the `itool` interface + alias preprocess,1
+task 5: document the alias + full verification,1
+implementation plan: effect api,1
+implementation plan: backup and disaster recovery,1
+phase 1: backup script,1
+phase 2: restore script,1
+phase 3: scheduling and storage,1
+execution mode,1
+execution mode selection,1
+implementation plan: database migration tooling,1
+phase 1: initialize supabase migrations,1
+phase 2: seed data,1
+phase 3: ci integration,1
+step 1: write failing test for equipment lookup,1
+step 3: implement equipment lookup tool,1
+step 1: verify docs/tools.md examples are accurate,1
+check lookup_character_option schema,1
+check lookup_rule schema,1
+step 3: register tools in server.py,1
+import tools,1
+register tools with fastmcp,1
+step 5: commit tool registration,1
+task 8: add tool descriptions for mcp,1
+step 1: add fastmcp decorators to spell_lookup,1
+... rest of implementation,1
+step 2: verify tool description renders in fastmcp,1
+step 3: add descriptions to remaining tools,1
+step 4: run all tests to ensure no regressions,1
+step 5: commit tool descriptions,1
+step 1: write failing test for network errors,1
+step 2: run test to verify it passes (error bubbles up),1
+step 3: add timeout test for creature lookup,1
+step 5: commit error handling tests,1
+task 10: update documentation,1
+check lookup_equipment schema,1
+check lookup_creature schema,1
+build base params,1
+check lookup_spell schema,1
+query weapons,1
+query armor,1
+query magic items,1
+apply overall limit if querying multiple types,1
+step 5: commit equipment lookup implementation,1
+task 6: implement `lookup_rule` tool,1
+step 1: write failing test for rule lookup,1
+configure all mock methods,1
+test each type,1
+verify all were called,1
+step 3: implement rule lookup tool,1
+all other types use d&d 5e api,1
+add section parameter for rules,1
+call appropriate method,1
+step 5: commit rule lookup implementation,1
+task 7: register tools with fastmcp server,1
+step 1: write failing test for tool registration,1
+task 18: post /admin/books/{id}/ingest-entities endpoint,1
+ingest entities for a registered book (reads data/canonical/<book>.json),1
+task 19: entity retrieval endpoints (by-id + search + admin),1
+quality risks,1
+implementation plan: csv bulk import,1
+phase 1: csv parser utility (day 1),1
+phase 2: api integration (day 2),1
+phase 3: ui updates (day 3),1
+phase 4: testing & documentation (day 4),1
+replace sqlite with marqo implementation plan,1
+critical architecture note,1
+wrong (blocks event loop):,1
+correct (runs in thread pool):,1
+phase 1: infrastructure & configuration,1
+task 1.1: add marqo python client dependency,1
+... existing dependencies,1
+task 1.2: create docker compose configuration,1
+marqo data (if running locally without docker),1
+marqo setup,1
+start marqo service,1
+check health,1
+dependency risks,1
+schedule risks,1
+stop service,1
+technical risks,1
+task 6: python normalization script,1
+--- dnd_title_case ---,1
+--- has_ocr_artifacts ---,1
+--- normalize_entity ---,1
+!/usr/bin/env python3,1
+"capitalize, preserving apostrophes",1
+check other artifacts on the name (excluding the all-caps check itself),1
+task 7: apply normalization to existing data and re-ingest,1
+wait for completion (watch logs),1
+store rename and guidance pass plan,1
+the store feature (renames wholesale),1
+other live surfaces (token substitution per the rename rule),1
+completions,1
+generated guidance,1
+checked-in guidance and docs,1
+tests (blast radius),1
+architectural rationale,1
+view logs,1
+task 1.3: update configuration settings,1
+task 1: entityenvelope.needsreview + entitypayloadfields,1
+synchronous call - run in thread,1
+task 3.1: implement bulk_cache_entities,1
+validate entity type,1
+prepare documents for indexing,1
+add metadata,1
+index documents in marqo,1
+count successful indexing,1
+task 3.2: implement get_cached_entity,1
+task 3.3: implement query_cached_entities,1
+verify filter string was built correctly,1
+should use empty query to get all docs,1
+validate filter keys,1
+build marqo filter string,1
+range filter for lists,1
+or filter for multiple values,1
+query marqo,1
+"use empty query to match all documents, filtered by filter_string",1
+task 3.4: implement get_entity_count,1
+phase 3: core cache operations,1
+create missing indexes,1
+remove these lines:,1
+get existing indexes (synchronous call - run in thread),1
+"db_path: path = field(default=path(""./data/cache.db""))",1
+cache_ttl_days: int = field(default=7),1
+add these lines:,1
+keep existing fields:,1
+marqo configuration,1
+logging,1
+phase 2: core marqo client & index setup,1
+task 2.1: create marqo client manager module,1
+synchronous call - run in thread pool,1
+task 2.2: rewrite schema module for marqo indexes,1
+tensor fields per entity type (fields to embed as vectors),1
+filterable fields per entity type (for structured queries),1
+task 2.3: implement index initialization,1
+mock get_indexes to return empty list (no existing indexes),1
+should create index for each entity type,1
+mock some indexes already exist,1
+should only create missing indexes,1
+task 4: schema confidence injection + orchestrator needsreview,1
+canonical name quality implementation plan,1
+get entity by id,1
+expected: components  wwwroot,1
+expected: app.css  app.js,1
+expected: ls: cannot access 'components': no such file or directory,1
+ls: cannot access 'wwwroot': no such file or directory,1
+task 2: update configuration and clean up,1
+expected last line: build succeeded.,1
+0 warning(s),1
+0 error(s),1
+entity data unification implementation plan,1
+task 1: fix entityidslug.bookoverrides + deterministic uuid static field,1
+task 2: getbyidsasync on ientityvectorstore,1
+task 3: entitymerger,1
+task 4: wire merge into entityingestionorchestrator + revert runtime rewriting,1
+task 5: canonicaltypefixerservice + admin endpoint,1
+fix canonical entity types for a book using 5etools reference,1
+task 6: update extraction prompt for correct entitytype,1
+refactor and simplification plan,1
+audit summary (current coupling),1
+expected: app.razor  layout  pages  routes.razor  _imports.razor,1
+task 1: move ui folders,1
+medium priority (structure + naming),1
+companionui folder reorganization implementation plan,1
+vector search over entities,1
+search monsters by cr range and keyword,1
+admin diagnostic search (full fields + pointid),1
+task 20: endpoint integration tests,1
+task 21: extend delete /admin/books/{id} to clean up entity points + canonical json,1
+"task 22: end-to-end smoke validation (manual, with hand-written json)",1
+by id,1
+vector search,1
+filter,1
+plan 1 self-review,1
+execution,1
+change: app error boundary,1
+problem,1
+tasks,1
+new files (10),1
+modified files (1),1
+unchanged,1
+high priority (safety + clarity),1
+low priority (cleanup),1
+implementation plan: test cleanup and quality assurance,1
+task 4: deletebookresult enum,1
+book-deletion,1
+task 10: archive the change,1
+delete legacy command groups plan,1
+"deletion map (from the spec, re-verified at execution time)",1
+execution order,1
+implementation plan: read side projections,1
+clarifications incorporated,1
+file structure (decomposition),1
+task 1: bring companion files into the build (no behavior yet),1
+task 2: consolidate domain models into `domain/`,1
+task 3: unified `appdbcontext` + ef migrations (sqlite),1
+task 3b: rewrite repositories to ef core (tdd),1
+"task 4: startup wiring, config merge, lazy mcp client",1
+"task 5: delete companion projects, move test files",1
+task 5b: update & migrate the test suite,1
+task 6: docker,1
+task 6b: documentation,1
+task 9: spec archive,1
+delete book cleanup implementation plan,1
+deletions / renames / restructures,1
+task 3: sanity-check the rewrite,1
+areas to keep unchanged (avoid churn),1
+guardrails,1
+task 2: mandatory normalization hook in `entityextractionorchestrator`,1
+task 3: `canonicalnamenormalizerservice` delegates + clears `needsreview`,1
+task 4: full build + suite green,1
+task 5: apply to existing dmg + tasha data,1
+task 6: archive the change,1
+task 1: rewrite the requirements section,1
+requirement: $include precedence,1
+requirement: vswhere two-attempt detection,1
+requirement: version filtering via --vs-version,1
+requirement: vsdevcmd include capture,1
+requirement: include value parsing,1
+requirement: detailed vs-detection errors,1
+requirement: platform: windows-only,1
+requirement: architecture: x64 only,1
+requirement: performance budget,1
+mock network error with empty cache,1
+should log offline warning,1
+combined: semantic + cr filter,1
+task 2: cacheprotocol implementation,1
+should have at least document field,1
+check if collection already exists,1
+get schema for this entity type (or default),1
+add base fields,1
+add indexed fields from schema definition,1
+create index parameters for vector field,1
+create the collection,1
+task 1 complete,1
+task 2.1: get_entities method,1
+task 4: configuration updates,1
+step 1: write test for _build_filter_expression helper,1
+"order may vary, check both parts are present",1
+handle list of values (in clause),1
+step 5: write test for get_entities method,1
+store some entities first,1
+retrieve them,1
+query the collection,1
+"convert results to dicts, removing embedding field",1
+this entity type is not in collection_schemas,1
+should have spell-specific fields,1
+should have base fields,1
+verify we can describe the collection (it has a schema),1
+should fall back to name + desc,1
+always include name,1
+default: include description,1
+extract action names,1
+extract special ability names,1
+task 1.3: milvuscache class implementation,1
+step 1: write test for milvuscache initialization,1
+monkeypatch home to tmp_path,1
+initialize client,1
+close,1
+"should have level, school, concentration, ritual",1
+"should have challenge_rating, type, size",1
+collection schemas for each entity type,1
+each schema defines indexed scalar fields for filtering,1
+"base fields (slug, name, embedding, document, source_api) are always present",1
+default schema for entity types not explicitly defined,1
+verify collection exists,1
+task 2.2: store_entities method,1
+step 1: write test for store_entities method,1
+store initial,1
+store entities from different documents,1
+task 2 complete,1
+task 3: protocol and factory updates,1
+task 3.1: cacheprotocol updates,1
+step 1: write test for semantic_search in cacheprotocol,1
+check that semantic_search is defined in protocol,1
+verify it's a method with correct signature,1
+check it has all protocol methods,1
+task 3.2: cache factory,1
+step 1: write test for cache factory,1
+clear any existing env vars,1
+default paths,1
+default backend,1
+task 3.3: module exports,1
+step 1: write test for module exports,1
+verify class has expected methods,1
+create with explicit backend,1
+create from environment configuration,1
+store entities from srd document,1
+step 1: write tests for additional cache methods,1
+update with same slug,1
+task 2.4: additional cache methods,1
+should still be 1 entity with updated values,1
+query with output including embedding,1
+extract searchable text,1
+batch encode all texts,1
+add entity-specific indexed fields based on collection schema,1
+handle document field specially,1
+store full entity data in dynamic fields,1
+upsert to milvus,1
+task 2.3: semantic search method,1
+step 1: write test for semantic_search method,1
+fire-related spells should rank higher,1
+search for fire spells but only level 3,1
+empty query should return all entities,1
+handle empty query - fall back to get_entities,1
+generate query embedding,1
+execute vector search,1
+extract entities from search results,1
+"should only contain name, no extra whitespace from none/empty",1
+"character options include classes, races, backgrounds, feats",1
+results should be very close (floating point comparison),1
+daily for 2023-06-29 and 2023-06-30,1
+index_weight for 2023-06,1
+only 20230420 row visible; 20230820 row is future,1
+convert ann_date (yyyymmdd int or str) to date,1
+find most recent monthly snapshot <= d,1
+filter by stock_basic listed-not-delisted,1
+keep if delist is empty/nan or > d,1
+"at 2023-04-19, no fina row should be visible (first ann_date = 2023-04-20)",1
+task 7: engine main loop,1
+"minimal trade_cal: 5 days, ending on a friday for rebalance trigger",1
+ir approximated as sharpe for mvp,1
+task 8: backtest research cli subcommand,1
+backtest research cli,1
+task 9: markdown report renderer,1
+numbers appear in summary,1
+task 10: competition.yaml backtest.floor configuration,1
+inside merge_overlay or validate_overlay:,1
+... rest of merge logic,1
+fina_indicator with two ann_dates,1
+set up minimal cache structure,1
+write breach log; do not touch yaml or _history.,1
+task 6: pointintimeview data access layer,1
+task 1: verify active-route highlighting,1
+task 2: verify signed-in user display,1
+historical backtest engine implementation plan,1
+task 2: simulator.py clock + path parameterization,1
+task 3: backtest package skeleton,1
+"pre-populate one date as ""already fetched""",1
+daily was not called because date was in _meta.json,1
+daily,1
+daily_basic,1
+save progress every 20 dates,1
+stock_basic (once),1
+fina_indicator per code,1
+adj_factor per code (same pattern as fina_indicator),1
+index_weight monthly snapshots for hs300 + zz500,1
+advance to next month,1
+task 5: prepare-backtest-data cli subcommand,1
+prepare-backtest-data,1
+task 12: evolution_writer integration,1
+synthetic outputs,1
+embeddings should be different (not exactly equal),1
+phase 2: vps deployment (admin service + analytics),1
+phase 5: documentation,1
+implementation plan: add-solver-intents,1
+work plan aligned to specs,1
+phase detail (spec-bound),1
+validation & rollout,1
+plan: 2025-copy-scrub,1
+tasks breakdown,1
+"post-apply (skill-managed, not a plan step)",1
+advanced voxel rendering implementation plan,1
+replace sqlite with milvus lite implementation plan,1
+task 1: core infrastructure,1
+task 1.1: dependencies,1
+"in pyproject.toml, line 19, after ""edn-format>=0.7.5,""",1
+task 1.2: embeddingservice implementation,1
+step 1: write test for embeddingservice initialization,1
+access internal state - model should be none until used,1
+"default embedding model - lightweight, fast, 384 dimensions",1
+phase 3: cloudflare workers deployment (engine),1
+phase 1: docker image build workflow,1
+must contain 5 metric labels,1
+implementation plan: continuous deployment pipeline,1
+must not contain monthly breakdown,1
+should contain monthly breakdown,1
+synthetic training daily_nav.csv,1
+synthetic live daily_nav.csv,1
+find latest training run,1
+in the timeline row builder:,1
+inject `backtest_cell` into the table row html,1
+task 15: claude.md / agents.md updates,1
+task 16: system documentation,1
+task 17: end-to-end manual validation,1
+"(archive happens later via openspec archive command, after live operation)",1
+task 1: prisma schema migration,1
+task 7: note and flashcard sidebar queries,1
+task 14: article detail page (`/reading/[id]`),1
+task 15: archive log page and sidebar nav update,1
+task 16: final typescript check and test run,1
+implementation plan - angular reporting ui,1
+task 3 complete,1
+task 4.1: config changes,1
+replace the make_request method in basehttpclient:,1
+pre-populate cache with creature data,1
+store initial version,1
+search for fire,1
+update to ice,1
+search for ice - should find it now,1
+task 7.4: repository tests update,1
+step 1: add semantic search integration tests to spell repository,1
+pre-populate cache with spell data,1
+semantic search should find fire-related spell,1
+semantic search should find dragon,1
+step 1: write test for new config fields,1
+task 7.5: tool tests with semantic_query,1
+step 1: add end-to-end tool tests with semantic search,1
+task 7.6: performance tests,1
+step 1: write performance benchmarks,1
+store 100 spells,1
+warm up (first search loads model),1
+create 500 entities,1
+measure hybrid search latency,1
+stats,1
+structured retrieve,1
+dragon should rank higher,1
+healing spells should rank first,1
+both should work (milvus lite supports multiple connections),1
+step 3: write tests for error handling,1
+"should return empty list, not raise",1
+entity without slug - should use empty string,1
+should still store successfully,1
+empty string query should fall back to get_entities,1
+whitespace query should fall back to get_entities,1
+step 5: write tests for hybrid search,1
+search for fire spells at level 3,1
+search for fire spells in srd or homebrew,1
+search for fire spells that require concentration,1
+task 7.2: embeddingservice tests,1
+step 1: write additional embedding service tests,1
+compare first few dimensions to verify order,1
+task 7.3: integration tests with real embeddings,1
+step 1: write integration tests,1
+fire spells should rank higher than healing/ice spells,1
+warm up (first call loads model),1
+measure batch,1
+measure individual,1
+step 1: update environment,1
+first-run model download,1
+performance considerations,1
+"""model not found"" error",1
+"""semantic search not available"" error",1
+slow first search,1
+task 8.2: user documentation,1
+step 1: update docs/cache.md with milvus lite details,1
+cache backends,1
+milvus lite (default),1
+sqlite (legacy),1
+"find healing-related spells (even if ""heal"" isn't in the name)",1
+combine with filters,1
+how it works,1
+entity-specific text extraction,1
+spell lookup,1
+combined: semantic + filter,1
+creature lookup,1
+step 2: restart application,1
+rollback procedure,1
+batch should be faster,1
+test semantic search (new feature!),1
+task 7.7: run full test suite and live tests,1
+task 7 complete,1
+task 8: migration and documentation,1
+task 8.1: migration guide,1
+step 1: create migration guide document,1
+migration guide: sqlite to milvus lite cache backend,1
+breaking changes,1
+cache backend change,1
+environment variables,1
+migration steps,1
+step 1: update environment configuration,1
+new milvus backend (default),1
+step 2: re-index your data,1
+re-import from open5e,1
+or re-import specific document,1
+step 3: verify migration,1
+test spell lookup,1
+access client to trigger lazy init,1
+step 1: write comprehensive initialization tests,1
+task 7.1: unit tests for milvuscache,1
+the model is downloaded automatically on first use,1
+ttl for error responses that should be cached separately (in seconds),1
+debug mode - enables verbose logging and other debugging features,1
+base url for the open5e d&d 5e api,1
+first run,1
+use milvus lite backend (default),1
+or use legacy sqlite backend (no semantic search),1
+custom embedding model (advanced),1
+migrating from sqlite,1
+task 4 complete,1
+task 5: repository integration,1
+task 5.1: repository updates,1
+step 1: write test for repository protocol semantic_query parameter,1
+get search method signature,1
+should accept **filters which can include semantic_query,1
+step 3: write test for spellcache protocol semantic_search method,1
+create mock client and cache,1
+search with semantic_query,1
+default ttl for cached responses (in days),1
+"default: all-minilm-l6-v2 (384 dimensions, ~80mb)",1
+search without semantic_query,1
+sentence-transformers model for generating embeddings,1
+clear any existing env var,1
+need to reimport to pick up env changes,1
+value should be preserved as-is (factory handles case normalization),1
+should expand tilde to actual home directory,1
+legacy sqlite configuration (for backward compatibility),1
+task 4.2: documentation,1
+step 1: update .env.example with new variables,1
+lorekeeper mcp configuration,1
+all environment variables use the lorekeeper_ prefix.,1
+task 1: verify campaigns & heroes empty states,1
+milvus lite provides semantic/vector search capabilities,1
+sqlite is the legacy backend with structured filtering only,1
+path to milvus lite database file (when using milvus backend),1
+supports ~ for home directory expansion,1
+path to sqlite database file (when using sqlite backend),1
+this is also used for legacy compatibility,1
+embedding model configuration,1
+"should call semantic_search, not get_entities",1
+"should call get_entities, not semantic_search",1
+task 7: testing,1
+create multiple repositories,1
+reset cache,1
+create another repository,1
+should be different instances,1
+task 5 complete,1
+task 6: tool updates,1
+task 6.1: spell lookup tool,1
+task 6.2: creature lookup tool,1
+task 6.3: equipment lookup tool,1
+"should have 3 calls (weapon, armor, magic-item)",1
+task 6.4: character option lookup tool,1
+task 6.5: rule lookup tool,1
+task 6.6: search dnd content tool,1
+step 1: write test for semantic=false parameter,1
+mock the api call,1
+check that vector=true was passed,1
+task 6.7: final tool tests and quality checks,1
+task 6 complete,1
+should use same cache instance,1
+cache should be sqlitecache,1
+search with semantic_query and level filter,1
+set sqlite backend,1
+filters should be passed to semantic_search,1
+search with semantic_query (should fall back to get_entities),1
+should have fallen back to get_entities,1
+regular structured search (existing behavior),1
+fall back to structured search if cache doesn't support semantic search,1
+apply class_key filter client-side if specified,1
+use query as name filter for fallback,1
+separate cache-compatible filters from api-only filters,1
+filter to cache-allowed fields only,1
+search all equipment types,1
+search all character option types,1
+map rule types to collection names,1
+search all rule types,1
+task 5.2: repository factory,1
+step 1: write test for repository factory using cache factory,1
+set milvus path to tmp_path,1
+cache should be milvuscache,1
+review,1
+commit strategy,1
+task 19: verification,1
+[12:00:10] fetch/fetch_urls: completed [100/100],1
+get step summary (one row per step),1
+stream progress events (append-only table),1
+json output for scripting,1
+stream progress events,1
+[12:00:01] fetch/fetch_urls: running [0/100],1
+[12:00:02] fetch/fetch_urls: progress [10/100],1
+[12:00:03] fetch/fetch_urls: progress [20/100],1
+...,1
+[12:00:10] fetch/save_content: running,1
+task 18: projectpreview variants,1
+complete example,1
+create isolated branch,1
+run workflow,1
+check results,1
+"if good, merge to main",1
+design decisions,1
+open questions,1
+task 1: author the `license-conventions` delta spec,1
+get workflow status (single row),1
+observability api,1
+uses test dolt db,1
+test with fixtures,1
+fan-in behavior (multiple dependencies),1
+step output persistence,1
+dag execution,1
+output schema reference,1
+workflows/enrich/models.py,1
+branch naming,1
+migration from dbos,1
+dolt schema,1
+workflow inputs,1
+secrets & configuration,1
+~/.kurt/config.toml,1
+config module alignment,1
+testing,1
+tool tests,1
+tests/tools/test_fetch.py,1
+workflow tests,1
+dry run (no side effects),1
+task 2: validate the change pre-apply,1
+task 7: verify,1
+task 8: sync delta to baseline + archive,1
+"task 4: fix isentitylikename (denylist + lair, drop all-caps rule)",1
+task 1: packages + postgres options,1
+task 2: provider swap (registration + design-time),1
+task 3: regenerate migration for npgsql,1
+task 5: one-off data migrator,1
+task 6: tests on testcontainers + respawn,1
+task 7: retire sqlite from the app + docs,1
+task 8: verification,1
+plan-001: clojure port implementation,1
+phase 1: foundation (data & utils),1
+phase 2: reactive logic (stores & core),1
+phase 3: section logic (the big port),1
+phase 4: integration,1
+document tracking and filtering implementation plan,1
+task 1: add document column to cache schema,1
+document field should be present,1
+document field should be in indexed fields for all entity types,1
+add document field to base schema,1
+task 6: wire matcher + canonical name into the orchestrator + di,1
+task 3: entitynamematcher (exact + fuzzy threshold),1
+risk: apache-2.0 byte-equivalence drift,1
+cancel it immediately,1
+task 1: shared keyword category classifier,1
+"task 2: headingtocmapper (sparse, confident-only)",1
+task 3: wire the fallback into the orchestrator + fix the log,1
+task 4: integration + regression coverage,1
+task 5: validation,1
+toc-guided extraction implementation plan,1
+task 1: pdfbookmark record + ipdfbookmarkreader + pdfpigbookmarkreader,1
+task 2: toccategorymap + itoccategoryclassifier + ollamatoccategoryclassifier,1
+task 3: iextractioncancellationregistry + extractioncancellationregistry,1
+task 4: update ingestionorchestrator.extractbookasync,1
+task 5: update ingestionqueueworker for per-job cts,1
+task 6: add cancel-extract admin endpoint,1
+task 7: register new services in servicecollectionextensions,1
+task 8: full integration smoke test,1
+list registered books and note an id,1
+trigger extraction,1
+start extraction,1
+input interpolation,1
+data flow semantics,1
+config validation,1
+(in practice this requires the background task to complete),1
+"cache-first mode: return cache immediately, refresh async",1
+query cache immediately,1
+start background refresh task,1
+fire and forget,1
+... rest of the existing make_request logic remains the same ...,1
+phase 4: api client updates,1
+task 4.1: update open5ev1client for entity caching,1
+add to tests/test_api_clients/test_open5e_v1.py,1
+verify entity cached,1
+modify src/lorekeeper_mcp/api_clients/open5e_v1.py,1
+update get_monsters method and similar methods:,1
+return entities directly (make_request now returns entity list),1
+fallback for legacy response format,1
+task 4.2: update open5ev2client for entity caching,1
+add to tests/test_api_clients/test_open5e_v2.py,1
+modify src/lorekeeper_mcp/api_clients/open5e_v2.py,1
+update all entity-fetching methods:,1
+update the make_request method signature and add cache_first logic:,1
+background task should have updated cache,1
+task 5.1: run full test suite and fix any issues,1
+second call should have refreshed data,1
+start parallel cache query if entity cache enabled,1
+legacy url-based cache check,1
+make api request,1
+extract and cache entities if using entity cache,1
+merge with cache results if available,1
+"for now, api takes precedence, just return api results",1
+(merging logic can be enhanced later),1
+legacy url-based cache storage,1
+offline fallback: return cached entities,1
+"no fallback available, re-raise",1
+task 3.4: implement cache-first mode,1
+mock slow api response,1
+"should return cached data quickly (< 0.1s, not wait for 0.5s api)",1
+pre-populate cache with old data,1
+mock api with new data,1
+first call returns cached,1
+wait for background refresh,1
+phase 5: testing & documentation,1
+task 5.2: update cache documentation,1
+branch commands,1
+agent tool config,1
+git-dolt sync,1
+check sync status,1
+run 'kurt repair' to fix issues,1
+auto-repair,1
+actions:,1
+- sync dolt branch to match git,1
+- commit pending dolt changes,1
+- reinstall hooks if missing,1
+cli commands,1
+tool commands (direct invocation),1
+map urls,1
+fetch content,1
+batch llm,1
+embed,1
+write to db,1
+query,1
+workflow commands,1
+run agent directly (outside workflow),1
+tool interface,1
+task 5.3: manual validation testing,1
+isolation (layer 3),1
+start server,1
+"in another terminal, make some mcp requests to populate cache",1
+(use your mcp client or test scripts),1
+disconnect network or modify hosts file to block api,1
+make requests - should serve from cache,1
+"check logs for ""offline"" or ""falling back to cache"" messages",1
+in python repl,1
+verification & completion,1
+final checklist,1
+migration notes,1
+in python repl or script,1
+execution options,1
+kurt simplification spec,1
+core concepts,1
+tools (layer 1),1
+substeps (internal),1
+workflows (layer 2),1
+"after entity_types definition, add document field to indexed_fields",1
+document field for all entity types (user-facing filter),1
+update indexed_fields to include document field for all types,1
+3.6 validation layer (content safety),1
+3.8 user-isolated hermes skills directory,1
+4. skill root priority clarification (no change required),1
+5. migration strategy,1
+phase 1: schema + non-breaking hash tracking,1
+phase 2: incremental deployment,1
+phase 4: validation layer,1
+6. testing strategy,1
+unit tests,1
+e2e test,1
+7. risk mitigation,1
+8. rollback plan,1
+9. open questions (resolved),1
+10. affected files summary,1
+implementation plan: real vlm integration,1
+implementation plan: mrmr feature score,1
+task 1: extract shared `debuglog` module,1
+task 2: create message type adapter (`toextractablemessages`),1
+3.7 exclude global claude skills directory,1
+3.5 repository extensions,1
+task 3: convert session store to factory pattern,1
+3.4 database schema changes,1
+filter weapons from homebrew,1
+in repositories,1
+in cache queries,1
+srd content from multiple apis,1
+task 10: run full test suite and fix failures,1
+task 11: run live tests,1
+task 12: run quality checks,1
+implementation plan: maybeuncertain<t>,1
+data structure,1
+technical plan: unify skill management,1
+1. problem diagnosis,1
+the actual gaps,1
+"2. architecture decision: extend existing services, don't add a new one",1
+3. component design,1
+3.1 extended `skillservice`,1
+3.2 hermes lifecycle callback,1
+3.3 hermesengine integration,1
+phase 2: session store refactor,1
+phase 3: async file i/o migration,1
+filter spells from the srd,1
+d4: event-sourced state machine,1
+task 1: type primitives,1
+task 2: spanish catalog (canonical),1
+task 3: catalog type re-export,1
+task 4: english catalog,1
+"task 5: detection, persistence, interpolation",1
+"task 6: provider, hooks, public api",1
+task 7: mount provider,1
+task 8: richtext helper atom,1
+task 9: localeswitcher atom,1
+task 10: migrate `data/site.ts`,1
+task 11: migrate `data/projects.ts`,1
+task 12: migrate `data/experience.ts`,1
+task 13: useproject helper,1
+task 14: update nav for i18n,1
+task 15: update hero section,1
+"task 16: update section sections (projects, stack, experience, about, contact, footer)",1
+task 17: projectcard and deckcard via useproject,1
+i18n multi-language implementation plan,1
+d3: saga pattern for multi-step remediation,1
+task 4: migrate sync fs to async `fs/promises`,1
+d2: canary-first execution model,1
+phase 4: final validation,1
+task 5: final validation pass,1
+summary of changes,1
+commit sequence,1
+implementation plan: production documentation,1
+phase 1: readme.md,1
+phase 2: developer documentation,1
+phase 3: deployment documentation,1
+phase 4: api documentation,1
+plan step 1: build `opsx` dispatcher + retire legacy scripts,1
+plan step 2: `opsx models` write surface,1
+plan step 3: migrate skills + schema/templates,1
+plan step 4: pi extension migration + bug fixes,1
+plan step 5: tests retarget + opsx-cli suite,1
+"plan step 6: verify, code-review, gate",1
+implementation plan: remediation engine,1
+d1: planner is deterministic (no llm in strategy selection),1
+filter creatures from a specific book,1
+in tools,1
+prepend document field to each entity type's indexed fields,1
+update _transform_creature_response method (around line 90-103),1
+update get_weapons method (around line 200-202),1
+update get_armor method (around line 244-246),1
+src/lorekeeper_mcp/api_clients/models/monster.py,1
+src/lorekeeper_mcp/api_clients/models/weapon.py,1
+src/lorekeeper_mcp/api_clients/models/armor.py,1
+task 4: add srd document name to d&d 5e api entities,1
+tests/test_api_clients/test_dnd5e_api.py,1
+d&d 5e api content is all srd - same as open5e's srd document,1
+src/lorekeeper_mcp/api_clients/dnd5e_api.py (add constant at top),1
+all d&d 5e api content is from the srd - same document as open5e's srd-2014,1
+"apply the same pattern to get_monsters, get_equipment, etc.",1
+repeat for other entity types that use d&d 5e api,1
+task 5: extract orcbrew book name as document,1
+tests/test_parsers/test_entity_mapper.py,1
+"src/lorekeeper_mcp/parsers/entity_mapper.py (modify normalize_entity, around line 40-87)",1
+extract source book (for backward compatibility in data field),1
+extract document name (book name is the document),1
+... existing transformations ...,1
+... rest of fields ...,1
+tests/test_repositories/test_spell.py,1
+"document name (e.g., ""system reference document 5.1"", ""adventurer's guide"")",1
+create index on name field,1
+create index on document for document filtering,1
+task 2: update cache db layer for document field,1
+tests/test_cache/test_db.py,1
+verify document is preserved,1
+filter by document,1
+src/lorekeeper_mcp/cache/db.py,1
+no changes needed - bulk_cache_entities already extracts all indexed fields,1
+"dynamically from indexed_fields, including the newly added ""document"" field",1
+the function at lines 117-146 will automatically handle it,1
+task 3: normalize open5e v2 document names,1
+tests/test_api_clients/test_open5e_v2.py,1
+verify document name is extracted,1
+"src/lorekeeper_mcp/api_clients/open5e_v2.py (add after imports, around line 8)",1
+"src/lorekeeper_mcp/api_clients/open5e_v2.py (modify get_spells, around line 154-158)",1
+extract document name for each spell,1
+src/lorekeeper_mcp/api_clients/models/spell.py,1
+task 6: add document filtering to repositories,1
+setup mock cache with spells from different documents,1
+using document filters,1
+build filter dictionary,1
+... existing filter building ...,1
+src/lorekeeper_mcp/tools/equipment_lookup.py,1
+... add document to filters ...,1
+task 8: add integration tests for document filtering,1
+tests/test_tools/test_document_filtering.py,1
+populate cache with spells from different documents,1
+inject repository into tool context,1
+test 1: filter by srd document,1
+test 2: filter by homebrew document,1
+test 3: combine document filter with other filters,1
+setup and query,1
+verify document field is present,1
+document filtering in lorekeeper,1
+document names,1
+open5e v2,1
+d&d 5e api,1
+orcbrew,1
+src/lorekeeper_mcp/tools/creature_lookup.py,1
+"src/lorekeeper_mcp/tools/spell_lookup.py (modify function signature, around line 64-76)",1
+verify cache was called with document filter,1
+verify results include document,1
+"src/lorekeeper_mcp/repositories/spell.py (modify search method, around line 72-116)",1
+document filter is cacheable - keep it in filters,1
+(it's now in indexed_fields so cache supports it),1
+try cache first with all valid cache filter fields (including document),1
+"note: apis don't support document filtering, so we filter client-side after fetch",1
+apply document filter client-side if fetching from api,1
+src/lorekeeper_mcp/repositories/monster.py,1
+apply the same document filtering logic to the search method,1
+document filter is cacheable,1
+apply document filter client-side if needed,1
+src/lorekeeper_mcp/repositories/equipment.py,1
+apply document filtering to weapon and armor search methods,1
+task 7: add document filtering to mcp tools,1
+tests/test_tools/test_spell_lookup.py,1
+create mock repository,1
+inject mock repository,1
+verify repository was called with document filter,1
+spec coverage self-review,1

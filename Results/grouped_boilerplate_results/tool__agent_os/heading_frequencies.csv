@@ -1,0 +1,2421 @@
+heading,number_of_proposals
+user stories,261
+out of scope,256
+overview,147
+goal,129
+spec scope,126
+expected deliverable,123
+spec requirements document,123
+existing code to leverage,122
+visual design,101
+specific requirements,101
+spec documentation,71
+success criteria,45
+reusable components,29
+technical approach,29
+core requirements,28
+new components required,27
+functional requirements,24
+non-functional requirements,21
+dependencies,19
+integration tests,12
+testing strategy,11
+problem statement,11
+unit tests,10
+success metrics,9
+frontend,9
+database,9
+testing requirements,9
+references,8
+implementation details,8
+testing,8
+database schema,7
+api,7
+backward compatibility,7
+executive summary,7
+implementation notes,7
+timeline,7
+integration points,6
+error handling,6
+version 330 core,6
+implementation phases,6
+technical architecture,6
+security considerations,5
+risk mitigation,5
+table of contents,5
+1. overview,5
+implementation plan,5
+technical constraints,5
+external dependencies,5
+migration strategy,4
+technical design,4
+primary goals,4
+estimated effort,4
+technical risks,4
+expected:,4
+risk assessment,4
+1.1 goal,4
+performance,4
+goals,4
+acceptance criteria,4
+technical requirements,3
+testing plan,3
+functional success,3
+package structure,3
+secondary goals,3
+requirements,3
+data flow,3
+performance considerations,3
+in scope,3
+risks & mitigations,3
+implementation tasks,3
+error messages,3
+environment variables,3
+edge cases and error handling,3
+- 200 ok,3
+configuration management,3
+development process,3
+file structure,3
+common pitfalls to avoid,3
+mitigation strategies,3
+accessibility,3
+api design,3
+documentation,3
+developer experience,3
+features,3
+api endpoints,3
+architecture,3
+expected deliverables,3
+current state analysis,3
+data structures,2
+specification: user authentication with username,2
+performance constraints,2
+manual testing,2
+code review checklist,2
+dockerfile,2
+implementation guidelines,2
+future enhancements,2
+technical notes,2
+key data models,2
+internal dependencies,2
+edge cases to test,2
+core interfaces,2
+research references,2
+parser api specification,2
+progressive disclosure,2
+installation,2
+10.1 functional requirements,2
+- x-served-from: fallback,2
+contexto,2
+configuration,2
+will be populated in phase 1,2
+1.3 scope,2
+database schema updates,2
+ci/cd integration,2
+documentation requirements,2
+implementation considerations,2
+1.2 problem statement,2
+performance success,2
+modified files,2
+data_dir=/mnt/user/appdata/marvel-rivals-stats,2
+8. testing strategy,2
+deployment considerations,2
+- x-cache-strategy: passthrough,2
+performance benchmarking,2
+license,2
+type definitions,2
+solution,2
+user flow,2
+- cache-control: (original from bucket),2
+resumen,2
+- x-response-time: xxms,2
+9. implementation plan,2
+run worker with logs,2
+verify logs show:,2
+manual testing checklist,2
+10. success criteria,2
+performance benchmarks,2
+component structure,2
+goals and objectives,2
+scalability,2
+development workflow,2
+.github/workflows/build.yml,2
+component architecture,2
+technical specifications,2
+endpoint actual,2
+1. executive summary,2
+current status analysis,2
+implementation strategy,2
+phase 1: foundation (week 1),2
+as a developer,2
+1.2 scope,2
+authentication flow,2
+timezone handling,2
+loading states,2
+expected outcomes,2
+assumptions,2
+seamless integration,2
+key distinctions,2
+12.1 functional requirements,2
+scope,2
+12. acceptance criteria,2
+core components,2
+implementation complexity,2
+monitoring,2
+data model changes,2
+state management,2
+desired behavior,2
+purpose,2
+task breakdown,2
+responsive breakpoints,2
+impact,2
+ui requirements,2
+files to modify,2
+e2e tests,2
+softcrm v1,2
+api specifications,2
+event history,2
+service architecture,2
+integration requirements,2
+related specs,1
+test organization pattern,1
+code reuse,1
+before/after examples,1
+all 33 supported providers,1
+new flags,1
+updated examples,1
+example 1: jj--get-project-name (simple case),1
+example 3: jj--run-command (command construction),1
+comment simplification strategy,1
+use average baseline (default),1
+not included in this refactor,1
+explicitly not doing,1
+example 2: jj--bookmarks-get (with fixtures),1
+1. extend oauthprovider type,1
+specification: oauth provider form and constants,1
+api/interface changes,1
+cli integration,1
+p(true wr > expected wr),1
+popular (10),1
+additional (23),1
+95% credible interval,1
+posterior mean,1
+cli flags for `analyze_synergies.py`,1
+specification: test data-driven refactor,1
+6. environment variable prefixes,1
+5. update frameworkinstaller classes,1
+beta-binomial conjugate prior,1
+4. extend string utils,1
+4.4 bayesian analysis (phase 2 - optional),1
+json export format,1
+data structure format,1
+standard plist keys convention,1
+"3. add cli form with ""show more""",1
+2. populate oauth_providers constant,1
+database updates,1
+code quality success,1
+specification: auto-tagger prompt engineering,1
+4.3 implementation details,1
+maintainability success,1
+new implementation (correct),1
+current implementation (flawed),1
+4.1 baseline model change,1
+detailed design,1
+epic 3: auto-retrain,1
+non-goals (future work),1
+epic 4: observabilidade,1
+goals & non-goals,1
+example impact,1
+geral,1
+plano de rollback,1
+statistical analysis findings,1
+handoff para claude code,1
+comando inicial,1
+context,1
+branch strategy,1
+more conservative significance threshold,1
+background,1
+por que fase 0 antes de neural_hive_llm?,1
+problem,1
+specification: improved synergy analysis methodology,1
+epic 2: drift detection,1
+epic 1: feature extraction,1
+ticket 4.4: testes de alertas,1
+binomial significance testing,1
+power analysis,1
+readability success,1
+dynamic dialogue based on player inventory,1
+affinity-gated dialogue content,1
+sample size warnings,1
+bonferroni multiple comparisons correction,1
+quest progress feedback in conversations,1
+streamlined vn content creation,1
+us-1: engenheiro ml,1
+us-2: desenvolvedor approval service,1
+alternative: additive model (optional),1
+wilson confidence intervals,1
+us-3: operador ml,1
+us-4: time de observabilidade,1
+contexto: componentes isolados,1
+4.2 statistical enhancements,1
+arquitetura alvo,1
+epic 1: migrar feature extraction (semana 1),1
+epic 2: integrar drift detection (semana 1),1
+epic 3: conectar auto-retrain (semana 2),1
+two-sided binomial test,1
+what stayed the same?,1
+only report pairs with 100+ games,1
+ios only on macos,1
+macos only on macos,1
+linux only on ubuntu,1
+android everywhere (via emulator),1
+set up platform-specific tools,1
+install dependencies,1
+build packages,1
+run unit tests,1
+build example app,1
+run e2e tests,1
+upload coverage,1
+binary detection algorithms,1
+android binary detection,1
+ios binary detection,1
+macos binary detection,1
+windows binary detection,1
+windows only on windows,1
+multi-platform ci testing,1
+business stakeholder story,1
+e2e tests (example applications),1
+specification: react showcase app,1
+specification: flutter service core architecture,1
+binary detection,1
+appium integration,1
+capability configuration,1
+flutter commands,1
+service lifecycle,1
+multi-platform support,1
+logging and debugging,1
+reliability,1
+compatibility,1
+maintainability,1
+binary detection flow,1
+capability configuration flow,1
+unit tests (80%+ coverage required),1
+linux binary detection,1
+capability builders,1
+android capabilities,1
+ios capabilities,1
+desktop examples structure,1
+example app features,1
+from pure appium setup,1
+or with pnpm,1
+configuration migration patterns,1
+upstream dependencies (required),1
+downstream dependencies,1
+platform-specific tools,1
+admin configures api keys in the ui,1
+recruiter uploads an odt or rtf cv,1
+recruiter downloads a pdf of the interview pack,1
+data backup and portability,1
+selective contact sharing,1
+bulk contact analysis,1
+specification: 3d map with zoning-colored buildings,1
+mobile examples structure,1
+example applications,1
+migration from pure appium,1
+binary detection errors,1
+desktop capabilities,1
+command wrappers,1
+element finding commands,1
+interaction commands,1
+waiting commands,1
+assertion commands,1
+appium driver validation errors,1
+multiremote configuration,1
+configuration validation errors,1
+complete configuration schema,1
+configuration examples,1
+android configuration,1
+ios configuration,1
+desktop configuration,1
+developer story,1
+revision history,1
+phase 2: include bayesian estimates,1
+communication,1
+[2.0.0] - 2025-10-15,1
+changed - breaking,1
+added,1
+migration guide,1
+migration guide document,1
+synergy analysis v2 migration guide,1
+why did results change?,1
+before vs after,1
+visit http://localhost:3333 and check jim-test page,1
+what changed?,1
+faq,1
+json export,1
+scripts,1
+rollout plan,1
+analysis runtime,1
+changelog.md entry,1
+migration & rollout,1
+implementation references,1
+hulk analysis validation,1
+json output format changes,1
+new fields,1
+option 1: add individual columns (recommended),1
+option 2: jsonb metadata column,1
+baseline model tests,1
+edge case: can exceed 1.0 (should be capped),1
+statistical tests,1
+"with 3 comparisons, alpha = 0.05/3 = 0.0167",1
+power analysis tests,1
+end-to-end pipeline,1
+setup test database with known data,1
+run analysis,1
+verify new fields present,1
+comparison test,1
+manual validation,1
+optimizations,1
+security & privacy,1
+no new concerns,1
+existing protections,1
+1. average vs additive baseline model,1
+2. ml baseline models,1
+3. within-player analysis,1
+4. benjamini-hochberg vs bonferroni correction,1
+timeline & phases,1
+phase 1: methodology fix (this spec),1
+phase 2: bayesian analysis (optional),1
+future work (separate specs),1
+open questions & risks,1
+risk: user confusion about smaller scores,1
+risk: statistical significance too strict,1
+question: keep old results for comparison?,1
+question: default minimum sample size?,1
+internal documents,1
+academic references,1
+alternatives considered,1
+non-functional success criteria,1
+functional success criteria,1
+synergy analysis methodology,1
+monitoring & observability,1
+logging enhancements,1
+metrics to track,1
+readme.md updates,1
+synergy analysis,1
+statistics.md updates,1
+baseline models,1
+"what does ""insufficient sample size"" warning mean?",1
+why not multiplicative?,1
+statistical testing,1
+example,1
+create migration_synergy_v2.md,1
+update troubleshooting.md,1
+why did synergy scores decrease after updating?,1
+decision: archive vs delete,1
+module: activities,1
+verify pages render correctly,1
+wave 2 deliverables,1
+phase 4: style aggregation logic,1
+phase 5: renderer integration,1
+phase 6: caching strategy,1
+no changes to template syntax,1
+automatic style inclusion,1
+debugging: source comments,1
+build-time overhead,1
+runtime performance,1
+memory usage,1
+edge cases,1
+multiple style blocks in one component,1
+styles in fence section vs body,1
+dynamic component imports,1
+circular dependencies,1
+migration path,1
+phase 3: component template storage,1
+phase 2: parser enhancement,1
+phase 1: ast enhancement,1
+explicitly not included,1
+wave 4 deliverables,1
+wave 5 deliverables,1
+wave 6 deliverables,1
+wave 7 deliverables,1
+wave 8 deliverables,1
+final project deliverables,1
+future phases (after extraction),1
+proposed architecture,1
+project complete when:,1
+conclusion,1
+component style aggregation specification,1
+current behavior,1
+architectural overview,1
+current system architecture,1
+phase 1: implementation (this spec),1
+phase 2: remove manual workarounds,1
+phase 3: documentation,1
+3.3. model selection,1
+2. goals,1
+3. technical plan,1
+3.1. installation,1
+3.2. configuration,1
+3.2.1. `package.json`,1
+3.2.2. `.czrc` configuration file,1
+4. task breakdown,1
+spec: add cz-git (czg) with ai-powered commit messages,1
+5. future work,1
+production reliability,1
+system administrator monitoring,1
+automatic recovery,1
+specification: data synchronization between local state and database,1
+specification: phase 1 - local conversational robot poc,1
+1. background,1
+specification: ai analysis agent,1
+future enhancements (out of scope),1
+status,1
+optional css scoping,1
+css minification,1
+source maps,1
+specification: add request timeouts (bandit b113 security fix),1
+specification: full-featured devtools tabs,1
+specification: myki authentication & cloudflare bypass,1
+implemented components,1
+specification: protocol crud,1
+core modules,1
+test results,1
+out of scope (completed items removed),1
+devops engineer workflow integration,1
+team collaboration through slack,1
+project management with jira,1
+wave 3 deliverables,1
+wave 1 deliverables,1
+same tests should still pass,1
+12. deliverables,1
+feature 2.3: contour following,1
+wave 3: steering algorithms (weeks 4-5),1
+feature 3.1: stanley steering algorithm,1
+feature 3.2: pure pursuit algorithm,1
+feature 3.3: look-ahead distance calculator,1
+wave 4: section control & coverage (weeks 5-6),1
+feature 4.1: section state machine,1
+feature 4.2: coverage mapping,1
+feature 4.3: section speed calculation,1
+wave 5: field operations (weeks 6-7),1
+feature 5.1: boundary management,1
+feature 5.2: headland processing,1
+feature 5.3: u-turn generation,1
+wave 6: hardware communication (weeks 7-8),1
+feature 6.1: pgn message builder,1
+feature 2.2: curve line system,1
+feature 2.1: ab line management,1
+wave 2: guidance lines (weeks 3-4),1
+3. extraction methodology,1
+2. technical architecture,1
+current state: winforms with embedded logic,1
+target state: clean service layer,1
+service layer organization,1
+dependency injection strategy,1
+event-driven communication,1
+wave-based approach,1
+feature 1.3: vehicle kinematics engine,1
+test-first extraction process,1
+validation against original,1
+4. detailed wave specifications,1
+wave 1: position & kinematics (weeks 1-2),1
+feature 1.1: position update pipeline,1
+feature 1.2: heading calculation system,1
+feature 6.2: hardware settings manager,1
+wave 7: display & visualization (weeks 8-9),1
+feature 7.1: field statistics calculator,1
+10. migration strategy,1
+cross-platform testing,1
+performance validation,1
+9. risk management,1
+dependency risks,1
+timeline risks,1
+quality risks,1
+handling existing agvaloniagps code,1
+code review process,1
+incremental delivery,1
+11. documentation requirements,1
+service api documentation,1
+migration guides,1
+pattern examples,1
+integration guides,1
+architecture compliance,1
+8. quality assurance,1
+feature 7.2: display formatters,1
+iguidanceservice,1
+wave 8: state management (weeks 9-10),1
+feature 8.1: application state machine,1
+feature 8.2: timer coordination service,1
+5. service interface definitions,1
+core service examples,1
+ipositionupdateservice,1
+isectioncontrolservice,1
+regression testing,1
+6. extraction patterns,1
+pattern summary,1
+key principles,1
+7. testing strategy,1
+unit testing approach,1
+integration testing approach,1
+specification: treatment sessions crud,1
+specification: phase 1 - core worker implementation,1
+worker architecture,1
+test main bucket hit,1
+component signatures (alllayouts),1
+quick preview and dismiss,1
+core integration api,1
+interface for plenti,1
+output format compatibility,1
+html structure,1
+key attributes,1
+phase 1: package structure (2-3 hours),1
+phase 2: output compatibility (2-3 hours),1
+phase 3: plenti build integration (3-4 hours),1
+phase 4: testing & performance (2-3 hours),1
+what we don't need,1
+documentation references,1
+story 1: generate ai email template from contact context,1
+story 2: ai context building from conversation history,1
+content structure (plenti format),1
+template syntax compatibility,1
+magic variables (plenti pattern),1
+8.1 where to implement,1
+7. edge cases & safety,1
+7.1 avoid redirect loops,1
+7.2 preserve case where needed,1
+7.3 unknown symbols / missing pages,1
+7.4 performance,1
+8. implementation plan,1
+8.2 testing plan,1
+plenti compatibility analysis,1
+9. acceptance criteria,1
+9.1 functional requirements,1
+9.2 quality requirements,1
+plenti integration api specification,1
+what we've already built (status),1
+architecture overview,1
+story 3: multi-provider llm reliability,1
+business inquiry submission,1
+project consultation request,1
+phase 2: conditional registry generation (2-3 hours),1
+files that can be simplified,1
+files to keep as-is,1
+what changes,1
+before (current architecture),1
+after (simplified architecture),1
+phase 1: remove tree-shaking (2-3 hours),1
+phase 3: conditional script injection (1-2 hours),1
+audit findings,1
+phase 4: clean up server (1 hour),1
+code reduction summary,1
+before removal,1
+run all existing tests,1
+verify runtime component resolution still works,1
+after removal,1
+files that can be removed,1
+the go solution (why alllayouts is largely unnecessary),1
+service information request,1
+story 1: visual executive summary,1
+quarterly event scheduling,1
+custom month combinations,1
+invited user onboarding experience,1
+family administrator inviting members,1
+simplified resource scoping,1
+inline resource editing,1
+story 2: interactive dimensional charts,1
+the svelte problem (why alllayouts existed),1
+story 3: stakeholder perspective comparisons,1
+related documentation,1
+user story 1: storing generated recommendations,1
+user story 2: linking feedback to stored recommendations,1
+user story 3: recommendation history and regeneration,1
+registry & alllayouts simplification specification,1
+6.3.2 examples,1
+6.3.1 parse algorithm,1
+6.2 index pages,1
+2. queen agent orquestra tools mcp,1
+battlefield control through wind magic,1
+passive dash cooldown reduction,1
+ultimate deflection power,1
+performance improvement during large battles,1
+maintaining responsive ai behavior,1
+1. scout agent com mcp tools,1
+3. agente especializado usa sdk,1
+next steps (phase 2),1
+professional documentation workflow,1
+design review and feedback,1
+privacy protection,1
+production deployment without data loss,1
+content team continuity,1
+specification: myki transaction tracker - work attendance monitor,1
+appendix: example worker code structure,1
+s3 compatibility requirements,1
+flexible provider selection,1
+expected: only checks main bucket,1
+"expected: 200 ok, x-served-from: main",1
+test fallback bucket hit,1
+"expected: 200 ok, x-served-from: fallback",1
+test file not found,1
+expected: 404 not found,1
+test production bypass mode,1
+test invalid method,1
+cloudflare workers limitations,1
+expected: 405 method not allowed,1
+"in another terminal, make requests",1
+- incoming request,1
+- bucket checks,1
+- fallback triggers (if applicable),1
+- final result,1
+premium voice quality for developers,1
+cost-conscious usage,1
+6.1 canonicalization,1
+4.3 query params and fragments,1
+2.1 python legacy urls,1
+2.2 javascript legacy urls (typedoc),1
+3. target (new) url schema,1
+4. redirect strategy,1
+4.1 high-level approach,1
+4.2 status codes,1
+5. redirect rules (python),1
+specification: legacy reference url redirects (python + javascript),1
+5.1 canonicalization,1
+5.2 core path mapping,1
+rule p1: `/python/` landing,1
+rule p3: direct package/module pages,1
+rule p4: legacy versioned path `/v0.3/python/...`,1
+6. redirect rules (javascript / typedoc),1
+2. current (legacy) url schemas,1
+memory estimation,1
+module: auth,1
+configuration validation and health monitoring,1
+specification: json layout parser,1
+training plan upload via api,1
+ai service integration,1
+version history tracking,1
+enhanced logging and monitoring,1
+process resilience and error recovery,1
+orchestration engine developer,1
+listener limits,1
+devops engineer monitoring execution,1
+implementation decisions,1
+wildcard pattern support,1
+event cloning strategy,1
+metrics api shape,1
+emission scheduling,1
+key architectural decision: build-time expansion,1
+component breakdown,1
+annotation workflow control,1
+user experience,1
+phase 3: state management,1
+phase 4: mobile & accessibility,1
+phase 5: polish & testing,1
+recording timer,1
+dirty state,1
+mobile responsiveness,1
+specification: graph schema foundation,1
+specification: magit-like status buffer for jj.el,1
+buffer structure,1
+section headers,1
+file status indicators,1
+graph symbols,1
+color/face usage,1
+responsive behavior,1
+technical considerations,1
+phase 2: progressive disclosure,1
+phase 1: foundation,1
+timer implementation,1
+ai-powered business insights,1
+developer setting up project,1
+application developer using basic rrule,1
+specification: media upload endpoint,1
+specification: kubernetes backup and recovery,1
+automated historical data collection,1
+interactive dashboard creation,1
+business owner evaluating technical partner,1
+css architecture,1
+startup founder seeking credible developer,1
+specification: modal ui/ux refactor,1
+maintained functionality (no changes),1
+new ui/ux features,1
+current state (from mockups),1
+new layout structure,1
+integration with existing system,1
+documentation needs,1
+partner relationship coordinator,1
+spec-004: project scaffolding & docker setup,1
+install system dependencies,1
+copy requirements first (for layer caching),1
+install python dependencies,1
+copy application code,1
+create output directories,1
+set python path,1
+default command (can be overridden in docker-compose.yml),1
+python project setup,1
+will be populated as needed,1
+marvel rivals api configuration,1
+database configuration,1
+application configuration,1
+storage configuration,1
+for local development:,1
+for odin server deployment:,1
+set working directory,1
+name: caddy,1
+external: true,1
+database connection,1
+non-goals,1
+proposed solution,1
+directory structure,1
+docker compose configuration,1
+production: use odin server path,1
+development: use local ./data/postgres,1
+application config,1
+"for odin server, connect to existing caddy network:",1
+python environment,1
+mount source code for hot-reload during development,1
+mount output directories (read-write),1
+keep container running for interactive use,1
+alternative: run a specific script,1
+command: python scripts/collect_matches.py,1
+system integration developer,1
+multi-company operations manager,1
+specification: pathlib migration,1
+policy pages specification,1
+12.3 test cases,1
+appendix a: java signature format,1
+a.1 class signatures,1
+a.2 method signatures,1
+appendix b: go signature format,1
+b.1 type signatures,1
+b.2 function signatures,1
+b.3 interface signatures,1
+appendix c: language display configuration,1
+c.1 language metadata,1
+as a customer,1
+as a business owner,1
+specification: low priority & code quality fixes,1
+developer space recovery story,1
+plugin configuration story,1
+12.2 quality requirements,1
+11.5 cross-language symbol resolution,1
+11.4 empty documentation,1
+10.2 phase 2: java extractor,1
+9.3 project variants update,1
+9.4 available languages helper,1
+9.5 mobile menu updates,1
+9.6 routing updates,1
+10. implementation plan,1
+10.1 phase 1: schema & constants updates,1
+10.3 phase 3: go extractor,1
+11.3 missing tools,1
+10.4 phase 4: build pipeline updates,1
+10.5 phase 5: web application updates,1
+10.6 phase 6: testing & polish,1
+11. edge cases & safety,1
+11.1 missing language variant,1
+11.2 extractor failures,1
+safe cleanup story,1
+existing implementation,1
+specification: breadcrumbs navigation fix,1
+identified gaps,1
+code examples,1
+policy page component,1
+policy layout component,1
+footer link updates,1
+required packages,1
+content dependencies,1
+week 1: foundation,1
+week 2: content,1
+week 3: enhancement,1
+spec: reservar cita,1
+flujo principal,1
+cadena de triggers,1
+manejo de condiciones de error,1
+perfil incompleto,1
+actores y precondiciones,1
+user experience risks,1
+legal risks,1
+legal compliance testing,1
+phase 2: content creation (week 2),1
+1. page structure and routing,1
+2. page layout and design,1
+3. content management,1
+4. seo and metadata,1
+5. navigation integration,1
+6. content requirements,1
+phase 3: enhancement (week 3),1
+seo testing,1
+technical metrics,1
+business metrics,1
+user experience metrics,1
+testing & validation,1
+functional testing,1
+accessibility testing,1
+directories,1
+core dependencies for production,1
+development dependencies,1
+5. api layer compatibility,1
+casos de uso,1
+1. configurar whatsapp para pedidos,1
+2. configurar campos adicionales,1
+3. frontend consulta features,1
+consideraciones,1
+seguridad,1
+mantenibilidad,1
+specification: camera capture component,1
+corporate calendar planning,1
+project management cycles,1
+spec: evaluation 1:n migration,1
+affected files,1
+1. type changes (`types/patient.ts`),1
+2. utility functions (`lib/evaluation-utils.ts`),1
+3. component update pattern,1
+arquitectura,1
+features iniciales,1
+modelo de datos,1
+open questions,1
+automated tests,1
+"phase 1: local development setup (week 1, days 1-2)",1
+"phase 2: scripts & initialization (week 1, days 2-3)",1
+"phase 3: documentation (week 1, day 3)",1
+"phase 4: testing & validation (week 1, day 4)",1
+"phase 5: repository & deployment (week 1, day 4)",1
+internal documentation,1
+excluido,1
+external resources,1
+odin server context,1
+sistema de feature flags por empresa,1
+problema,1
+alcance,1
+incluido,1
+4. comparisonboard special case,1
+task 1: create utility functions,1
+1. repository initialization,1
+task 2: update type definition,1
+optional fields,1
+globs,1
+version,1
+framework,1
+always_apply / alwaysapply,1
+encoding,1
+created / updated,1
+skill activation modes,1
+1. auto-load (via globs),1
+2. explicit invocation only,1
+3. always active,1
+complete example,1
+spring boot api patterns,1
+controller patterns,1
+minimum viable frontmatter,1
+description,1
+name,1
+required fields,1
+task 9: update pdf generator,1
+task 3: update evaluationform,1
+task 4: update casedetaillayout,1
+task 5: update patientprofile,1
+task 6: update comparisonboard,1
+task 7: update posturogramviewer,1
+task 8: update patientlist,1
+task 10: update test mocks,1
+reference example: pptx skill,1
+verification,1
+build check,1
+test check,1
+manual verification,1
+rollback plan,1
+skill yaml frontmatter specification,1
+8. restart test,1
+7. monitoring,1
+6. api test,1
+5. database initialization,1
+set:,1
+app_env=production,1
+database_password=<strong-password>,1
+marvel_rivals_api_key=<actual-key>,1
+4. create data directories,1
+5. start services,1
+6. verify services are running,1
+7. initialize database,1
+8. test api connection,1
+3. database migrations,1
+!/usr/bin/env python3,1
+connect to database,1
+check current version,1
+check metadata,1
+4. development workflow,1
+3. configure environment for production,1
+2. clone repository,1
+1. ssh to odin server,1
+1. copy environment template,1
+initialize git repository (if not already initialized),1
+add all files,1
+create initial commit,1
+create github repository and push,1
+set up branch protection (optional),1
+2. docker setup,1
+2. edit .env and add api key,1
+8. stop services,1
+set data_dir=./data for local development,1
+3. start services,1
+4. verify postgresql is running,1
+5. initialize database (if not auto-initialized),1
+6. test api connection,1
+7. run a script interactively,1
+start environment,1
+make code changes in src/ or scripts/,1
+changes are automatically available in container (volume mount),1
+5. code quality tools,1
+database verification,1
+deployment,1
+1. environment setup,1
+2. docker compose,1
+3. database connectivity,1
+4. python scripts,1
+6. hot reload test,1
+required for deployment,1
+7. persistence test,1
+8. cleanup,1
+1. initial setup,1
+2. environment configuration,1
+3. storage preparation,1
+4. docker deployment,1
+core functionality,1
+required before implementation,1
+run tests,1
+interactive psql session,1
+format code,1
+lint code,1
+type check,1
+run a specific script,1
+view logs,1
+stop environment,1
+run queries,1
+4. separate database container config,1
+rebuild app container,1
+restart with new image,1
+alternative approaches considered,1
+1. sqlite vs postgresql,1
+2. virtual environment vs docker,1
+3. alembic/sqlalchemy vs manual migrations,1
+9.2 language icons,1
+9.1 dynamic language dropdown,1
+9. ui/ux design,1
+basenotes integration (v2),1
+manual testing checklist (v1 scope),1
+13. deployment considerations,1
+playwright configuration,1
+scraping configuration,1
+logging,1
+docker setup,1
+install playwright dependencies,1
+rest of dockerfile...,1
+readme updates,1
+web scraping,1
+setup,1
+how it works,1
+fallback behavior,1
+rate limiting,1
+cache management,1
+12. testing strategy,1
+phase 6: manual testing and refinement (day 4-5),1
+phase 5: error handling and monitoring (day 4),1
+integration with existing enrichment pipeline,1
+ollama fallback trigger,1
+user warning messages,1
+monitoring and logging,1
+9. ollama integration,1
+qwen2.5:1.5b structuring prompt,1
+deepseek-r1:8b creative description prompt,1
+10. file structure,1
+phase 4: enrichment worker integration (day 3),1
+new files to create,1
+folder organization,1
+11. implementation plan,1
+phase 1: core scraping infrastructure (days 1-2),1
+phase 2: caching and rate limiting (day 2),1
+phase 3: api integration (day 3),1
+14. future expansion (v2+),1
+brand site integration (v3),1
+8.2 project-aware search,1
+ai-powered generic scraper (future),1
+5. configuration system,1
+5.1 project-specific config files,1
+5.2 langgraph python configuration,1
+5.3 langgraph typescript configuration,1
+5.4 deepagent python configuration,1
+5.5 deepagent typescript configuration,1
+5.6 updated config schema,1
+6. build pipeline updates,1
+6.1 updated build orchestrator,1
+6.2 updated github actions workflow,1
+build matrix based on inputs,1
+6.3 project-aware ir storage,1
+7. sidebar updates,1
+7.1 project-aware sidebar,1
+8. ui components,1
+4.4 backwards compatibility,1
+4.3 project index page,1
+4.2 updated page route,1
+2.1 project configuration type,1
+summary,1
+specification: query builder foundation,1
+specification: authentication & user accounts,1
+specification: multi-project reference documentation support,1
+1.3 project repositories,1
+2. project registry,1
+2.2 central project registry,1
+4.1 url structure,1
+3. header navigation,1
+3.1 design reference (mintlify),1
+3.2 header component update,1
+3.3 projecttabs component,1
+3.4 mobile project navigation,1
+4. routing architecture,1
+scraping failure detection,1
+8. fallback strategy,1
+integration with existing cache layer,1
+cache invalidation,1
+9. responsive design,1
+10. integration with app.tsx,1
+1. moodselector component patterns,1
+2. tailwind transition utilities,1
+3. component props pattern,1
+4. typography scaling,1
+5. responsive grid patterns,1
+operador elimina ambiguidade do orchestrator,1
+cliente grpc reconecta ao orchestrator correto,1
+cleaner trades page experience,1
+simplified navigation,1
+developer experience story,1
+package consumer story,1
+specification: save prompt feature,1
+specification: scraper enhancement - photos & prices,1
+8. content update transitions,1
+7. initial card animation,1
+6. fade-in transition,1
+developer confidence,1
+milestone m1-foundation: specs,1
+specification: belot score handling,1
+fix history data bug - issue #38,1
+tasks,1
+venue creation,1
+venue selection,1
+clean architecture alignment,1
+5. content display typography,1
+production readiness,1
+specification: inspiration display card,1
+1. inspirationcard component structure,1
+2. card layout and positioning,1
+3. card styling with tailwind css,1
+4. loading state animation,1
+developer experience enhancement,1
+testing infrastructure organization,1
+clear test vs utility separation,1
+fragrantica search page scraper,1
+integration with existing endpoints,1
+5. data models,1
+scraped data structures,1
+database schema changes,1
+cache data structures,1
+6. scraping implementation,1
+fragrantica detail page scraper,1
+4. api specifications,1
+rate limiting strategy,1
+error handling and retries,1
+user agent rotation,1
+7. caching strategy,1
+cache key structure,1
+7-day ttl implementation,1
+modified endpoint: post /api/fragrances/enrich/search,1
+specification: business logic extraction from agopengps to agvaloniagps,1
+block 9: enhanced search & indexing,1
+indexing pipeline,1
+9.1 full-text search with ranking,1
+9.2 semantic search capabilities,1
+9.3 tag-based filtering system,1
+9.4 cross-content relationship mapping,1
+search engine,1
+semantic processing,1
+specification: fragrantica web scraping for fragrance search,1
+system diagram,1
+solution summary,1
+non-goals (v1),1
+2. user experience,1
+ui changes required,1
+example interactions,1
+3. technical architecture,1
+8.1 project breadcrumbs,1
+9.1 phase 1: foundation (days 1-2),1
+8.3 go-specific fields,1
+category-based filtering,1
+template rendering,1
+target architecture,1
+migration phases,1
+phase 1: remove legacy write paths,1
+phase 2: migrate read paths (templates and sendgrid),1
+"phase 3: migrate read paths (dashboard, debug, api routes)",1
+phase 4: migrate archiving,1
+phase 5: cleanup and table drop,1
+new code required,1
+data migration strategy,1
+field sales proposal generation,1
+integrator quote documentation,1
+power user customization,1
+professional workflow integration,1
+specification: biblioteca search hybrid results,1
+breaking news architecture,1
+schema comparison,1
+the 3-table problem,1
+testing example,1
+migration,1
+from current activity implementation,1
+migration steps,1
+examples,1
+complete task activity example,1
+polling activity example,1
+specification: emojisync - complete real-time emoji matching platform,1
+mandatory tenant verification pattern,1
+specification: poi image ranking,1
+sms code request flow,1
+phone code authentication,1
+bearer token management,1
+specification: complete module_articles migration,1
+important clarifications (from verification),1
+field rsm comparing options,1
+quick confidence assessment,1
+9.2 phase 2: routing (days 3-4),1
+specification: menu data model and api,1
+5.2 package id generation,1
+5.3 pointer file structure,1
+6. java extractor,1
+6.1 package structure,1
+6.2 extraction strategy,1
+6.3 symbol kind mapping,1
+6.4 javadoc to markdown,1
+7. go extractor,1
+7.1 package structure,1
+7.2 extraction strategy,1
+7.3 symbol kind mapping,1
+7.4 go doc to markdown,1
+8. ir format for java & go,1
+8.1 symbol record extensions,1
+8.2 java-specific fields,1
+5.1 build command updates,1
+5. build pipeline extensions,1
+4.4 new configuration files,1
+3. target state,1
+specification: multi-language support (java & go),1
+1.4 repositories,1
+2. current state,1
+2.1 language system architecture,1
+2.2 extractor architecture,1
+2.3 current langsmith configuration,1
+3.1 extended language system,1
+4.3 updated config schema,1
+3.2 dynamic language availability,1
+3.3 new extractors,1
+3.4 url structure,1
+4. language configuration schema,1
+4.1 updated constants,1
+4.2 updated project schema,1
+type testing,1
+composable utilities,1
+test harness,1
+graph dependency visibility,1
+gemini live voice interface specification,1
+components,1
+voice tools (functions),1
+1. search_address,1
+2. get_parcel_info,1
+3. query_zoning_code,1
+4. toggle_layer,1
+5. capture_map_screenshot,1
+6. generate_visualization,1
+7. show_city_properties,1
+api integration,1
+gemini live connection,1
+audio configuration,1
+user interface,1
+voice button states,1
+specification: admin dashboard foundation,1
+specification: litige history visual improvement,1
+specification: hugo blog initial setup,1
+appendix a: file changes summary,1
+9.3 phase 3: ui components (days 5-6),1
+9.4 phase 4: build pipeline (days 7-8),1
+9.5 phase 5: testing & polish (days 9-10),1
+10. acceptance criteria,1
+10.2 non-functional requirements,1
+10.3 definition of done,1
+new files,1
+match officiating,1
+import troubleshooting,1
+import history auditing,1
+failed import recovery,1
+referee profile management,1
+employment tracking,1
+availability management,1
+voice indicator,1
+keyboard shortcuts,1
+phase 1: core infrastructure,1
+activitymanager updates,1
+contract submission and tracking,1
+specification: hexdi flow activity api redesign,1
+port creation,1
+event definition,1
+typedeventsink interface,1
+activity definition,1
+flowadapter integration,1
+contract creation workflow,1
+type system,1
+type-level validation,1
+inference utilities,1
+integration,1
+flowadapter activity resolution,1
+devtools integration,1
+contract verification process,1
+personal knowledge curator,1
+phase 2: function definitions,1
+smart review interface,1
+phase 3: ui components,1
+phase 4: integration,1
+demo script,1
+specification: port token system,1
+smart validation system spec,1
+auto-confirmation engine,1
+learning and calibration system,1
+future developer/ai agent,1
+specification: ai evaluation service,1
+specification: environment setup & data infrastructure,1
+story 1: developer with long debugging session,1
+story 2: architect planning complex system,1
+story 3: code review and iterative improvement,1
+specification: github workflows for ci/cd,1
+project overview,1
+specification: asset usage tracking system,1
+client status management,1
+homeowner seeking reliable morning automation,1
+developer integration testing,1
+ci/cd pipeline validation,1
+quality assurance verification,1
+organizing work projects,1
+hierarchical organization,1
+quick category navigation,1
+smart home user wanting unified logic,1
+saas platform batch processing,1
+adaptive automation enthusiast,1
+developer: visual component management,1
+tech lead: configuration management,1
+developer: override creation,1
+1. dashboard (overview),1
+2. skills manager,1
+specification: prompt re-execution bug fix,1
+enterprise developer integration,1
+story 1: accurate multi-photo detection,1
+appendix a: file structure,1
+risk 4: partner discount authority scope creep,1
+risk 5: database query performance,1
+risk 6: partner vs customer auth conflicts,1
+phase 1 success criteria (week 1),1
+phase 2 success criteria (week 3),1
+phase 3 success criteria (week 6),1
+appendix b: email templates,1
+specification: granular change detection,1
+partner quote approved email,1
+partner quote rejected email,1
+initial application launch,1
+production build generation,1
+contextual reminders,1
+automated task creation,1
+3. agents manager,1
+4. templates manager,1
+5. config editor,1
+service organization,1
+edge case: user clicks cancel,1
+edge case: user not authenticated,1
+business owner looking for technical services,1
+startup founder seeking development partner,1
+specification: question display api,1
+specification: wave 5 - field operations,1
+database / models,1
+6. file system integration,1
+api / service interfaces,1
+event definitions,1
+algorithm specifications,1
+file format specifications,1
+unit test coverage,1
+edge case testing,1
+edge case: database constraint violation,1
+edge case: network failure during save,1
+edge case: empty or whitespace-only title,1
+edge case: user types title too long,1
+edge case: simultaneous edits,1
+edge case: user loses access while editing,1
+validation,1
+authorization logic,1
+update: list.tsx component,1
+new component: editablelisttitle,1
+new server action: updatelisttitle,1
+backend (server actions),1
+specification: list title editing for collaborators,1
+specification: content architecture,1
+technical deliverables,1
+features delivered,1
+desktop application (electron),1
+risk 3: quote approval bottleneck,1
+risk 2: partner training content creation time,1
+risk 1: aggressive timeline (critical priority = this week),1
+high-level architecture,1
+epic 3: technical knowledge base,1
+epic 4: partner training,1
+partner portal infrastructure: 95% complete,1
+"b2b quote system: 100% admin, 0% partner",1
+"technical documentation: 79 product files, unorganized",1
+system architecture,1
+quote creation flow,1
+fttb_coverage_areas (add on-net flag),1
+new tables,1
+partner_training_progress,1
+partner_quote_activities,1
+modified tables,1
+business_quotes (add partner tracking),1
+partners (add quote permissions),1
+epic 2: quote management & sharing,1
+epic 1: partner quote creation,1
+partner quote creation & technical resources system,1
+preserve component functions during store parsing,1
+restore working home page,1
+pdf download for conversion,1
+error handling and feedback,1
+course deletion success,1
+specification: vietnamese language support,1
+external package consumption,1
+reliable production deployment,1
+fast development experience,1
+specification: image optimization pipeline,1
+documentation standards,1
+ongoing tasks,1
+maintenance considerations,1
+content risks,1
+service_packages (add technical fields),1
+fttb_network_providers (add partner info),1
+rollback procedures,1
+admin approval api,1
+task group 3: partner quote creation ui (13 sp),1
+task group 4: partner quote api routes (6 sp),1
+task group 5: admin approval queue (3 sp),1
+task group 6: technical fields migration (3 sp),1
+partner quote creation api,1
+partner quote list api,1
+e2e tests (playwright),1
+rls policies,1
+performance tests,1
+deployment plan,1
+pre-deployment checklist,1
+phase 1 deployment (week 1),1
+phase 2 deployment (week 3),1
+phase 3 deployment (week 6),1
+task group 2: database schema extensions (5 sp),1
+task group 1: partner authentication fix (3 sp),1
+sprint 3.4: training portal structure (week 5-6) - 8 sp,1
+sprint 3.3: network architecture (week 5) - 3 sp,1
+sprint 3.2: contention ratio guide (week 4-5) - 5 sp,1
+sprint 3.1: on-net coverage lookup (week 4) - 5 sp,1
+phase 3: technical resources & training (weeks 4-6) - 21 story points,1
+sprint 2.2: partner quote sharing (week 3) - 8 sp,1
+sprint 2.1: partner quote management (week 2) - 13 sp,1
+phase 2: complete quote system (weeks 2-3) - 21 story points,1
+sprint 1.4: admin approval queue (day 5) - 3 sp,1
+sprint 1.3: partner quote creation ui (days 2-4) - 13 sp,1
+sprint 1.2: partner quote database (day 1-2) - 5 sp,1
+sprint 1.1: fix partner authentication (day 1) - 3 sp,1
+phase 1: critical mvp (week 1) - 24 story points,1
+partner_training_progress - partner access,1
+business_quotes - partner access,1
+multi-model photo detection system,1
+story 2: self-validating detection,1
+8.2 integration testing,1
+phase 3: observability & security (month 4),1
+mvp scope,1
+core deliverables (week 3),1
+mvp constraints,1
+future enhancements (post-mvp),1
+phase 1: developer experience (month 2),1
+phase 2: enterprise features (month 3),1
+phase 4: advanced integration (month 5+),1
+api consumer validating payloads,1
+out of scope (not planned),1
+expected deliverable (mvp),1
+success metrics (mvp),1
+specification: create ui/ux for the app,1
+advanced scheduling patterns,1
+holiday and business day patterns,1
+documentation consumer,1
+developer defining workflows,1
+story 3: robust edge case handling,1
+progressive access management,1
+specification: evaluation utility unit tests,1
+knowledge stream ingestion,1
+enhanced search with organizational context,1
+continuous knowledge optimization,1
+account type navigation,1
+amc account associations,1
+specification: cli add command,1
+persistent tutorial progress,1
+test feature specification,1
+specification: routing & event system,1
+specification: ollama http client,1
+specification: introduction block,1
+specification: error handling standardization,1
+new player first-time experience,1
+story 1: aumentar cobertura de testes,1
+story 2: remover cors wildcards,1
+story 3: feature store funcional,1
+6.1 entity relationship changes,1
+5.2 migration service implementation,1
+5.3 data transformation logic,1
+5.4 mongodb connection management,1
+5.5 query translation,1
+5.6 caching strategy changes,1
+6. data model specifications,1
+6.2 data consistency strategy,1
+primary user story: scheduled job developer,1
+6.3 handling updates and deletes,1
+7. performance considerations,1
+7.1 performance targets,1
+7.2 index optimization,1
+7.3 batch processing performance,1
+7.4 network considerations,1
+5.1 service implementation pattern,1
+5. technical implementation details,1
+4.2 migration execution details,1
+4.1 migration phases,1
+4. migration strategy,1
+3.3 service layer architecture,1
+3.2 mongodb indexes,1
+3.1 mongodb document structure,1
+3. target architecture,1
+2.3 mongodb infrastructure (already available),1
+2.2 current performance issues,1
+2.1 current architecture,1
+2. current state analysis,1
+specification: folderkeys mongodb migration,1
+seamless command input,1
+modern terminal experience,1
+secondary user story: devops engineer,1
+real-time performance monitoring,1
+external risk management system integration,1
+specification: testflight deployment,1
+set instance variables for view,1
+change: redirect_to session.delete(:return_to) || dashboard_path,1
+navigation updates,1
+view structure,1
+controller logic,1
+query programs with workout metadata,1
+query workouts,1
+"calculate boolean flags for ""view all"" links",1
+specification: stripe checkout flow fix,1
+redirect authenticated users to dashboard,1
+turbo & stimulus,1
+story 1: ai agent category search,1
+story 2: subcategory filtering,1
+story 3: tag-based discovery,1
+trade importer - store individual executions,1
+update sessionscontroller handle_registration and handle_authentication,1
+implementation in homecontroller to check logged_in? and redirect,1
+unauthenticated users see home page,1
+conditionally redirect authenticated users to dashboard,1
+routing changes,1
+check if user has more than 5 workouts,1
+check if user has more than 5 programs,1
+eager load program association for displaying program_title,1
+order by created_at descending,1
+fetch user's 5 most recent workouts,1
+eager load associations to prevent n+1 queries,1
+limit to 5 records for dashboard display,1
+use left join to include programs with no workouts,1
+"sort by most recent workout completion date, programs without workouts last",1
+fetch programs where user is creator or has completed workouts,1
+database queries,1
+specification: program library & dashboard,1
+position builder - calculate from executions,1
+specification: typedoc configuration,1
+dependencies & risks,1
+specification: product matched and import completion,1
+component hierarchy,1
+migration plan,1
+save frequently-used queries,1
+organize instance-specific queries,1
+quick workflow creation from templates,1
+specification: container state inspection,1
+testing considerations,1
+build process integration,1
+specification: therapist profile page,1
+specification: game history display,1
+executive timeline walkthrough,1
+financial flow deep dive,1
+prototype developer iteration,1
+architecture outline,1
+page-level authorization,1
+visual indicators,1
+list component updates,1
+ui components,1
+permissions update,1
+server actions,1
+us-4: private list access control,1
+us-3: public list viewing (authenticated non-collaborator),1
+us-2: public list viewing (unauthenticated),1
+us-1: list owner sets visibility,1
+specification: list visibility controls,1
+specification: culinary storytelling platform (hackathon focus),1
+quality assurance story,1
+test automation story,1
+ranged combat,1
+documentation output structure,1
+jsdoc standards,1
+qualitative metrics,1
+quantitative metrics,1
+dependencies and assumptions,1
+specification: vector indexing & similarity search,1
+match card building,1
+room display and exploration,1
+simple directional movement,1
+movement feedback and confirmation,1
+instant training health check,1
+understanding my training trajectory,1
+frontend integration,1
+event scheduling,1
+specification: reverse/redirect detection,1
+ast parsing strategy,1
+instance variables,1
+file filtering,1
+reverseanalyzer public api,1
+ast node patterns to match,1
+venue management,1
+event creation,1
+existing assets to leverage,1
+layout,1
+frontend - core components (day 1-2),1
+frontend - integration (day 2),1
+testing (day 2-3),1
+post /api/v1/onboarding/clinic,1
+get /api/v1/onboarding/check-name,1
+ui/ux specifications,1
+progress indicator,1
+specification: synthetic tool-use data generation,1
+typography,1
+buttons,1
+form fields,1
+animations,1
+component tests,1
+sign-off,1
+"skip files that can't be parsed - don't crash, don't log",1
+dynamic pattern handling,1
+feature complete when:,1
+1.1 rendering pipeline,1
+database schema and types,1
+ffi integration,1
+known limitations and future work,1
+specification: case studies section,1
+wave 11: opengl rendering engine - specification,1
+1. architecture overview,1
+1.2 coordinate system,1
+quality criteria:,1
+1.3 technology stack,1
+2. core components,1
+2.1 openglmapcontrol (avalonia usercontrol),1
+2.2 shadermanager,1
+2.3 buffermanager,1
+2.4 renderpassmanager,1
+specification: surrealdb dart sdk parity,1
+gradual migration path,1
+local development environment,1
+database migration for operations team,1
+performance analytics,1
+trade history tracking,1
+specification: basic key input,1
+user experience goals:,1
+measurable outcomes:,1
+later versions:,1
+v0.3.0 candidates:,1
+excluded runtime analysis,1
+excluded tracking features,1
+excluded edge cases,1
+excluded file types,1
+excluded functions,1
+documentation:,1
+backend (day 1),1
+form validation schema (zod),1
+nice to have,1
+escalabilidad,1
+1. modificaciones en base de datos,1
+3. modificaciones en domain/infrastructure,1
+4. modificaciones en application,1
+5. modificaciones en api,1
+monitoreo,1
+compatibilidad,1
+fases futuras,1
+3. scope: move command only,1
+quick morning entry,1
+specification: ai orchestration (voice + vision + rag + llm),1
+enterprise developer - granular control,1
+security-conscious team lead - audit and compliance,1
+power user - smart profiles,1
+1. move overshoot (anti-backlash),1
+vista sql actual: `vista_productos_precios_empresa`,1
+endpoint modificado,1
+1. crud productos base,1
+cambios en la api,1
+imemorycache service,1
+estrategia de caching,1
+tabla `productos_base_stock`,1
+nueva estructura de stock,1
+problemas identificados,1
+estructura de stock,1
+specification: navigation mega menu,1
+specification: ios pwa optimization,1
+(requires manual verification or playwright),1
+websocket connection works,1
+frontend builds without errors,1
+backend starts successfully,1
+agent os web ui - specification,1
+2. dither (vibration settling),1
+4. combined execution order,1
+should have,1
+form validation,1
+strategic equipment choices,1
+companion-based damage mitigation,1
+clear damage categorization,1
+specification: clinic-first onboarding,1
+two-step onboarding wizard,1
+backend api,1
+routing & entry points,1
+5. protocol extension,1
+step 1 mockup,1
+step 2 mockup,1
+success screen mockup,1
+flow diagram,1
+backend,1
+must have (mvp),1
+risiken & mitigationen,1
+deliverables,1
+step 5.5: mcp tool requirements check,1
+completion check (vom architect),1
+required mcp tools,1
+3. story-completion-signale,1
+"1. story-sizing-regel: ""one session, one story""",1
+kernkonzepte,1
+ziele,1
+automated story execution (ralph-style),1
+documentation & tooling,1
+tests,1
+firmware,1
+9. busy semantics during settle,1
+8. shared-step mode,1
+7. thermal budget,1
+6. get/set extensions,1
+2.5 cameraservice,1
+2.6 renderingcoordinatorservice,1
+3. geometry generation services,1
+citation text parser,1
+fr-2: pdf viewer modal,1
+fr-3: sources footer,1
+fr-4: agent integration,1
+nfr-1: performance,1
+nfr-2: accessibility,1
+nfr-3: mobile support,1
+document url enhancement,1
+10.1 enhanced content summarization,1
+agent prompt update,1
+citation format,1
+ui mockup,1
+specification: patient flow evaluation (soap restructuring),1
+companion growth reflects relationship,1
+strategic companion selection,1
+fr-1: citation rendering,1
+clickable citation links with pdf viewer,1
+future extensibility,1
+scalability considerations,1
+monitoring and maintenance,1
+notification templates,1
+security and authorization,1
+multi-tenancy,1
+user experience success,1
+data integrity success,1
+future enhancement opportunities,1
+first version exclusions,1
+notification channel selection logic,1
+plan auto-creation logic,1
+follow-up alert workflow (dual trigger design),1
+overdue alert workflow,1
+test recording workflow,1
+block 10: advanced content processing,1
+10.2 automatic topic clustering,1
+business logic and workflows,1
+will be defined in docs/summary.md,1
+2. additional documentation pages,1
+2.1 project information,1
+2.2 navigation features,1
+mkdocs configuration,1
+existing configuration maintained,1
+navigation structure (auto-generated via literate-nav),1
+file organization,1
+10.3 smart content recommendations,1
+automation and ci/cd,1
+build process,1
+implementation approach,1
+phase 2: core content (week 2),1
+phase 3: plugin development (week 3),1
+phase 4: examples and polish (week 4),1
+1.6 architecture overview,1
+1.5 examples gallery,1
+1.4 plugin development guide,1
+1.3 api reference section,1
+1.2 user guide section,1
+1.1 getting started section,1
+1. documentation structure,1
+detailed functional specifications,1
+specification: pybpmn parser documentation site,1
+specification: accountservice implementation,1
+zero configuration changes,1
+minimal build complexity,1
+clean typescript development,1
+recommendation system,1
+content analysis engine,1
+ai processing pipeline,1
+10.4 content enhancement pipeline,1
+test scheduling workflow,1
+data integrity validation,1
+3.1 vehiclegeometryservice,1
+8.1 unit tests,1
+6.5 instancing,1
+7. integration with services,1
+7.1 position updates (wave 1),1
+7.2 guidance lines (wave 2),1
+7.3 section states (wave 4),1
+7.4 coverage map (wave 6b),1
+8.2 integration tests,1
+9.6 task group 6: performance optimization,1
+8.3 performance tests,1
+8.4 visual regression tests,1
+9.1 task group 1: foundation (opengl setup),1
+9.2 task group 2: camera system,1
+9.3 task group 3: geometry services,1
+9.4 task group 4: rendering coordinator & pipeline,1
+6.4 dirty flags,1
+6.3 frustum culling,1
+6.2 level of detail (lod),1
+6.1 batching,1
+6. performance optimization,1
+5.3 keyboard shortcuts,1
+5.2 touch input,1
+5.1 mouse/pointer input,1
+5. camera control & input handling,1
+4.3 vehicleshader (textured vehicle icon),1
+4.2 coverageshader (coverage map triangles),1
+"4.1 solidcolorshader (boundaries, guidance lines)",1
+4. shader implementation,1
+3.5 sectiongeometryservice (extension),1
+3.4 coveragegeometryservice,1
+3.3 guidancegeometryservice,1
+3.2 boundarygeometryservice,1
+9.5 task group 5: input handling,1
+9.7 task group 7: polish & documentation,1
+notification configuration validation,1
+new components implemented,1
+test result recording,1
+notification system - dual trigger approach,1
+historical tracking,1
+key ui elements,1
+responsive requirements,1
+existing code leveraged,1
+data model implementation,1
+10.2 performance requirements,1
+service layer architecture,1
+job scheduling,1
+view layer design,1
+validation rules,1
+wormtestplan validation,1
+eventwormtest validation,1
+planning and scheduling,1
+specification: horse worm testing management,1
+specification: message publisher,1
+specification: instructionalization & tagging,1
+14. references,1
+13.4 multi-vehicle support (wave 13),1
+13.3 background imagery (wave 12),1
+13.2 advanced visualizations (wave 12),1
+13.1 3d terrain rendering (wave 12),1
+13. future enhancements (post-wave 11),1
+12.3 external libraries,1
+12.2 ui dependencies,1
+12.1 backend services (waves 1-8),1
+12. dependencies,1
+11.1 known risks,1
+11. risk mitigation,1
+10.3 quality requirements,1
+8.1 unit testing,1
+8.3 user acceptance testing,1
+client information updates,1
+"with cache_fallback=true, second request onwards should be <10ms",1
+- cache strategy applied,1
+- served-from source,1
+test partial content request,1
+expected: 206 partial content (if bucket supports ranges),1
+measure 100 requests to main bucket,1
+"expected: ~70ms average for uncached, ~10ms for cached",1
+first request: ~100ms (uncached fallback),1
+- main bucket timing,1
+subsequent requests: <10ms (edge cached),1
+measure improvement,1
+cloudflare workers caching behavior,1
+s3 compatibility considerations,1
+next steps (phase 4),1
+appendix: performance calculation examples,1
+- fallback bucket timing (if applicable),1
+- total duration,1
+spec: service registry - test suite implementation,1
+second request with if-none-match,1
+- x-cache-strategy: aggressive,1
+no cache_fallback in wrangler.toml [env.production],1
+test fallback file (should preserve original cache headers),1
+test main bucket file (aggressive caching should not apply),1
+- x-served-from: main,1
+first request - get etag,1
+expected: 304 not modified (if bucket supports etags),1
+"in another terminal, make request",1
+head request should not fetch body,1
+- headers returned,1
+- no body fetched (check logs for faster response time),1
+- x-response-time should be <20ms for cached content,1
+compare with get request timing,1
+get should be slower due to body transfer,1
+appendix: cache-control directives explained,1
+specification: responsive image component,1
+specification: client payments & invoicing,1
+partner brand integration,1
+build topic clusters,1
+store indexed content,1
+speaker-filtered search,1
+topic-based recommendations,1
+structured results with context,1
+specification: project documentation,1
+marketing flexibility,1
+specification: web push notifications (core),1
+test suite modernization,1
+code cleanup,1
+specification: therapist onboarding,1
+performance monitoring,1
+performance visualization,1
+signal propagation for middleware,1
+create searchable segments,1
+return structured data for indexing,1
+"extract speakers, segments, timestamps",1
+data structure,1
+search capabilities,1
+phase 3: search quality enhancement (1 hour),1
+phase 2: enhanced search indexing (2 hours),1
+phase 1: transcript content parser (2 hours),1
+enhanced search indexing for transcript content,1
+specification: react dashboard layout,1
+specification: listing block in grid block,1
+specification: migrate fragrance data model,1
+switching timeframes,1
+viewing market context for recent trades,1
+long session stability,1
+terminal user experience,1
+compradores acceden a productos destacados,1
+"- cache-control: public, max-age=31536000, immutable",1
+test fallback file (should have immutable cache headers),1
+set cache_fallback=true in wrangler.toml [env.staging],1
+11. testing strategy,1
+9. build pipeline,1
+9.1 build orchestrator,1
+9.2 github actions workflow,1
+10. api routes,1
+10.1 manual build trigger,1
+10.2 search index endpoint,1
+11.1 unit tests,1
+as a system administrator,1
+11.2 integration tests,1
+12.2 non-functional requirements,1
+12.3 definition of done,1
+appendix a: visual reference,1
+appendix b: package paths,1
+python (langchain-ai/langchain),1
+8.2 search modal component,1
+8.1 search client,1
+8. search implementation,1
+7.4 parameter table component,1
+7.3 class page component,1
+7.2 header component,1
+7.1 design tokens,1
+7. component specifications,1
+6.3 ir loader utilities,1
+6.2 python route handler,1
+6.1 app router structure,1
+6. next.js reference ui,1
+5.5 routing schema,1
+5.4 search schema,1
+5.3 symbol schema,1
+5.2 manifest schema,1
+5.1 ir schema types,1
+typescript (langchain-ai/langchainjs),1
+as a data analyst,1
+performance tracking implementation,1
+specification: order creation flow,1
+us-001: cliente simplificado,1
+infraestrutura,1
+bibliotecas,1
+timeline estimada,1
+codebase review (2026-05-04),1
+gaps identificados no pii module,1
+specification: combined training h100/m4 scripts,1
+as a qa engineer,1
+specification: cat stack mvp,1
+specification: noteservice implementation,1
+specification: phase 3 - performance & caching,1
+caching strategy implementation,1
+etag and conditional request support,1
+head request optimization,1
+managing tag taxonomy,1
+discovering related content,1
+organizing notes with tags,1
+algorithms,1
+specification: wave 4 - section control,1
+specification: wire evaluation callbacks,1
+multi-instance coordination,1
+automated directory monitoring,1
+test-driven file discovery,1
+story 3: design system scalability,1
+story 2: professional user experience,1
+story 1: developer consistency and productivity,1
+specification: devtools cleanup and consolidation,1
+specification: database schema patients,1
+new user adoption,1
+devops engineer integration,1
+system administrator migration,1
+circuit breaker key derivation,1
+us1: cobertura de registryservice,1
+8.4 monitoring and validation,1
+specification: cli directory and project naming,1
+developer ease of use,1
+music discovery for developers,1
+enhanced search results,1
+contextual music recommendations,1
+complete comment history access,1
+historical comment preservation,1
+directory creation,1
+compatibility notes,1
+project name prompting,1
+directory conflict detection,1
+package.json name field,1
+success message,1
+implementation sequence,1
+validation logic,1
+audio variety for combat impact,1
+migration safety guidelines,1
+us2: cobertura de matchingengine,1
+phase 1: code generation foundation (week 1),1
+migration safety checks,1
+error handling strategy,1
+exception types,1
+validation errors,1
+testing approach,1
+test database setup,1
+phase 2: advanced type support (week 2),1
+code generation best practices,1
+phase 3: migration detection (week 3),1
+phase 4: migration execution (week 4),1
+phase 5: rollback & safety (week 5),1
+phase 6: integration & documentation (week 6),1
+additional technical notes,1
+surrealdb integration points,1
+directory conflict logic,1
+directory creation logic,1
+success messages,1
+browser and viewport requirements,1
+core workflow specifications,1
+1. program creation flow,1
+2. exercise addition flow,1
+3. workout start flow,1
+4. workout completion flow,1
+test data strategy,1
+dependencies and tools,1
+edge case: dot notation in non-empty directory,1
+selector strategy,1
+test execution performance,1
+debugging and maintenance,1
+known gotchas,1
+alignment with standards,1
+client registration and management,1
+test structure and organization,1
+viewport configuration,1
+test environment management,1
+authentication strategy,1
+capybara driver configuration,1
+install matching playwright cli version,1
+gemfile,1
+gem and dependency installation,1
+project setup,1
+specification: rails system tests with playwright driver,1
+next steps after implementation,1
+error recovery,1
+edge case: dot notation with empty current directory,1
+edge case: permission denied on directory creation,1
+edge case: very long project names,1
+edge case: scoped package names,1
+edge case: invalid characters in project name,1
+production workflow,1
+migration workflow,1
+database api,1
+performance optimizations,1
+ai integration module (optional),1
+database schema generation,1
+ui component library integration,1
+code structure and organization,1
+environment configuration,1
+documentation and developer experience,1
+error handling and logging,1
+human-driven learning,1
+level designer: creating environmental hazards,1
+player: navigating environmental dangers,1
+enemy: hazard interaction,1
+monitoramento de model drift,1
+versionamento de modelos,1
+specification: leaderboard calculation and api,1
+billing integration (mobile money),1
+billing integration (stripe),1
+member management and rbac,1
+member invitation system,1
+multi-tenant organization system,1
+user management module,1
+authentication system implementation,1
+template engine architecture,1
+cli package implementation,1
+specification: launchly saas starter kit,1
+agent-coordinated bulk operations,1
+smart photo collection management,1
+agent-powered photo discovery,1
+comprehensive node vocabulary,1
+testes a criar,1
+us4: cobertura de redisregistryclient,1
+us3: cobertura de healthcheckmanager,1
+edit issue comment,1
+marketable expertise profiles,1
+migration system architecture,1
+specification: table definition generation & migration system,1
+specification: basic examples and documentation,1
+aggressive combat maneuver,1
+tactical risk vs reward,1
+longbow ranger: rewarded long shots,1
+crossbow skirmisher: close-range edge,1
+combat designer: tune range profiles,1
+implementation status,1
+flexible learning enrollment,1
+completed phases,1
+complete system capabilities,1
+current capabilities (updated),1
+progress summary,1
+production deployment status,1
+code generation architecture,1
+mobile-first design considerations,1
+routing,1
+turbo/stimulus integration,1
+controller actions,1
+workout model methods,1
+json structure for exercises_data,1
+multiple workouts,1
+state persistence & resume,1
+workout completion screen,1
+exercise completion actions,1
+workout progression interface,1
+workout preview screen,1
+workout creation flow,1
+workout model,1
+specification: session start & exercise progression (workout tracking),1
+specification: video block,1
+future ai-human partnership,1
+5. intermediate representation (ir),1
+4.4 typedoc to ir transformer,1
+4.3 typedoc wrapper,1
+centralized logging infrastructure,1
+10. example project,1
+quality success,1
+integration success,1
+implementation order,1
+future enhancement paths,1
+specification: subinterpreters for hot reloading,1
+consistent testing infrastructure,1
+8. documentation,1
+paywall authentication enhancement specification,1
+current status,1
+technical analysis,1
+current implementation issues,1
+proposed solutions,1
+phase 1: debug current implementation,1
+9. verification reports,1
+7. setup script updates,1
+4.2 extraction configuration,1
+10. integration with existing workflows,1
+4. analytics setup (validation-specialist),1
+5. go/no-go decision framework,1
+6. specialist agent coordination,1
+7. template system,1
+8. skills integration,1
+9. configuration & setup,1
+phase a (current),1
+6. configuration updates,1
+future phases,1
+1. command file,1
+2. workflow implementation,1
+3. specialist agents (7 new subagents),1
+4. skills (6 new skills),1
+5. templates (7 new templates),1
+phase 2: enhanced authentication strategy,1
+phase 3: production integration,1
+1. authentication debugging (2-3 hours),1
+flash message implementation,1
+component 3: scheduled reminders,1
+models and associations,1
+controllers and routes,1
+background jobs,1
+service worker implementation,1
+vapid keys,1
+gems to add,1
+2. enhanced login implementation (4-5 hours),1
+javascript libraries,1
+external services,1
+system tests,1
+manual testing required,1
+production setup,1
+asset generation,1
+component 2: pwa (progressive web app),1
+component 1: popover flash messages,1
+specification: notification system (pwa + flash messages + scheduled reminders),1
+external references,1
+existing atlas components,1
+related work,1
+phase 3 features,1
+phase 2 features,1
+external,1
+internal,1
+long-term metrics (month 1),1
+immediate metrics (week 1),1
+low probability issues,1
+high probability issues,1
+production validation,1
+4. integration and testing (1-2 hours),1
+3. multi-site authentication framework (2-3 hours),1
+3. ad campaign planning (validation-specialist),1
+2. landing page generation (web-developer),1
+1. market research workflow,1
+b. mongoservice patterns to reuse,1
+12.1 detailed implementation timeline,1
+12.2 critical milestones,1
+12.3 risk mitigation schedule,1
+12.4 communication plan,1
+appendix: reference to existing patterns,1
+a. documentmigrationservicebean patterns to reuse,1
+c. folderkeysservice current implementation,1
+_index.html (content layout - simplified),1
+specification: youtube recipe import,1
+upload training plan from pdf,1
+maintain existing csv upload support,1
+html wrapper integration spec,1
+current flow (broken),1
+new flow (correct),1
+12. timeline and phases,1
+11.5 external dependencies,1
+11.4 business constraints,1
+11.3 operational constraints,1
+migration control,1
+11.2 configuration requirements,1
+11.1 technical dependencies,1
+11. dependencies and constraints,1
+10.4 business success metrics,1
+10.3 operational success metrics,1
+10.2 performance success metrics,1
+10.1 migration success metrics,1
+9.4 data retention,1
+9.3 rollback testing,1
+9.2 rollback procedures,1
+9.1 rollback triggers,1
+9. rollback plan,1
+html.html (wrapper),1
+implementation steps,1
+0. product idea sharpening (new),1
+developer writing tests,1
+export timing,1
+data validation,1
+technical implementation (c# - ninjascript),1
+key components,1
+configuration settings,1
+related specifications,1
+tdd workflow support,1
+step 1: update server routes,1
+specification: human checkpoint workflow,1
+product strategist: idea sharpening,1
+market researcher: competitive intelligence,1
+web developer: landing page creation,1
+validation specialist: campaign coordination,1
+business analyst: go/no-go decision,1
+file naming requirements,1
+core logic requirements,1
+futures market schedule,1
+specification: ninjatrader session date export,1
+developer setup story,1
+specification: complete crud operations with confirmations and feedback,1
+multi-account management,1
+amazon account synchronization,1
+user authentication flow,1
+specification: game board ui layout,1
+specification: database schema design & migration,1
+specification: session filtering system,1
+next steps,1
+benefits,1
+step 4: simplify content layouts,1
+step 3: implement component:dynamic resolution,1
+step 2: create `renderwithwrapper` function,1
+database migrations,1
+specification: phase 4 - framework integration & documentation,1
+documentation structure,1
+phase 1: safari & reading list integration (1 hour),1
+conditional visibility matrix,1
+api changes,1
+client serializers,1
+endpoints,1
+administrador de sistema,1
+enhanced apple integration features,1
+phase 2: apple notes & voice integration (1 hour),1
+specification: fix audio/video recording functionality,1
+phase 3: advanced automation (1 hour),1
+automated knowledge capture,1
+enhanced workflows,1
+apple service access,1
+privacy & security,1
+compatibility validation,1
+"5. references (always visible, sub-sections conditional)",1
+4. home country (hide for uae national),1
+3. uae address (hide for non-resident),1
+2. work details (always visible),1
+1. personal information (always visible),1
+extra details tab sections,1
+details tab reorganization,1
+tab structure,1
+ui design,1
+maritalstatus enum,1
+references - home country (uae resident + non-resident only),1
+references - uae (all clients),1
+"home country (uae resident + non-resident only, not uae national)",1
+uae address (uae resident + uae national only),1
+work details (all clients),1
+personal information (all clients),1
+new fields on client model,1
+rfc 5545 compliance verification,1
+proposed changes,1
+client extra details feature specification,1
+load the package,1
+package to extract,1
+parsing options,1
+filtering,1
+source info,1
+3.3 extraction process,1
+packages/extractor-python/src/extractor.py,1
+collect all symbols,1
+1. patient profile (`patientprofile.tsx` & `patientdetail.tsx`),1
+skip private unless configured,1
+skip excluded patterns,1
+3.4 cli interface,1
+packages/extractor-python/src/cli.py,1
+4. typescript extractor,1
+4.1 overview,1
+packages/extractor-python/src/config.py,1
+3.2 extraction configuration,1
+3.1 overview,1
+3. python extractor,1
+2.2 directory structure,1
+2.1 high-level architecture,1
+2. system architecture,1
+typescript packages,1
+python packages,1
+1.3 package scope,1
+specification: ir extractor & reference ui,1
+verification plan,1
+data association logic,1
+reusing components,1
+technical implementation details,1
+3. objective dictation (`objectivecard.tsx`),1
+2. case detail header (`casedetaillayout.tsx`),1
+data model,1
+specification: schema builder & migrations,1
+readme.md content,1
+1. display card components,1
+contributing,1
+credits,1
+login page completion specification,1
+solution architecture,1
+component strategy,1
+detailed requirements,1
+2. form enhancement components,1
+phase 4: integration & polish,1
+3. auth component improvements,1
+4. assets and styling,1
+5. integration testing,1
+quality requirements,1
+phase 1: foundation components,1
+phase 2: form enhancements,1
+troubleshooting,1
+usage,1
+framework integration,1
+quick start,1
+use cases,1
+s3 fallback worker,1
+appendix: readme.md outline,1
+next steps (phase 5),1
+laravel example structure,1
+documentation writing guidelines,1
+documentation hosting,1
+laravel version compatibility,1
+documentation format,1
+framework support matrix,1
+testing guide content,1
+troubleshooting guide content,1
+laravel integration guide content,1
+phase 3: auth components & assets,1
+testing structure,1
+end user experience story,1
+feature 2: traffic flow indicators,1
+1. per-node revenue badge,1
+2. traffic flow indicators,1
+3. node health indicators,1
+4. what-if sensitivity markers,1
+5. breakeven indicator panel,1
+feature 1: per-node revenue badge,1
+feature 3: breakeven indicator panel,1
+asset dependencies,1
+feature 4: node health indicators,1
+feature 5: what-if sensitivity markers,1
+theme toggle in navigation,1
+system preference detection,1
+persistent theme preference,1
+partner configuration story,1
+specification: canvas analytics insights,1
+mood button debouncing,1
+circuit breaker countdown timer,1
+offline detection,1
+periodic health checks,1
+interrupted generation detection,1
+empty response detection,1
+toast/notification component,1
+specification: error handling & edge cases,1
+specification: core domain types,1
+architecture decisions made,1
+what was delivered,1
+enhancement opportunities,1
+maintenance,1
+future considerations,1
+medium risk,1
+low risk,1
+specification: taskflow project management dashboard,1

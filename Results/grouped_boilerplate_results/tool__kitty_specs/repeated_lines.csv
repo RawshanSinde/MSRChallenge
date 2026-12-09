@@ -1,0 +1,555 @@
+line,number_of_proposals,number_of_repositories
+mission type software dev,58,8
+id requirement threshold status,47,6
+created 2026 03 25,9,5
+id description threshold status,15,4
+created 2026 02 21,4,4
+id title constraint category priority status,16,3
+id title requirement category priority status,16,3
+id title user story priority status,15,3
+risk likelihood impact mitigation,9,3
+related 001 spec driven development engine,7,3
+created 2026 05 19,5,3
+related 007 thegent completion,4,3
+created 2026 03 22,4,3
+created 2025 12 04,3,3
+input user description add user authentication with email password,3,3
+sc 002 100 of sampled shared public urls open successfully for anonymous visitors,3,3
+as a visitor i can perform all intended public interactions without account creation or login,3,3
+the release target is a publicly accessible web experience delivered through an existing static hosting and deployment workflow,3,3
+public data record a published item intended for open review including metadata needed for listing and detail views,3,3
+1 given a visitor on key entry pages when they look for access instructions then messaging indicates that anonymous access is supported,3,3
+fr 005 system must present clear user facing guidance that public data review is available without authentication,3,3
+fr 002 system must allow anonymous users to complete all supported public interactions,3,3
+why this priority the project requires that all user facing functionality remain accessible in a fully public mode,3,3
+independent test can be tested by reviewing user facing copy and onboarding cues to confirm no required authentication path is presented,3,3
+fr 004 system must ensure that any authentication related entry point does not block access to public content,3,3
+sc 001 100 of primary user flows can be completed in an anonymous session without authentication prompts,3,3
+independent test can be fully tested by executing each documented user action in an anonymous session and confirming no authentication step is required,3,3
+2 given an anonymous visitor when they refresh or return later then they can repeat the same actions without account prerequisites,3,3
+sc 004 authentication related support questions decrease by at least 50 after release compared with the pre release baseline,3,3
+1 given a first time anonymous visitor when they open the site then they can navigate to all public data views without being asked to authenticate,3,3
+how does system handle previously cached account state in the browser public access still works even when no valid identity session exists,3,3
+what happens during traffic spikes from public visitors core public review flows remain available and responsive,3,3
+as a visitor i can clearly understand that the service is public and does not require user accounts,3,3
+what happens when a stale sign in url is visited from an old bookmark the user is redirected to an equivalent public page without blocking access,3,3
+1 given an anonymous visitor when they perform any supported public action then the action completes without authentication prompts,3,3
+why this priority the core product goal is public review of data and any sign in barrier would block that goal,3,3
+fr 006 system must preserve direct link access so anonymous users can open shared public urls successfully,3,3
+why this priority clear expectations reduce confusion and support requests related to missing or unnecessary sign in flows,3,3
+fr 003 system must not require account creation or sign in for any user facing feature in this release,3,3
+2 given an anonymous visitor reviewing data when they open any record detail page then the full public record content is visible,3,3
+public access policy a set of user facing access rules stating that no authentication is required for available features in this release,3,3
+no administrative user interface is required for this feature,3,3
+independent test can be fully tested by opening the site in a new browser session with no prior identity and confirming all primary pages and records remain available,3,3
+fr 001 system must allow anonymous users to access all published data views,3,3
+data intended for review is approved for public visibility,3,3
+as a visitor i can access and review all published data without creating an account or signing in,3,3
+sc 003 at least 95 of user validation checks confirm visitors understand they can review public data without creating an account,3,3
+feature branch 001 anonymous public access,3,3
+related 004 modules and cycles,3,3
+id 006 helioscli completion,3,3
+wp020 multi runtime specified,3,3
+repo users kooshapari codeprojects phenotype repos helioscli,3,3
+complete helioscli multi runtime ai coding cli 153 commits since 2025 01 01,3,3
+cleanup of test expect patterns,3,3
+wp001 expect cleanup shipped,3,3
+thegent integration agent orchestration,3,3
+bazel monorepo build system,3,3
+codex rs rust core,3,3
+codex cli typescript cli,3,3
+wp010 bazel optimization in_progress,3,3
+wp021 thegent integration specified,3,3
+title helioscli multi runtime agent cli completion,3,3
+created 2026 01 27,6,2
+published to phenotype github packages,4,2
+created 2026 04 01,4,2
+created 2025 12 18,3,2
+created 2025 12 03,3,2
+created 2025 12 12,3,2
+created 2026 03 20,3,2
+created 2026 04 14,3,2
+id constraint source status,3,2
+created 2026 01 28,2,2
+extract stable ports and public dtos from worktrees phenosdk main src pheno ports and related schemas into versioned contract artifacts consumable by phenotype polyglot clients,2,2
+moving adapter implementations or cli in this wave,2,2
+one downstream consumer poc e g ts or go generated client against phenotype template libs,2,2
+inventory of port modules and coupling to adapters,2,2
+published contract format chosen per surface openapi protobuf or shared json schema,2,2
+created 2026 03 29,2,2
+id description measurable threshold status,2,2
+pheno config core config from_env from_file load,2,2
+existing functionality unchanged backward compat or migration guide,2,2
+pheno ports observability logger tracer meter healthchecker alerter,2,2
+all existing phenosdk consumers updated to import from pheno core,2,2
+pheno logging console file json syslog structlog,2,2
+phenosdk depends on pheno core not vice versa,2,2
+pheno core has its own pyproject toml tests and ci entry,2,2
+phenosdk mixes 10 domains in one monolith the foundation config 100 errors 100 logging 100 observability ports 100 should be extracted as pheno core the minimal dependency that all other pheno packages depend on,2,2
+pheno ports registry registry searchableregistry observableregistry,2,2
+new package pheno core with modules config errors logging observability,2,2
+pheno errors zenmcperror hierarchy retry circuit breaker,2,2
+complete cli god package extraction,2,2
+commit refactor cli extract team domain subpackage,2,2
+complete decomposition and stabilization of thegent agent framework 1027 commits since 2025 01 01,2,2
+wp011 gitops refactor in_progress,2,2
+feature phenotype cache adapter tieredcache migration,2,2
+repo users kooshapari codeprojects phenotype repos thegent,2,2
+wp022 integration testing specified,2,2
+title thegent agent framework completion,2,2
+wp010 remaining port interfaces shipped,2,2
+commit refactor extract models domain from cli,2,2
+track remaining gitops refactor,2,2
+wp021 full decomposition specified,2,2
+feature codebase atlas generation system,2,2
+commit refactor cli extract plan domain subpackage,2,2
+wp001 wp007 domain extractions shipped,2,2
+commit refactor cli extract governance domain subpackage,2,2
+wp020 phench wave 3 specified,2,2
+fix offload uuid serde feature,2,2
+id 007 thegent completion,2,2
+type software dev bug fix,2,2
+canonical term meaning synonyms to avoid,2,2
+created 2025 12 14,2,2
+5 given a plane so issue with labels agileplus p1 backend when synced to agileplus then labels are mapped to agileplus metadata priority tags,2,2
+neo4j operational complexity mitigated by using embedded mode or simple standalone graph is optional graceful degradation,2,2
+neo4j community edition is sufficient no enterprise features required,2,2
+q nats deployment mode a standalone nats server with jetstream for persistent messaging managed by process compose decouples messaging from rust binary jetstream adds durable queuing for event replay and audit,2,2
+multi language coordination mitigated by grpc contracts between rust go python nats as language agnostic event bus,2,2
+why this priority the platform services are the foundation for every other feature sync needs nats for events audit needs the event store the dashboard needs the api and multi device sync needs the persistence layer,2,2
+syncstate per entity mapping between agileplus ids and plane so ids tracks content hashes last sync timestamp conflict history,2,2
+why this priority multi device is important for teams and individual developers with multiple machines but the core platform works on a single device first,2,2
+1 given a feature created in agileplus when the cli runs agileplus sync push then a plane so issue is created with matching title description state and labels within 5 seconds,2,2
+a developer opens http localhost port in their browser and sees a real time dashboard showing feature kanban board synced with plane so work package progress agent activity governance status and audit timeline the dashboard updates live via websocket sse as events flow through nats the developer can trigger actions from the dashboard transition states dispatch agents approve governance gates,2,2
+fr 002 system must map agileplus featurestate created specified researched planned implementing validated shipped retrospected to configurable plane so issue states,2,2
+dragonfly is preferred over valkey redis for its single binary multi threaded performance valkey as fallback if dragonfly has issues,2,2
+plane so api rate limits mitigated by existing token bucket rate limiter enhanced with queue and retry,2,2
+fr 004 system must detect conflicts when both sides modify the same entity since last sync and present resolution options to the user,2,2
+fr 005 system must sync labels bidirectionally mapping plane so labels to agileplus metadata priority tags categories,2,2
+fr 051 system must support p2p device discovery and state sync via tailscale or cloudflare warp network,2,2
+3 given an event store with 100k events when a snapshot is corrupted then the system detects the corruption and rebuilds from events automatically,2,2
+python agileplus mcp gains event store and sync tools,2,2
+the web dashboard uses htmx alpine js for interactivity served as server rendered html by the rust axum api no separate frontend build pipeline,2,2
+fr 022 system must periodically snapshot entity state for fast reads configurable interval default every 100 events or 5 minutes,2,2
+fr 031 dashboard must display a feature kanban board with real time updates via websocket sse,2,2
+servicehealth runtime status of each platform service aggregated for health reports,2,2
+1 given a feature that transitions from created to specified when the event store is queried then a statetransitioned event with from created to specified is found with a valid sha 256 hash chain,2,2
+fr 020 system must record every state mutation as an immutable event with entity id event type payload timestamp actor sha 256 hash linking to previous event,2,2
+sc 008 all state mutations are recorded in the event store with valid hash chains 100 audit coverage,2,2
+fr 001 system must support bidirectional real time sync between agileplus features wps and plane so issues sub issues,2,2
+fr 053 system must use the same conflict resolution model for device sync as for plane so sync,2,2
+2 given a plane so issue whose state changes when the webhook fires then the agileplus feature state updates to the mapped state within 3 seconds,2,2
+graph relationships neo4j feature wp ownership wp agent assignment feature feature dependencies cross project links label entity associations,2,2
+sc 010 full bdd test suite covers all user stories with 16 scenarios and 80 step definitions,2,2
+fr 015 system must use sqlite as the local first persistence layer for feature state sync state and event store,2,2
+3 given a user clicks transition to implementing on a feature card when the action is confirmed then the feature state updates in agileplus plane so and the dashboard simultaneously,2,2
+fr 010 system must orchestrate all services via process compose with dependency ordering and health checks,2,2
+created 2026 03 02,2,2
+specification by example living documentation from examples,2,2
+fr 034 dashboard must display the audit timeline for any feature with drill down to individual events,2,2
+fr 040 cli must provide agileplus sync push pull auto for bidirectional plane so sync,2,2
+interface adapters controllers presenters gateways,2,2
+independent test run process compose up from a fresh clone verify all services start health checks pass and the cli can connect run process compose down and verify clean shutdown,2,2
+fr 033 dashboard must allow users to trigger state transitions dispatch agents and approve governance gates,2,2
+what happens when two users resolve the same conflict differently on different devices last write wins with full audit trail of both resolutions user can revert,2,2
+sc 007 system operates fully offline with local first semantics sync catches up automatically on reconnection without data loss,2,2
+fr 006 system must maintain a sync state store entity id mappings content hashes timestamps persisted to sqlite,2,2
+process compose is the orchestrator no docker podman container runtime dependency,2,2
+a developer works on agileplus on their laptop commits and pushes on their desktop connected via tailscale they pull and have the identical project state features wps events audit chain for real time collaboration without git round trips devices on the same tailscale network can discover each other and sync state directly via a p2p protocol,2,2
+an operator starts the agileplus platform with a single process compose up command all services start in dependency order nats event bus dragonfly valkey cache neo4j graph minio object store the rust core service and the python mcp service health checks confirm all services are running the developer can then use agileplus cli and web dashboard backed by the full service stack,2,2
+p2p sync conflict resolution complexity mitigated by reusing the same resolution model as plane so sync crdt exploration during research phase,2,2
+4 given the user runs process compose down then all services shut down gracefully in reverse dependency order,2,2
+fr 016 system must provide health check endpoints for every service aggregated into a platform health report,2,2
+4 given a feature created via cli when auto sync is enabled then the feature appears in plane so without manual sync invocation,2,2
+ddd domain driven design bounded contexts aggregates,2,2
+2 given all services running when the user runs agileplus status then a health report shows each service s status uptime and connection state,2,2
+why this priority visual overview of the entire spec driven pipeline while cli is primary a dashboard dramatically improves observability and reduces context switching,2,2
+4 given a fresh clone of the repo on a new device when agileplus platform up runs then the full state is rebuilt from the git backed artifacts,2,2
+2 given a running platform when the user runs agileplus events feature my feature since 1h then all events for that feature in the last hour are displayed in chronological order,2,2
+fr 044 existing cli commands must emit events to nats and trigger auto sync when configured,2,2
+external services plane so account with api key and webhook capability,2,2
+independent test create a feature transition it through 5 states query the event store and verify all 5 events are present with correct ordering and hash chain integrity rebuild state from events and verify it matches the snapshot,2,2
+sc 002 platform services start from cold in under 30 seconds and pass all health checks,2,2
+what happens when a webhook arrives for a plane so issue not tracked by agileplus log and ignore optionally auto import if configured,2,2
+2 given a feature state changes via cli when the dashboard is open then the kanban board updates within 1 second without page refresh,2,2
+fr 043 cli must provide agileplus dashboard open port for web ui management,2,2
+independent test set up two devices on a tailscale network create a feature on device a verify it appears on device b within 10 seconds via p2p sync disconnect network make changes on both reconnect and verify conflict resolution,2,2
+why this priority cli is the primary interface all platform capabilities must be accessible via cli for automation scripting and agent integration,2,2
+auditentry hash chained audit log entry existing enhanced with event store backing and minio archival,2,2
+fr 023 system must validate event chain integrity on startup and on demand detect corruption offer rebuild,2,2
+fr 025 system must expose event queries by entity by time range by event type by actor,2,2
+fr 021 system must support rebuilding any entity s current state by replaying its event stream,2,2
+fr 042 cli must provide agileplus events feature x since t type y for event store queries,2,2
+q observability stack for platform services a opentelemetry extending existing agileplus telemetry crate for traces and metrics plus structured json logs no separate prometheus grafana loki infrastructure required,2,2
+event sourcing complete audit trail via events,2,2
+sc 009 platform runs on macos primary linux and wsl2 without docker dependency,2,2
+sc 004 web dashboard loads initial state in under 2 seconds and reflects real time changes within 1 second,2,2
+q security authn model for web dashboard and api a api key generated on first run stored in config localhost only by default api key required for all api calls from dashboard and cli establishes secure pattern for future remote deployments,2,2
+bdd behavior driven development gherkin scenarios,2,2
+application use cases interactors dtos,2,2
+tailscale is the primary p2p transport cloudflare warp is a fallback option evaluated during research,2,2
+devicenode representation of a device in the p2p mesh has tailscale ip last seen sync state vector,2,2
+plane so sync engine,2,2
+fr 014 system must use minio for storing artifacts specs plans evidence build outputs archived events,2,2
+what happens when neo4j is unavailable graph queries degrade gracefully core feature wp operations continue via sqlite graph rebuilds on reconnection,2,2
+fr 024 system must support event retention policies configurable ttl archive to minio retain snapshots,2,2
+electrobun desktop wrapper is a future spec not in scope here,2,2
+frontend htmx alpine js served by rust axum no build pipeline,2,2
+snapshot point in time materialized state of an entity built from event replay cached in dragonfly valkey for fast reads,2,2
+sc 001 bidirectional sync between agileplus and plane so completes within 5 seconds for single entity changes and within 30 seconds for full project sync 50 features,2,2
+adapters primary rest cli and secondary persistence cache messaging,2,2
+feature branch 003 agileplus platform completion,2,2
+api authentication uses a locally generated api key no external auth provider needed,2,2
+fr 035 dashboard must not require a separate frontend build pipeline html templates are served directly by the rust api,2,2
+nats runs as a standalone server with jetstream enabled managed by process compose not embedded not clustered,2,2
+3 given no platform running when the user runs agileplus platform up then all services start via process compose and the cli reports health status,2,2
+every state change in agileplus feature transitions wp updates governance decisions agent dispatches is recorded as an immutable event in the event store the current state of any entity can be rebuilt by replaying its events a snapshot is taken periodically for fast reads the audit trail is queryable show me every state change for feature x returns a complete hash chained history,2,2
+sc 006 git backed sync produces deterministic diff friendly serialization that survives git merge without manual conflict resolution in 95 of cases,2,2
+sc 003 event store supports 100k events per project with query response times under 100ms for time range and entity filtered queries,2,2
+input end to end completion of agileplus as a production ready local first spec driven development platform with bidirectional plane so sync platform service infrastructure event sourced persistence web dashboard and multi device sync,2,2
+why this priority plane so is the external facing project management layer without bidirectional sync agileplus is an isolated tool rather than an integration layer,2,2
+rust crates nats async nats neo4rs minio rs or rust s3 axum existing tower tokio tungstenite websocket,2,2
+domain core business logic entities value objects services events ports,2,2
+independent test create a feature in agileplus cli verify it appears in plane so update the plane issue verify agileplus reflects the change create a simultaneous edit on both sides and verify conflict resolution flow,2,2
+1 given two devices with agileplus on the same tailscale network when a feature is created on device a then it appears on device b within 10 seconds,2,2
+fr 028 system must generate an api key on first platform startup and store it in the local config directory,2,2
+fr 012 system must use dragonfly or valkey as fallback for caching frequently accessed state and rate limiting,2,2
+the existing agileplus plane crate agileplus sqlite crate and grpc infrastructure are extended rather than rewritten,2,2
+1 given a fresh agileplus checkout with process compose installed when the user runs process compose up then all services start in dependency order within 30 seconds,2,2
+independent test run each new cli command and verify output format error handling and side effects events emitted sync triggered services managed,2,2
+4 given a feature with 5 work packages when synced to plane so then each wp appears as a sub issue under the parent feature issue with correct parent child relationship,2,2
+event store growth mitigated by retention policies and minio archival,2,2
+what happens when plane so api is unreachable during sync queue events locally retry with exponential backoff surface sync lag in dashboard,2,2
+independent test start platform services create features via cli open dashboard in browser and verify all features appear in the kanban board trigger a state transition from the dashboard and verify it propagates to cli state and plane so,2,2
+1 given the platform is running when a user navigates to localhost port then the dashboard loads with current feature wp state within 2 seconds,2,2
+3 given a service crashes when process compose detects the failure then it restarts the service automatically with exponential backoff,2,2
+fr 052 system must handle offline operation with local first semantics and merge on reconnection,2,2
+q dashboard frontend framework a htmx alpine js server rendered html from rust axum minimal js tooling focused dashboard does not need spa complexity keeps bundle small and avoids separate frontend build pipeline,2,2
+fr 011 system must use nats with jetstream standalone server managed by process compose as the event bus for inter service communication real time streaming and durable message replay,2,2
+2 given 1000 events for a feature when the current state is requested then it is served from the latest snapshot within 10ms rather than replaying all events,2,2
+external tools process compose nats dragonfly or valkey neo4j minio tailscale,2,2
+sdd specification driven development executable specs,2,2
+tdd test driven development red green refactor cycle,2,2
+why this priority auditability and versioning are core to spec driven development the governance model requires provable history the existing audit chain hash linked needs to be backed by persistent storage,2,2
+go pheno cli gains platform and sync command groups,2,2
+2 given device a goes offline and both devices make changes when device a reconnects then changes are merged with conflict detection matching the plane so conflict resolution model,2,2
+3 given a feature edited in both agileplus and plane so since last sync when sync runs then the system detects the conflict presents both versions to the user and applies the chosen resolution,2,2
+3 given git backed sync is configured when the user pushes then sqlite state event log and snapshots are serialized into the git repo in a deterministic format,2,2
+fr 003 system must ingest plane so webhooks via an http endpoint to receive real time updates,2,2
+event immutable record of a state mutation has entity reference event type payload timestamp actor hash chain link stored in sqlite event store,2,2
+fr 007 system must queue sync operations when plane so is unreachable and replay on reconnection,2,2
+existing agileplus domain agileplus plane agileplus sqlite agileplus grpc agileplus api agileplus agents agileplus mcp,2,2
+fr 032 dashboard must display work package progress agent activity and governance status,2,2
+cqrs command query responsibility segregation,2,2
+fr 050 system must support git backed state sync by serializing sqlite state and events into deterministic mergeable files in the repository,2,2
+what happens when the event store grows beyond local disk capacity configurable event retention policy old events archived to minio snapshots retained,2,2
+process compose maturity mitigated by keeping service configs simple fallback to manual startup scripts,2,2
+sc 005 multi device p2p sync propagates changes within 10 seconds on a tailscale network,2,2
+a developer using agileplus creates a feature via the cli the feature automatically appears as an issue in their plane so project when a teammate moves that issue to in progress in plane so s board the agileplus feature state transitions to implementing within seconds when the developer marks a work package done in agileplus the corresponding plane sub issue updates in real time if both sides edit the same field simultaneously the system detects the conflict presents both versions and lets the user choose,2,2
+fr 030 system must serve a web dashboard on a configurable localhost port via the rust api server using htmx alpine js server rendered html,2,2
+4 given a query for all events for feature x between dates a and b when executed then results are returned in chronological order with full provenance metadata,2,2
+minio runs locally in standalone mode single node for development s3 compatible cloud for production,2,2
+workpackage scoped implementation unit under a feature has state assignee subtasks maps to plane so sub issue,2,2
+what happens when process compose is not installed cli detects absence provides installation instructions offers degraded single process mode,2,2
+enterprise rules domain entities services value objects,2,2
+1 given plane so credentials configured when the user runs agileplus sync then bidirectional sync completes and reports created updated skipped conflicted counts,2,2
+what happens when nats goes down while events are being emitted buffer events in process bounded queue replay on reconnection alert via health check,2,2
+q data volume assumptions for event store a medium scale up to 100k events and 500 features per project queryable in process without distributed store overhead sufficient for multi month multi feature lifecycles,2,2
+add anxiety driven development addressing technical debt,2,2
+plane so api v1 remains stable and webhook support is available on the user s plane so plan,2,2
+fr 041 cli must provide agileplus platform up down status logs for service management,2,2
+application use cases commands queries handlers,2,2
+the agileplus cli gains new commands for sync platform management and dashboard control commands include agileplus sync bidirectional sync agileplus platform up down status service management agileplus events event store queries agileplus dashboard open web ui existing commands agileplus feature agileplus wp are enhanced to emit events and sync automatically,2,2
+frameworks drivers database web external interfaces,2,2
+4 given 3 agents are actively implementing wps when the dashboard is viewed then agent activity current task progress logs is visible in real time,2,2
+feature central entity representing a spec driven feature has state lifecycle spec hash target branch sync mappings to plane so issue id related to workpackages auditentries events,2,2
+fr 029 all api endpoints rest and websocket must require a valid api key via header or query parameter,2,2
+fr 013 system must use neo4j for modeling relationships feature wp wp agent feature feature dependencies cross project links,2,2
+4 optional acceleration pyo3 rust zig only where profiling justifies default remains python ports with thin native adapters,2,2
+wp a3 crosswalk phenosdk packages to libs python phenotype sdk phenotype go sdk phenotype ts sdk etc,2,2
+2 per repo or per cluster backlog hexagonal boundaries ci qa gaps decomposition candidates no copy paste from third party capstone inspiration only for atoms era ideas,2,2
+canonical sdk tree phenotype repos worktrees phenosdk main clone of github com kooshapari phenosdk legacy pheno sdk remote is empty do not block on it,2,2
+wp a4 agileplus plan research for top three extraction epics,2,2
+3 pheno sdk language map hot spot modules proposed package split aligned with docs governance 23_architectural_governance md polyrepo xdd productized libs,2,2
+establish a single tracked program to inventory assess and modernize kooshapari era and codeprojects local work 2023 2026 with pheno sdk phenosdk github as the primary monolith input and phenotype libs as extraction targets,2,2
+wp a2 pheno sdk structure tokei baseline test lint smoke,2,2
+rewriting pheno sdk in one pass,2,2
+github org kooshapari 249 repos triage by last push archive status overlap with phenotype repos,2,2
+wp a1 freeze org inventory local path map,2,2
+1 inventory artifacts committed or referenced from docs reports in phenotype repos,2,2
+local codeprojects kooshapari dino archive orphans dev learning shallow health link to remote if any,2,2
+resolving github actions billing on kooshapari account,2,2
+created 2026 01 12,2,2
+created 2026 02 27,2,2
+created 2026 02 16,2,2
+created 2026 05 09,2,2
+created 2026 02 08,2,2
+x this feature contains no product specific logic pricing workflows or ui flows,14,1
+violations requiring justification none,13,1
+x all functionality is reusable across multiple downstream products,12,1
+x structured logging and metrics hooks included,10,1
+x python 3 12 baseline maintained,10,1
+x test plan includes pytest pytest django tests,10,1
+x no secrets in code env vars secret managers documented,10,1
+x secure defaults csrf secure cookies allowed_hosts maintained,10,1
+x code will be formatted with black and linted with ruff,10,1
+x graceful degradation strategy defined for failure scenarios,9,1
+x feature documentation plan included,9,1
+x adr planned if major architectural decision involved,9,1
+x integration tests planned for key flows,9,1
+x feature respects clear layering and single responsibility per django app,9,1
+x type hints will be used in core modules,9,1
+x no circular dependencies introduced,9,1
+x api responses are consistent and documented,9,1
+x extension points are stable and documented,9,1
+x authentication authorization handled through centralized mechanisms,9,1
+x no n 1 queries query optimization plan documented if applicable,9,1
+x extension guide updates identified if applicable,9,1
+x no sensitive data will be logged,9,1
+x validation occurs at boundary serializers forms,9,1
+x extension points are clearly documented if product specific behavior is needed,9,1
+x breaking changes use versioning or deprecation paths,9,1
+id requirement measurable threshold status,9,1
+x pagination implemented for unbounded responses,8,1
+x coverage targets defined,8,1
+x drf standards followed,8,1
+id requirement threshold measure status,6,1
+created 2026 06 12,5,1
+last_audit 2026 04 25,4,1
+canonical term meaning avoid,4,1
+created 2026 02 18,4,1
+scope shelf level cross repo,3,1
+created 2026 04 27,3,1
+sc 005 the same behavioral suite runs unchanged against two differently hosted openai compatible endpoints,3,1
+not an agent framework or runtime not a prompt optimizer or generator not a,3,1
+nfr 003 full static fixture suite latency 10 seconds proposed,3,1
+status draft owner alecfeeman,3,1
+id constraint rationale status,3,1
+field type required description,2,1
+created 2026 01 02,2,1
+felix admin capture f008 inbox processing agent on office2 reads,2,1
+office2 ubuntu 24 04 lts server hosts the vault inbox processor,2,1
+changing the consensus deduplication logic in src lib consensus js,2,1
+feature branch feature agent profile implementation,2,1
+qa governance claude references qa_governance md,2,1
+policy files no separate migration work was needed,2,1
+slug xdd quality date 2026 03 29 state specified,2,1
+spec_id agileplus eco 005,2,1
+plan_rationale xdd enforcement is operational no separate migration needed,2,1
+verified xdd quality gates are now operational via task quality and governance,2,1
+quality gates now enforced by,2,1
+retired 2026 05 05 spec captured a status check test infrastructure was,2,1
+ci completeness policy claude claude md,2,1
+task quality task quality full repos claude md,2,1
+test triage executed this session 2026 04 25,2,1
+user md timezone handling unknown investigate,2,1
+the design accounts for edt est transitions the fix must work correctly across dst changes,2,1
+note look for the actual string values of due dates in the requests,2,1
+keep the change minimal and focused do not refactor adjacent code,2,1
+how to verify it still works in the future,2,1
+changes committed with clear references,2,1
+date handling in the task creation pipeline,2,1
+tasker symptom verified fixed with real task creation evidence,2,1
+office2 and repo copies in sync,2,1
+design states where the fix will be applied agent files skill config etc,2,1
+kent s timezone is america new_york utc 4 during edt utc 5 during est,2,1
+5 office2 system timezone,2,1
+actor tasker creates a task at 12 15 am et 4 15 am utc,2,1
+4 cron configurations for habit agents,2,1
+find recent tasker and habits session jsonl files,2,1
+risk fix works in testing but regresses at dst transition,2,1
+expected outcome task is due april 15 not april 14 or 16 regardless of current time of day,2,1
+acceptance the vikunja task s due date matches what kent said tomorrow from 10 pm et means the next day in et,2,1
+agent date calculation unknown investigate,2,1
+if multiple bugs were found design fixes for each,2,1
+risk investigation finds only the symptom s timezone shape not the true root cause,2,1
+previous fix attempts may have patched one symptom without finding the underlying bug,2,1
+if the investigation finds multiple bugs at multiple layers document all of them,2,1
+actor kent captures schedule dentist appointment for april 15,2,1
+the fix should use timezone support available in the existing runtime python stdlib zoneinfo js intl datetimeformat with timezone option or similar no new library installs unless absolutely necessary,2,1
+what the bug was,2,1
+tasks created in vikunja by felix agents felix admin tasker and felix admin habits have incorrect due dates daily habit tasks appear already overdue when they first show up each day and tasker created tasks described as due tomorrow in an evening note land with today s date instead both symptoms suggest a utc et timezone mismatch but multiple previous fix attempts have not resolved the issue,2,1
+timedatectl on office2 system timezone,2,1
+perform a methodical investigation covering all candidate layers listed in study these files first,2,1
+referenced from relevant code config files via comment or readme link,2,1
+if the root cause is system timezone is wrong changing it needs sudo which the claude user lacks,2,1
+prefer fixes at the layer closest to the root cause e g if the bug is in the shared skill fix the skill not individual agent prompts,2,1
+study the skill s handling of due dates does it format them with timezone offset as naive date strings as utc epoch,2,1
+3 user md and agent identity files,2,1
+office2 system timezone unknown investigate,2,1
+study what date values were sent to vikunja what the responses contained,2,1
+study whether it specifies kent s timezone and whether agents are instructed to use it,2,1
+expected outcome habit tasks are due today not yesterday they appear in the today view not the overdue view,2,1
+at least one late evening edge case tested,2,1
+risk the fix lands correctly but one of the agents still produces bad dates due to prompt level date reasoning,2,1
+avoid jumping to fixes until the diagnosis is solid the issue reopening note is a clear signal that earlier confident fixes missed the mark a slower more evidence driven investigation is the goal,2,1
+how the fix addresses it,2,1
+fix applied at the confirmed layer,2,1
+include the edt est transition behavior explicitly so it s not a surprise later,2,1
+mitigation fr 004 verification uses real end to end agent runs not just code paths,2,1
+vikunja_api skill the openclaw skill that formats and sends api calls to vikunja,2,1
+find habits morning checkin and habits weekly report cron entries via openclaw cron list,2,1
+fixing vikunja itself the fix is in how we use vikunja not in vikunja,2,1
+update agent files on office2 and repo copies keep them in sync,2,1
+note where the skill lives on office2 and whether its source is in the repo,2,1
+study what was tried why it was believed to fix the issue what may have been missed,2,1
+find git history referencing 112 timezone date or tz,2,1
+acceptance the resulting task is due the correct et date,2,1
+vikunja api call shape unknown investigate,2,1
+the document is authoritative future date handling work should reference it,2,1
+date handling correctly honors kent s timezone america new_york,2,1
+refactoring unrelated date or time handling in the codebase,2,1
+do not apply the fix to files that aren t part of the root cause,2,1
+flow felix admin capture processes the inbox note delegates to felix admin tasker tasker proposes a vikunja task with due date kent sees the task in vikunja,2,1
+evening captured tomorrow tasks land with today s date,2,1
+the document should live where future contributors will find it when working on date handling task creation or timezone issues,2,1
+create or update a durable document not just a commit message explaining,2,1
+what it must do,2,1
+verification must use real agent runs not simulated or stubbed calls,2,1
+daily habit tasks due today not yesterday,2,1
+mitigation c 003 forces us to stop and escalate prefer fixes that don t require sudo,2,1
+a fix that uses a hardcoded utc offset will silently break in november,2,1
+risk fix requires sudo or system level changes we can t apply,2,1
+daily habit tasks appear in vikunja already overdue when they first show,2,1
+verify the tasker symptom create an inbox note with a due tomorrow instruction in the evening et process via felix admin capture felix admin tasker confirm the resulting vikunja task has tomorrow s et date,2,1
+root cause the specific location and logic that produces the wrong date,2,1
+why previous fix attempts didn t work,2,1
+the design considers whether the fix should live in the agent standing orders the shared vikunja_api skill environment configuration or multiple places,2,1
+capture concrete evidence at each layer actual command outputs actual session log content actual file contents not assumptions,2,1
+cron schedule interpretation unknown investigate,2,1
+root cause documented with evidence,2,1
+timezone context the timezone in which date calculations should be done kent s america new_york,2,1
+fix is applied at the confirmed root cause layer,2,1
+building a general purpose time library this is a targeted bug fix,2,1
+do not propose or apply a fix until the root cause is confirmed with evidence,2,1
+both symptoms tasker evening tomorrow and habits morning overdue verified resolved,2,1
+make the fix testable by hand i e triggering an agent run should produce the correct behavior,2,1
+root cause document exists and is discoverable,2,1
+no regression for explicit date references,2,1
+6 recent session logs for task creation,2,1
+this mission treats diagnosis as a first class deliverable produce a written root cause analysis with evidence before proposing or applying any fix the goal is to stop the cycle of plausible but incomplete fixes and ground the next attempt in a confirmed understanding of what is actually happening,2,1
+what the actual root cause is,2,1
+office2 is running ubuntu 24 04 lts and its system timezone may or may not be set to america new_york,2,1
+compare with user md and agents md to see what the agents think the date should be,2,1
+actor hypothetical edt ends in early november,2,1
+implement the fix at the layer s identified in fr 002,2,1
+fix design is documented with rationale,2,1
+verify the habits symptom trigger the habits morning check in cron confirm the tasks created updated have today s et date not yesterday s,2,1
+expected outcome the task s due date is the next et calendar date not tonight s utc date,2,1
+identify the exact layer where the wrong date gets introduced,2,1
+future regression prevention is explicit what to check for what to avoid,2,1
+flow tasker parses the explicit date and creates a vikunja task due april 15,2,1
+acceptance kent opens vikunja and sees today s habit tasks as due today,2,1
+find data services openclaw tasker agent agents md and tools md on office2,2,1
+find data services openclaw habits agent agents md and tools md on office2,2,1
+mitigation nfr 002 explicitly requires iana timezone handling verification should include at least one dst aware test can be synthetic if real dst is not imminent,2,1
+flow the day before dst ends and the day after the agent creates habit tasks,2,1
+find the vikunja_api skill used by agents for task creation openclaw skills info vikunja_api on office2,2,1
+actor habits morning checkin cron fires at 7 05 am et,2,1
+if the fix is in the vikunja_api skill update the skill on office2 and commit the source in the repo if it lives there,2,1
+7 previous fix attempts,2,1
+tomorrow in evening et next et calendar date,2,1
+all 5 candidate layers from the investigation path checked and results documented,2,1
+document the root cause in a diagnosis artifact with quoted evidence,2,1
+diagnosis artifact exists with the bug location file line function the wrong value observed the correct value expected and why the error happens,2,1
+no documented understanding of the date calculation path for future reference,2,1
+habits symptom verified fixed with real task creation evidence,2,1
+the fix must address the confirmed root cause not adjacent symptoms,2,1
+read session logs for a recent task creation what value was sent,2,1
+the claude user on office2 does not have sudo if the fix requires sudo e g changing system timezone the investigation must stop and report this to kent for manual execution the fix should prefer user space changes,2,1
+both affected agents tasker and habits may have independent date calculation bugs or they may share a common helper skill that has the bug in one place the investigation determines which,2,1
+durable documentation prevents future regression,2,1
+study the schedule timezone when they fire and what the scheduled run prompt contains,2,1
+trace a specific task creation from end to end what date value the agent believed was today or tomorrow what value it passed to the vikunja_api skill what the skill sent to vikunja what vikunja stored what kent sees in the ui,2,1
+changing kent s timezone or adding multi timezone support,2,1
+actor kent captures a voice note at 10 pm et i need to return the rental car tomorrow,2,1
+due date the date a vikunja task is marked as due,2,1
+the fix must not break task creation for explicit date references e g due april 15 or due 2026 04 15 these already work correctly and the fix must not change their behavior,2,1
+fix targets the root cause identified in fr 001,2,1
+mitigation require an end to end trace with actual values at each layer not inferred behavior,2,1
+agent date calculation the code or prompt logic that determines today or tomorrow for task creation,2,1
+previous fix attempts likely addressed one layer while missing another the investigation must cover all candidate layers before declaring a fix,2,1
+symptom tasks overdue by random hours on creation,2,1
+find user md in each agent workspace on office2,2,1
+1 agent standing orders and tools,2,1
+the fix must work correctly across edt est transitions a naive utc 4 offset will break in november using an iana timezone name america new_york handles dst automatically,2,1
+at least one real end to end trace included as evidence real task real values real logs,2,1
+if the fix involves hardcoding a timezone document why and where it gets updated if kent ever moves,2,1
+expected outcome tomorrow is calculated relative to et so the due date is the next et calendar date not 2 days out from utc,2,1
+root cause is documented with evidence not assumed,2,1
+the fix may live in multiple places agent standing orders vikunja_api skill system config scope is not limited to a single file,2,1
+if one symptom is fixed but the other persists that s a partial fix document and continue investigating,2,1
+commit changes with a clear message referencing 112,2,1
+vikunja stores due dates in some canonical form likely utc or iso 8601 with offset the mismatch is almost certainly in how the agent formats the due date before sending not in how vikunja stores it,2,1
+verify the fix holds across timezone edge cases late evening creation e g 11 30 pm et midnight boundary early morning e g 1 am et,2,1
+feature 025 vikunja date timezone bug,2,1
+fix applied to the confirmed root cause location s,2,1
+root cause unknown despite multiple previous fix attempts,2,1
+verification results recorded in the artifact,2,1
+do not accept probably the timezone as a root cause specify which calculation in which file gives which wrong value,2,1
+based on the diagnosis from fr 001 design a fix at the correct layer,2,1
+the verification step is a gate the mission is not complete until both symptoms are confirmed resolved,2,1
+fix handles edt est transitions correctly,2,1
+source github issue 112 reopened 2026 04 10,2,1
+check timedatectl and etc timezone on office2,2,1
+expected outcome both days tasks are due the correct et calendar date regardless of dst state,2,1
+avoid fragile magic number offsets use proper timezone libraries or iso 8601 with offset where possible,2,1
+future contributors can find the root cause explanation without re investigating,2,1
+flow the task is described as due tomorrow agent calculates and creates the vikunja task,2,1
+acceptance iana timezone america new_york is used not a fixed utc 4 offset,2,1
+office2 is a live production system any changes to agent files skills or system configuration must follow change control protocols agent config is tier 3 standard system timezone change would be tier 0 or 1 requires care prefer fixes that don t require system level changes if possible,2,1
+investigation should start with the cheapest checks first,2,1
+check the claude user s environment is tz set what does date return,2,1
+both symptoms verified resolved,2,1
+acceptance nfr 001 holds explicit dates are unaffected by the fix,2,1
+if previous fix attempts are identified in git history explained why they did not fully resolve the issue,2,1
+repo copies scripts openclaw agents felix admin tasker and felix admin habits,2,1
+record the verification evidence task ids observed dates in the diagnosis fix artifact,2,1
+2 vikunja api skill,2,1
+flow felix admin habits updates creates daily habit tasks in vikunja sends check in message to kent kent opens vikunja today view,2,1
+adding timezone support to agents that don t currently create dated content,2,1
+even with correct system timezone an agent that computes today via llm reasoning over a utc clock can still get it wrong,2,1
+study how these agents calculate dates what they send to vikunja whether user md timezone is referenced,2,1
+document as you investigate the diagnosis artifact should be written during the investigation not reconstructed afterward this makes the root cause visible even if the fix is later revised,2,1
+design addresses dst transitions,2,1
+created 2026 02 09,2,1
+created 2026 07 03,2,1
+repo language action rationale,2,1
+related 012 github portfolio triage,2,1
+related 019 private repo catalog,2,1
+id requirement status notes,2,1
+created 2025 12 13,2,1
+created 2026 04 17,2,1
+created 2026 05 05,2,1
+discovery conducted with project leadership,2,1
+related 018 template repo cleanup,2,1
+related 021 polyrepo ecosystem stabilization,2,1
+id requirement threshold measure,2,1
+nfr 005 model access is bring your own via any openai compatible endpoint credentials from the environment only no provider sdks no credentials in the repo proposed,2,1
+canonical term definition avoid,2,1
+created 2026 04 02,2,1
+c 004 no new third party dependencies locked,2,1
+given a defect surfaces post deploy,2,1
+generated 2026 05 23,2,1
+created 2025 01 24,2,1
+created 2026 01 03,2,1
+production aware calculations and progress tracking f079,2,1
+created 2026 02 12,2,1
+created 2026 04 26,2,1
+created 2026 02 04,2,1
+production recording ui feature 014,2,1
+created 2025 12 09,2,1
+created 2026 04 25,2,1
+risk tier tier 3 logic workflow standard,2,1
+generated 2026 05 22,2,1
+guardrail reference priivacy ai spec kitty 393 https github com priivacy ai spec kitty issues 393 bulk edit occurrence classification pattern landed,2,1
+when they run the full pytest suite,2,1
+parent epic priivacy ai spec kitty 461 https github com priivacy ai spec kitty issues 461 charter as synthesis doctrine reference graph,2,1
+for plan phase sizing paths are relative to repo root,2,1
+risk tier 3 logic workflow standard,2,1
+id outcome measurable technology agnostic,2,1
+created 2026 06 24,2,1
+differently hosted openai compatible endpoint with only endpoint,2,1
+configuration changed then the harness runs identically with no code,2,1
+depends on muster v1 core specadapter pipeline canonical json,2,1
+id criterion measurable technology agnostic verification,2,1

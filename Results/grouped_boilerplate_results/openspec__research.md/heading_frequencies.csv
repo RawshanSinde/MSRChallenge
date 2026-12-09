@@ -1,0 +1,963 @@
+heading,number_of_proposals
+rationale,23
+decision,22
+alternatives considered,21
+summary,10
+alternatives considered:,6
+performance considerations,6
+overview,5
+rationale:,5
+relevant files,5
+references,5
+findings,5
+open gaps,4
+areas investigated,4
+file map,4
+data model,4
+implicit contracts and conventions,4
+unknowns,4
+testing strategy,3
+dependencies,3
+open questions,3
+risks & mitigations,3
+implementation strategy,3
+executive summary,3
+open questions for the planner,3
+key finding,3
+endif,3
+public api surface,3
+next steps,3
+sources,3
+integration points,3
+open questions the spec must settle,2
+dependencies analysis,2
+8. testing strategy,2
+research summary,2
+decisions,2
+{document type}: {filename},2
+test and capstone groundwork,2
+not-to-inherit ledger (from the f858c19^ archaeology),2
+cons,2
+u-6: which duplicated generated logic/literals should be hoisted into the shared runtime to maximize tree-shaking and bundle efficiency?,2
+u-5: how do we prevent stale preserved runtime modules from drifting from newly generated api modules?,2
+u-4: how much test and fixture surface assumes exception-driven flow today?,2
+u-3: can runtime emission be skipped when a runtime module already exists (incremental composition)?,2
+u-2: what existing generated code should move into a shared runtime module to unify single/split behavior?,2
+pros,2
+"u-1: where do generated api methods currently throw, and what must be translated into `apierror`?",2
+contexto,2
+implementation readiness,2
+dependencies confirmed,2
+"live cli verification (built-in opener table, this machine)",2
+else,2
+if defined(win32) || defined(win64),2
+technical decisions,2
+u-5: how should we expose multiple declared media types without awkward method names?,2
+u-4: should generated methods set `accept`/`content-type` from openapi declarations?,2
+u-3: can sury serialize form-urlencoded or multipart directly?,2
+u-2: can we support non-json request/response transport with existing runtime dependencies?,2
+windows runtime evidence,2
+what it is,2
+verdict,2
+constraints and invariants,2
+risks and unknowns,2
+personal worksets research (7.1),2
+u-1: where should media-type decisions live so renderers stay deterministic?,2
+constitutional compliance,2
+open questions resolved,2
+error handling,2
+technology research findings,2
+error handling strategy,2
+performance goals,2
+architecture insights,2
+summary of decisions,2
+integration tests,2
+technology decisions,2
+5.2 pi-dashboard reuse surface (verified),1
+5.1 pi hook/event surface (verified),1
+7. testing strategy,1
+6. comparison summary (matrix),1
+7. typescript runtime + sqlite/fts5 binding (environment-verified),1
+8. limbo / turso database evaluation (deferred backend),1
+8.2 the new turso fts engine (what it is),1
+[async_trait],1
+design verdict,1
+8b. pluggable external doc sources (filesystem / npm / git / https),1
+prior art / precedent (this repo + pi),1
+pimalaya ecosystem (late 2025 / 2026),1
+8c. retrieval-quality techniques (reliability of search),1
+6. crate creation,1
+what dox is,1
+current system (measured 2026-06-23),1
+decision matrix,1
+9. local-source references (this repo / install),1
+formance ledger research: chart of accounts for fractional mortgage ownership,1
+1. formance source-destination accounting model,1
+current mailbrus architecture,1
+jmap options for rust,1
+mbsync vs pimalaya vs embedded: comparison,1
+1.4 verdict,1
+weave side,1
+lunar side / community launcher side,1
+config file (no secrets),1
+final technical conclusion,1
+rejected,1
+accepted,1
+practical implementation notes,1
+remaining uncertainty,1
+0. question being answered,1
+1. lexical (fts5/bm25) vs vector vs hybrid,1
+1.1 core fts5 references,1
+2. structural (heading) chunking,1
+1.2 how it differs from traditional accounting,1
+2.1 prior art,1
+"2.2 empirical validation (this repo, 2026-06-23)",1
+2.3 edge-case rules (the parts naive splitters get wrong),1
+2.4 verdict,1
+"2.5 prototype benchmark (this repo, 2026-06-23)",1
+3. incremental indexing (track markdown changes),1
+3.2 fts5 sync mechanics,1
+3.3 verdict,1
+multi-account settings architecture,1
+4. knowledge-graph layer,1
+4.4 verdict,1
+1.1 core principles,1
+5. layer assignment,1
+1.3 account structure and naming conventions,1
+2. fractional ownership with source-destination model,1
+pdf processing library decision,1
+4.4 cash deposit and clearing,1
+research: pdf text extraction module,1
+expected outcomes,1
+4.5 interest distribution (proportional to ownership),1
+5. integration with existing codebase,1
+5.1 current state (what already works),1
+5.2 required extensions,1
+5.3 backward compatibility,1
+6. regulatory and compliance considerations,1
+6.1 audit trail requirements,1
+6.2 balance verification,1
+6.3 investor reporting,1
+7. performance and scalability,1
+implementation details,1
+7.1 query patterns,1
+technical approach summary,1
+7.2 asset namespace scaling,1
+research: parallelize mrmr algorithm with rayon,1
+7.3 transaction volume,1
+8.1 unit tests (numscript validation),1
+8.2 integration tests (ledger api),1
+8.3 e2e tests (full deal lifecycle),1
+4.3 ownership transfer (deal completion),1
+4.2 mortgage ownership minting,1
+progress tracking patterns,1
+3.2 ledger architecture,1
+2.1 current implementation (existing codebase),1
+local evidence collected,1
+4. domain types available,1
+2.2 why this model works,1
+3. existing event bus pattern (persistent-entity),1
+2. entitytriple type,1
+1. event emission in core-006,1
+3. complete chart of accounts,1
+research: core-007 reactive scheduler & deterministic projection engine,1
+3.1 design principles,1
+3.3 account categories and structure,1
+streaming architecture,1
+a. share ownership accounts (marketplace ledger),1
+b. investor cash accounts (marketplace ledger),1
+c. fairlend operating accounts (marketplace ledger),1
+d. mortgage income and payment accounts (operational ledger `flpilot`),1
+cli interface best practices,1
+e. external world accounts (special accounts),1
+3.4 asset types registry,1
+3.5 complete chart summary,1
+4. implementation patterns,1
+4.1 investor account provisioning,1
+external source findings,1
+current behavior,1
+~/.config/mailbrus/config.toml,1
+option a: automated migration tool,1
+structural gaps,1
+metadata gaps,1
+infrastructure gaps,1
+technology evaluation,1
+xml vs json vs yaml for structure,1
+validation approach options,1
+primary sources,1
+option a: external validation tool,1
+option b: integrated mcp tools (chosen),1
+migration strategy options,1
+option b: template-first manual migration (chosen),1
+5. constraints prevent ambiguity,1
+quality scoring approach,1
+validation rules research,1
+existing pattern: spec validator,1
+proposed validation rules,1
+research-backed template,1
+synthesized from anthropic documentation,1
+8. to verify in-product,1
+7. sandbox / full disk access implications,1
+skill name,1
+reference content,1
+gap analysis,1
+4. edge cases must be explicit,1
+recommendations,1
+example current format,1
+5. dependency resolution via generated metadata,1
+6. version resolution strategy,1
+7. crate architecture and dependency direction,1
+3. interceptor chain pattern,1
+summary of key decisions,1
+research: skill system refactoring,1
+2. proc-macro design for attribute-based descriptors,1
+research question,1
+current system analysis,1
+architecture,1
+go code patterns,1
+3. examples should use input/output pairs,1
+bootstrap pattern,1
+concurrency,1
+skill inventory,1
+research guide analysis,1
+1. registry type-erased service storage,1
+source,1
+key findings,1
+research: service sdk,1
+1. xml tags show 15-20% performance improvement,1
+2. role assignment is most powerful,1
+key insights,1
+5. why modern macos makes this hard,1
+suggested chain grouping (planner decides),1
+research digest: harness-server-skeleton,1
+pdf_extractor,1
+image_processor,1
+audio_processor,1
+required dependencies,1
+development dependencies,1
+overhead analysis,1
+open questions & future considerations,1
+"sync state (sqlite, not notmuch)",1
+resolved in clarifications (2025-10-02),1
+deferred to implementation phase,1
+1. goal and scope,1
+9. testing strategy,1
+2. task inventory with file/layer tags,1
+5. spec surface,1
+`generation-contract` (6 requirements),1
+`generation-server` (7 + ci requirement),1
+6. existing surfaces depended on,1
+7. drift / overlap / independence,1
+por que usar o automq?,1
+motivos principais:,1
+4. servicecontext propagation,1
+credential storage,1
+10. module integration points,1
+delegate to new api,1
+4. per-item implementer notes,1
+2. cli progress bar library (alive-progress),1
+3. location reference table,1
+2. the 5-tier safety model,1
+immediate actions,1
+template creation,1
+migration approach,1
+success metrics,1
+phase 0: research & technical decisions,1
+research areas,1
+"1. what ""system data"" actually is",1
+1. python async patterns for progress tracking,1
+3. hierarchical progress representation,1
+in pdf_extractor/progress.py,1
+constraints,1
+research findings for implement data cleaner and update feature selector for option<f64>,1
+recommended path: pimalaya (imap) + jmap-client (jmap),1
+9.1 implementation priorities,1
+4. dynamic total updates,1
+5. indeterminate progress handling,1
+6. exception safety in callbacks,1
+7. performance optimization (update throttling),1
+full data flow,1
+8. backward compatibility strategy,1
+9. next steps,1
+research findings: replace rng,1
+9.2 questions to resolve,1
+why the registry seam ships in phase 1,1
+5. the one core touch,1
+6. references,1
+research: metadata dictionary for result models,1
+research questions,1
+1. iso 8601 timestamp formatting,1
+"example: ""2025-10-25t14:30:00+00:00""",1
+2. exif data extraction from images,1
+convert numeric tags to human-readable names,1
+3. metadata schema design,1
+type-specific fields,1
+"pdf: page_count, file_size, creation_date",1
+"image: exif, dimensions, camera_info",1
+"audio: duration, sample_rate, language_confidence",1
+4. cli flag implementation,1
+5. metadata preservation across output formats,1
+result,1
+metadata,1
+6. handling missing/unavailable metadata,1
+7. configuration metadata (explicit vs effective),1
+8. pdf metadata extraction,1
+file size,1
+page count,1
+creation date from pdf metadata,1
+parse pdf date format (d:yyyymmddhhmmss),1
+convert to iso 8601,1
+4. decision log (with rationale),1
+example automations (from docs),1
+10. conclusion,1
+action + reporting,1
+4. usage metering,1
+5. `server/src/openrouter.ts`,1
+6. contract terminal-event rule / governing specs,1
+7. existing tests,1
+8. other pipeline/sse consumers,1
+research: media-type-method-variants,1
+method naming examples (illustrative),1
+u-6: unknown media handling mode and naming refinement (post-research),1
+subagent toolsets,1
+stage choreography mechanics,1
+context-firewall / executor model,1
+lint surface,1
+copilot sync mapping,1
+readme executor/delegation description,1
+phase 0 research: markitdown bridge contracts,1
+routing precedence and ambiguity,1
+error taxonomy and wrapping boundaries,1
+optional dependency and test isolation strategy,1
+metadata behavior for markitdown route,1
+scope guardrail: deferred formatter unification,1
+research: sury-openapi-no-throw-result,1
+1. how codex automations work,1
+automation shapes,1
+triggers,1
+execution,1
+9. audio metadata extraction,1
+research: core-006 persistent entity runtime implementation,1
+research items,1
+8. existing code integration strategy,1
+"2. task description (summarize text, generate tags)",1
+"3. constraints (minimum 3 tags, english output, smart length)",1
+4. format specification (json structure),1
+5. content to summarize,1
+2. text chunking strategy for large documents,1
+for hierarchical summarization:,1
+1. summarize each chunk independently,1
+2. combine chunk summaries,1
+"3. if combined summaries > 10k words, recursively summarize",1
+4. generate final tags from final summary,1
+3. language detection approach,1
+include in prompt:,1
+"""the input text may be in any language. detect the language and provide",1
+"your summary and tags in english regardless of the input language.""",1
+4. output format design,1
+5. error handling strategy,1
+6. integration with existing llm client module,1
+import from llm_client,1
+wrapper for summarization-specific logic,1
+7. cli interface design,1
+direct text,1
+from file,1
+pipe from another module,1
+output to file,1
+next phase,1
+"1. role definition (""you are a text summarization expert"")",1
+prompt structure:,1
+1. llm prompt engineering for summarization,1
+title placement research,1
+research documentation: essential diagram improvements,1
+technical accuracy research,1
+chrome remote desktop protocol,1
+graphviz edge label positioning research,1
+key limitations discovered,1
+available workarounds,1
+diagrams library icon availability research,1
+aws icons available,1
+on-premises icons available,1
+custom icons support,1
+icon availability summary,1
+graphviz labelloc attribute,1
+research topics,1
+python diagrams library integration,1
+implementation,1
+... other attributes,1
+...,1
+diagram components,1
+font size selection research,1
+current sizes (before improvement),1
+proposed sizes,1
+summary of research findings,1
+outstanding investigations,1
+research: text summarizer module,1
+3. `server/src/routes/generate.ts`,1
+2. `server/src/pipeline.ts`,1
+1. `server/src/sse.ts`,1
+4. activation lock lifecycle (fr-004),1
+implementation patterns,1
+streaming architecture extension,1
+position-aware text insertion,1
+memory-aware batch processing,1
+configuration validation,1
+existing dependencies (reused),1
+no new dependencies required,1
+bottlenecks identified,1
+optimization strategies,1
+250-line rule,1
+composition-first,1
+minimal dependencies,1
+research for mrmr feature selection,1
+algorithm variant,1
+core calculations,1
+data handling,1
+research analysis: logical deletion duplicates validation,1
+soft-delete pattern analysis,1
+architecture overview,1
+error handling pattern,1
+key fields for validation,1
+notes,1
+research findings: activation ordering model validation,1
+1. single-flight activation (fr-001),1
+2. recovery before processing (fr-002 / fr-006),1
+error hierarchy integration,1
+configuration extension pattern,1
+resource management requirements,1
+decision 1: struct over trait,1
+research dossier: pr-merge-policy,1
+1. merge orchestrator (current behavior),1
+2. webhook routing and debounce,1
+4. merge_pull_request tool,1
+5. approval flow machinery (the pattern to mirror),1
+6. tests and ci,1
+7. multi-repo coupling,1
+8. prior art / collisions,1
+9. constraints (design must not violate),1
+open items for plan stage,1
+research: execution envelope design decisions,1
+decision 2: payload as generic parameter,1
+image position context preservation,1
+decision 3: context construction ownership,1
+decision 4: crate ownership,1
+decision 5: serialization strategy,1
+research: enhanced pdf extraction with image description,1
+decision summary,1
+pdf image extraction approach,1
+module integration pattern,1
+medium risk,1
+performance architecture,1
+backward compatibility approach,1
+technical findings,1
+3. mailbox before recovery (fr-003),1
+5. fifo ordering (fr-005),1
+research digest: wire request-cancellation through the generation server (srv-1),1
+6. panic recovery (fr-007),1
+rq5: audit logging - trigger-based vs application-level?,1
+rq6: disciplinary actions - timeline vs table view?,1
+rq7: flight request workflow - manual vs auto-approval?,1
+rq8: pilot registration - email verification required?,1
+technology stack research,1
+next.js 15 + react 19 patterns,1
+supabase real-time patterns,1
+form validation with zod,1
+best practices identified,1
+1. service layer architecture (mandatory),1
+2. row level security (rls) for all tables,1
+3. optimistic ui updates,1
+4. pagination for large lists,1
+5. error handling standards,1
+external resources consulted,1
+official documentation,1
+community best practices,1
+design decisions summary,1
+risk 1: real-time subscriptions scale,1
+risk 2: audit log table growth,1
+risk 3: drag-drop performance,1
+risk 4: feedback spam,1
+open questions (to address in data-model.md),1
+research: mrmr feature score,1
+key decisions,1
+rq4: feedback community - nested comments vs flat thread?,1
+rq3: task management - kanban library vs custom implementation?,1
+rq2: real-time notifications - supabase realtime vs polling?,1
+7. dedup persistence between restarts,1
+7. passivation consistency (fr-008),1
+8. activation retry (fr-009),1
+9. registry visibility semantics,1
+10. mutex scope & lifetime,1
+no needs clarification remaining,1
+1. tag source strategy,1
+2. ordering within tag,1
+3. failure model: transient retry policy,1
+4. handler contract,1
+5. backend contract strictness,1
+6. concurrency model boundaries,1
+8. rebuild semantics,1
+rq1: pilot authentication - separate vs shared login?,1
+9. eventstreamelement ownership,1
+10. readsidestore vs eventstore separation,1
+11. cloudevents integration pattern,1
+12. polling runtime ownership,1
+13. commit boundary semantics,1
+14. failure semantics,1
+15. runtime state machine,1
+16. progressreporter observability pattern,1
+research: missing core features,1
+purpose,1
+research questions answered,1
+mitigation strategies,1
+u-7: are performance budgets (codegen and fixture suite) realistic with real `rescript` compiler execution?,1
+low risk,1
+6. rendering constraints,1
+1. convex patterns for state management & audit trails,1
+1.1 transaction atomicity,1
+1.2 internal functions for security,1
+1.3 cron jobs for event emission,1
+1.4 index design for audit events,1
+2. formance ledger integration patterns,1
+2.1 account naming conventions,1
+2.2 numscript for ownership transfer,1
+2.3 transaction idempotency,1
+3. security & audit trail best practices,1
+3.1 owasp logging requirements,1
+3.2 financial audit trail immutability,1
+3.3 maker-checker pattern,1
+4. existing codebase integration patterns,1
+4.1 state machine extension,1
+4.2 alert creation pattern,1
+4.3 authorization pattern,1
+5. recommended implementation sequence,1
+6. code examples for key operations,1
+6.1 create pending transfer,1
+6.2 emit audit event,1
+1. corpus demand,1
+2. current sdk surface & conventions,1
+3. style gallery fixture & seeding,1
+4. data path for charts,1
+research: ownership transfer workflow implementation guide,1
+integration strategy,1
+atomic fix validation,1
+golangci-lint integration surface,1
+"out-of-scope (identidad, manual, per-project, no auto)",1
+risks + mitigations,1
+risk 2: errores de fingerprint (falsos positivos),1
+risk 3: grafo pesado para proyectos grandes,1
+risk 4: calidad de rationale nodes,1
+acceptance criteria,1
+out of scope (general),1
+acceptance meta-criteria,1
+integrate-perfcheck-golangci research,1
+objectives,1
+current state snapshot,1
+go/analysis adapter expectations,1
+quality rule conflicts,1
+packaging strategy for perfcheck,1
+golangci-lint code touch points,1
+configuration contract,1
+compatibility matrix (initial proposal),1
+testing & validation expectations,1
+release & support notes,1
+research: test cleanup and quality assurance,1
+test framework analysis,1
+quality check tool analysis,1
+coverage requirements,1
+flaky test management,1
+5. spec home,1
+7. sdk reference doc,1
+risk assessment,1
+8. testing conventions,1
+research: linux-era views com shims,1
+current platform policy,1
+viewinputmanager,1
+ifdef enable_tsf,1
+active interface evidence,1
+managedvwwindow,1
+build and manifest evidence,1
+dependency diagrams,1
+windows active path,1
+dormant non-windows path,1
+reg-free packaging today,1
+external docs consulted,1
+conclusion,1
+precondition check (glob-based),1
+commit step (mandatory),1
+next-stage handoff (mandatory),1
+backlog atomicity,1
+public api surface (command invocations),1
+research: shedlock vs skip locked,1
+shedlock,1
+skip locked,1
+quando usar cada um,1
+podem ser usados juntos?,1
+research: markdown output format support,1
+research tasks completed,1
+research for hkt integration for uncertain and maybeuncertain types,1
+research findings,1
+technical context decisions,1
+error handling approach,1
+9. manifest/capability angle,1
+decision 1: multi-tenancy optionality,1
+decision 2: runtime-neutral domain traits,1
+decision 3: two initial backends (inmemory + postgresql),1
+decision 4: serialization framework,1
+decision 5: correlation id per-event propagation,1
+decision 6: migration infrastructure,1
+research: image vlm text description module,1
+mlx-vlm library integration,1
+image processing pipeline,1
+memory management strategy,1
+model loading pattern,1
+research for maybeuncertain<t>,1
+progress tracking integration,1
+modular component design,1
+integration requirements,1
+1. threat model for rendering untrusted email,1
+2. html sanitization,1
+3. remote content & tracking protection,1
+5. tauri specifics,1
+6. text/plain rendering,1
+7. rust crate survey (backend pipeline),1
+8. architecture summary (defense in depth),1
+9. sources,1
+"in-scope (derivado, auto, per-project)",1
+scope,1
+distribution model (a + b + d),1
+drift detection (no conflict resolution),1
+lightning-whisper-mlx integration,1
+audio validation,1
+progress handling,1
+multilingual support,1
+auto-detect,1
+with hint,1
+memory management,1
+processing speed,1
+contract tests,1
+research: real vlm integration,1
+vlm model selection and configuration,1
+integration strategy with existing implementation,1
+model loading and memory management,1
+error handling and validation,1
+performance and timeout management,1
+model registry and validation,1
+enhanced component design,1
+"research digest: sdk-design-system (condensed from three researcher passes, 2026-07-02)",1
+sdk surface (src/sdk/),1
+sdk injection / what a new export costs,1
+launcher shell (src/host/launcher/),1
+fixtures & build registration,1
+constraints (decision-cited),1
+openspec mechanics,1
+research: backend configuration store,1
+technical implementation details,1
+cli pattern (following image_processor),1
+exception hierarchy,1
+research for causal discovery dsl,1
+library documentation format,1
+testing strategy for `deep_causality_rand`,1
+structured logging,1
+research: cabal-dep-graph,1
+u-1: can cabal-syntax parse from bytestring (no filesystem)?,1
+u-2: how to extract per-component dependencies and module counts?,1
+u-3: git plumbing for listing/reading files at arbitrary revisions,1
+u-4: git date-based revision syntax,1
+u-5: graph library choice,1
+u-6: snapshot testing library for hspec,1
+u-7: git interface library,1
+identified research tasks:,1
+api pattern (following image_processor),1
+technical context clarification:,1
+project conventions and best practices:,1
+findings:,1
+decisions:,1
+research: audio-to-text transcription module,1
+core library: lightning-whisper-mlx,1
+supported models,1
+quantization options,1
+audio format support,1
+architecture patterns,1
+module structure (following existing patterns),1
+1. hook architecture,1
+2. no fallback handling,1
+3. no loading states,1
+8. event publisher spi implementation,1
+script and language tag selection,1
+retryable native failure modes,1
+verified local code findings folded into scope,1
+recommended additional tests beyond the original plan,1
+research: persistent entity runtime,1
+1. performance targets,1
+2. concurrency budget range & defaults,1
+3. mailbox capacity default,1
+4. passivation timeout default,1
+5. snapshot frequency default,1
+7. crate location & naming,1
+9. existing crate reuse,1
+accepted opentype tag names,1
+10. public api shape,1
+phase 0 research: shared output formatter unification,1
+shared formatter architecture,1
+deterministic json and metadata normalization,1
+phased migration and rollback,1
+technical context clarifications,1
+auto-generate constitution from skill outputs,1
+intent,1
+multi-stack by design,1
+architecture recap (c + d),1
+approach,1
+harfbuzz guidance on required versus optional features,1
+clarification pass,1
+4. query configuration,1
+gaps / watch-items,1
+5. file locations,1
+best practices applied,1
+tanstack query,1
+typescript,1
+testing,1
+implementation summary,1
+entry point: claude/commands/,1
+kit version source of truth: plugin.json,1
+active change discovery: openspec/changes/,1
+git context,1
+sync-copilot.mjs: command-mapping table,1
+phase scope,1
+in-depth review addendum (2026-05-11),1
+external findings,1
+lt-22324 jira findings,1
+uniscribe opentype,1
+harfbuzz / harfbuzzsharp,1
+skiasharp / avalonia,1
+"phase 2 research: remove graphite, keep winforms",1
+phase 3 research: avalonia alongside winforms,1
+phase 4 research: retire winforms,1
+clarifications to resolve,1
+phase 1 implementation notes,1
+word docx export analysis,1
+1. markdown syntax standards,1
+heading 1 (document title),1
+heading 2 (major sections),1
+manual qa,1
+r-007: mcp integration,1
+r-008: migration scale assessment,1
+bgp ipfix information elements research,1
+standard iana elements (rfc 8549),1
+netflow_parser mapping,1
+individual as number elements (supported),1
+as path sequence,1
+for bgp communities,1
+for as path,1
+recommendation,1
+research notes,1
+sources checked,1
+menu bar presence,1
+launch at login,1
+macos direct insertion,1
+axuielement direct mutation,1
+inputmethodkit,1
+output mode,1
+"pre-commit hooks, linting, and testing infrastructure research",1
+1. pre-commit framework best practices for python,1
+decision: use pre-commit framework with remote hook configuration and strategic hook selection,1
+2. pytest-cov configuration,1
+decision: configure 70% minimum coverage threshold with strategic exclusions in pyproject.toml,1
+3. ruff auto-fix capabilities,1
+decision: use hybrid approach with `ruff check --fix` in pre-commit and `ruff format` separately,1
+r-006: serialization for wire format,1
+r-005: console rendering strategy,1
+r-004: redis connection configuration,1
+q4: how to enable timestamp extraction?,1
+2. app http api & on-disk state,1
+3. docker setup,1
+4. skills & test infrastructure,1
+5. prior art,1
+6. binding constraints,1
+7. open uncertainties (carried to plan stage),1
+phase 0: research - timestamp support for audio transcription,1
+research questions & findings,1
+q1: how does lightning-whisper-mlx provide timestamp data?,1
+q2: what format are timestamps returned in?,1
+q3: segment-level vs word-level timestamps?,1
+q5: precision and accuracy considerations,1
+r-003: redis client library,1
+q6: existing codebase patterns,1
+decision 1: data model structure,1
+... existing fields ...,1
+decision 2: time conversion,1
+decision 3: timestamp formatting,1
+decision 4: cli flag handling,1
+decision 5: error handling for missing timestamps,1
+implementation complexity estimate,1
+research: event bus output system,1
+r-002: event bus architecture,1
+r-002a: automatic event context via stack-based threadlocal,1
+4. hook bypass mechanisms,1
+decision: allow bypass with `--no-verify` but discourage through documentation and ci enforcement,1
+5. test execution in pre-commit,1
+decision: exclude ml model dependencies from package,1
+u-3: output mode must be single-module by default with optional deterministic split strategies,1
+u-4: verification must include compile gate plus live server integration using generated client,1
+u-5: current implementation is cli skeleton only,1
+"u-6: error behavior must be explicit, typed, and fail-fast",1
+u-7: performance budgets remain unverified and are deferred to benchmark tasks,1
+research: prepare repository for python packaging,1
+python packaging standards research,1
+decision: use setuptools with pyproject.toml,1
+package structure research,1
+decision: flat package structure with anything_to_ai as root,1
+dependency management research,1
+entry points research,1
+u-1: required openapi capability boundary is already partially constrained and should be made explicit in spec,1
+decision: maintain separate cli commands per module,1
+pypi distribution requirements,1
+build system requirements,1
+metadata requirements,1
+testing requirements,1
+phase 1: configuration,1
+phase 2: build and test,1
+phase 3: distribution,1
+compliance check,1
+constitution compliance,1
+pypi standards compliance,1
+u-2: adt support must prioritize discriminator/tagged-object forms and fail loudly for unsupported forms,1
+u-6: what error behavior is required for unsupported schema features?,1
+decision: run no tests in pre-commit hooks; execute all tests in ci only,1
+research: effect api design decisions,1
+recommended test strategy:,1
+local development,1
+continuous integration,1
+implementation recommendations,1
+phase 1: basic pre-commit setup,1
+phase 2: coverage configuration,1
+phase 3: team adoption,1
+configuration file templates,1
+complete .pre-commit-config.yaml,1
+pre-commit hooks configuration for python 3.13 project,1
+complete pyproject.toml coverage section,1
+decision 1: effect as enum,1
+u-5: what is the current implementation baseline in `openapi-codegen`?,1
+decision 2: generic event and reply types,1
+decision 3: composition via composed variant,1
+decision 4: noeffect as explicit variant,1
+decision 5: crate ownership,1
+decision 6: no executioncontext dependency,1
+"decision 7: sync handler return, async execution",1
+research: openapi-codegen,1
+u-1: which openapi 3 feature subset is required for the first usable universal bridge?,1
+u-2: which adt encodings must be supported to interoperate with aeson/openapi3 generic schemas?,1
+u-3: how should module organization be configured while keeping deterministic naming?,1
+u-4: what verification strategy proves generated clients work beyond typechecking?,1
+1. the archie-debug mcp (`tools/debug-mcp/`),1
+unit tests,1
+heading 3 (subsections),1
+7. testing considerations,1
+code examples (pseudo; align to persona api v1 patterns),1
+create inquiry (server-side),1
+resume inquiry (server-side) and load embedded flow,1
+webhook verification (server-side),1
+testing recommendations,1
+deprecated methods / migration notes,1
+research: graceful shutdown for k8s go backend,1
+1. current implementation audit,1
+1.1 architecture overview,1
+1.2 component-by-component analysis,1
+api server (`cmd/api/main.go`),1
+event consumer (`cmd/consumer/main.go`),1
+cronjob (`cmd/job/concert-discovery/main.go`),1
+1.3 kubernetes manifest gaps,1
+2. identified issues (priority order),1
+3. go 1.26 features relevant to graceful shutdown,1
+3.1 `signal.notifycontext` with `cancelcausefunc` (new in 1.26),1
+3.2 experimental goroutine leak detection (new in 1.26),1
+3.3 green tea gc (default in 1.26),1
+3.4 `http.http2config.strictmaxconcurrentrequests` (new in 1.26),1
+4. best practices for k8s graceful shutdown (2026),1
+4.1 pod termination lifecycle (complete),1
+4.2 recommended timeout budget formula,1
+4.3 health check state machine,1
+4.4 connect-rpc specific considerations,1
+"implementation guidance for flpilot (mock now, swap later)",1
+configuration & authentication,1
+webhooks (when persona integration goes live),1
+image2.jpg,1
+2. pdf structure detection,1
+3. markdown for llm consumption,1
+[00:05:23] speaker 1,1
+4. character escaping,1
+5. module consistency patterns,1
+{section or content type},1
+pdf document: filename.pdf,1
+page 1,1
+page 2,1
+image descriptions,1
+image1.jpg,1
+transcription: audio_file.mp3,1
+sessions & expiration,1
+[00:00:00] speaker 1,1
+[00:01:30] speaker 2,1
+tags,1
+error,1
+shared utilities module,1
+research: persona identity verification (lawyer onboarding),1
+key findings (summary),1
+integration patterns & architecture guidance,1
+inquiry creation strategy,1
+prefill & name matching,1
+hosted vs embedded parameters (future persona integration),1
+4.5 watermill router shutdown best practice,1
+5. proposed shutdown architecture,1
+5.1 target design,1
+3. rotessa transaction report api,1
+6. open questions for the owner,1
+research: rotessa schedule linking & historical payment backfill,1
+1. formance bi-temporal transaction timestamps,1
+api structure,1
+implementation pattern,1
+timestamp format,1
+source citation,1
+2. formance idempotency & conflict handling,1
+error types,1
+implementation pattern (already exists),1
+reference format recommendation,1
+response structure,1
+4. scale strategy implications,1
+status flow,1
+api call pattern,1
+important notes,1
+4. timestamp conversion,1
+pattern,1
+usage in backfill,1
+5. existing codebase patterns,1
+linking mortgages to schedules,1
+finding unlinked schedules,1
+finding available mortgages,1
+6. recommended implementation sequence,1
+5. recommended tech stack (justified in design.md),1
+3.1 competitor benchmarks (indian fec / kids market to study),1
+5.2 k8s manifest changes,1
+"research digest: storage-engine + version-store semantics (st-4, st-6) reconciliation post-sonar-sweep",1
+server deployment,1
+consumer deployment,1
+add readiness and liveness probes (http or exec-based),1
+cronjob,1
+5.3 shutdown manager pattern,1
+5.4 health check enhancement,1
+6. summary of changes required,1
+backend code (github.com/liverty-music/backend),1
+k8s manifests (github.com/liverty-music/cloud-provisioning),1
+go module,1
+7. references,1
+sonar-sweep touch summary,1
+3. industry & design trend signals (for 2026 launch),1
+research: 10to10 adventures website revamp,1
+1. current business snapshot,1
+1.1 zones / service lines,1
+1.2 pricing (from current site),1
+1.3 hours (from current site),1
+1.4 current image & asset inventory,1
+1.5 current ia (from sitemap discovery),1
+2. problems with the current site,1
+2.1 technical / brand risks,1
+2.2 ux / content gaps,1
+2.3 brand / visual,1
+backlog,1

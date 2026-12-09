@@ -1,0 +1,4022 @@
+heading,number_of_proposals
+context,864
+decisions,849
+goals / non-goals,827
+risks / trade-offs,820
+open questions,423
+migration plan,391
+goals,38
+non-goals,36
+testing strategy,33
+data flow,31
+file changes,30
+technical approach,22
+risks,20
+architecture decisions,20
+migration / rollout,20
+architecture,16
+overview,16
+interfaces / contracts,14
+design,13
+decision,11
+klipper/flare_mmu.cfg,9
+approach,8
+constraints,7
+validation,7
+performance considerations,7
+alternatives considered,7
+implementation contract,7
+error handling,6
+design decision,6
+rollback plan,5
+"[cfg(target_arch = ""wasm32"")]",5
+after,5
+klipper.md,5
+key decisions,5
+"[cfg(not(target_arch = ""wasm32""))]",5
+stakeholders,5
+performance expectation,5
+unit tests,4
+[serde(default)],4
+validation strategy,4
+contexto,4
+out of scope,4
+desired shape,4
+architecture overview,4
+state management,4
+[tauri::command],4
+migration,3
+scripts/flare_cmd.py,3
+[tokio::test],3
+failure modes,3
+resolved decisions,3
+acceptance criteria,3
+trade-offs,3
+before,3
+config,3
+planner notes,3
+accessibility,3
+api design,3
+current state,3
+integration tests,3
+summary,3
+7. testing strategy,3
+migration strategy,3
+dependencies,3
+resolved questions,3
+security considerations,3
+verification,3
+[must_use],3
+file structure,3
+rollback,3
+directory structure,2
+testing,2
+resilience,2
+define def_wrapper_routines_map_start 0x4102,2
+klipper.md + openspec/specs/klipper-integration/spec.md,2
+backend,2
+component architecture,2
+references,2
+api contract,2
+validation rules,2
+database,2
+riscos / trade-offs,2
+risks and trade-offs,2
+next step,2
+backwards compatibility,2
+documentation updates,2
+output format,2
+documentation and specs,2
+mitigations,2
+test strategy,2
+interface change,2
+api,2
+proposed model,2
+rollback strategy,2
+audit results,2
+files,2
+... same config,2
+color scheme,2
+goal,2
+"[derive(serialize, deserialize, debug, clone)]",2
+review lanes,2
+scope,2
+behavior,2
+integration points,2
+module shape,2
+risks / migration,2
+notes,2
+interface / data shape,2
+relationships,2
+rollout plan,2
+risks & mitigations,2
+firmware/include/controller_shared.h + firmware/src/toolchange.c,2
+scope boundaries,2
+status,2
+firmware/src/protocol.c,2
+firmware/src/toolchange.c,2
+platform builds:,1
+decision 2: implement import by sending a `game_action` with action type `set_game`,1
+how to use,1
+code signing:,1
+update channels:,1
+decision 4: consolidate game-session routes into a single router module,1
+creating a release:,1
+decision 3: keep import/export http-only by excluding specific routes from fastmcp route generation,1
+important notes,1
+user data:,1
+next steps,1
+version management:,1
+example ui integration,1
+"decision 1: export and import a versioned snapshot envelope, not the raw `get_state()` response",1
+testing auto-update,1
+macos gatekeeper issues:,1
+build failures:,1
+troubleshooting,1
+development:,1
+production:,1
+updates not detected:,1
+1. widget positioning: `position: absolute` inside `position: relative` panel-list,1
+decision 5: replace `card_db.py` with a plugin-aware catalog module that preserves current api behavior,1
+"decision 6: refactor internal package boundaries around responsibilities, not protocol direction names alone",1
+decision 3: s3client mock pattern for files tests,1
+decision 4: flexible property-based test assertions,1
+decision 5: fen response format validation,1
+architecture patterns,1
+pattern 1: test module configuration,1
+pattern 2: mock configuration,1
+pattern 3: error testing,1
+file-by-file strategy,1
+group 1: dependency injection fixes (7 files),1
+group 2: eventsservice logic fixes (1 file),1
+group 3: eventscontroller fixes (1 file),1
+group 4: appcontroller fix (1 file),1
+group 5: property-based test fixes (2 files),1
+step 1: incremental validation,1
+step 2: full suite validation,1
+step 3: build validation,1
+decision: render top-level errors verbatim,1
+decision: use inline rendered prefixes for tool-authored errors,1
+decision: classify direct errors during implementation audit,1
+decision: replace aggregate error downcast with joined render-ready errors,1
+current state analysis (tmux 3.5a on macos 14+),1
+changes,1
+decision 1: name the user entry point `experiment`,1
+decision 2: keep low-level scripts as the contract boundary,1
+decision 3: use a run manifest as the orchestration source of truth,1
+decision 2: minimal changes to test logic,1
+decision 1: use global mock factories everywhere,1
+technical decisions,1
+fields that should stop being blank when moi data exists,1
+decision 1: `lockvault()` lives on `rootviewmodel`,1
+decision 2: call both `authrepository.lockvault()` and `vaultstore.clearvault()`,1
+"decision 3: observers owned by `rootviewmodel`, not `prizmapp`",1
+decision 4: guard with `screen == .vault` check,1
+decision: treat catalog and integration as separate layers,1
+decision: coverage matrix drives implementation priority,1
+decision: success classifier must be domain-level,1
+decision: cost policy must be explicit per service and outcome,1
+current evidence snapshot,1
+disclosure field reverse map,1
+document-side evidence,1
+property type implications,1
+design: fix all test regressions,1
+current gap statement,1
+relationship to existing sr,1
+configuration,1
+2. conditional rendering: same guard as before (`selecteddashboardid !== null`),1
+3. header simplification: merge `panel-list__panel-actions` content directly into header-actions,1
+"4. aria: `role=""group""` with `aria-label=""zoom controls""` on the widget",1
+design: fix motions tab layout and active tab styling,1
+component structure & styling,1
+interactions,1
+sliding indicator,1
+scroll behavior,1
+electron-builder.yaml,1
+decision 1: use the browser's native `eventsource` on web; keep dio on native,1
+api available to renderer:,1
+safe post-tc callback follow-up,1
+success targets,1
+testing coverage,1
+implementation plan,1
+openspec/changes/klipper-mmu-config-overhaul/tasks.md,1
+follow-up implementation plan,1
+runtime log follow-up,1
+firmware tc ordering follow-up,1
+behavior.md + openspec/specs/toolchange-orchestration/spec.md,1
+cutter timeout follow-up,1
+firmware/src/cutter.c + firmware/include/cutter.h,1
+documentation,1
+klipper command timeout / phase logging follow-up,1
+fast retract assist follow-up,1
+phase 3: my past holds + lifecycle,1
+retract assist mode follow-up,1
+firmware/include/sync.h + firmware/src/sync.c,1
+quiet retract gate + mv follow-up,1
+firmware/src/sync.c,1
+mv ignore-buffer follow-up,1
+firmware/include/controller_shared.h + firmware/src/motion.c,1
+firmware/src/protocol.c + scripts/flare_cmd.py,1
+manual unload cutter guard follow-up,1
+manual.md + behavior.md + openspec/specs/toolchange-orchestration/spec.md,1
+nonblocking mv host helper follow-up,1
+post-tc load park distance follow-up,1
+"d1. default = all three agents, opt-out via `--agent`",1
+phase 4: observability + tests + docs + banner genesis-gap closure,1
+phase 2: admin + banner enhancements,1
+d3. per-target json entries,1
+5. websocket authentication via query parameter,1
+"1. same shape, same provenance, per target",1
+"3. curated batches, not a dump",1
+4. validate + catalog as the gate,1
+1. named effort levels over raw token budgets,1
+2. per-task defaults in a dedicated config map,1
+4. extend completionoptions with optional thinkingeffort,1
+5. pass effort level directly via reasoning.effort,1
+6. cli flag with global override semantics,1
+1. websocket endpoint on the backend api server,1
+2. valkey as the pub/sub broker,1
+3. event publishing from both api and worker,1
+4. event message format,1
+6. frontend reconnection with polling fallback,1
+phase 1: foundation (core coordinator deep-linking),1
+8. valkey helm deployment,1
+"d1: query params, not path params",1
+"d2: role-aware routing lives in the frontend, not backend",1
+d3: markacted is called only on successful terminal actions,1
+"d4: focus management target is the referral row heading, not the action button (revised)",1
+d8: idempotency guard on query-param processing (new),1
+d9: unsaved state confirmation before auto-expand (new),1
+d10: stale and auth-failure deep-links share the same fallback (new),1
+"d12: deep-link logic lives in a `usedeeplink` hook with an explicit state machine (new, post-phase-1 war-room)",1
+d11: hold cancellation and shelter deactivation auto-focus primary action (new),1
+"d5: ""my past holds"" is a separate route, not a tab on the search page",1
+d7: notification lifecycle visual states,1
+d2. `--agent` and `--target` are mutually exclusive,1
+"d4. agents.md prompt: tty-only, never blocking",1
+update flow:,1
+"the signal, precisely",1
+4. build queries with item overrides in widget timeline provider,1
+use a shared typed locale catalog for desktop/web,1
+store the client language preference locally for mvp,1
+keep content and product chrome separate,1
+add coverage checks at component boundaries first,1
+use native ios localization patterns,1
+decision 5: separate config roles by directory,1
+decision 3: jwt via `?access_token=...` query param on the sse url,1
+"decision 4: reuse the existing sse event parser, just in a different shape",1
+"d1: ordered buffer + single mainactor consumer, not an asyncsequence pipeline operator",1
+d4: `restorefrom` snapshots drop the bitmap at capture time,1
+design: consolidation divergence signal,1
+"why a magnitude, not just the count",1
+2. reuse panelrenderer for all widget chart types,1
+emission,1
+surfacing,1
+organ-level divergence thresholds the preservation/divergence monitor reads.,1
+scope / honest boundaries,1
+tests,1
+auto-update implementation guide,1
+what was implemented,1
+1. dependencies added,1
+2. files created/modified,1
+new files:,1
+modified files:,1
+how it works,1
+3. expand display style picker in widgetitemconfigview,1
+1. add query override attributes to widgetdesignitem,1
+read `package.json` via bun's native json import,1
+d3: return values via a `controlflow` / signal type,1
+`--version` / `-v` handled as an early branch in `router.ts`,1
+version line at the top of the help banner,1
+"d1: 6 test groups, g1-g5 in `make test`, g6 in standalone `make test-slow`",1
+d2: assignment of llmgateway test directories to groups,1
+d3: `--run-postgres` hook in conftest rather than in makefile conditionals,1
+decision: flat and-only rule list replaces group builder,1
+decision: column header click shows filter popover,1
+decision: filters panel shows all rules grouped by column,1
+decision: header filter dropdowns remain and sync bidirectionally,1
+decision: remove all group/tree rendering code,1
+d1: tree-walking interpreter over a separate ir,1
+d2: `value` enum as the runtime representation,1
+d4: separate runtime environment (not reuse `src/environment/`),1
+right-side workspace/git correspondence,1
+d5: built-in `print` handled by name in function dispatch,1
+d6: module layout under `src/interpreter/`,1
+decision 1: reuse `multi_split_view` under the hood,1
+"decision 2: panel state lives in `_catalogpagestate`, persisted via `appsettings`",1
+decision 3: `siderailpanel` data class (not a widget subclass),1
+"decision 4: three scalar settings fields, not a nested object",1
+decision 5: snap-collapse threshold at 400px; grid minimum at 390px,1
+decision 6: card click preference replaces panel-state routing,1
+decision 7: exclude discord from `getbestwebsiteurl()` rather than route discord urls specially,1
+decision 8: render click-action preference as three `checkedpopupmenuitem`s under a disabled group header,1
+decision 9: convert `buildcatalogoverflowbutton` to shared `overflowmenubutton`,1
+branch selector ui,1
+decision 4: use fixed run-local artifact layout,1
+framework-specific integration,1
+"decision 6: implement a small stage recipe, not a generic engine",1
+d5. self-describing frontmatter: `ft-synth-targets`,1
+select carryover before upcoming repeats,1
+push carryover instances to native notification plans,1
+design: office-style menu bar implementation,1
+menu structure decision,1
+keyboard shortcuts decision,1
+integration approach decision,1
+accessibility decision,1
+risk: layout complexity,1
+risk: keyboard shortcut conflicts,1
+risk: performance impact,1
+phase 1: core menu structure,1
+phase 2: menu item implementation,1
+phase 3: polish and testing,1
+decision 1: use shared logger from infrastructure logging,1
+decision 2: preserve message semantics,1
+"layout: `internal/eval` engine + `evals/` data and reports, one module",1
+data-driven corpus over inline fixtures,1
+"drive the real seams, in-process",1
+"real embedding model, opt-in gated",1
+"metrics: deterministic point metrics, defined once in methodology",1
+token measurement: documented heuristic estimator behind a seam,1
+"ergonomics: structural invariants now, rubric scaffold for judged metrics",1
+reporting: json snapshot is source of truth; markdown is generated,1
+cli: wire `ozy eval` through the harness,1
+"d1. dedup key: `(source_path, body)` exact string match",1
+"d2. watermark = newest pinned commit sha; scoped via commit date, not diff",1
+"d3. unreachable shas: skip, don't fail",1
+backfill recent misses into the carryover ledger,1
+track open overdue instances separately from today's schedule,1
+binary serialization,1
+d3: state query protocol,1
+decision 5: structured json response format,1
+"decision 6: default url via credential schema, not settings registry",1
+decision 7: use `html2text` for html-to-markdown conversion,1
+1. monorepo local con separacion por carpetas,1
+2. frontend web local servido en localhost,1
+3. backend local con spring boot y sqlite,1
+4. modelo modular por dominios del mvp,1
+5. exportacion unificada desde plantilla html,1
+6. sesion local simple para mvp,1
+7. reglas de negocio persistentes desde el inicio,1
+d1: bidirectional zmq pattern,1
+d2: request-response correlation,1
+d4: llm client architecture,1
+resource management,1
+d5: prompt builder port strategy,1
+d6: dialogue display command,1
+d7: error handling - python service required,1
+deployment steps (incremental),1
+write path: tbqueue + background flusher,1
+table representation,1
+column type system,1
+row id generation,1
+wal entry contents,1
+wal format,1
+recovery,1
+api layering,1
+"d4. dedup lives in the planner, watermark filter at the call site",1
+"d6. tui: dedup default-on, new-only as a sibling command",1
+decision 3: `search()` method on platform base class,1
+2. single `pagination.svelte` component,1
+decision 6: session history via dedup cache extension,1
+1. json file storage on the server,1
+2. server functions for api access,1
+3. automatic target project selection logic,1
+1. structured model definition,1
+2. update api headers,1
+3. dynamic endpoint switching,1
+1. unified install api endpoint,1
+2. target directory resolution,1
+3. copy mode implementation,1
+4. install tracking,1
+5. uninstall for copy mode,1
+cc arrangement; curated by reading chediak's analysis onto,1
+display shape (the bifurcation),1
+migration / open questions,1
+packages/harmonic_analysis/src/harmonic_analysis/corpus/modal_centers.py,1
+packages/harmonic_analysis/tests/test_modal_corpus.py,1
+"decision: auto-merge step lives in the autorun wrapper, not in `runfactory`",1
+decision: runner mark-done is suppressed via an explicit caller option,1
+"decision: failure surfacing via a new event kind, not a status downgrade",1
+decision: `--no-auto-merge` is the documented opt-out; default is opt-in,1
+decision: `--ff-only` mirrors `minifac merge --ff-only`,1
+decision: `--no-auto-merge` and `--ff-only` together: not a usage error,1
+decision: tui brief status `succeeded-but-unmerged`,1
+"decision: reuse `runmerge`, do not write a new merge primitive",1
+"decision: suppression option is named `skipmarkdone`, not `nomarkdone`",1
+package layout,1
+decision 5: immediate context injection to current agent,1
+decision 4: accent-tolerant hungarian patterns,1
+decision 3: three pattern groups with agent-correction as primary,1
+"d3. todo-stub filter is a regex match, not a literal string match",1
+"3. page state lives in `+page.svelte`, not the url",1
+4. cache key must include page,1
+d1: set user context via sentry.setuser in root loader,1
+d2: tag planner errors with session id via sentry.settag,1
+d3: use reactrouterv7browsertracingintegration,1
+d4: hidden source maps via vite config,1
+decision: keep heatmap `x_axis_json` / `y_axis_json`,1
+decision: expand treemap/mosaic es|ql to typed schemas,1
+decision: keep synthetics drilldowns as url-only but reuse shared helper,1
+decision: keep `discover_session_config` presentation field placement unchanged,1
+"d1. filter happens in `detect.sh`, not in `skill.md` phase 2b",1
+d2. default map is a static bash associative array in `detect.sh`,1
+"d4. filter sequence is ""drop stubs first, then check against defaults""",1
+"decision 2: save entire prompt, no context extraction",1
+"d5. skill.md phase 2b gains an explicit ""if empty, skip"" line",1
+d1: `imedicalreferenceservice` exposes two separate methods rather than a single parameterised one,1
+d2: new `anamnesis.adapter.nhs` project rather than keeping the implementation in `interface.website`,1
+d3: `nhsconditionreferenceservice` retains the existing singleton caching strategy,1
+"d1. text comes from the firehose event, never a fetch",1
+"d2. bluesky-style title/body split, 3 reasons only",1
+"d3. truncate server-side (~200 chars, on a rune boundary)",1
+d4. carry it both in the `notification` block and as `data.bodytext`,1
+d5. android renders `data.bodytext` via `bigtextstyle`,1
+d6. gateway-first rollout,1
+ops notes,1
+"decision 1: simple trigger logic, not weighted scoring",1
+decision 4: searxng credential schema,1
+decision 2: `read_url` as a standalone mcp tool,1
+"decision 7: treat status checks as provenance checks, not only file-exists checks",1
+css variable naming convention design,1
+error model,1
+open questions (reviewed),1
+decisiones de arquitectura,1
+flujos relevantes,1
+contratos ssr e interfaces,1
+cambios de archivos,1
+estrategia de testing,1
+riesgos y trade-offs,1
+fuera de alcance y dependencia,1
+d5: wire existing boot sequence,1
+decision 1: use `getprocaddress` for runtime symbol resolution (not `node.lib` linking),1
+decision 2: platform-conditional symbol resolution in `v8_shim.cc` via preprocessor,1
+decision 3: dynamic `_exit` fallback multiplier based on v8 availability,1
+decision 4: fix the rust fallback `fired` ordering and `cancelterminateexecution`,1
+decision 5: msvc-mangled names hardcoded for x64 only,1
+decision 6: msvc x64 calling convention is compatible with function pointer casts,1
+decision 7: `vitiate_run_target` compiles on msvc without changes,1
+decision 8: rust fallback path remains necessary for symbol resolution failures,1
+1. defer pattern for marksearchfailed / marksearchcompleted,1
+2. remove infrastructure/geo dependency via centroidresolver interface,1
+3. deterministic time via `testing/synctest` (no clock interface),1
+4. resolveuserid consolidation,1
+per-seat riichi state lives on game as three parallel slices,1
+riichi-restricted discard enforced by comparing index against just-drawn tile,1
+permanent furiten implementation walks the seat's own pond once per query,1
+double riichi detection reuses existing `nopriordiscards` and `!callshappened` logic,1
+furiten hint replaces footer item greyed style,1
+vue (phase 2),1
+react (phase 1),1
+decision 5: the db test asserts the column has no derive-on-write default rather than replaying a partial migration journal.,1
+draft api surface,1
+1. use a two-layer shared modal architecture,1
+2. unify add and edit open-state handling under explicit `v-model:open`,1
+"3. keep task-domain state, mutations, and errors in `tasksview.vue`",1
+4. provide a default footer with override flexibility,1
+5. size the modal for reuse and responsive behavior,1
+6. keep route architecture stable in this slice,1
+7. future-proof `dailyschedule.vue` through emitted intents only,1
+8. verify the shared contract and the route regression path,1
+conflict resolution,1
+traceability,1
+decorator evolution matrix,1
+workspace topology (monorepo),1
+compile pipeline,1
+error handling model,1
+web-safe boundary rules,1
+documentation principle,1
+route manifest contract,1
+resolution & priority rules,1
+adapter mapping (user-facing examples),1
+local dev workflow (example),1
+config contract,1
+direct-like client contract,1
+client adapter matrix,1
+transport adapter spi,1
+protocol plugin model,1
+evolution strategy,1
+tests expand existing files plus one new file,1
+current state analysis,1
+decision 1: searxng as a platform (not a standalone setting),1
+decision 1: variable pattern structure,1
+`usearticles(filters)`,1
+`usenewspolling(intervalms)`,1
+"`useretentioncountdown(fetchedat, retentiondays)`",1
+`usetoast()`,1
+retention countdown ui,1
+article search (client-side),1
+sort logic,1
+responsive layout,1
+toast notifications,1
+decision: `session` remains the only operator-visible runtime identity,1
+decision: a runtime-backed ready platform tunnel publishes a canonical session,1
+decision: ready startup returns stable session correlation,1
+decision: tunnel stages remain separate from session lifecycle,1
+alternative: treat active vpn as sufficient and omit sessions,1
+alternative: keep a separate tunnel-runtime list in the shell,1
+alternative: reuse `resolution` as the live runtime identity,1
+decision 1: bridge synchronous stream consumption through a thread-backed producer/consumer boundary,1
+decision 2: resolve `.env` from the repository root in settings.py,1
+decision 3: replace direct `settings()` construction with `get_settings()` in runtime paths,1
+remove install column entirely,1
+decision: delete `usefilereader.ts` and the `file-reader` capability outright instead of keeping the composable as dead-but-callable,1
+"decision: remove `mode: ref<""fsa"" | ""backend"">` from `usechapternav` rather than keeping it as a vestigial constant",1
+decision: plugin-hook context types lose the `mode` discriminator and the `null` series/story sentinel,1
+"decision: action-button `visiblewhen` enum keeps both values (`""last-chapter-backend""` and `""backend-only""`)",1
+"decision: https becomes recommended-but-optional, not removed",1
+decision: test infrastructure cleanup is scoped to fsa-only mocks,1
+decision: single openspec change rather than a multi-stage proposal,1
+`usekeywords()`,1
+custom hooks,1
+component tree,1
+phase 3: remaining components,1
+decision 2: approved abbreviations,1
+decision 3: variant organization,1
+decision 4: state variables,1
+decision 5: element-specific variables,1
+examples,1
+example 2: alert component (already good!),1
+risk 1: breaking changes in implementation,1
+risk 2: longer variable names,1
+risk 3: not all edge cases covered,1
+risk 4: adoption resistance,1
+phase 1: documentation (this proposal),1
+phase 2: high-impact components,1
+phase 4: tooling (future),1
+pr2: web ui,1
+q1: should we enforce this in linting?,1
+q2: how do we handle third-party design tokens?,1
+q3: should component-level class names follow similar patterns?,1
+q4: how do we handle responsive/breakpoint-specific variables?,1
+success metrics,1
+industry examples,1
+related reading,1
+design: token-aware batching + retry,1
+decision log,1
+existing fields...,1
+pr split,1
+pr1: backend (this pr),1
+design: extend the prd library with more vibench targets,1
+tool-call visibility,1
+"decision 3: fill the `tbd` purpose via a tasks.md apply-time edit, not via a delta operation.",1
+5. tool display grouping,1
+ios,1
+1. introduce a dedicated `skill-plugins` feature slice,1
+"2. treat the sidebar as navigation only, not as a management surface",1
+3. use a single-column page with modal workflows,1
+4. use tanstack query for server state and keep modal state local to the feature,1
+"5. model forms directly against backend semantics, not a simplified frontend abstraction",1
+6. load tool choices from the runtime tool catalog and group them at render time,1
+7. keep enable/disable as a separate mutation path from content editing,1
+8. reuse shared dialog and confirmation primitives where possible,1
+design summary,1
+2. config structure: `mcp.servers` map,1
+3. transport factory method,1
+4. `/mcp` command changes,1
+d1: shared well-known track uuid,1
+decision: use rolling-origin summaries for advanced evaluation,1
+d2: `insert_child` payload format,1
+d3: rv source loading on both sides,1
+decision 2: profile navigation target,1
+decision 3: impression count position,1
+decision 4: `app/post/[slug]/index.tsx` deep-link resolver,1
+decision 5: `event_slug` on `eventpost` type,1
+design: dark-first onboarder design system,1
+grounding,1
+visual language,1
+token strategy,1
+candidate oklch defaults,1
+theme modes,1
+component guidance,1
+admin,1
+design: add real store coordinates,1
+localstorage key: `holdings-visible-columns`,1
+picker state lives entirely in `app.tsx` (no new component),1
+1. standalone `animelistcomponent` composed into the detail page,1
+"2. status tabs as a signal-driven filter, single api call approach",1
+"3. inline anime cards, not a separate `animecardcomponent`",1
+4. extend `watchspaceanimelistitem` with participants array,1
+5. refresh list on search modal close,1
+keep the shell native and resource-driven,1
+"use fluid layout first, then targeted visual states",1
+prefer explicit labels and automation properties over hidden accessibility-only code,1
+keep keyboard behavior close to default winui conventions,1
+treat responsiveness as both layout and data interaction,1
+wrap phase 4 retrieval for qa,1
+keep direct lookup separate from hybrid retrieval,1
+generate backend-first json answers,1
+treat validity as best-effort,1
+verify citations by uid first,1
+decision 1: centralized qss application in `doapplytheme`,1
+1. both ctas as `<button>` elements with primary/secondary styling,1
+2. remove `showgetstarted` getter entirely,1
+3. remove `guest/clearall` from `handlegetstarted()`,1
+4. consolidate `onboarding.complete()` in merge service only,1
+5. secondary button styling approach,1
+1. `encryptedstring` como typedecorator de sqlalchemy,1
+3. `comisiones` como json array,1
+4. permisos en seed de migration,1
+5. email no cifrado,1
+"`record<columnid, boolean>` state with a `columnid` string union type",1
+column picker as an inline dropdown (no modal),1
+shadcn monorepo workflow,1
+1. chat ui library: chainlit,1
+2. language and runtime: python,1
+bulk operations,1
+trade-offs considered,1
+entity tables vs single table,1
+json blob vs normalized columns,1
+parallel query vs sequential,1
+infinite ttl vs expiration,1
+future extensibility,1
+d1. modular monolith with per-domain internal packages,1
+d2. workspace authorization enforced in repositories,1
+"d3. postgresql invariants in-database, not only in application code",1
+d4. rate resolution centralized in `rateservice.resolve`,1
+d5. server-rendered html with htmx for partials,1
+"d6. minimal custom js, alpine-style islands only if unavoidable",1
+d7. authentication and sessions,1
+d8. workspace auto-provisioning on signup,1
+d9. time entries require a project in mvp,1
+d10. reports compute rates live,1
+d11. accessibility-by-default patterns,1
+d12. schema migrations,1
+architecture diagrams,1
+high-level component view,1
+domain module layout,1
+timer start request flow,1
+timer stop request flow,1
+schema (erd),1
+rate resolution,1
+design: e2e-env-bootstrap,1
+d1: webprojecttype generates .env if prisma detected,1
+statistics & maintenance,1
+cache management operations,1
+3. real-time transport: chainlit's built-in websocket / sse,1
+technology choices,1
+4. session state: chainlit user session,1
+5. accessibility gaps and mitigations,1
+6. project layout,1
+7. chainlit configuration,1
+custom css applied on top of default theme,1
+design: story writer server,1
+1. project structure,1
+2. server architecture,1
+3. api design,1
+4. prompt construction pipeline,1
+5. unified serve script,1
+6. openrouter integration,1
+7. frontend changes,1
+entity-based cache architecture design,1
+architectural decisions,1
+1. entity-based storage,1
+2. infinite ttl for valid responses,1
+3. parallel cache queries,1
+4. offline fallback strategy,1
+5. schema design,1
+6. cache query flow,1
+1. start parallel operations,1
+2. wait for both with timeout,1
+3. offline fallback: use cache only,1
+"4. merge results: api takes precedence, cache fills gaps",1
+5. update cache with new/updated entities,1
+7. cache statistics,1
+decision: treat notebook reproducibility as part of the deliverable,1
+decision: add missing-deduction as a deterministic rule,1
+d3: never overwrite existing .env,1
+decision: `taskview` reaches sibling overlays directly but cross-package screens via injected factories,1
+purchase creation form,1
+inventory view,1
+reports,1
+query optimization,1
+indexing strategy,1
+end-to-end tests,1
+data integrity tests,1
+breaking changes,1
+migration path for clients,1
+access control,1
+data validation,1
+audit trail,1
+open issues,1
+"decision: reload via `init`-on-dismiss, not per-action reload commands",1
+decision: make reference features period-aware before expanding model complexity,1
+decision: `g` go-to-project uses `screen.replace`,1
+decision: new-task landing mirrors `project-edit-ui`,1
+decision: header field set,1
+"theming por plataforma, integrado con `palette` (vs. atar palette en ambas / pass-through)",1
+`mode` con default propio `'date'`,1
+`locale` sin default propio,1
+timezone como *escape hatch*,1
+`react-native-date-picker` como `peerdependency`,1
+`isdisabled` fuera de alcance (por ahora),1
+packages/gen-eval/src/gen_eval/mcp_service.py,1
+agent-coordinator/pyproject.toml,1
+... existing,1
+verification (how `/validate-feature` will check this),1
+products view,1
+ui/ux changes,1
+get /api/inventory/value,1
+inventory endpoints,1
+risks and considerations,1
+risk: `backend.api.main` import chain,1
+risk: thread leakage from start_sync,1
+risk: is_admin_user db path,1
+risk: `promote_bootstrap_admin` side effects,1
+two-stage job graph with `needs`,1
+separate `install-deps` and `audit` jobs in stage 1,1
+`pnpm audit --audit-level=high`,1
+`format:check` script in `package.json`,1
+pnpm caching via `actions/setup-node`,1
+design: support multiple suppliers per product,1
+target state,1
+database schema changes,1
+new table: productsupplier (junction table),1
+modified table: product,1
+modified table: supplier,1
+data migration strategy,1
+phase 1: create junction table,1
+phase 2: migrate existing data,1
+phase 3: remove old column,1
+api design changes,1
+product endpoints,1
+get /api/products,1
+post /api/products,1
+put /api/products/:id/suppliers,1
+purchase endpoints,1
+post /api/purchases,1
+design: remove-broken-resume,1
+decision 1: hard delete vs. deprecation flag,1
+decision 2: where to draw the boundary,1
+9. concurrent timeframe execution,1
+"the race, grounded",1
+"what serializes a pass today, and what the rollback handler skips",1
+decision: compose a shared preempt primitive from the two existing halves; do not invent a third.,1
+"why preempt, not wait",1
+scope of the invariant,1
+why reuse `wipe_drain_timeout_secs` rather than a new timeout,1
+operator legibility,1
+"tests (behavior, not message wording)",1
+decision 1: shebang-based execution (unix) + lightweight shebang reader (windows),1
+decision 2: `--devenv-metadata` as universal parameter convention,1
+decision 3: metadata cache on the server,1
+decision 6: removing scriptkind from the go types,1
+design: improve langgraph agent architecture,1
+1. intent classifier con structured output,1
+2. streaming para whatsapp,1
+3. retry logic y circuit breaker,1
+algoritmo de ancla weibull,1
+esquema de datos,1
+endpoints nuevos,1
+`get /api/checklists/instances/{id}/salud-snapshot/`,1
+`post /api/checklists/instances/{id}/preview-impacto/`,1
+migraciones,1
+riesgos y mitigaciones,1
+1. test by parsing real compact source,1
+2. use connection.console.log for error logging,1
+decision: replace injected dollar impact with estimated exposure,1
+decision: keep injected labels only in evaluation artifacts,1
+10. navigation shortcut: ctrl+e,1
+8. dual-column per tab for timeframe comparison,1
+decision 3: tests,1
+7. three-tab tabview layout,1
+design: nix ci validation,1
+decision 1: use determinatesystems nix-installer-action,1
+decision 2: use magic nix cache for performance,1
+decision 3: separate job for nix validation,1
+decision 4: validate update script by executing it,1
+decision 5: run on pull_request and push to main,1
+decision 6: support act for local testing,1
+risk: ci runtime increase,1
+risk: nix installer failures in ci,1
+risk: update script modifies git state,1
+risk: act compatibility issues,1
+"phase 1: add nix job (new, non-required)",1
+phase 2: make required,1
+problem shape,1
+considered alternatives,1
+why not delete the status file on milestone completion?,1
+shared helper shape,1
+scope boundary,1
+design: folder restructure,1
+decision: macrocomponentes en core/components/,1
+orden de operaciones,1
+1. pluggable iedgeformula system in domain layer,1
+2. refactor edgecalculation with factory method,1
+3. run all registered formulas at once,1
+4. batch multi-symbol selection,1
+5. user-selectable timeframe pair,1
+6. streaming results via event-driven pattern,1
+d2: config-driven env_vars in orchestration config,1
+1. single file vs. new module,1
+decision 2: modify r1's null-render scenario to match source (placeholder spacer on the card; no node in the hero). spec follows source.,1
+preserve circuit display language,1
+decision: the gate is the rule's `check.ts`; capture `*.yml` are inert and ungated,1
+decision: static rules are not gated; reconciliation is scoped to runtime rules,1
+decision: bundle a pinned `tsx`; execute from the materialized run directory,1
+decision: bound `check.ts` with a timeout; `--timeout` overrides,1
+"decision 1: repair script, not a new flyway migration",1
+decision 2: target user is `9532cfcf-9882-45ba-8247-23706bc00113` (matt@helio.dev),1
+decision 3: fix profitagg join step by setting `rightdatasourceid` to the `profit` static datasource,1
+decision 4: demodata.scala requires no change,1
+decode cdb fields into a small internal metadata model,1
+parse filters with deterministic rules first,1
+keep effect retrieval query separate from filter query,1
+prefilter before every ranking source,1
+surface diagnostics without making filtering fatal,1
+tune existing editor-backed values only,1
+decision 4: duplicate detection strategy,1
+actual gaps become follow-up work,1
+design: tournament data ingestion (fifa api),1
+fifa matchstatus map (adapter `mapstatus`),1
+architecture sketch,1
+1. erase-and-redraw (dirty rectangles) over double buffering,1
+2. vblank metronome + independent entity cooldowns,1
+3. binary grid collision (array lookup) over pixel bounding boxes,1
+4. dual renderers (solid vs trans),1
+5. custom int 09h keyboard handler,1
+6. level layouts stored as raw byte arrays,1
+7. map state values encoding,1
+8. rng via simple lcg + bios tick seed,1
+1. durable local state remains the coordination source,1
+decision: runtime rules live in their own tree; location is the primary classifier,1
+"4. journey doc gets corrected, not the model bent to the doc",1
+"3. ""degraded but processing"" is the activation flag, nothing fancier",1
+2. per-chain withdrawability comes from existing reads,1
+decision 6: cost management,1
+risk 1: increased upload latency,1
+risk 2: api cost accumulation,1
+risk 3: embedding quality degradation,1
+risk 4: database size growth,1
+phase 1: core embedding generation (week 1),1
+phase 2: job recommendations (week 2),1
+phase 3: duplicate detection (week 2),1
+phase 4: backfill & optimization (week 3),1
+q1: similarity threshold?,1
+q2: number of recommendations?,1
+q3: should we store section embeddings or full cv embeddings?,1
+q4: how often to refresh embeddings?,1
+embedding generation latency,1
+caching effectiveness,1
+database query performance,1
+cost projections,1
+rls policy enforcement,1
+api key security,1
+data minimization,1
+mode selection and layout,1
+agent mode: invoke cli,1
+agent mode: results,1
+pr review: cli surface,1
+pr review: range and options,1
+long-running and cancellation,1
+"1. failover = route the withdrawal, don't fake fulfillment",1
+"2. dashboard reads receipts, not logs",1
+d1: internal accounts in external dropdown,1
+d2: dropdown limit increase,1
+single-file react ui via cdn,1
+design: es|ql control panel support,1
+terraform shape: typed `esql_control_config` block,1
+required,1
+optional,1
+required fields,1
+optional fields,1
+`display_settings` as a nested block,1
+`config_json` support for `esql_control`,1
+enum validation,1
+read-back and drift prevention,1
+migration and state,1
+model derivation,1
+selection mapping,1
+rfd boundary,1
+1. the tool requests; outcome is delivered asynchronously (never blocks),1
+"2. mandatory human gate, structurally outside any agent permission path",1
+"3. approval reuses existing creation + the existing launchoptions, with a uniqueness check",1
+4. lifecycle via cluihud's own worktree tooling; no auto-delete,1
+5. resource bounds + failure semantics,1
+6. kill-switch + volatile-queue behavior,1
+"model premature checking as a workflow, not as a new aggregate",1
+keep the workflow explicit and scoped to one employee project context,1
+prepare only employee-owned tasks through self-service,1
+reuse shared task-planning logic instead of duplicating generation rules,1
+orchestrate optional clarification creation in the same workflow while keeping aggregates separate,1
+add persistence-level uniqueness for month-end business obligations,1
+resolve the authenticated actor into the hexagon user model before preparation,1
+decision 1: environment-based and tool-fallback detection for display metrics,1
+two-stage duplicate detection,1
+d3: approved transaction fields read-only but togglable,1
+embedding on demand via same `text-embedding-3-small`,1
+d4: description combo box,1
+d5: fix blur race condition,1
+"en test_db_session fixture, cambiar a join_transaction_mode=""create_savepoint""",1
+"if override is missing, this fails with 500 + connection refused",1
+"in the response body, or pytest catches the exception during teardown.",1
+design: http/3 over quic,1
+tls and alpn,1
+feature gating,1
+future out of scope,1
+1. skill-only approach (no extension code),1
+2. `agent-browser` over `@playwright/cli`,1
+3. `pi-agent-browser` as pi package dependency,1
+4. dashboard detection via shell script,1
+5. skill file structure,1
+user flow / ia,1
+visual design / figma,1
+d1: no figma deliverable,1
+d2: time bounds live in vitest config for the persistence file,1
+decision 1: two-stage pipeline,1
+decision 2: safe fallback behavior,1
+decision: remove `libc` from both the crate and workspace dependency tables,1
+decision: fix the backend module doc rather than leave it aspirational,1
+"decision: extend the existing audit script, not add new tooling",1
+in-memory vectorstore with brute-force knn,1
+vectorstore is the single source of truth for issues at runtime,1
+"websocket transport, json envelope",1
+react loop via openai tool-calling,1
+decision 5: error handling & fallbacks,1
+decision 3: job recommendation algorithm,1
+2. regex-based parsing vs. tree-sitter / ast,1
+current executor audit,1
+1. add a dedicated status access token instead of reusing the feedback token,1
+2. expose status through a public `/bookings/{id}/status` endpoint,1
+3. keep the public status payload narrow and state-driven,1
+4. status token validation should mirror the public-token pattern already used for feedback,1
+"5. public status should reflect the persisted booking lifecycle exactly, including later tenant outcomes",1
+1. model skills as explicit named stages,1
+2. scope tool permissions by stage,1
+3. represent stage transitions explicitly in the skill contract,1
+"4. keep orchestrator, policy, and recovery outside the skill",1
+5. keep the first staged skill model code-first,1
+design: complete ddd refactor audit,1
+evidence model,1
+executive summary,1
+why linear execution is no longer enough,1
+decision 2: when to generate job description embeddings,1
+proposed branching model,1
+failure behavior,1
+auditability,1
+implementation scope,1
+validation plan,1
+overall assessment,1
+d1: `spec.owner` is a typed enum with no crd default; the reconciler carries the default semantics,1
+d2: the owner-skip gate sits before finalizer registration,1
+"d4: wake-then-skip, not event-level filtering",1
+relationship to existing capabilities,1
+1. modal vs page,1
+2. application data,1
+3. status flow,1
+readme scope correction (rm1),1
+agents.md readability,1
+single source of truth for the version rule,1
+cross-linking scope,1
+3. import graph depth,1
+4. test-to-source mapping strategy,1
+5. symbol extraction scope,1
+6. contextbundle integration,1
+"decision 1: `promptmedium` as a third orthogonal axis, not a value of `questiontype`",1
+decision 2: all 12 axis combinations are permitted; image medium splits into three sub-templates,1
+decision 4: mandatory slack file re-hosting via `files.uploadv2`,1
+decision 7: subject-level dedup via a dedicated tool,1
+"decision 8: attribution rendered in reveal, not in the question card",1
+decision 8.5: claude inspects the image before writing the question,1
+"decision 9: prompt branches as a 3-axis matrix; visual paths share research, split on statement-writing",1
+implementation notes (2026-05-18),1
+current source findings,1
+file-level plan,1
+`openspec/changes/flow-keyed-param-schedule/*`,1
+`agents.md`,1
+`test_cases.md`,1
+`scripts/test_flare_baseline_recommender.py` + `.gitignore`,1
+`scripts/flare_analyze.py`,1
+"1. keep file modules, add an explicit library aggregation layer",1
+"2. `librarypath` stays a string literal in syntax, while resolution only supports local directories for now",1
+"3. selective `as` aliases are stored as qualifier prefixes, not arbitrary renamed symbols",1
+"4. duplicate imports are checked after path normalization, not in the parser",1
+5. imported names are tracked as provenance sets so ambiguity errors happen on use,1
+6. visibility is an optional declaration modifier with default public semantics,1
+7. remove `contenttype` completely rather than translating it into a hidden import,1
+where the entry map lives,1
+decision 1: two-tier api in one phoenix app,1
+"decision 2: chain slug routing, not chain id",1
+decision 3: semantic cursor pagination,1
+d6. idempotency / resume via content hash,1
+decision 1: structured log entry model (`logentry`),1
+decision 2: right-side layout with collapsible splitter,1
+decision 3: log-level row coloring via `ivalueconverter`,1
+decision 4: inline syntax highlighting via `inlinecollection` builder,1
+decision 5: `logpanelpalette` configuration class,1
+decision 6: copy support via `selectabletextblock` + context menu,1
+decision 7: clear button and panel header,1
+d1: evict before atomic rename,1
+d2: skip hidden/temp directories,1
+d3: eviction errors are non-fatal,1
+language and cli framework: go + urfave/cli,1
+tui: bubble tea + lipgloss + ntcharts,1
+storage: modernc.org/sqlite (no cgo),1
+auth and issue providers: interface-first,1
+token storage: os keychain via zalando/go-keyring,1
+signing keypair: ed25519 files at 0600,1
+"cost: computed at report time, never stored",1
+"sessions: implicit, idle-timeout based",1
+package structure,1
+dependency injection: constructor functions only,1
+logging: slog with optional json mode,1
+testing conventions,1
+dev tooling: make + asdf-vm,1
+commits and authorship,1
+release: goreleaser + homebrew,1
+design: activate semantic search with embeddings,1
+decision 1: when to generate cv embeddings,1
+"d7. display = reuse the inline slot, render only the per-option list",1
+"d4. three-layer qa gate (token-cp-optimal; the generator is cheap, the auditor is targeted)",1
+decision 4: domain query modules in core app,1
+"d3. prompt contract (hard rules, baked into `promptversion`)",1
+decision 5: phoenix pubsub for channel broadcasts,1
+decision 6: json serialization with phoenix json views,1
+decision 7: cors via plug,1
+decision: introduce a gateway runtime assembly layer,1
+"decision: keep capability sets as authorization, not execution primitives",1
+"decision: treat knowledge recall as prompt context, not a tool for the first pass",1
+decision: split tool definitions by owning executor adapter,1
+decision: harden plan-and-execute around step state,1
+implementation notes,1
+1. treat flutter services as the api boundary,1
+2. use a shared mock data store for cross-entity consistency,1
+3. service methods return domain models and stable failure values,1
+4. move cross-entity business mutations into services,1
+5. keep leancloud migration as an adapter swap,1
+proposed runtime shape,1
+service worker over polling,1
+sw file updated by build script,1
+no `skipwaiting()` on install,1
+registration + update detection pattern,1
+banner placement,1
+"decision 1: phase 0 is a docs/help/guardrail phase, not a domain-model refactor",1
+decision 2: introduce a dedicated `compatibility-baseline` capability,1
+decision 3: extend `cli-help-text` instead of creating a separate help-labeling capability,1
+decision 4: preserve current commands and label them honestly,1
+decision 5: verification should focus on message accuracy plus non-breaking behavior,1
+d1. generation engine = claude haiku 4.5 single-engine (not agy/gemini hybrid),1
+d2. batch 4 questions per generation call; failed batch retries split to 1/call,1
+frontend architecture,1
+decision 4: topic subscription management,1
+decision 2: sysfs and utility inspection for primary storage classification,1
+"4. vault item details are presented from list-level state, not row-owned presentation state.",1
+decision 2: place between page title and filter form,1
+decision 3: color thresholds match app design,1
+1. store player ap in `player_stats`,1
+2. separate action completion from player-turn completion,1
+3. treat approach+attack as one validated composite action,1
+4. implement defend as a single enemy-phase flag,1
+5. add a dedicated director script that returns a spawn plan,1
+6. compute the next-floor plan after rewards are applied,1
+7. cap floor-to-floor plan changes,1
+8. floor generator owns reachable placement and fallback count enforcement,1
+1. the network layer uses a single mixed-case json decoding strategy.,1
+2. login is modeled as a five-step flow with explicit post-token continuity.,1
+"3. password unlock depends on persisted encrypted login key material, with profile refresh as a recovery path.",1
+"5. login, unlock, and post-login sync ui state is main-actor constrained.",1
+remove mp4 import from native dependency lookup,1
+"1. activation must be repo-owned, not environment-assumed",1
+"2. provide graded readiness states, not binary success/failure",1
+3. keep the activation entrypoint simple and root-level,1
+4. make docs report expected checkpoints,1
+"decision 1: path b (upgrade to v11), not path a (pin v10)",1
+decision 2: `packagemanager` is the single source of truth,1
+"decision 3: migrate `.npmrc` setting to `pnpm-workspace.yaml`, delete `.npmrc`",1
+decision 4: `core-js: false` in `allowbuilds`,1
+decision 1: `chromosomepairs` value-type wrapper (not a bundle),1
+decision 3: output is a bare `vector[double]`,1
+decision 4: naming and placement,1
+cross-platform abstraction (phase 1 design output),1
+1. skip the cross-platform abstraction; build separate kernels per platform,1
+decision 1: server-side data fetch inline on the page,1
+decision 7: sf symbols for crown / globe / trophy,1
+decision 6: brand-label mapping stays private to `leaderboardview.swift`,1
+"decision 5: modify the `gamecenter` capability ""native ui"" requirement",1
+decision 2: three-axis debt scoring,1
+decision 3: gate via acceptance criteria,1
+why not,1
+"1. model consent as a dedicated runtime policy, not as a template parameter",1
+2. put the requirement flag in template config and mirror it onto tracked template state,1
+3. resolve and inject `last_updater_email` only for requiring templates,1
+4. ask for consent once per run and default to false when prompting is not allowed,1
+5. save project email state only when the tracked template set still requires it,1
+6. make `verify` a top-level alias without expanding legacy help surface,1
+"7. document ssh key selection as a git precondition, not an openplate option",1
+1. icon override inside stopsection vs. caller-side,1
+2. border approach for current stop,1
+3. tripprogresssummary as a standalone composable,1
+4. progress count computation location,1
+1. sql parser: `sqlparser` crate with postgresql dialect,1
+3. module layout,1
+4. pipeline execution order,1
+5. serial/identity handling,1
+6. alter table constraint merging,1
+7. schema collision strategy,1
+8. identifier quoting,1
+9. dependencies,1
+10. testing strategy,1
+decision 1: new `gamecenterentry` value type + `topentries` published cache,1
+decision 2: hybrid display strategy in `leaderboardview`,1
+decision 3: local-player row highlight uses gc display name,1
+decision 4: refresh strategy,1
+2. start with tdx (highest commercial deployment) instead of cca,1
+3. use a process-level enclave (intel sgx) instead of a vm-level enclave (tdx/cca/snp),1
+"4. build a ""confidential mode"" feature flag and gate the existing kernel",1
+2. manual walking-skeleton api code is quarantined,1
+4. graphql is modular and composed,1
+5. product ui reads through projection contracts,1
+6. realtime uses domain and projection events,1
+"7. realtime payloads are hints, not authoritative state",1
+8. render caches are derived and policy-scoped,1
+1. modelado de pacientes (mascota),1
+2. historial de variaciones de peso (registropeso),1
+resolved decisions (was open questions),1
+1. preview file location and format,1
+2. capture tool: playwright,1
+3. capture harness page,1
+4. readiness detection,1
+5. ci integration point,1
+6. unityplayer ui changes,1
+7. generated artifacts not in git,1
+research findings,1
+gemini cli,1
+opencode cli,1
+testing: shared acceptance tests,1
+separate `get /api/lookup/all` endpoint rather than changing `get /api/lookup`,1
+no cover download in the multi-source endpoint,1
+per-source cache files `{isbn}.{source}.json`,1
+edition edit page owns shared work fields; save fans out to existing patch routes,1
+"adopt = replace, applied to local form state only",1
+"cover defaults to work, with a copy opt-in",1
+"two real pages, modals retired",1
+use atl.net as the primary reader backend,1
+3. custom transport code is exception-based,1
+1. ash apis are the default,1
+5. arm cca via phase 1 only; skip x86-64 entirely,1
+extend mutation selection set only,1
+phase 1 implementation details,1
+realm build target,1
+rmm interface client,1
+granule (page) state management,1
+confidential onnx model loader,1
+realm attestation token (rat),1
+ci strategy,1
+threat model captures (cross-phase),1
+adversary classes (recurring),1
+residual risks (documented honestly),1
+build / ci surface (phase 1),1
+what this change does not do,1
+3. refactor `digestreviser` to use `llmrouter`,1
+4. reset failed content items,1
+use localstorage for last-viewed project persistence,1
+accept same-browser multi-tab last-write-wins behavior,1
+suppress cwd auto-activation only when registry is non-empty,1
+"decision 1: raw as a per-row condition in `filter_tree`, not the `raw_where` field",1
+"decision 2: verbatim interpolation, wrapped in one pair of parentheses",1
+decision 4: reuse the column picker as the raw entry point,1
+decision 5: completeness = non-empty trimmed string,1
+source ids are authoritative,1
+sync uses the integration identity abstraction,1
+active-ip conflict recovery cannot rebind strong source ids,1
+northbound uses validated identifiers,1
+repair is explicit and audited,1
+use accumulated counter instead of set.size,1
+decision 1: boundary-first inventory structure,1
+security & compliance,1
+toplist store (`stores/toplist.ts`),1
+3. default mode is interactive prompt,1
+5. accumulate stale entries,1
+decision 1: prefer an offline static chart bundle spike,1
+decision 2: build a chart-data adapter inside the frontend,1
+decision 3: preserve accessible tabular summaries,1
+decision 4: generate curated local samples from safe seeds,1
+decision 1: dual-boot on shared hardware (vs vm-under-desktop),1
+decision 2: decoupled hostname `fedorivns-homelab`,1
+decision 3: keep `fedorivns-thinkpad` untouched,1
+decision 4: shrink the existing root (vs nuke + disko),1
+decision 5: per-host esps (revised after implementation),1
+decision 6: tpm2 auto-unlock via `systemd-cryptenroll`,1
+"decision 7: leave free space unallocated, modulo the new esp",1
+decision 8: new `modules/nixos/server/` baseline,1
+decision 9: lid + power policy on the lab role,1
+keep runtime configuration in tracked json,1
+keep validation local and lightweight,1
+persist artifacts as plain files,1
+consequences,1
+"d1: phase = milestone, single concept",1
+"d2: planner assigns phases, user can override",1
+override phase assignments (optional):,1
+d3: non-blocking checkpoint with worktree + dev server,1
+d4: dev server auto-detection,1
+d5: phase state tracking in orchestration-state.json,1
+d6: phase-gated dispatch,1
+d7: cleanup on orchestration complete,1
+d8: email content for milestone,1
+"4. specific paths, not directory wildcards",1
+end dotagents managed,1
+2. explicit `--non-interactive` flag overrides tty detection,1
+begin dotagents managed - do not edit manually,1
+decision 2: rls policies use `in (select user_id from supasaasy.users)`,1
+decision 3: service role bypasses rls,1
+"decision 4: rls enabled by default, configurable via config",1
+decision 5: views inherit rls from base tables,1
+1. json file storage in `.anything-to-ai/tasks/`,1
+2. taskmanager class with synchronous i/o,1
+3. data model matches existing `pdf_tasks` structure,1
+4. ttl-based auto-cleanup,1
+5. per-file lock for write safety,1
+estado actual por capa,1
+componentes,1
+notas,1
+1. unified formatting in `formattext`,1
+2. state propagation via `result.byworkitem`,1
+3. base folder formatting in cli,1
+1. repo layout: `sim/` host tree,1
+2. one wasm artifact per module type (spike: two builds),1
+3. emscripten as the wasm toolchain,1
+4. platform shims (`sim/shim/`),1
+5. browser audio: audioworklet + internal 512-sample accumulator,1
+6. pot simulation: direct `smoothed` injection,1
+7. minimal spike ui,1
+design: chat support product experience,1
+3. pipeline-to-chat adapter,1
+schema,1
+"1. collect target paths from deploy return values, not re-reading config",1
+2. fenced section format,1
+1. wizard runs only when both: a required value is missing and stdin is a tty,1
+3. the wizard writes to `.env` in the working directory,1
+toplist api service (`api/toplist.ts`),1
+frontend token storage: `localstorage`,1
+zod als runtime-validierungs-bibliothek,1
+d1. use tailwind css + shadcn/ui (not mantine / mui / plain css),1
+"d2. theme model = css variables + a `<html data-theme=""dark"">` attribute",1
+"d4. layout strategy = single max-width container, full-height shell",1
+d5. preserve test-friendly markup,1
+d6. css / build wiring,1
+1. securitytier enum + factory function over config flag,1
+2. cgo for macos biometric via security.framework,1
+3. tpm2 seal/unseal via go-tpm,1
+4. build-tag isolation for platform-specific code,1
+5. deny fallback (tiernone) disables keyring auto-read,1
+6. skipsecuredetection option for testing,1
+design: top list tracking system,1
+component design,1
+1. data plugins,1
+tushare top list plugin,1
+tushare_top_list/extractor.py,1
+2. service layer,1
+toplistservice,1
+toplistanalysisservice,1
+capitalflowservice,1
+anomalydetectionservice,1
+3. agent layer,1
+toplistagent,1
+data models,1
+top_list/api.py,1
+frontend implementation,1
+database location: `data/journal.db` (test: `data-test/journal.db`),1
+auth enforcement: fastify `onrequest` hook,1
+4. field metadata lives next to the struct in `internal/config/config.go`,1
+"token expiry: time-based, configurable via environment variable",1
+"5. optional groups are prompted as a unit, with a ""skip group"" option",1
+6. validation is intentionally minimal,1
+design: mcp module architecture,1
+dual binary architecture,1
+as cly subcommand,1
+as standalone binary,1
+module structure,1
+key types,1
+state flow,1
+style adaptation,1
+config files,1
+full feature parity,1
+design: blazar faas inference gateway,1
+delivery warmup,1
+inference gateway,1
+stream contract,1
+deployment,1
+"1. keep icmp probe, add http after ping",1
+2. layer layout: `kernel/net/tcp/` and `kernel/net/http/`,1
+3. build-time endpoint constants,1
+4. http/1.0 post with content-length,1
+5. console tokens for automation,1
+6. smoke test policy when endpoint absent,1
+7. timeouts,1
+sqlite library: `better-sqlite3` + `sqlite-vec`,1
+password hashing: argon2id,1
+"token format: random 256-bit hex, sha-256 hash stored in db",1
+parse into a backend-neutral clip model,1
+make runtime composition explicit,1
+decision 2: chutes + deepseek v3,1
+1. rename `claude approve` to `claude respond` (with `approve` as alias),1
+5. property tests use proptest with custom cobchange generators,1
+"extension-backed package, not a pure skill",1
+pairing via telegram deep-link qr,1
+telegram runtime topology,1
+session-scoped routing and persistence,1
+telegram command model,1
+local and remote interaction coexistence,1
+summary and full-output delivery,1
+security and privacy posture,1
+decision 1: client-side uuid v4 generation at queue entry,1
+decision 2: new `getphotobyid` graphql query,1
+decision 3: three-state upload flow in `processcompleteupload`,1
+decision 4: backend `createphoto` accepts optional photoid,1
+"2. hook script routes by event name, not tool name",1
+remove libmp4v2 from native dependency service,1
+"3. prompt response uses selection_index, not option text",1
+"4. `permission_suggestions` stored in approvalrequest, not forwarded raw to device",1
+5. elicitation form mode detected by checking for `requested_schema` properties,1
+6. timeout configuration in config.toml under `[approval]` section,1
+"7. backward compatibility for `""yolo""` string from device",1
+decision: tsc --noemit as primary test runner for type-level exercises,1
+decision: type-level test harness lives in the workspace as type-harness.ts,1
+decision: single tsconfig.json with maximum strict settings,1
+decision: node id prefix tf/tn/tg/tv/ta/tl/tr/tp/ti,1
+"decision: curriculum is depth-first, skip basics",1
+decision: stage 3 decorators only (not legacy experimental),1
+1. new `marathon-game` crate rather than extending `marathon-viewer`,1
+2. shared rendering foundation extracted from marathon-viewer,1
+4. discussion threads are flat with optional parent references,1
+"3. mirror as a background sync task, not a separate repo type",1
+2. forkinfo as optional field on repoidentity,1
+1. discussion cob follows the issue/patch pattern exactly,1
+decision 18: `editorreflike` versioning policy,1
+decision 20: multi-layered parity gates (defense in depth),1
+decision 21: pair-edit dev mode (developer experience tooling),1
+"routing: `/` is stars, `/game` is pairwise",1
+`starsstore` interface,1
+rating queue strategy,1
+star selector ui,1
+re-rate from the leaderboard,1
+undo the last rating,1
+navigation between modes,1
+import/export scope,1
+chat_history_max_turns=10,1
+chat_history_ttl_seconds=1800,1
+design: arreglar-bugs-criticos,1
+adversarial audit,1
+"gated delivery (a, clean gate)",1
+"email backend = formspree, capture-only",1
+success screen copy,1
+1. db-struktur: mitglied inline erweitern,1
+2. telefonnummern: eigene tabelle,1
+"3. nutzer-sichtbarkeit: grobe sichtbarkeit, eigene tabelle (1:1)",1
+4. nutzer-adresse: inline auf users,1
+5. dateiablage: filesystem + pfad in db,1
+5a. member-foto sichtbarkeit: rollenbasiert + explizite freigabe,1
+6. family-links-sichtbarkeit: reiner rollencheck,1
+7. iban-zugriffsschutz,1
+8. mitglied-adresse: nutzer-adresse immer bevorzugt,1
+3. entity sprites rendered as billboarded quads in a second render pass,1
+4. double-buffered simulation state for interpolation,1
+5. first-person camera derived from simulation player state,1
+1. use the `bun` npm package as a dependency,1
+"3. resolve bun via `require.resolve`, not path",1
+snapshot boundary: what's inside vs. outside,1
+"1. golden snapshot at ""idle + cluster-joined"" state",1
+2. cloud hypervisor shared memory + file-backed restore for cow,1
+3. virtiofs socket reuse via per-vm socket proxying,1
+4. workspace isolation via kv branch per fork,1
+5. speculative execution via parallel forks,1
+6. snapshot invalidation and regeneration,1
+7. post-restore virtiofs health probe,1
+8. memory-pressure-aware restore via memorywatcher,1
+9. golden snapshot distribution via iroh-blobs,1
+10. adaptive speculative fork count,1
+design: tom-carpen-portfolio,1
+decision 1: use httpx testclient with real jwt middleware,1
+"decision 2: sqlite for unit tests, postgresql for integration tests",1
+"decision 3: seed test data via fixtures, not migration scripts",1
+risk: sqlite doesn't support all postgresql types,1
+risk: tests are slow with real jwt + database,1
+"d1. asset bundling via `sourcesets[""main""].assets.srcdirs`",1
+"d3. images stay in `res/drawable/`, referenced by drawable name",1
+d4. `contentrepository` as a plain class with a `deferred<contentsnapshot>` cache,1
+"d5. `index.json` as the source of file listing, not `assetmanager.list`",1
+d6. `artifact[]` and `photographytip[]` embedded inside `spot` json,1
+d7. tags in routes are opaque string ids,1
+"d8. `mockdata` coexistence: do not delete, do not modify",1
+d9. library catalog additions,1
+d10. json parser configuration,1
+2. node.js launcher with `spawn` for signal forwarding,1
+"5. proto changes are additive/trimming only, no new rpc",1
+6. audio events dispatched from simulation tick results,1
+"4. config: `config` (config-rs) + `clap` (derive) + `serde`, fail-fast",1
+"7. minimal initial shell: skip menus, go straight to gameplay",1
+decision 1: neuer endpunkt vs. endpunkt erweitern,1
+decision 2: transactional bulk apply,1
+decision 3: schema reuse,1
+1. load simulation tool,1
+2. go server clickhouse connectivity,1
+3. telemetry analysis and baseline verification,1
+4. docker compose orchestration,1
+1) gate the action on exactly one selected draft invoice,1
+2) add a focused billing send endpoint in the jb2026 api,1
+3) validate draft status on the backend before and after the invoice ninja send call,1
+4) update the list immediately from the returned summary and clear the stale selection,1
+5) disable the action while the send request is in flight,1
+use button presses to write directly to the ds3231 rtc,1
+treat adjustments as edge-triggered events with debounce,1
+perform datetime arithmetic before writing the updated rtc value,1
+keep button handling inside `code.py`,1
+1. install via git clone in dockerfile,1
+install pi-dcp extension for dynamic context pruning,1
+2. detect dcp events via log line pattern matching in gateway.go,1
+3. dcp spans are instant (zero-duration) spans,1
+4. dcp span styling in tracetimeline,1
+5. detail panel for dcp spans,1
+6. accumulating debug-mode rule data,1
+"1. identity = hostname only (no `agent_id`, no local agent state)",1
+"2. `registerack.heartbeat_interval_secs` is a directive, not a hint",1
+"3. master state: single in-memory map, no channels",1
+decision 17: three test trees with distinct purposes,1
+decision 15: vue editor and vue agent ui use independent un-stub gates,1
+decision 14: all five packages stay in the fixed group through 1.x,1
+current architecture,1
+new package: `internal/chunker/`,1
+extended chunk struct,1
+symbolawarechunker,1
+dispatcher,1
+schema migration (additive),1
+reindex strategy,1
+sequence diagram (v1),1
+mcp `memory_symbols` (v1),1
+settled decisions,1
+conflict resolution log,1
+open questions resolved,1
+v2 scope (deferred),1
+design: node.js server architecture,1
+timing & precision,1
+design: project commands (init and add),1
+configuration file structure,1
+source name derivation,1
+git operations,1
+temporary directory management,1
+interactive guideline selection,1
+file operations,1
+prompt extraction,1
+error handling and user experience,1
+risk: git clone failures due to network/auth issues,1
+risk: large repositories slow to clone,1
+risk: multiple sources with same derived name,1
+"risk: file copy failures (permissions, disk space)",1
+proposed architecture (v1),1
+design: symbol-aware chunking,1
+trade-off: interactive selection vs always prompt for each guideline,1
+set_story_state,1
+test through library seam and fixtures,1
+"decision 1: gate uazapi poll on token only, not instance id",1
+"decision 2: test coverage via unit tests, not integration",1
+"keep hot-scan, make it event-paced",1
+raise annotation_scan_interval to 30 s,1
+observability via event counter,1
+completion command: cobra built-ins,1
+goreleaser v2 config,1
+github actions: ubuntu-latest only,1
+`.gitignore` additions,1
+1. spring mvc with @restcontroller,1
+2. dto classes separate from domain models,1
+3. @controlleradvice for error handling,1
+4. error response format,1
+decision 1: constrain `am start` to a target package by adding `-p <pkg>` to the shizuku command,1
+"decision 2: derive target package from the deep link inside `launchfreeform`, not from a new parameter",1
+"decision 3: insert `-p` after `-d` in the existing argv, do not change other flags",1
+decision 4: locked-screen path and shizuku-unavailable fallback remain unchanged,1
+design: testimonials alignment,1
+architectural overview,1
+data model updates,1
+component enhancements,1
+`testimonials.astro`,1
+`testimonialcard.astro`,1
+styling,1
+i18n,1
+set_story_metadata,1
+trade-off: command-line git vs go-git library,1
+api shape,1
+"decision 13: agent sdk ships in `@eigenpal/docx-editor-agents/vue`, not a separate package",1
+6. module placement,1
+1. error message strategy for login,1
+2. improved messages for non-login scenarios,1
+3. frontend error display,1
+1. storage path structure,1
+2. url rewriting in cgs.json,1
+3. api endpoint design,1
+4. zip processing library,1
+5. firebase storage security rules,1
+6. tracking zip-uploaded games for cleanup,1
+7. upload size limit,1
+decision 1: feature-sliced design (fsd) architecture,1
+decision 2: zustand for state management,1
+decision 3: tailwind css over css-in-js,1
+decision 4: react router v6 for routing,1
+decision 5: axios for http client,1
+d1: sub-models remain as internal composite types within chatmodel,1
+d2: cprfilter.flush() returns []tea.keymsg (not []tea.cmd),1
+d3: approvalstate integrates dialog scroll/split state,1
+d4: two relativetime variants maintained (behavior preservation),1
+d5: sidebar uses allpagemetas() central table + full display,1
+d6: cockpit.go update() method extraction within same file,1
+"decision 5: parity matrix lives in the spec, not a separate doc",1
+decision 7: migrate react agent ui from `packages/react/` to `packages/agent-use/src/react/` first,1
+decision 8: refactor `bridge.ts` to be truly framework-agnostic before vue consumes it,1
+decision 10: vue `<docxeditor>` ref must conform to `editorreflike` exactly,1
+"decision 11: streaming chat reactivity uses regular `ref`, not `shallowref`",1
+decision 12: `@eigenpal/docx-editor-agents` description + readme rewrite is a precondition,1
+cross-domain impacts,1
+5. apply mode safety,1
+semantics,1
+4. output format,1
+design: rubrics list page,1
+ui layout options,1
+option a: table layout (recommended),1
+option b: card grid layout,1
+decision: card grid,1
+filter/sort ui,1
+filter tabs,1
+sort dropdown,1
+state handling,1
+loading state,1
+empty state,1
+error state,1
+api response shape,1
+1. split expression family from editor presentation mode,1
+2. introduce a new root expression union,1
+3. keep filter nodes intact and embed them inside value conditionals,1
+4. make the value model typed and result-directed,1
+5. use a horizontal chip builder as the primary value-authoring ui,1
+6. make insertion points context-aware and validity-preserving,1
+7. treat complex constructs as templates that expand into grouped chips,1
+8. use partial advanced fallback for unsupported subtrees,1
+9. evolve converter entry points instead of mutating filter-only semantics in place,1
+status: complete,1
+key files,1
+1. cluster categories,1
+2. normalization strategy,1
+3. run discovery,1
+decision 1: use a dedicated `supasaasy.users` table,1
+decision 1: brave search api,1
+decision 3: vulkan implementation resolution,1
+d3: new atuin config file managed by chezmoi,1
+risk: invalid dot despite passing compiler,1
+risk: incomplete metadata extraction,1
+decision 7: multi-example page handling,1
+decision 8: gallery scope (documentation only),1
+decision 9: compilation failure rate threshold,1
+decision 10: preserve exact dot formatting,1
+decision 11: external dependencies handling,1
+protocol considerations,1
+decision 1: ref format,1
+decision 2: capture method,1
+decision 3: resolution api,1
+"d1: deps install moves to `[post-start]` (background, non-blocking)",1
+d2: copy-ignored + save-base stay blocking in `[pre-start]`,1
+d4: manual updates are additive only,1
+use shared ui exports instead of local feature adapters,1
+d5: specs updated via delta specs (not main spec edits),1
+1. list state via url search params,1
+"2. extend `novels.list` with paginated, searchable, sortable response",1
+3. tanstack table + shadcn table for the ui,1
+4. title search input,1
+5. pagination controls,1
+6. created date formatting,1
+7. empty vs no-results states,1
+design: view rubric version history,1
+storage structure,1
+repository interface extensions,1
+get /api/rubrics/:id/versions,1
+get /api/rubrics/:id/versions/:version,1
+risk: rate limiting or blocking,1
+risk: gallery structure changes,1
+shared validation and writing,1
+scraper-specific extraction logic,1
+shared planner,1
+approval flow,1
+avoiding preview/execution drift,1
+rejection semantics,1
+ui responsibilities,1
+collect output items from sse,1
+prefer terminal output when present,1
+preserve raw payloads,1
+1. create server + session per connection in `getserver` factory,1
+2. extract shared config resolution to a struct,1
+3. stdio path unchanged,1
+4. no session timeout configuration,1
+decision: add cache-aware deploy stages with explicit rebuild controls,1
+cache invalidation model,1
+detailed design,1
+1. server component async vs api route,1
+2. posizionamento della funzione fetch,1
+3. gestione errori e stati di caricamento,1
+4. formato risposta e trasformazione,1
+5. gestione api key mancante,1
+decision 1: use beautiful soup for html parsing,1
+decision 2: subprocess-based dot validation as reusable component,1
+decision 3: jsonl over csv/parquet for dataset format,1
+decision 4: single-pass architecture (no database),1
+decision 5: id generation using content hash,1
+decision 6: shared infrastructure for all data streams,1
+each scraper implements same pattern:,1
+post /api/rubrics/:id/restore,1
+component hierarchy,1
+ui flow,1
+"4. component value formatting lives in `to_spice()`, not in templates",1
+6. `validate()` as a pre-send guard,1
+api surface,1
+--manifest examples/prelim_sweep/sweep_manifest.json,1
+--input-dir <dir>  --csv-name ib_particle_1.csv  (per-config subdir named by manifest `name`),1
+--out examples/prelim_sweep/dataset.parquet  --units examples/prelim_sweep/dataset.units.json,1
+--docker-digest sha256:...  --timestamp <iso>  [--allow-missing],1
+d2. carry all three moment coefficients `cf_mx/cf_my/cf_mz`; defer the single `cf_m` to pr6,1
+d7. per-config normalization (not a global constant),1
+d10. commit the units-contract sidecar only; defer the fixture-derived data (scientific honesty),1
+"d11. `pyarrow` ships into the `:python` post-processing image (acknowledged, intended)",1
+d1: parse `.d.ts` directly (not typescript source),1
+"d2: per-subpath sections, not per-file sections",1
+d3: hash in `api.md` footer for staleness detection,1
+d4: two-phase run: `generate:api --check` vs `generate:api --write`,1
+d5: llm enrichment lives in `llm-agents/workers/docs/api.ts` (not arch-check),1
+d6: filter public packages for api.md generation,1
+design objectives,1
+target frontend structure,1
+target backend structure,1
+run telemetry contract,1
+first implementation slice (this change),1
+non-functional requirements,1
+rollout strategy,1
+1. pda derivation with `@solana/kit` at startup,1
+2. discriminator check + length guard on receipt decode,1
+3. consume receipt as fire-and-forget after data delivery,1
+4. pass sensor pubkey from route to receipt validation,1
+5. template porting strategy: byte-identical output,1
+3. `to_spice()` emits xyce netlist in a consistent order,1
+rubric list enhancement,1
+"2. graph construction via methods, not direct dataclass manipulation",1
+integration with edit mode,1
+1. full copies vs diffs,1
+2. eager vs lazy loading,1
+3. version numbers vs timestamps,1
+decisions log,1
+decision 1: host sdk = composition layer + optional default shells,1
+decision 2: canonical shared-assembly policy uses exact names (no prefixes in this change),1
+decision 3: compatibility = installationtarget semver range + host-provided version,1
+decision 4: maui toolchain constraints remain explicit and separable,1
+decision: generate two independent terrain signals,1
+decision: build elevation from layered frequencies plus edge falloff,1
+decision: map tile types through a 2d biome lookup,1
+decision: keep spawn selection centered and traversable,1
+decision: verify structure through behavior-focused tests,1
+decision 1: one primary configuration story per peripheral class,1
+decision 2: dma is part of the public data plane,1
+decision 3: shared bus must be explicit,1
+decision 4: boards prove the public path,1
+decision 5: cleanup is part of delivery,1
+decision 1: simple utility functions,1
+decision 2: kebab-case validation pattern,1
+new files,1
+modified files,1
+d1: dedicated `apidocindex` table vs cramming into `document.api_spec`,1
+d2: storing embedding vectors vs recomputing on startup,1
+d4: deprecation strategy for `/query/api-docs/ingest`,1
+"1. circuitgraph as flat ordered list, not adjacency matrix",1
+decision 3: state preserved on close (already works),1
+decision 2: toggle delegates via function calls,1
+decision 1: separate open_home() and open_restore(),1
+decision 2: navbar fetches invitations on mount (no shared context),1
+decision 4: `invitedat` displayed as relative time,1
+decision 5: empty state and badge visibility,1
+proposal to design mapping,1
+functional requirements mapping,1
+non-functional requirements mapping,1
+rollback / mitigation,1
+operational blocking policy,1
+design: test-privacy-boundary,1
+d2: path-based deny-list as module constants,1
+"d3: submodule test suite parses yaml directly, not via `personaconfig`",1
+d4: submodule pyproject + venv isolation,1
+"d5: parent-repo `roles/` resolved via `../../roles/` from submodule tests, with explicit standalone opt-in",1
+"d6: remove ci populate step entirely, not leave it as a safety net",1
+d7: submodule changes ship as two commits with an atomic push wrapper,1
+d8: `tests/fixtures/` allow-list is restricted to data files,1
+"d9: guard scope = test files + conftest, with self-exclusion",1
+r1: submodule tests drift from fixture content,1
+r2: layer 2 monkey-patching has scope/timing risks,1
+r3: submodule push requires private-repo write access,1
+r4: future ci workflows could re-introduce dependency on populated mount,1
+alternatives,1
+verification strategy,1
+"d1. derive `/api/synthesis-state` substep from event-log tail, not new persistent state",1
+d2. thesis claims surface via the latest `thesis.drafted` event payload,1
+"d3. `kind_fam` extension assigns three new families (`source`, `contract`, `gap`), reuses two existing (`fact`, `synthesis`)",1
+"d4. synthesis overlay is a step-tree, not a progress bar or pipeline diagram",1
+d5. snapshot-on-load + sse-driven updates (no synthesis-state polling),1
+"decision 3: optimistic removal on respond, re-fetch count",1
+decision 1: standalone `lib/components/toast.tsx` (not added to `ui.tsx`),1
+2) jfnk path,1
+decision 5: integration with marketdatacontext,1
+decision 4: non-blocking asynchronous thermal sampling,1
+design: per-project remote config,1
+metadata struct (rust),1
+"[serde(default = ""default_font_family"")]",1
+gitconfig struct (trimmed),1
+`system_command` ssh inheritance,1
+"[cfg(target_os = ""windows"")]",1
+tauri command signature changes,1
+typescript bindings,1
+"d1. one vue sfc per concern, mounted from two pages (task hold'em pattern)",1
+"d2. facts as a typed data module, not a json file",1
+d3. localstorage best score behind a composable,1
+d4. round mechanics,1
+d5. page structure and seo,1
+d6. discoverability,1
+d7. testing,1
+d8. naming and imports,1
+d1: use lint-staged for pre-commit linting (not a global `npm run lint`),1
+d2: keep `npm test` alongside lint-staged in pre-commit,1
+d3: disable i18next/no-literal-string entirely rather than broadening overrides,1
+d4: fix e2e lint errors directly rather than ignoring test files,1
+design: mqtt real-time market data,1
+message types,1
+decision 1: separate mqttclient service,1
+decision 2: mqttcontext for react integration,1
+decision 3: dynamic password retrieval,1
+must patch via unittest.mock.patch instead.,1
+1) solver order separation,1
+3) preconditioners,1
+6. single module `_walk.py`,1
+producer schedules are package-owned contracts,1
+scanner integrations extract useful evidence,1
+"security page links to findings, not just raw events",1
+security page and dashboard have different jobs,1
+event display contracts are source-owned,1
+scanner add-ons are interchangeable,1
+osv scalibr is the first endpoint inventory scanner add-on,1
+existing architecture boundaries hold,1
+decision 1: model recovery as a dedicated shared host module with host-owned inputs,1
+decision 2: defer initrd ssh and focus this change on console-only break-glass access,1
+decision 3: keep the rescue user separate from kanidm-backed human access,1
+decision 4: use an unconditional weekly reboot exercise,1
+decision 5: keep recovery secrets under host-scoped sops policy,1
+design: coca-cola exclusivos (coc) section fixes,1
+decision: two-code constant (code vs displaycode),1
+decision: stickergrid slot sizing,1
+decision: exchange page special code resolution,1
+decision: duplicates page layout for specials,1
+design: rtk-style compression routing foundation,1
+routing model,1
+compatibility,1
+expansion guard,1
+dependency relationships,1
+1. use protobuf `listfields()` + descriptor introspection for child discovery,1
+2. unwrap `node` oneof wrappers transparently,1
+"3. `walk()` as a generator yielding `(field_name, message)` tuples",1
+4. `visitor` base class with `visit_<typename>` dispatch,1
+5. type name for dispatch uses protobuf message name,1
+matching is central and explainable,1
+threat intelligence producers are independent,1
+5) stiff integrators,1
+vulnerability intelligence is source-owned,1
+d1. family picker = optional `familyid` filter on quiz-pool helper,1
+d4. p1 spin animation = css keyframes via framer motion variant,1
+decision 1: new `openapiqueryparamcustomizer` implementing `openapicustomizer`,1
+decision 2: static path-to-whitelist registry inside the customizer,1
+decision 3: description generation as a utility class,1
+decision 4: field type display labels with hints,1
+decision 5: controller `@parameter` descriptions become minimal fallbacks,1
+decision 6: enrich special params via improved `@parameter` annotations directly,1
+decision 7: add `@schema` descriptions on enum types,1
+decision 8: parameter examples as nice-to-have,1
+decision 1: collapsible via local react state,1
+decision 2: artifactletters replaces artifactdots,1
+decision 3: single-line change layout,1
+2. endpoint translate-meta-selected,1
+5. ui layout,1
+"d1: model the precinct as new layout regions, not a new district kind",1
+"d2: approach sequence is reserved structure + ritual-axis metadata, realized as block fill",1
+d3: side halls and colonnade are parcels/edge-cells emitted from the civic_core branch,1
+d4: precinct wall on the core boundary is the fringe transition,1
+d5: validation extends the existing town validators,1
+testing strategy (strict tdd),1
+design decisions,1
+profile targeting is the primary path,1
+reconcile output is a deployment report,1
+collection diagnostics are first-class data,1
+device details owns endpoint software presentation,1
+current sbom path remains the input contract,1
+5. hand-build `consume_receipt` instruction (same pattern as bootstrap),1
+convert component apis explicitly,1
+design: add-data-pipeline,1
+backend/uteki/domains/trading/models.py,1
+concrete implementations,1
+trading-specific planning logic,1
+example tools,1
+validate with trading domain service,1
+generate embedding,1
+store in qdrant,1
+semantic search,1
+4. dependency management: poetry,1
+pyproject.toml,1
+export current environment,1
+create new poetry project,1
+test compatibility,1
+5. database schema design,1
+order details,1
+treat old layout code as removable only after proving it is unused,1
+metadata,1
+p&l,1
+timestamps,1
+strategy embeddings,1
+agent memory,1
+6. deployment architecture,1
+docker-compose.yml,1
+postgresql - primary transactional database,1
+clickhouse - analytics database,1
+qdrant - vector database,1
+redis - cache & message broker,1
+backend api,1
+frontend (react),1
+4. store in memory,1
+3. observe: process result,1
+2. act: execute tool,1
+1. reason: decide which tool to use,1
+decision 1: emit `account.login` from a zitadel actions v2 `event` execution,1
+decision 1b: the login `event_type` is `session.user.checked` (determined empirically via the events api),1
+decision 2: verify the target with `payload_type_json` + hmac (not `payload_type_jwt`),1
+"decision 4: analytics wiring is publish-to-nats, non-blocking, via a new `account.login` subject and `handleaccountlogin`",1
+decision 5: `account.signup.completed` is an alias of `user.created`; no new event is emitted,1
+1. one do instance per data item,1
+2. two ttl strategies,1
+3. 5kb value size limit,1
+4. alarm-based cleanup,1
+5. default 25-hour ttl,1
+6. react router context for bindings,1
+design: os-native notifications,1
+decision 1: use node-notifier over direct system calls,1
+"decision 2: keep osc progress bar, remove osc notifications",1
+decision 3: silent failure with one-time warning,1
+decision 4: use simple app id for windows,1
+1. drop backward compatibility with legacy keys,1
+add a dedicated `vimmode` prop and a separate vim compartment,1
+"treat vim mode as an editing-behavior layer, not a replacement for other editor features",1
+preserve existing arrow-key navigation and `mod-s` priority expectations,1
+keep first-phase vim ux low-intrusion,1
+uteki.open technical design document,1
+background,1
+1. domain-driven design (ddd) architecture,1
+2. multi-database architecture,1
+3. unified agent framework,1
+abstract base class,1
+install dependencies,1
+start databases only,1
+start backend,1
+phase 3: data migration (week 7-8),1
+phase 5: launch preparation (week 13-14),1
+technical questions,1
+product questions,1
+appendix,1
+a. technology evaluation summary,1
+b. api design principles,1
+c. database connection pooling,1
+backend/uteki/core/database.py,1
+"diagnosis (the ""before"", confirmed on the current marcher)",1
+crossed-vs-deferred scope (honest),1
+verification model (two gates),1
+d4: position fixed with safe-area handling,1
+d6: filter collapse on textarea focus,1
+d8: desktop + detail panel width matching,1
+execute normal-mode scroll commands inside the panel window,1
+map control scroll keys in the sidebar only,1
+do not branch on panel kind,1
+1. manter `multiline=true` com key bindings invertidos,1
+2. esc para cancelar via `event.app.exit(result=none)`,1
+d1: add matchtype enum to matchconfig,1
+"[derive(debug, clone, partialeq, eq, serialize, deserialize)]",1
+d2: track serve position in matchstate,1
+d3: tiebreak serve rotation,1
+d4: keep player enum unchanged,1
+d5: ffi changes,1
+gameshell,1
+narrativelog,1
+phase 4: frontend & testing (week 9-12),1
+phase 2: core domains (week 3-6),1
+start frontend,1
+phase 1: infrastructure setup (week 1-2),1
+!/bin/bash,1
+detect docker,1
+detect python,1
+tests/unit/domains/strategy/test_strategy_service.py,1
+tests/integration/test_trading_api.py,1
+tests/e2e/test_first_backtest.py,1
+navigate to app,1
+go to workplace,1
+select strategy,1
+run backtest,1
+wait for results,1
+verify,1
+.github/workflows/test.yml,1
+risk 1: data migration complexity,1
+count rows in sqlite,1
+batch insert to postgresql,1
+verify count,1
+risk 2: clickhouse learning curve,1
+backend/uteki/domains/analytics/clickhouse_service.py,1
+risk 3: agent framework adoption,1
+.ruff.toml custom rule (conceptual),1
+risk 4: docker compose resource usage,1
+only essential services,1
+... rest of config,1
+risk 5: llm api rate limits,1
+backend/uteki/infrastructure/llm/rate_limiter.py,1
+wait until window resets,1
+3. component lives in `src/components/chessboard/`,1
+"2. `chessboard` owns internal game state by default, exposes controlled mode via props",1
+1. use `react-chessboard` + `chess.js`,1
+q3: should we auto-commit ui edits to git?,1
+use a small shared course catalog,1
+use `/courses/[course_id]` as the single dynamic route,1
+keep course tabs page-local,1
+keep assignment state client-side,1
+represent assignment categories explicitly,1
+build views from one filtered collection,1
+design: video segment matching,1
+problem statement,1
+requirements,1
+video metadata extraction,1
+timezone offset detection,1
+dive log segmentation,1
+command-line interface,1
+future enhancements (out of scope),1
+d1: render the real component; do not mock the primitives or `usepopoverdismiss`,1
+d2: use testing library user interactions over fake timers,1
+"d3: assert checked-state mapping against the real `checkboxfield`, and `ontoggle` via a controlled re-render",1
+d4: cover the empty-state and clear-disabled branches explicitly,1
+"d5: new spec, not a modification of `items-browser-chrome`",1
+1. use seeded authentication instead of building account creation flows,1
+2. model tasks with global read visibility and owner-scoped writes,1
+3. keep the domain model minimal and explicit in sqlite,1
+4. separate api concerns by feature with openapi-first schemas,1
+5. build the frontend around composables and a compact single-workspace ux,1
+6. use nginx as the public entrypoint in docker compose,1
+7. prioritize targeted automated coverage over exhaustive ui tests,1
+connection state lives on armadaclient via a callback,1
+q4: do we need full-text search across requirements?,1
+q2: how often should we check for staleness?,1
+status bar click behaviour is context-dependent,1
+q1: should we cache parsed requirements/scenarios separately?,1
+remove dependencies last,1
+decision 1: carve out one interactive control on the otherwise non-interactive compact band,1
+decision 3: reactive visibility via a tiny subscribe/notify in `expedition-visibility.ts`,1
+decision 5: a presentational category layer over the existing `sections` array,1
+verification approach,1
+1. keep the active stroke outside the canonical document until stroke boundaries,1
+2. use a raster cache only for already committed content,1
+3. activate responsive editing automatically from large-document heuristics,1
+4. align parent sync and draft persistence to canonical commits,1
+5. roll out through a shared pipeline with studio-first validation,1
+design: connection management spec,1
+"decision 1: bdd tests at service level, not hook level for connectionservice",1
+decision 2: separate bdd feature for connection status derivation,1
+decision 3: use localstorage directly for service bdd steps,1
+design: openspec database cache,1
+1. database schema design,1
+2. git timestamp extraction,1
+3. sync strategy,1
+4. api layer changes,1
+5. conflict detection,1
+risk 1: git operations overhead,1
+risk 2: database staleness,1
+risk 3: schema version conflicts,1
+risk 4: git timestamp failures,1
+phase 1: database schema (week 1),1
+phase 2: api integration (week 1),1
+phase 3: metadata support (week 2),1
+testconnection() uses getactivequeues as the probe,1
+config panel is a retained singleton webview,1
+7. re-enable `i18next/no-literal-string` eslint rule,1
+5. display information,1
+implementation principles,1
+safety model,1
+alternatives rejected,1
+migration or compatibility notes,1
+1. use `/apps/web` and `/apps/api` as the top-level app layout,1
+2. split the public events host from the authenticated web app,1
+3. use the existing redis backend through a direct go connection,1
+4. preserve synchronous first-touch busuanzi import,1
+5. preserve route compatibility and tolerant client-facing behavior,1
+6. keep code organization and naming plain and human-readable,1
+2. embed `plan_tipos[]` in `getplanes` via nested postgrest select,1
+3. diff-based upsert for subtypes in plan save flow,1
+4. `suscripcionmodal` step model,1
+5. `tenant_id` denormalized on `plan_tipos`,1
+7. subtype delete vs. deactivate gate,1
+reversibility,1
+resource corpus contract design,1
+runtime boundary,1
+contract shape,1
+caveats captured,1
+write set,1
+downstream work,1
+1. i18next + react-i18next as the i18n library,1
+2. single translation file per language with nested keys,1
+3. intl apis for all date/time formatting,1
+5. settings ui: two-option locale selector,1
+6. remove language from feed filter pipeline,1
+data and control flow,1
+4. download trigger mechanism,1
+secret masking is field-name based,1
+3. extension-specific icons via utility function,1
+standard shape,1
+artifact and effect owners,1
+config owners,1
+projection owners,1
+placement product owners,1
+comments,1
+no compatibility paths,1
+shared surfaces need named invariants,1
+guards follow source truth,1
+d1: auto-add via useeffect,1
+d2: loading indicator replaces skeleton,1
+d3: remove `showwikipreview` block entirely,1
+d4: mutation guard condition,1
+d1: registry lives in `packages/channel-plugins`,1
+"d2: `base.plugin.ts` interface moved to `packages/channel-plugins/src/base.ts`, re-exported from index",1
+d3: simulator stays in `apps/api/src/channels/simulator/`,1
+1. button visibility,1
+2. list display approach,1
+3. import action,1
+1. tmdb api client: thin wrapper around fetch,1
+2. api key: vite environment variable,1
+"3. movie detail: full-page route, not a modal",1
+"4. search input: debounce 400ms, minimum 2 characters",1
+5. movie card grid: mui grid + card,1
+rationale,1
+1. file type detection strategy,1
+2. file size limit: 10 mb,1
+rationale: why not test the frontend?,1
+12. code execution sandboxing,1
+dependency override pattern,1
+4. `canonicalkeys.fortype / formethod / forfield / forproperty` helpers,1
+"6. `vocabulary list` cli subcommand, soft-by-default",1
+design: skill install live spinner,1
+decision: keep live ux entirely at the command layer,1
+"decision: use a tiny background tick loop, not a new spinner dependency",1
+decision: preserve the existing non-tty line reporter as the fallback human contract,1
+decision: render a multi-line final summary block for both human modes,1
+runtime flow,1
+tty live sequence,1
+decision: standard html5 template,1
+rationale:,1
+html canvas 2d instead of three.js,1
+separate entry point (following env-lab pattern),1
+world-to-screen coordinate mapping,1
+"split symbols into crypto (contains ""/"") and stocks",1
+build separate batch requests per type,1
+call self.data_client.get_stock_bars() for stock batches,1
+call self.crypto_data_client.get_crypto_bars() for crypto batches,1
+universal: volume = float(b.volume),1
+decision 1: pre-seed path after oh-my-zsh source,1
+decision 2: use `sort -v | tail -1` to find latest version,1
+decision 3: guard with directory existence check,1
+"d1: extend `/dashboard/memories`, not a new page",1
+d2: badge derived per listed row; filter via a dedicated admin query,1
+d3: reuse `derivereviewstate`; new reads carry the `admin*` prefix,1
+d4: `review` filter is orthogonal to `status`,1
+rendering,1
+"1. plan from persisted file readiness, not the conversation status label",1
+5. always-render-payload in `list_callers` / `list_callees` /,1
+3. `payloadkeys` constants in the sdk before any indexer emits,1
+define stat_active_sessions     5,1
+"2. explain query plan as a unit assertion, not a benchmark",1
+define stat_policy_misses       7,1
+define stat_ingress_packets     8,1
+define stat_egress_packets      9,1
+define stat_ingress_denied      10,1
+define stat_egress_denied       11,1
+a auth/dependencies.py:get_current_user,1
+ownership (d13),1
+"fsm + rbac (d3, d4)",1
+motivo condicional (d7),1
+delegar a transicionar_estado (abre su propia uow con for update),1
+design: multi-agent quality enhancement (p1+p2),1
+data flow (unchanged by this refactor),1
+1. extract a focused `deviceservicehash` unit rather than inlining at each call site,1
+2. delete `xhcrypto` entirely rather than keeping the shell,1
+3. integration tests exercise the descriptor lifecycle via public api,1
+4. local http server and devicedescriptorserver mock,1
+5. configurable backoff delays via property provider,1
+7. remove `__wrap_digestfile` from unit test,1
+8. fix native c log capture in forked pytest tests,1
+9. add 5th integration test: redownload on local file tampering,1
+"decision: capture via a capture-phase `window` `keydown` listener, not `app.scope`",1
+"decision: only capture signatures that look like shortcuts, not plain typing",1
+decision: signature format,1
+"decision: separate data file, not `data.json`",1
+"decision: debounced, throttled persistence",1
+"decision: reset is immediate, not debounced",1
+1. stdio integration test via the `modelcontextprotocol.client` sdk,1
+2. extract a reusable stop-on-failure audio queue in the studio,1
+3. share the llm audit audio-progress presentation,1
+"4. retry is a fresh reconciliation, not a replay of in-memory statuses",1
+5. gate library mutation on reconciled portfolio-wide audio readiness,1
+5. endpoint `get /api/v1/formas-pago`,1
+9. limpieza del carrito,1
+1. use a dual-surface subtitle ui,1
+2. introduce feed-entry commit stabilization,1
+3. add dedupe + bounded retention,1
+4. auto-scroll with user override,1
+preserve mobile hanko rest flow,1
+model auth as active card plus switch prompt,1
+extend shared auth primitives instead of local layout styles,1
+keep email accessible without a visible label,1
+persist theme mode like client portal,1
+replace text pills with a single-icon theme control,1
+keep the web background plain,1
+use expo-managed icon metadata,1
+design: web-based rubric creation wizard,1
+1. router selection: react router v7,1
+2. form state management: react hook form + zod,1
+3. wizard state: zustand + persist middleware,1
+4. api layer: restful routes in fastify,1
+5. component structure,1
+6. validation strategy,1
+1. split runtime responsibilities between cli and core,1
+2. load the config as executable module input,1
+3. normalize and validate before planning,1
+4. make the first end-to-end surface a dry-run `plan` command,1
+5. represent worktree allocation as deterministic planning data,1
+6. treat typescript and path-alias loading as a first-class implementation constraint,1
+2. `select for update` ordenado por `producto_id` ascendente,1
+1. persistir `forma_pago_codigo` como campo del `pedido`,1
+hf db config,1
+decision 4: also inject agent-config credentials into `declaredcredentialkeys` in `run-agent.ts`,1
+6. separate preview from execution and pause cooperatively,1
+d1. required vs. optional columns,1
+d2. per-row validation rules,1
+d3. batch processing semantics,1
+d4. audit-log emissions,1
+d5. response shape,1
+d6. file size cap,1
+"d7. the handler is `memberservice::bulk_import`'s caller, not its co-owner",1
+d8. csv parsing,1
+d9. ui access pattern,1
+decision 1: extend `agententryconfig` in `agent-sdk/src/discovery.ts`,1
+decision 3: thread `configentry` into `generateagentlaunchjson` via existing `rolecredentials` parameter,1
+decision 1: use `music.recommend.recommendfeed` / `get_recommend_feed` endpoint,1
+hf db delete <target>,1
+decision 2: parse songs from the feed response,1
+decision 3: graceful fallback on failure,1
+package: internal/db,1
+newfromconfig,1
+dsn,1
+pool,1
+querier interface,1
+query function,1
+exec function,1
+package: cmd,1
+hf db query <sql>,1
+hf db exec <sql>,1
+define stat_policy_hits         6,1
+define stat_closed_sessions     4,1
+"d1: use `platformdirs.user_data_path()` over `user_config_path`, `user_state_path`, or a manual `~/.oscilla/` directory",1
+"d2. parametrisation: one test method, one `@methodsource`",1
+d4. handle known-failing cases without `@disabled`,1
+d5. explicit row-by-row expected counts,1
+design: spec v3.0.0 alignment,1
+test strategy: group d,1
+execution order,1
+risk mitigation,1
+2. exporter resolves blake3 references through remap,1
+3. remap index populated during convergent import,1
+4. no remap for non-federation paths,1
+objetivos / no-objetivos,1
+decisiones,1
+riesgos / compensaciones,1
+preguntas abiertas,1
+1. add `source` field to `statuslogentry`,1
+2. emit entry after task completion,1
+3. source prefix in statuslogview,1
+modal trigger,1
+edit flow,1
+state update,1
+caldav resource url,1
+event time window,1
+caldav write url convention,1
+caldav href resolution,1
+edit mode project picker,1
+project picker,1
+design: us-16-i18n-remote,1
+decision 1: use `series.path` / `movie.path` directly as the base,1
+d3. assertion: count entries by label,1
+d1. fixture: a single patient with three names,1
+define stat_new_sessions        3,1
+files are project-visible in v1,1
+g14.4 evidence graph and claim ledger,1
+g14.5 capacity governor v2,1
+g14.6 evaluation harness,1
+g14.7 mission control dashboard,1
+g14.8-g14.9 end-to-end smoke,1
+runtime model,1
+dependency order,1
+decision 1: incremental per-column settle with a monotonic left-to-right delete-then-settle ordering,1
+decision 2: cascades fall out of the snapshot model for free,1
+decision 3: sweep position from absolute audio-clock time (consume `lumines-audio-clock`),1
+decision 4: confirm 16x10 and guard against re-hardcoding; render-scale fit,1
+decision 5: lock overlap-counting detection; expose `distinctsquares` additively,1
+1. centralize hardening at the request boundary instead of per-route policy sprawl,1
+2. expired or invalid sessions resolve as unauthenticated; integrity failures remain distinct,1
+3. cookie-backed state-changing requests require trusted same-origin intent,1
+4. operational visibility stays minimal and structured,1
+d1: iterative cascade in checkandunblock (not new graph traversal api),1
+d2: shutdown.json checkpoint (not in sessions.db),1
+d3: verification steering on crash recovery (not automatic re-execution),1
+d4: merged branch pruning in cleanupoldworkdirs (not in onprmerged),1
+d5: store.delete in shutdownall (not just in-memory cleanup),1
+use admin routes with client-preview subroutes,1
+build one shared project workspace shell with view mode,1
+use react flow for timeline editing,1
+use docuseal as the proposal document surface,1
+keep proposal comments separate from docuseal,1
+use r2 assets for files and proposal sources,1
+decision 2: apply the same fix to radarr,1
+decision 3: keep `downloads.tvshows_path` / `downloads.movies_path` in config,1
+1. four-layer override priority,1
+2. `rate_limit_tiers` inside anti-crawl frontmatter,1
+keep benchmark execution scope intentionally short in ci,1
+add website post-build static checks,1
+1. chon `/news-articles` lam route canon va `newsarticle*` lam naming canon,1
+"2. giu `/source-documents*` lam redirect compatibility, khong con la implementation canon",1
+"3. migrate ui theo contract that su ton tai, khong carry over metadata cu",1
+4. evidence va graph se chuyen sang artifact-aware model thay vi source-document-aware model,1
+"5. fe naming permission se doi sang `news_article_*`, runtime key duoc co lap tai boundary",1
+6. migration nay se supersede huong `source-document` trong openspec,1
+d8. api per-user prefs,1
+decision: rprchange detection lives in parserunproperties,1
+decision: pprchange detection lives in parseparagraphproperties,1
+decision: previousformatdescription is a human-readable string,1
+decision: container parse functions mirror parsebody structure,1
+decision: revisionsource enum cases,1
+decision: getrevisionsfull mirrors getcommentsfull pattern,1
+decision: minor bump v0.6.0,1
+1. wave access point: header icon vs. bottom tabs,1
+2. state split: `uploadtargetwave` vs. navigation-based viewing,1
+3. wave card thumbnails: 4-photo collage from `wave.photos` field,1
+4. new screens as expo router stack pushes,1
+5. photo selection overlay on expandablethumb,1
+6. photo context menu via long-press,1
+"7. wave management via context menus, not swipe gestures",1
+8. client-side wave search,1
+define stat_total_packets       0,1
+define stat_allowed_packets     1,1
+define stat_denied_packets      2,1
+"validate content, not only file presence",1
+pass benchmark history explicitly in every release staging path,1
+add a benchmark-history contract job,1
+"decision 6: save triggers on scene exit, not every action",1
+3. partial override semantics,1
+4. safe code defaults are conservative,1
+5. jitter implementation,1
+6. no `api.rate_limit` required for strategy validity,1
+decision: copiar en lugar de modificar,1
+decision: usar mismo hook userutinadnd,1
+1. replace `refreshforchangeonpool` with `refreshforchange` in `setactivechange()`,1
+decision 1: modular isavemodule pattern (not central dto),1
+"decision 2: migrations operate on raw json, not domain objects",1
+decision 3: single json file per slot with per-domain sections,1
+"decision 4: backup before load, not after save",1
+decision 5: isavestorage platform abstraction,1
+"decision 7: slotmanager as data service, not ui controller",1
+user experience,1
+"1. tags field type: `[]string` on task, play, and role references",1
+"2. filtering happens at task execution time, not parse time",1
+3. tag inheritance model,1
+4. special tag semantics,1
+5. handler behavior with tags,1
+"6. tag data flows through executor, not a new package",1
+1. reduced default batch size,1
+2. proactive token management,1
+3. exponential backoff and jitter,1
+4. recursive batch splitting (fallback),1
+homepage design,1
+component structure,1
+post /chat/image,1
+d2: database filename `oscilla.db` (not `saves.db` or `characters.db`),1
+g14.2 capability registry,1
+5. auto-validate on key paste with debounce,1
+7. taste counter as a lightweight standalone component,1
+d1: test with release candidate tag,1
+d2: prerequisites checklist,1
+design: admin-users-management,1
+1. data model deltas,1
+1.1 no new tables,1
+1.2 new indexes (migration required),1
+1.3 soft delete field on usuario,1
+2. backend architecture,1
+2.1 file structure,1
+2.2 pydantic schemas (`app/schemas/admin_usuarios.py`),1
+2.3 http endpoints,1
+get `/api/v1/admin/usuarios`,1
+put `/api/v1/admin/usuarios/{id}/roles`,1
+patch `/api/v1/admin/usuarios/{id}/estado`,1
+2.4 adminusuariosrepository (`app/repositories/admin_usuarios.py`),1
+2.5 adminusuariosservice (`app/services/admin_usuarios.py`),1
+method: `list_usuarios`,1
+method: `get_usuario`,1
+method: `update_usuario_data`,1
+method: `update_usuario_roles`,1
+method: `deactivate_usuario`,1
+2.6 auth integration (no code changes needed),1
+2.7 router (`app/api/v1/admin_usuarios.py`),1
+3. frontend architecture,1
+3.1 fsd layer mapping,1
+3.2 page: adminuserspage (`/admin/users`),1
+6. nudge dismissal via localstorage with ttl,1
+4. provider cards use primeng card + radiobutton,1
+why `refcell` is safe here,1
+3. ainudgeservice derives state from provider status signal,1
+alternative: `unsafecell` wrapper,1
+safety documentation,1
+why `phf`,1
+exact macro invocation,1
+function changes,1
+removal,1
+the `named_ac` (aho-corasick) stays,1
+cargo.toml change,1
+`lookup_bytes` addition,1
+architecture diagram,1
+allocation comparison (per color in audit mode),1
+file change summary,1
+total estimated delta,1
+risk ratings,1
+implementation order,1
+non-goals (explicitly deferred),1
+decision 1: six discrete scoring factors with configurable weights,1
+decision 2: weighted sum with normalization,1
+decision 3: freshness as exponential decay,1
+decision 4: deduplication at scoring time,1
+decision 5: persist scores for auditability,1
+1. module decomposition strategy: domain-driven submodules,1
+2. test refactoring: mirror module structure in tests,1
+3. agent worker refactoring: extract orchestration from implementation,1
+4. enforce modularity via openspec rules,1
+1. ai provider section on existing settings page (not a separate page),1
+2. aiproviderservice as a standalone injectable service,1
+3.3 tanstack query hooks,1
+3.4 role management ui,1
+3.5 deactivate confirmation modal,1
+3.6 routing,1
+1. use one app-owned modal system,1
+2. keep copy and move out of destination modals,1
+3. model the pasteboard as session-only browser-local state,1
+4. validate pasteboard entries at paste time,1
+5. add a provider-neutral transfer api for paste execution,1
+6. keep same-root operations optimized but not special in the ui,1
+7. use standard file-browser conflict handling,1
+8. use the pasteboard dropdown as an action surface,1
+9. preserve action clarity,1
+1) admin ui as a dedicated route group under app shell,1
+2) add explicit admin write apis for academic catalog management,1
+3) keep single-file import endpoint; add bulk import orchestration as async workflow,1
+4) queue-backed processing with import batch/item persistence,1
+5) file staging strategy for bulk uploads,1
+6) canonical source-file catalog for future exports/downloads,1
+7) reuse existing csv row validation/import service as item processor,1
+8) frontend ux for massive uploads,1
+9) admin auth model for this phase,1
+"10) operational defaults (limits, transport, retention, consistency)",1
+opencodebridge class in src/opencode/bridge.ts,1
+"createopencodeclient (client-only mode, not createopencode)",1
+message routing priority: opencode takes precedence over copilot,1
+/oc slash command handled in registercommandhandlers,1
+opencode_base_url and opencode_server_password in config,1
+decision: docker compose is the reference workflow,1
+decision: `uv` owns python environments,1
+decision: external-course smoke tests use temporary directories,1
+implementation readiness,1
+downstream projections,1
+module ownership for later implementation,1
+term disposition,1
+3.7 navigation,1
+4. transactions and invariants,1
+4.1 unit of work for role update,1
+4.2 unit of work for deactivation,1
+5. design decisions,1
+6. error catalog,1
+7. open questions (carried from proposal),1
+design: d9 transformation transaction,1
+frame,1
+solution design,1
+domain boundary,1
+target ontology,1
+typescript state-space reduction,1
+public compatibility decisions,1
+target state families,1
+request and lifecycle,1
+admission,1
+dry-run inventory,1
+write set and path decision,1
+live write,1
+formatter and gate handoffs,1
+rollback and recovery,1
+terminal outcome,1
+branded identifiers and non-empty collections,1
+vendor boundary,1
+current write and protected surface evidence,1
+code change,1
+note on error handling,1
+d5: log file and crash report paths move to the data directory,1
+decision 2: byte as the base unit (ratio = 1),1
+"1. persist `homeurl`, not `currenturl`",1
+2. reuse the managed navigation pipeline for arbitrary browsing,1
+3. treat custom web creation as creation of an enabled browser-like panel,1
+4. keep browser-style address entry distinct from saved configuration updates,1
+design: initial legit tool,1
+"decision: hybrid prompt + retrieval (not pure prompting, not fine-tuning)",1
+decision: bm25 lexical retrieval for mvp,1
+decision: count-based chunking for profile build,1
+decision: map-reduce profile generation with emergent categories,1
+reviewer profile: {name},1
+generated,1
+decision: automated calibration loop,1
+decision: litellm with customllm wrapping clis,1
+construct cli invocation from messages,1
+shell out to authenticated cli,1
+parse response into litellm modelresponse,1
+decision: review prompt architecture,1
+decision: abstention as first-class behavior,1
+decision: github review api for output,1
+decision: single .legit/ directory,1
+decision: config schema,1
+.legit/config.yaml,1
+decision: python + uv + strict typing,1
+design: fix-windows-image-routing,1
+root cause,1
+embedded sources verification,1
+defensive integration test,1
+decision 3: units included,1
+decision 1: use base-1024 (binary) ratios,1
+bridge for `convert.rs`,1
+d7: validation strategy,1
+cli.py _configure_logging(),1
+services/crash.py write_crash_report(),1
+"d6: `data-path` cli command prints the data directory, not the database file path",1
+documentation plan,1
+testing philosophy,1
+normalize at the adapter boundary,1
+"separate source identity, conversation identity, and dedupe identity",1
+keep key generation deterministic and centralized,1
+model processing state as a store-agnostic lifecycle,1
+keep metadata extensible but the core contract narrow,1
+sanitize chart collections before reading `time`,1
+keep invalid data invisible rather than fatal,1
+convert the drawing toolbar into a side rail,1
+preserve shadcn composition and chart command boundaries,1
+`createuser()` orquestra userservice + firebaseauth,1
+`savestep1` e `savestep2` como setters simples,1
+1. workflow structure,1
+2. test reporting,1
+3. native build (deferred),1
+4. installation script,1
+2. artifact naming,1
+d1: supabase direct from frontend (no backend),1
+d2: soft delete via `deleted_at` timestamp,1
+d3: partial unique index on email,1
+d4: permissive rls (dev-only),1
+d5: react router with page-based forms,1
+d6: feature folder structure,1
+build-number bump,1
+"d1: detection at the engine level, flag carried via `aimessage.iserror`",1
+d2: `adaptmessages()` in `anthropic.ts` propagates `iserror` to `is_error`,1
+1. two top-level commands: no-view quick-launch + list router,1
+authority rules,1
+integration notes,1
+find which turn emitted this spawn,1
+render tree starting from turns with no parent,1
+pattern 1: audit mode output elimination,1
+interface changes,1
+current (before),1
+after (transform),1
+after (audit),1
+scanresult change,1
+`match_gradient` audit path,1
+control flow diagram,1
+pattern 2: named color stack-buffer lowercase,1
+fallback strategy,1
+changed code,1
+current (scan.rs:514-526),1
+`unsafe` safety invariant,1
+pattern 3: gradient interim string elimination,1
+call site changes,1
+"before (match_gradient, scan.rs:331)",1
+inside `process_gradient_inner`,1
+interaction with the audit split,1
+pattern 4: `oklch_to_css` direct write,1
+implementation,1
+call site changes in `scan.rs`,1
+"before (hex branch, line 465-467)",1
+bridge for `color_to_oklch` (lib.rs),1
+resolved implementation questions,1
+gates.toml (per-spec override),1
+config.toml,1
+6. exit action in page header with confirmation modal,1
+2. install delegates to the cli via `osascript` + terminal.app,1
+"3. auto-cleanup: opportunistic post-launch sweep, fire-and-forget",1
+4. in-use detection via `ps -ao args=`,1
+5. preferences: two extension-level entries,1
+6. file deletion via `trash` cli with `fs.rm` fallback,1
+"7. child process conventions: `execfile` for short-lived, `spawn` for chromium",1
+8. chromium launch: quarantine clear + env vars,1
+1. landing page as a new route component at `/`,1
+2. wizard state resets via natural unmount cycle,1
+3. finish action navigates to `/` via react router,1
+4. landing page uses dhis2 ui components for visual consistency,1
+"5. back button hidden on first step, not disabled",1
+1. scenario directory layout,1
+"d6: gate evidence is one data structure, multiple renderers",1
+2. `worldconfig` struct loaded from `world.yaml`,1
+world.yaml,1
+3. `scenario.yaml` as optional runtime overrides,1
+scenario.yaml (all fields optional),1
+4. `internal/scenario` package as the single loading boundary,1
+"5. `simulations/` tracked in git, `configs/` removed",1
+"d1: spec status field lives in `gates.toml`, not a separate file",1
+d2: `workflow::next_action()` is a pure function in `assay-core`,1
+d3: smart gate routing selects evaluation path per criterion,1
+d4: `plan quick` creates a transparent 1-chunk milestone,1
+d5: branch isolation uses config + heuristic + dynamic detection,1
+"protected_branches = [""main"", ""staging"", ""release""]  # optional override",1
+g14.3 specialist council,1
+g14.1 swarm intelligence kernel,1
+test structure,1
+"1. treat the workbook as a build-time seed, not a runtime dependency",1
+3. persist one workout log and update all exercise states in a single write path,1
+"4. model gzclp as a recurring 4-day program with progression metadata, not 48 static workouts",1
+5. use a workout-level session ui with exercise navigation and progress context,1
+decision 1: raw sources are the source of truth,1
+decision 2: use a registry as the source database,1
+decision 3: agent skills own wiki generation,1
+decision 4: wiki and raw indexes are separate,1
+decision 5: retrieval must rerank,1
+decision 6: mcp is query-only,1
+2. carrito con zustand store (frontend),1
+3. pedido se crea en checkout,1
+5. direcciones asociadas al usuario,1
+precedence: hook arg > store override > navigator.language,1
+reactive: zustand subscribe vs. one-time read,1
+1. fix dedup query with distinct or python-side dedup,1
+"2. dedup guard location: fallback function, not `_process_nordpool_data`",1
+3. pipeline merge: index-aligned assignment + error log,1
+1. remove openai endpoints from ark-api,1
+2. dashboard streaming via query api + broker proxy,1
+3. cli migration from openai sdk to query api,1
+"4. query crd drops `type: ""messages""`",1
+5. shared query input resolver in `ark/internal/resolution/`,1
+6. deduplicate configmap/secret resolution in completions,1
+7. controller response fallback: `buildfallbackraw`,1
+8. remove `openai-go` import from crd types,1
+9. dashboard switches to conversationid-based continuity,1
+10. deprecation and migration approach,1
+2. introduce a workout aggregate for the active session,1
+ranked backlog,1
+current evidence,1
+target architecture,1
+p6-a: legacy runtime ledger config,1
+observed references,1
+p6-b: legacy heuristic env switch,1
+important distinction,1
+p6-c: slack cli delivery rollback,1
+precondition,1
+p6-d: native acp fallback mode,1
+direction,1
+p6-e: runtime payload consolidation,1
+current boundary,1
+guardrail,1
+loc reporting,1
+1. use `programs.git` in the shared module,1
+2. express lfs filter via `programs.git.lfs.enable`,1
+3. keep `signingkey` in `programs.git.signing` but leave `gpg.program` unset,1
+4. retain `git/.gitconfig` and `git/.gitignore_global` until after first activation,1
+decision 1: global `sb-ext:*invoke-debugger-hook*` over per-thread hooks,1
+decision 2: hook behavior differs by thread context,1
+decision 3: thread detection via `*viewer-thread*`,1
+"decision 4: gui escape via `,` repl command prefix",1
+decision 5: cli escape via sigusr1 signal handler,1
+decision 6: hook wraps itself in `handler-case`,1
+"treat earlier architecture plans as historical, not current backlog",1
+promote exactly one active runtime change,1
+"continue with incremental migration, not rewrite",1
+keep future queued changes as backlog items until promoted,1
+current-state summary,1
+mixed deployment compatibility,1
+"use dataclass scenario specs, not a full builder pattern",1
+keep payroll generation and queue operations separate,1
+keep advanced diagnostics internal,1
+decision 4: no change to pwa manifest or service worker,1
+"use a branch ruleset for the new control, not legacy branch protection",1
+ruleset configuration,1
+bootstrap does not touch existing/legacy controls,1
+idempotency snapshot,1
+uninstall,1
+open risks,1
+d3: don't persist authoritative placeholders (or mark them),1
+d5: upstream resilience,1
+"what the investigation established (so the design is grounded, not assumed)",1
+"decision: align on `(device_id, metric_name, if_index)`, not the hash",1
+the actual work is three things,1
+why not the alternatives,1
+degradation (never worse than today),1
+"security model (unchanged, explicit)",1
+"1. seed messages via api, not direct db writes",1
+2. live tool call test uses a prompt that reliably triggers tool use,1
+"3. separate test file, not extending existing",1
+4. test both history rendering and live streaming,1
+design: critical fixes,1
+fix 2: tui `q` dispatch gate (`menuselection.selected`),1
+fix 3: `config` command (`show` / `get` / `set`) + token redaction,1
+fix 4: `restore` interactive picker (no-arg),1
+fix 5: `cleanup` retention (`--keep n --dry-run [--force]`),1
+"minor fixes (in scope, low-risk)",1
+overall testing strategy,1
+keep `queryoptions` factories as the source of truth,1
+decision 3: category keys in google sheets remain english,1
+decision 1: url prefix as locale signal (`/es/` path prefix),1
+google gemini,1
+d4: graceful absence,1
+prefer closed-form and bootstrap summaries over new probabilistic dependencies,1
+build table-producing functions before chart functions,1
+split observable and evaluation-only queue simulation impact,1
+store scenario metadata outside analyst-safe outputs,1
+define payroll-total shifts as row-level multipliers,1
+"1. flexible blocks: remove validation, cap per-block selection",1
+2. score normalization: separate raw and normalized,1
+3. review filters: local state with simple tab ui,1
+4. persistent timer: fix useeffect condition,1
+d1: series derivation,1
+d2: chart rendering,1
+"d3: shared ""active distance"" state",1
+design: multi-provider-api,1
+anthropic,1
+decision: api keys gestionadas por el usuario,1
+decision: cifrado de api keys,1
+decision: assemblyai polling,1
+decision: provider selector en ui,1
+decision: openai-compatible como formato base,1
+database changes,1
+nueva tabla: `api_keys`,1
+provider api contracts,1
+gladia,1
+deepgram,1
+assemblyai,1
+llm providers (openai-compatible),1
+candidate risk matrix,1
+design: post-p5 runtime slimming,1
+use `use-data.ts` for feature query consumption,1
+2. save on structural mutations via a helper function,1
+4. fall back to $home for missing working directories,1
+5. remove auto_save_interval_secs entirely,1
+1. sveltekit `+server.ts` over express middleware,1
+2. module layout,1
+3. token page data flow (client fetch),1
+4. facilitator and pricing defaults,1
+5. buyer delegation path,1
+6. cors and headers,1
+7. dev bypass,1
+d1,1
+d2,1
+d3,1
+d4,1
+d5,1
+d6,1
+d7,1
+technical design: provider failover with retry loop,1
+key components,1
+1. `routerport::select_excluding` method,1
+[async_trait],1
+2. `cortexerror::is_retryable()`,1
+3. retry loop in `routerequest`,1
+4. circuit breaker integration,1
+data structures,1
+exclusion list,1
+provider selection state,1
+files to modify,1
+"3. spawn ptys at default size, resize on client attach",1
+"1. restore at server startup, not client attach",1
+2. boot-time cache purge (`core-host/src/main.rs`),1
+d-c10: testing,1
+source of truth policy,1
+archive readiness note,1
+extract synthetic field predicate into a shared java utility,1
+extract all evaluation logic into `singleinstanceevaluator`,1
+wire up variables,1
+apply row sanitisation in `singleinstanceevaluator`,1
+d1: embed upside % inside the badge rather than keeping it as a sibling span,1
+d2: use `font-ui` for the badge label (not `font-data`),1
+d3: remove border entirely (not just set to transparent),1
+use better auth client apis directly,1
+use react query for list and mutations,1
+compare against the current session before rendering actions,1
+treat session metadata as optional display data,1
+1. single `updatesharedanime()` service method with partial body,1
+2. optimistic ui updates with rollback on error,1
+3. inline status dropdown on anime list cards,1
+"4. handle the ""+"" button via parent component in the watch space detail page",1
+5. debounce strategy for episode stepper,1
+6. inline error display,1
+d-c1: module = `:feature:widgets` (`api` + `impl`); glance lives only in `:impl`,1
+d-c2: di into glance via `@entrypoint` + `entrypointaccessors.fromapplication`,1
+d-c3: relocate the `widgetupdater` binding to the `:app` flavor level (fixes the duplicate-binding trap),1
+"d-c4: add a `widgetimageprefetcher` seam in `:core:widget-sync`, called by the worker",1
+"d-c6: widgets read the cache head directly (d8), render-only, zero network",1
+d-c7: tap-through via `actionstartactivity` + existing deep-link routing (android-12 trampoline-safe),1
+d-c8: quality compliance baked into the layout,1
+"d-c9: configurable widget + config activity (built, gate ungated)",1
+[cfg(test)],1
+configuration schema,1
+maximum retry attempts per request,1
+"default strategy (priority, round_robin, weighted, fill_first)",1
+locale quality checks use current data,1
+"1. signup as a distinct endpoint, not merged into `/signin`",1
+2. privacy-preserving rejection body: `user_blocked` covers both reasons,1
+3. age gate is app-layer-first; db check is backstop,1
+"4. username generation: canonical 5-attempt loop, fallback always-lands",1
+"5. `invite_code_prefix`: hmac derived, 8-char base32, 10-char fallback",1
+6. `display_name` defaults to the generated username at signup,1
+"7. v3 migration strategy: one file, everything land together",1
+8. `invite-code-secret` resolution,1
+9. repository boundaries,1
+"10. word-pair dataset: resource file, not db table",1
+d7: initialization order fix for url state restore,1
+1. test-first approach (write ~24 tests before fixing code),1
+2. correct behavior for `get_next_due_date`,1
+3. integration with `complete_task`,1
+4. test organization,1
+1. `varchar(10)` + `check` constraint rather than a db enum,1
+"2. `coalesce(excluded.gender, users.gender)` in upsert",1
+3. gender not stored in jwt,1
+4. reuse existing `authenticate.js` middleware for `patch /api/users/me`,1
+1. storage: `settings` jsonfield on tenant,1
+2. route keys: predefined list,1
+3. graphql api: query + single mutation,1
+4. frontend: hook + layout integration,1
+"5. settings ui: new ""help videos"" tab in general settings",1
+design: engine compatibility binding,1
+1. key generation update (`core-host/src/main.rs`),1
+candidate engine evaluation,1
+structured formatting before full file migration,1
+safe language fallback,1
+guard placement,1
+circuit breaker settings,1
+phase 1: core implementation,1
+phase 2: provider support,1
+phase 3: testing and polish,1
+1. resumo executivo como componente independente `resultssummary`,1
+1. paynow parser as a separate module,1
+2. memo wins over method,1
+"3. rule keyword = memo or merchant name, not ref code",1
+5. backfill strategy,1
+6. no migration needed,1
+design notes,1
+it was never a data bug,1
+why jitter instead of only clustering,1
+i18n engine adapter,1
+cleanup is reversible,1
+decision 1: build the report from existing project time-entry endpoints,1
+decision 2: keep report state in a focused admin-web composable,1
+decision 3: derive member options from visible projects and entries,1
+decision 4: use an app-local reports table with the existing shared shell,1
+decision 5: use primevue forms for report setup controls,1
+decision 6: export generated report rows in the frontend,1
+decision 7: extend the admin-web skeleton only,1
+planned file changes,1
+"decision: context field holds artifact ids, not paths",1
+decision: getcontextinstructions returns empty string when context is absent or empty,1
+"decision: prepend, don't append, context instructions",1
+add one `hooks/use-data.ts` file per participating feature,1
+prefer feature query key factories for evolving key structures,1
+other 3 failing tests,1
+5. `terminologymapperfactory` for environment-driven configuration,1
+7. move static utility classes into `gov.cdc.izgw.v2tofhir.terminology`,1
+decision 1: tailwind css setup included in scope,1
+decision 2: client component with component decomposition,1
+decision 3: form state hook with clear rules for optional fields,1
+decision 3a: preview color fallback reuses existing foundation map,1
+decision 4: handle invalid/deleted store_id at load,1
+decision 5: color picker as native input + hex companion,1
+decision 6: state select constants in shared file,1
+decision 7: error handling with inline + top banner,1
+decision 8: single submit button for create/update,1
+validation criteria (manual),1
+data model: extend existing tables,1
+multi-value tag definitions via server_options,1
+tag assignment semantics,1
+settag value change logic,1
+webhook semantics for value changes,1
+rest api extension,1
+client ui integration,1
+configuration ui,1
+tag filter popup menus,1
+desktop panel tagged items tab labels,1
+server-side tag value filtering,1
+rest api tag value filtering,1
+case history text,1
+tag display in lists and tooltips,1
+client startup caching of multi-value tag definitions,1
+rest api for multi-value tag definitions,1
+6. `@deprecated` on static utility classes,1
+4. `v2tableuri()` lives on `namingsystemresolver`,1
+decision: new capability rather than modifying `mcp-server`,1
+3. composable sub-interfaces; `terminologymapper` extends all,1
+decision: scope binding from raw query string,1
+decision: content negotiation,1
+decision: error body shape,1
+d1: module structure mirrors rpiv-pi,1
+d2: no bootstrap injection in this change,1
+d3: agent syncing uses rpiv-pi's manifest approach,1
+d4: guidance resolution identical to rpiv-pi,1
+d6: no pi-installer abstraction,1
+d7: workspace layout,1
+stack name derivation,1
+config resolution,1
+behaviour when stack does not exist,1
+where deletion logic lives,1
+1. migrate helper signatures to accept `*elasticsearch.typedclient` directly,1
+2. use typed api request/response types where they match provider needs,1
+3. preserve `map[string]any` fields where typed api is too rigid,1
+4. map 404 semantics identically,1
+5. keep `inferenceendpoint` custom type if typed api lacks task-type support,1
+decision: validate through a deterministic local harness rather than a live remote site,1
+decision: exercise the real `workspace:resync` path,1
+"decision: assert persisted workspace effects, not only transient web-panel state",1
+decision: keep the new flow adjacent to existing desktop validation assets,1
+d1. the sample's ci is a thin caller of the reusable workflow,1
+"d3. branch-delete cleanup and tagging are inherited, not reimplemented",1
+d4. sample ui tests mirror `tjb.uitests`,1
+"1. `terminologymapper` is injected through `messageparser`, not individual segment parsers",1
+2. `datatypeconverter` gains overloads rather than instance methods,1
+automated document tag rules,1
+sort order,1
+backward compatibility,1
+decision: use `vimeditor` as the pi adapter shell,1
+parametrization note (axial height vs surface v),1
+verification plan,1
+cognitive complexity,1
+"d1: downloader first, installer only on explicit action (author's call)",1
+d2: v1 plan = the single model blob (no phase-2 dependency),1
+"d4: ""add to ollama"" semantics",1
+d5: bare model names in the add flow,1
+d6: built-in vs user-installed plugins,1
+decision 2: ferrocene evaluation before migration,1
+"decision 3: kani for unsafe code, miri for test suite",1
+"decision 4: cargo-deny for supply chain, cargo-geiger for unsafe tracking",1
+decision 5: spin/promela alongside tla+,1
+decision 6: nist sp 800-53 traceability via sphinx-needs,1
+decision 7: cyclic dependency detection,1
+`vite-plugin-pwa` with `generatesw` strategy,1
+`registertype: 'autoupdate'`,1
+icon generation via sharp / placeholder pngs,1
+`start_url` and `scope` relative to `base_url`,1
+implementation summary,1
+design: mobile-fcm-token-registration,1
+standards conformance (docs/11 pattern registry),1
+decision 1: iife wrapping for operand isolation,1
+"decision 2: record function returns void, not boolean",1
+decision 3: rename global from `__vitiate_trace_cmp` to `__vitiate_trace_cmp_record`,1
+decision 4: regression mode becomes a no-op function,1
+"decision 5: pass operator as integer enum, not string",1
+failing test: swarm-resource-plan.test.ts timeout,1
+closed-form volume (the analytic oracle),1
+the geometry,1
+risk packs considered,1
+1. `referencedate` parameter on all date-sensitive calculations,1
+decision: modal module returns typed effects/intents,1
+decision: keep cursor restoration adapter-owned,1
+decision: keep parser and buffer helpers as modal dependencies,1
+decision: separate view/status derivation from pi rendering,1
+"evidence base (live, 2026-06-12)",1
+approaches considered,1
+"risks (adversarial-review findings, 2026-06-12)",1
+1. package structure: `src/ticketpilot/`,1
+2. intent classification: keyword/regex rule-based approach,1
+3. fake llm provider,1
+4. risk assessment: rule-based with 8 flags,1
+5. pydantic schemas,1
+2. reference date semantics for past months,1
+"d4: token type `""access""` en jwt payload",1
+3. `viewedyear` + `viewedmonth` in appstate,1
+4. incident suppressed for historical months,1
+5. add expense modal date default,1
+1. relocate to testpress,1
+2. standardize imports,1
+estados,1
+decision 1: discriminated union with per-type fields (not a single shape),1
+decision 2: `messages[0]` becomes the first assistant turn (not a virtual user turn),1
+decision 3: `preanalysis` on both trigger and per assistant turn,1
+decision 4: always-append on reuse (no `isabortedit`),1
+decision 5: selector-based compatibility layer,1
+decision 6: lazy synthesis for both legacy and first-wave formats,1
+decision: route placement and shared state,1
+decision 4: extract the score/attempt data reliably,1
+invalidate through feature key factories,1
+2a. resolved open questions (proposal + explore),1
+4. ascii / visual layouts,1
+"4.1 home tab (default, populated)",1
+"4.2 memories tab (filter bar visible, 5 sample rows)",1
+"4.3 memory detail view (full screen, pushed onto stack)",1
+4.4 inbox tab (3 pending captures),1
+4.5 inbox edit form (pushed onto stack from [e]),1
+"4.6 sessions tab (restyled, flat list)",1
+4.7 help tab (keybindings + roadmap),1
+4.8 empty state on home (memory count = 0),1
+5. data flow,1
+6. file changes,1
+7. interfaces / contracts,1
+8. testing strategy,1
+9. migration / rollout,1
+10. open questions,1
+11. risks,1
+use live-derived projected boundaries only,1
+"persist reference identity, not copied geometry",1
+resolve projected segments before occ wire construction,1
+1. use `bubbles/filepicker` component,1
+2. new `pkg/filepicker` package,1
+3. two-program approach in `main.go`,1
+d1. block name: `viz_config`,1
+d2. symmetric `by_value` / `by_reference` sub-blocks,1
+d3. two helper functions instead of a flag,1
+d4. no `config_json` inside `viz_config.by_value`,1
+d5. required `time_range` in `viz_config.by_reference`,1
+3. final hex palette,1
+2. architecture decisions,1
+decision 3: keep existing matching logic for non-sentence types unchanged,1
+1. technical approach,1
+"decision 1: host bridge uses http json, not plugin-side grpc",1
+decision 2: broker is the primary capability ssot,1
+decision 3: remote workflow submission requires explicit input,1
+decision 4: downloads use opaque broker-issued handles,1
+decision 5: lan access is opt-in,1
+"decision 6: cli is semantic and agent-first, not a generic rpc shell",1
+decision 7: cli stdout is the stable machine interface,1
+decision 8: approval is required only for workflow submit and writes,1
+decision 9: the plugin carries cli binaries and injects path,1
+decision 10: settings expose only minimal host bridge controls,1
+phase 0: preparation and boundaries,1
+phase 1: host bridge service foundation,1
+phase 2: capability registry and read-only broker access,1
+phase 3: rust cli skeleton and semantic read commands,1
+phase 4: acp agent-run injection,1
+phase 5: workflow control,1
+phase 6: approval ui integration,1
+phase 7: file downloads,1
+phase 8: cli packaging and installation,1
+phase 9: mcp deprecation,1
+new,1
+modified,1
+decision: plugin as configuration extension,1
+decision: midnight-js plugin architecture,1
+decision: extension points,1
+plugin api,1
+runtime extensions by midnight-js plugin,1
+d6. structured 3-way `drilldowns` (with full trigger surface),1
+d7. replace `lens_dashboard_app_config.by_reference.drilldowns_json` with structured `drilldowns`,1
+d8. read-back round-trip for structured drilldowns,1
+d9. shrink `panelconfignames` and reshape mutual-exclusion,1
+color specification,1
+brand (solar gold),1
+neutrals (dual-theme),1
+semantics (dual-theme),1
+categories,1
+typography specification,1
+font family,1
+size scale (base 16px),1
+1) canonical record envelope,1
+2) dimension registry + versioned mapping,1
+3) space partitioning and locality strategy,1
+4) two-layer physical storage,1
+5) hybrid retrieval contract,1
+6) backend interface contract,1
+7) durability and mutation rules,1
+8) explicit deferral of live updates,1
+a) vector-db-only architecture,1
+b) relational-first with vector extension only,1
+c) hardware-first design (cerebras required from day one),1
+research notes (primary sources),1
+1. treat `checkin` as the write aggregate root,1
+2. use create-vs-update semantics instead of upsert endpoints,1
+3. enforce all check-in business rules in the service layer before persistence,1
+4. use full replacement semantics for update child collections,1
+5. return `data: null` for missing `my-checkin`,1
+"decision 1: show the full transcript when match fails, not shortest word",1
+decision 2: add word-overlap matching for sentence targets,1
+4. tailwind integration strategy,1
+3. typography: the inter typeface,1
+2. token format: nested typescript objects,1
+slideover replaces modal entirely,1
+"d10. `mappanelfromapi` dispatch for `case ""vis"":`",1
+design: backend authorization hardening,1
+design: improve skill install ux feedback,1
+decision: emit neutral progress events from the suggestion install service,1
+decision: keep `--json` on the existing final-response path only,1
+decision: prefer custom status lines over a progress-bar dependency,1
+decision: gate color independently from progress text,1
+event emission points,1
+sequence,1
+the decoupling,1
+dns + tls shape,1
+risks / open threads,1
+kanban columns sourced from `usemystatuses()`,1
+1. new shared package: `@app/theme`,1
+status update on drag uses `useupdatemytaskstatus`,1
+"filter chips: hidden in kanban, shown in list/table",1
+mylistview and mytableview as separate files,1
+viewswitcher placement: sub-header bar,1
+1. use react router links,1
+3. typography in navigation,1
+breaking change,1
+manual migration,1
+solution architecture: wand programming guidance,1
+core components,1
+flow,1
+considerations,1
+decision: python cli first,1
+"decision: plain package paths, canonical domain language",1
+decision: portable schemas plus python validators,1
+4. tables get horizontal scroll wrappers,1
+1. custom attribute vs inline `pointerdown` handler,1
+2. long-press detection: `settimeout` vs `pointerevents` pressure,1
+3. `pointer: coarse` guard location,1
+4. bottomsheet per-row vs shared singleton,1
+5. custom event vs aurelia eventaggregator for unfollow confirmation,1
+"1. css variables as the canonical token surface, tailwind as a thin utility bridge",1
+2. self-hosted fonts loaded with `next/font/local`,1
+3. theme persistence: localstorage + server preference,1
+4. theme transition: data-theme-changing transient attribute,1
+"6. page-level migration: shell first, pages incrementally",1
+7. real data binding policy: enforced by lint + ci grep,1
+8. data fetching: prefer server components + route handlers,1
+"9. toast / sse rail: one provider, multiple sources",1
+10. testing strategy: playwright e2e against real stack + axe a11y + visual baselines,1
+11. iconography: extract forge pi set as react components,1
+12. forbid feature flags inside components,1
+13. audit events for portal ux actions,1
+design: add help docs ai tool,1
+1. module architecture: pure libraries + thin cli,1
+2. state model: file-existence + schema validation,1
+3. schema format: extended opsx with context budgets and validation,1
+4. wiki-diff format: semantic operations (json + markdown),1
+wiki diff: draft-ch-012,1
+proposed character updates,1
+[[characters/mara]],1
+5. context packer algorithm: greedy priority,1
+6. token estimation: heuristic for mvp,1
+5. timeline grid adapts columns on mobile,1
+3. character filter sidebar becomes a sheet on mobile,1
+5. test plan (opencode_mode_test.go + model_test.go),1
+2. use tailwind breakpoints with md (768px) as the threshold,1
+extend display pages editor with an object layer list instead of a second editor,1
+treat freeform objects as generated authoring items alongside seed-backed regions,1
+make object list the authoritative picker for layer and visibility operations,1
+use asset-library-backed pickers for asset-image and icon-asset objects,1
+support duplication for repeated page accents and icons,1
+constrain canvas interactions to freeform objects without destabilizing existing region editing,1
+ui structure,1
+page shell,1
+list style,1
+interaction,1
+data model,1
+tabs,1
+items,1
+data fetching,1
+local playback source,1
+tab ordering and default,1
+cache strategy,1
+rendering rules by tab,1
+d1: project structure,1
+d2: agent framework - adk-go,1
+d3: logging - uber zap,1
+d4: http/websocket,1
+d5: browser automation - rod,1
+d6: session store - sqlite,1
+d7: channel sdk,1
+design: responsive layout & mobile sidebar,1
+1. collapsible sidebar with hamburger menu on mobile,1
+7. mention indexer: exact entity name + aliases,1
+9. log format: markdown-comment annotations,1
+10. technology stack,1
+[risk] llm-generated wiki-diff quality varies by host and model,1
+"d11: wrapper skills are llm-authored at service-author time, committed, and validated",1
+d12: vendor `uxc-skill-creator` under `agentplot-kit/skills/`,1
+d13: `apps.author-skill` flake recipe wraps the llm invocation,1
+d14: spec-hash sidecar for drift detection,1
+d15: `mkclienttooling` evaluation fails if a uxc-projecting service ships no wrapper skill,1
+safe capture of snapshot data,1
+safe auth state handling,1
+inject columns=200 via bash -c wrapper,1
+d1. treat ci green as governance-0,1
+d2. make openapi-to-frontend generation explicit,1
+d3. align makefile with `uv run`,1
+four-role coverage,1
+issue slices,1
+#358 openspec fixture,1
+#359 openspec fixture,1
+risks / mitigations,1
+1. single fat hook: `usenotirc(config)`,1
+2. state machine via `wsstatus` enum,1
+3. ring buffer at 500 messages,1
+4. utf-8 byte counter via `textencoder`,1
+5. ws:// vs wss:// auto-derivation,1
+"6. own messages: left-aligned, accent color",1
+7. system messages inline in messagelist,1
+workflow declaration,1
+orchestrator injection,1
+acp chat,1
+engine instruction file,1
+d10: `host` and `urltemplate` accept string or fn-of-clientsettings,1
+d9: endpoint-to-credential coupling is explicit via per-endpoint `auth` block,1
+d8: mcp-via-uxc included in v1 (upstream bug fixed),1
+3. per-harness session listing in a dedicated package,1
+[risk] context packer misses key information due to simple entity matching,1
+[risk] mention indexer produces false positives from regex matching,1
+[risk] wiki page format drift over time (inconsistent markdown structure),1
+[risk] schema versioning produces incompatibility with in-progress changes,1
+[risk] monolithic log.md grows unboundedly,1
+[trade-off] file-existence state model prevents parallel chapter work,1
+[trade-off] heuristic token counting loses ~20% accuracy vs. tiktoken,1
+decision 1: duplication over abstraction,1
+decision 2: naming convention,1
+decision 3: initial migration reset,1
+1. extract a shared `runlaunch` from `runstart`,1
+2. harness session metadata on the descriptor,1
+4. picker ui: numbered prompt reusing `style.go`,1
+only needed if a binding-based bearer is wanted instead of env passthrough.,1
+use four top-level skills,1
+"treat config and script ""subskills"" as reference modules",1
+keep docs and examples as source of truth,1
+include agent-facing validation guidance,1
+d1: protocol-specific capabilities instead of unified `endpoints` list,1
+d2: new `op` secret mode references a 1password path,1
+d3: openapi spec distribution via `schemasource` with three shapes,1
+d4: uxc link name convention `<servicename>-<protocol>-cli`,1
+d5: per-client `uxc.enabled` consumer toggle,1
+d6: credential and binding keys namespaced by service + secret + protocol,1
+d7: uxc hm module owns `~/.uxc/*.json` files declaratively,1
+d16: `programs.uxc.*` options are the single merge point for first-party and third-party endpoints,1
+6. size,1
+4. call sites,1
+design: error-handling-unification,1
+5. extend status/reporting with reconciliation counters,1
+keep `report_review` as a supervisor-owned specialist phase,1
+reuse host projection patterns instead of adding a separate report api model,1
+1. filtered collections are `observablecollection<t>` properties rebuilt on filter change,1
+2. `selectedconversation` setter triggers message filter rebuild,1
+3. date range parsed from `yyyy-mm-dd` string inputs; invalid input is silently ignored,1
+4. all filters are and-ed together,1
+5. filter state clears on new file load,1
+"design: add definitional `ooxmldoc` subset, preservation lemma, and close `inv_field_001`",1
+model boundary: small tree-structured syntactic subset,1
+accept / reject semantics,1
+"`validatefieldstructure`, `fieldctx`, and `recursivelywellformed`",1
+preservation lemma,1
+axiom rewiring in `spec.lean`,1
+"what the proof says, what it does not say",1
+stop conditions,1
+design: post-merge deferred false warning suppression,1
+rest endpoints,1
+sse event types,1
+1. template approach: structured settings vs. wysiwyg editor,1
+"2. reference pdf uploads: storage only, no parsing",1
+3. invoice numbering: pattern-based with db-level counter,1
+4. legal data storage: dedicated model vs. tenant jsonfield,1
+5. invoice persistence: new invoicerecord model,1
+6. tax handling: simple rate configuration,1
+7. frontend architecture: settings sub-pages,1
+0. design goals & non-goals,1
+1. architecture approach,1
+add canonical report records before building the subgraph,1
+4. keep embedding execution synchronous per refresh invocation,1
+3. merge algorithm,1
+3. refresh shall reconcile deletions before flushing embeddings,1
+d1: ppid chain walking for detection + focus,1
+d2: wt-status returns window_id in json,1
+"d3: remove keystroke injection, simplify wt-work",1
+d4: claude permission mode config,1
+d5: extended editor list with terminal emulators,1
+ides (project-based window),1
+terminals (directory-based),1
+d6: install and settings ui editor selection,1
+d7: focus action (on_focus / double-click),1
+d8: close editor uses window_id,1
+d9: ralph terminal focus via loop pid,1
+d10: deprecate bin/wt-focus script,1
+payment provider design,1
+components,1
+1. payment provider interface,1
+2. provider selection logic,1
+3. stripe implementation,1
+1. characteristic implementation strategy,1
+2. status flag format,1
+3. command translation architecture,1
+4. error handling strategy,1
+ui/ux design decisions,1
+real-time monitoring interface,1
+power management interface,1
+configuration management interface,1
+1. introduce metadata-first vault enumeration for refresh,1
+2. add explicit note-level semantic metadata for reconciliation,1
+adr-style decisions (each maps to a ratified proposal decision),1
+2. module / file layout,1
+manifest / config deltas,1
+"3. rust signatures (concrete, code-shaped)",1
+decision: reuse existing reply-enabled routing,1
+decision: update user-facing guidance alongside behavior,1
+decision: ledger identity is immutable metadata,1
+decision: `db where` is the first diagnostic command,1
+decision: experiment idempotency returns existing rows,1
+"decision: sessions are advisory context, not locks",1
+decision: session switch is local and transactional,1
+decision: session lineage is best-effort,1
+defaults,1
+decision: one primitive `songcard` exposed via `window.ktv.ui.songcard`,1
+decision: canonical meta-line order,1
+decision: cover thumbnail with generic-placeholder fallback,1
+decision: unified pink-gradient hover frame,1
+decision: uniform row min-height of 72px,1
+decision: css namespace `.song-card`,1
+decision: drag-and-drop stays at the call site,1
+decision: `queuerow` keeps existing public name as a thin wrapper,1
+information architecture,1
+entry points,1
+desktop layout,1
+compact layout,1
+interaction model,1
+decision: single validation job replaces four ad-hoc jobs,1
+"decision: pin to latest major version tags, not full patch versions",1
+decision: add mise setup to the bootstrap validation job,1
+1. new struct `archonphaseagent`,1
+2. signature change,1
+decision: keep parse-time fallback conservative,1
+decision: flip creation-time defaults only,1
+makefile updates,1
+6. cargo / dependency deltas (exact),1
+"[derive(debug, clone, partialeq, eq)]",1
+"[derive(debug, thiserror::error)]",1
+"[error(""pty open failed: {0}"")] open(string),",1
+"[error(""pty spawn failed: {0}"")] spawn(string),",1
+"[error(""pty io failed: {0}"")] io(#[from] std::io::error),",1
+"[error(""pty resize failed: {0}"")] resize(string),",1
+"[error(""unknown pty id: {0}"")] unknownid(string),",1
+"[error(""registry mutex poisoned"")] poisoned,",1
+[derive(default)],1
+"[derive(clone, serde::serialize)]",1
+"read-thread wiring (inside `pty_spawn`, adr-3 + adr-5)",1
+"5. xterm.js mount (react 19, no manual memo)",1
+8. concurrency / lifecycle,1
+helm chart publishing via oci to ghcr,1
+9. strict-tdd plan (red first),1
+10. risks / assumptions to validate,1
+rules/js/optional-property.yaml,1
+rules/js/optional-call.yaml,1
+rules/js/nullish-coalescing.yaml,1
+directory structure: `deploy/` over `charts/` at root,1
+crds in `crds/` directory (not `templates/`),1
+chart version equals app version,1
+namespace handling,1
+cluster name as required value,1
+dockerfile multi-arch via buildx args,1
+github actions with docker/build-push-action,1
+skill cleanup,1
+current patterns,1
+decision: official learning objects start as structured source,1
+"d2: in-memory load via `load.config.overlay`, not `load.config.fs`",1
+d4: shared module shape gate; sentinels keep their identity,1
+d5: `kernel.loadmodulefromregistry` is a thin wrapper,1
+d6: version input format,1
+research & decisions,1
+"overlay-vs-fs load + temp-dir-vs-memory (verified by spike, operator repo)",1
+"decision 1: one `*.test.tsx` per executable file, under `__tests__/` mirroring source.",1
+decision 2: async rscs via the followingpage pattern; client components via rtl + `userevent`.,1
+decision 3: out-of-carve-out children module-mocked; primitives and `storelinks` rendered real; server actions module-mocked.,1
+decision 4: seed pglite for the rsc shells' real reads; mock `fetch` for image-search; mock actions for mutations.,1
+decision 5: `@dnd-kit` reorder is tested by invoking the drag lifecycle directly with synthetic `active`/`over` payloads.,1
+"decision 6: portal modals (`imagesearch`, the `item` claim modal) are asserted via their rendered overlay dom in the jsdom document.",1
+decision 7: add the source-enforced ui invariants to `list-item-management`; modify/remove none.,1
+decision 9: `listitemssection.tsx` is included as the reorder-surface mount gate.,1
+"decision 10: audit-driven extractions are in-carve-out, single-file, behavior-preserved.",1
+1. platform-native menu via actionsheetios / alert,1
+3. move ungrouped count from badge to menu item text,1
+4. menu item order,1
+positioning,1
+"why one-shot, not a persistent worker / rpc",1
+runtime command (pi),1
+shared helper (no duplication),1
+token usage + events,1
+decision: introduce a workbook-driven inventory audit/reconcile layer,1
+"decision: keep runtime guardrails, but let `source.row` break family ties",1
+decision: missing rows are restored from repo history before any synthesis,1
+decision: non-canonical leftovers exit discoverable inventory,1
+books included in the admin storyline detail response,1
+d3: fetch with cue-native `mod/modconfig` (principle v),1
+"d1: new package `opm/helper/loader/registry`, sibling to `loader/file`",1
+"4. security, pii masking & scoping",1
+4. treat share intents as the primary android entry path,1
+2. module boundary enforcement,1
+3. cross-module references become loose ids,1
+4. one dbcontext + one schema per module,1
+5. ef migrations split per module,1
+6. imodule composition,1
+7. inter-module side effects via mediatr integration events,1
+8. controllers and signalr hub placement,1
+9. test project rewiring,1
+d1: word-pointer dispatch table (not a hybrid approach),1
+d2: entry index passed in hl,1
+d3: new c++ helper `addkerneldispatch(uint8_t index)`,1
+d4: compiler_hooks.h defines dispatch indexes instead of addresses,1
+define def_castparamfloatint def_wrapper_routines_map_start,1
+define def_cmd_clrkey (def_castparamfloatint + 3),1
+define disp_castparamfloatint 0,1
+define disp_cmd_clrkey 1,1
+d5: preserve `wrapper_routines_map_start` at 0x4102,1
+1. data model extension,1
+2. ui integration in survey-builder,1
+3. priority-based resolution,1
+2. tab: clase que agrupa todo el estado de un archivo,1
+4. ipc parametrizado por filepath,1
+7. dom: tab bar entre toolbar y main-content,1
+8. keyboard shortcuts,1
+1. use a standalone android project with kotlin + jetpack compose,1
+2. keep android transport thin and server-first,1
+3. use simple local persistence for connection settings,1
+milestone-anchor boundary pickers using existing goals,1
+inline coverage validation after each mutation,1
+badge metadata fields per book,1
+no new tables or endpoints,1
+decision: coredata for local caching,1
+decision: native barcode scanning (avfoundation + vision),1
+decision: streaming progress updates via server-sent events,1
+decision: swiftui for ui,1
+high-level structure,1
+api integration pattern,1
+risk: api compatibility,1
+risk: offline data staleness,1
+risk: camera permissions,1
+risk: rate limiting ux,1
+phase 1: core scanning (mvp),1
+phase 2: full features,1
+phase 3: polish,1
+1. config format change: array to object,1
+2. date format: iso 8601 date (yyyy-mm-dd),1
+3. server-side filtering via github search query,1
+4. cli override behavior,1
+5. date boundaries are inclusive,1
+design: folder-based-project-autodiscovery,1
+the three divergent project-list notions (exploration 2026-05-19),1
+trade-offs (locked from exploration),1
+change summary,1
+impact analysis,1
+what is already implemented (no changes needed),1
+what needs to be created,1
+implementation design,1
+test architecture,1
+decision: use existing api endpoints,1
+risks and guardrails,1
+d5. getresourceid returns the natural write identity,1
+9. checkpoint policy: user-configurable with opt-in batch mode,1
+"1. freshness becomes fail-closed by default, with explicit override and surfaced state",1
+2. decision evidence is computed once in python and rendered as structured payload sections,1
+3. publish provenance is staged alongside `site/` artifacts and embedded into the dashboard payload,1
+"4. migration favors compatibility of filenames and paths, not compatibility of silent behavior",1
+1. observability: adaptive telemetry sampling via opentelemetry,1
+2. durability: dapr state management + custom orchestrator,1
+3. scalability: dapr sidecar + kubernetes,1
+4. fail-safety: technical vs. semantic resilience,1
+5. idempotency: deterministic keys & deduplication,1
+6. tracability: distributed tracing + audit logs,1
+7. security: dapr security features & centralized config,1
+8. compliance & benchmarking,1
+10. hitl (human-in-the-loop) support - ui agnostic,1
+d4. schema factories strip connection block,1
+11. chat session persistence,1
+current status and remaining gaps,1
+13. connection pooling,1
+14. heartbeat / always-on pattern,1
+design: clean 2d baseline diff review policy,1
+review item,1
+categories and severities,1
+test boundary,1
+future gates,1
+d1. anomaly detection job overrides update; datafeed uses full callbacks,1
+d2. read callbacks return bool for found,1
+d3. importstate stays on concrete types,1
+1. solution layout,1
+3. service signatures & transactions,1
+actionresult<t> definition,1
+decision 8: extract `_make_predator` factory to centralise predator construction,1
+layout modes (desktop),1
+split (default),1
+list-only,1
+detail-only,1
+jobs list views,1
+list view (scanability-first),1
+table view (ops management),1
+controls / affordances,1
+state and persistence,1
+routing notes,1
+decision 1: pre-pass before per-host plan/apply loop,1
+decision 2: reuse workerpool with a per-play concurrency cap,1
+decision 3: per-host buffered output for fact-gather lines,1
+"decision 4: fail-fast in serial mode, per-host in parallel mode",1
+decision 5: skip the pre-pass for single-host or local-connection plays,1
+decision 6: no new connector-side changes,1
+decision: fallback to `token.name` when `token.username` is missing,1
+"decision: single guard, no restructuring of the jwt callback",1
+1. assignment lifecycle as a single `status` enum,1
+2. dynamic submission fields stored in separate tables,1
+3. reviewer assignment via server action (not db trigger),1
+4. grade calculation as a server action with trim-average algorithm,1
+5. rls strategy,1
+6. route structure,1
+decision: transaction strategy,1
+decision: provedor auto-code,1
+decision: comprobante number,1
+design: jobs workspace layout modes + list/table views,1
+decision 7: rng ordering preservation strategy,1
+cross-context boundaries,1
+decision 5: predator id synthesis at spawn,1
+execution plan,1
+phase a: foundation (step 1),1
+phase b: core migration (step 2-3),1
+phase c: consumer updates (step 4),1
+phase d: verify,1
+ad-01: preserve error messages,1
+ad-02: two helper functions,1
+ad-03: auth-gates return type,1
+poc findings,1
+plugin loading (verified with opencode 1.2.26),1
+event system (verified),1
+session id format,1
+decision 1: use `event` hook with `session.created` filter,1
+decision 2: npm plugin with `file:` protocol,1
+decision 3: use `execsync` for tmux (not `$` shell api),1
+decision 4: esm module (`.mjs`) with named export,1
+use live window size as the viewport source,1
+keep resize effects inside existing snapshot and camera flow,1
+preserve screen-space debug overlay behavior,1
+"decision: build the matrix around behavior chains, not code ownership",1
+decision: prefer service and api coverage as the center of phase 1,1
+decision: keep desktop runtime validation explicit but mostly manual in phase 1,1
+decision: separate phase-1 must-have cases from later expansion,1
+decision: standardize validation entry points alongside test additions,1
+decision 2: protocol over abc,1
+decision 3: `predatorbrainparams` is minimal,1
+decision 4: `heuristicpredatorbrain` is the single source of truth from day one,1
+decision: old method compatibility,1
+proveedordto (new),1
+crearproveedorrequestdto (new),1
+compraservice new method,1
+3. framework-less html/css/js (no ssg to start),1
+4. runtime manifest resolution through a same-origin proxy,1
+5. dual android path; static store/testflight links,1
+6. os detection with progressive enhancement,1
+7. deploy via wrangler + github actions,1
+"8. caching, headers, and metadata",1
+decision 1: two-layer transport architecture (pool + httpx wrapper),1
+decision 2: `fixedhttp2connection` copies `handle_async_request` with documented change,1
+decision 3: package structure: one class per file,1
+decision 4: integration at `httpclientfactory` only,1
+decision 5: explicit dependency pinning,1
+design: introduce-nats-event-bus,1
+"1. base repeated-row gutter reservation on visible controls, not only on the add button",1
+2. let repeated-row navigation report boundary escape instead of swallowing first/last-row arrows,1
+3. continue row-based rendering for clipped repeated editors,1
+decision 1: typescript over go,1
+decision 2: commander.js for cli framework,1
+decision 3: vercel ai sdk for model routing,1
+decision 4: ollama first for development/testing,1
+decision 5: sqlite for token ledger,1
+decision 6: git-aware working directory,1
+decision 7: config layout,1
+decision 8: dorian.md as project context,1
+decision 9: post-command guidance and `dorian suggest`,1
+1. database schema additions & changes,1
+migration rollback / mitigation notes,1
+2. architecture & bounded context boundaries,1
+2. cloudflare pages for hosting (+ a pages function for the manifest),1
+"1. standalone static site in `landing/`, not flutter web",1
+open questions - resolved,1
+3. dedicated `calendartimegridtimelabels` column,1
+error handling strategy,1
+proveedorservice methods,1
+"1. error boundary placement: route-group level, not per-page",1
+2. errorstate component in packages/ui,1
+3. loading.tsx placement: major data-heavy routes only,1
+4. not-found page at locale level,1
+5. skeleton compositions reuse existing pageskeleton,1
+unified shell architecture,1
+banking component patterns,1
+figma integration points,1
+1. new `calendartimegridbody` as explicit composition wrapper,1
+2. single `dndcontext` at body level with cross-column drop resolution,1
+4. sticky day headers via `position: sticky`,1
+phase 5: migration & cleanup,1
+5. `calendartimegridtable` stripped of dnd and hour labels,1
+6. column registration via body context,1
+"design: admin isolation, broadcast & performance",1
+d1: admin database schema,1
+d2: separate jwt secret,1
+d3: broadcast database model,1
+d4: online user tracking,1
+d5: frontend bundle optimization strategy,1
+phase 1: schema migration,1
+phase 2: backend implementation,1
+phase 3: frontend integration,1
+phase 4: performance optimization,1
+reconciliation note (applied at pr3),1
+contract doc note,1
+adr-4: drop gentle-ai's `includeinstructions` parameter,1
+"2. launcher artifacts will describe service ownership, not just pid/log paths",1
+4. demo-pack verification will explicitly prove post-start service survivability,1
+decision 1: store stars per-level; derive retention as a query,1
+decision 2: sentinel buckets exclude upward derivation,1
+decision 3: lift `restore_days` cutoff for star-protected entries,1
+decision 4: tri-state visual on parent columns,1
+decision 6: one-time `localstorage` migration,1
+deeplink navigation,1
+decision 7: targetref as the single navigation shape,1
+"decision 8: url sync uses a depth counter, not a post-navigation callback",1
+decision 9: chunked addentry with raf yields; single post-batch render,1
+decision 10: serve static assets before log restore,1
+1. treat `local_interactive` as a supported runtime-owned local gateway target,1
+2. use one local tmux-backed execution adapter for native headless and `local_interactive` runtimes,1
+3. keep readiness and tui tracking expansion out of this change,1
+4. validate behavior through runtime and gateway regression coverage,1
+1. use existing red banner with rate-limit-specific styling,1
+2. parse 429 response in `api.ts` and throw a typed error,1
+3. keep the backend response unchanged,1
+d1: remove `llamaindexservice` and inline into `llamaindexretriever`,1
+d2: replace `vectorstoreindex.as_retriever()` with sqlite dot-product scan,1
+d3: load all chunks upfront during `_ensure_engine()`,1
+d4: convert chroma deletion to no-op,1
+d5: keep `nodewithscore` structure identical,1
+`logsink` trait + `jsonlsink` / `nullsink` carry from v2,1
+~/.codebus/config.yaml,1
+`~/.codebus/config.yaml log:` section schema,1
+add a dedicated `root` command family,1
+3. interactive demo startup will always replace the verified fixed-loopback cao service during agent recreation,1
+"1. launcher `start` will create a detached standalone service, not a parent-lifetime-bound child",1
+map acceptance behavior to tests where practical,1
+4. track highlighted index in state,1
+data shape,1
+confirm modal,1
+a11y,1
+loading / empty / error,1
+not doing (ponytail defers),1
+1. merge-strategie: soft-delete + contentlink (spec-pattern),1
+2. preview-endpunkt: reference count via meal + mealplan,1
+3. recipe-spezifische dismiss-endpunkte (eigene statt generalisiert),1
+4. frontend: neue hooks statt conditional-routing,1
+5. mergepreviewschema: recipe-spezifisches subset,1
+design: dashboard sdk query state and rendering ergonomics,1
+host contract,1
+ual intended usage,1
+architecture guardrails,1
+reuse editor canvas primitives on a dedicated shell authoring surface,1
+model shell objects as header/footer scoped list items instead of page regions,1
+keep object list as the primary selection surface for crowded shell decorations,1
+expose geometry editing and asset picking without raw payload editing,1
+support duplication for repeated shell ornaments and lines,1
+draft and publish shared shell decorations independently from display pages,1
+1. `cardscontroller` follows spatie plural naming convention,1
+2. query-string filtering on index,1
+3. blade views under `resources/views/cards/`,1
+4. successful import redirects to card list,1
+"1. keep radix popover for positioning, add aria manually",1
+"2. replace option `<button>` elements with `<div role=""option"">`",1
+3. use `useid()` for stable aria ids,1
+persist the override in a user-scoped bootstrap file outside the warehouse,1
+"normalize once at write time, reuse one resolver everywhere",1
+keep root changes non-migratory and non-initializing,1
+let session context follow the effective root implicitly,1
+decision 6: install libpng-dev in all ci workflows,1
+decision 7: keep `#include <png.h>` guard even with libpng installed everywhere,1
+1. navigation flattening,1
+2. splitting schedule logic,1
+3. root list organization,1
+decision 1: single in-memory stagingstore singleton,1
+decision 2: lazy-load on first access,1
+decision 3: dirty tracking with dual granularity,1
+decision 4: staging summary in every write response,1
+decision 5: fail-and-report on 409 at deploy time,1
+decision 6: inject-message pre-deploy guard,1
+decision 7: unify flow-level operations under staging,1
+decision 8: handler signature change,1
+decision 9: withretry removal,1
+risk: stale staging after external changes,1
+risk: memory usage for large flow instances,1
+risk: llm forgets to deploy,1
+risk: install-node / uninstall-node interaction,1
+trade-off: no partial deploy tracking,1
+decision 1: four-subpackage organization,1
+decision 2: shared types stay in root,1
+decision 3: phased migration strategy,1
+decision 4: split large files by responsibility,1
+decision 5: tests move with implementation,1
+risk: import cycle between subpackages,1
+risk: breaking internal callers,1
+risk: test failures during migration,1
+decision 4: guard `nominmax` with `#ifndef`,1
+decision 3: fix macos meson: use variable instead of hardcoded path,1
+decision 2: guard `writergbtopng()` and `backendpath()` with same condition,1
+11. arquitectura signals,1
+inspector: queue updates instead of skipping them,1
+ai: use temp ids for connector creation in the same batch,1
+ai prompt: include connector schema and workflow example,1
+"decision 2: portaudio for capture, opus for encoding",1
+decision 4: poll return codes for signaling,1
+decision 5: full api surface from day one (14 functions),1
+decision 6: github actions ci for dll builds,1
+"decision 7: opus format on the wire, hardcoded on both sides",1
+"1. un solo componente, secciones apiladas",1
+"3. universo de solicitudes (ids 1, 2, 3)",1
+8. cotizaciones enviadas (tarjetas),1
+9. servicios aceptados (tarjetas),1
+12. filtro por especialidad,1
+decision 1: guard `#include <png.h>` with backend-specific defines,1
+1. the insight: common is the complementary keep-side of the same half-space cut,1
+2. the host oracle: complementary volume + exact partition closure,1
+3. measured reachability + the shared-curved-edge weld fragility,1
+4. why common still lands at the host gate (honestly),1
+"7. additivity, complexity, gates",1
+1. oauth routes as dedicated integration endpoints,1
+2. store oauth tokens in platformcredential,1
+"3. token refresh in the worker, not the server",1
+4. two-gate injection pattern,1
+5. integration page availability based on server api,1
+6. client credentials via environment variables,1
+7. helm: separate deployment + service per mcp server,1
+layout,1
+keep integration tests local and deterministic,1
+adr-3: share file/text logic via extracted text cores,1
+d3: wt-work.sh branch resolution order,1
+1. conversation creation requires exactly 2 participant profile ids,1
+2. duplicate conversation prevention,1
+"3. authorization enforced at service layer, not controller",1
+4. paginated messages within conversations,1
+5. read tracking via explicit endpoint,1
+6. repository layer for complex queries only,1
+future: real-time messaging (signalr),1
+decision 1: extend `bookrecommendation` vs. introduce a `savedbook` wrapper,1
+decision 2: schema migration for existing reading-list entries,1
+decision 3: `liked_books` payload shape and cap,1
+decision 4: where to inject `liked_books` in the prompt,1
+decision 6: bundle the i18n cleanup in this change,1
+1. supabase provider integration,1
+2. multi-module separation of concerns & git module sourcing,1
+3. otp configuration toggles,1
+4. production hardening,1
+the interface (cite),1
+why opencode is claude-style polarity (the key design point),1
+the `opencode` driver (`internal/surface/opencode.go`),1
+"forward-looking: (b) api-backed structured assess (phase-next spi enhancement, not this change)",1
+test plan (tdd),1
+d1: `rusqlite` with the `bundled` feature,1
+d2: per-row writes inside an explicit transaction for job saves,1
+d3: wal mode + `synchronous = normal`,1
+"d4: cap enforcement in sql, not rust",1
+d5: `meta` table for migration tracking,1
+d6: frontend is unchanged,1
+d4: tdd strategy,1
+d2: hook deployment to `~/.config/wk-workflow/hooks/`,1
+prioritize behavior over framework wiring,1
+d1: posttooluse hook over rule or wrapper skill,1
+decision: artifact contracts precede rendering,1
+1. model credential lookup as four explicit source modes,1
+2. move tool-specific lookup rules into separate reference pages,1
+3. define an evidence-backed authoring contract for the reference pages,1
+4. separate discovery from importability,1
+design: dynamic whatsapp configuration,1
+parsing logic,1
+pattern implementation,1
+1. reuse existing public api endpoints,1
+"2. frontend filter, search, and pagination integration",1
+extend the existing tier 2 sql acceptance fixture,1
+drain through the real sql dispatcher and transport dispatcher,1
+assert high-level dispatch and pending-state outcomes,1
+"1. function signature: wraps userconfig, returns userconfig",1
+2. srcdir auto-detection uses process.cwd(),1
+3. nav merge: prepend to themeconfig.nav array,1
+4. sidebar merge: inject under the outdir key,1
+5. type: import userconfig from vitepress (peer dep),1
+6. withopenspecoptions: extends openspecpluginoptions,1
+decision: catalog/ui layout + layering,1
+decision: domain multi-select migration (backward-compatible),1
+decision: use-catalog-filters hook shape (dom-free),1
+decision: infinite-scroll observer placement,1
+decision: productcard extraction + shim (11 consumers),1
+decision: dummy-products removal (catalog page only),1
+decision: catalogcontainer + swap,1
+decision: mobilefilterdrawer + rtl test strategy,1
+d7: unit tests in the same module as the production code,1
+"1. frontmatter parsing happens in rust, not the frontend",1
+"2. backend returns a flat `vec<daylisting>`, frontend groups into the tree",1
+3. `maptimelinetotree` is a standalone pure function,1
+slide structure (4-5 slides),1
+reveal strategy,1
+kpi dashboard - technical design,1
+database design,1
+table: `user_kpis`,1
+table: `kpi_definitions`,1
+user endpoints,1
+`get /api/v1/users/:id/kpi-dashboard`,1
+`get /api/v1/users/:id/kpis/:kpiname`,1
+admin endpoints,1
+`post /api/v1/admin/kpi/upload-excel`,1
+`get /api/v1/admin/kpi/definitions`,1
+excel upload logic,1
+file format,1
+bulk insert strategy,1
+frontend design,1
+kpi widget component,1
+performance optimizations,1
+frontend,1
+authorization,1
+data privacy,1
+input validation,1
+badge integration,1
+automatic triggers,1
+performance tests,1
+use mirrored test projects as the baseline,1
+treat `dotnet test` as the canonical runner,1
+chapter numbering,1
+chapter placement,1
+responsive design,1
+4. contributor workflow parity,1
+4. selection state lives in `app.tsx`,1
+5. editor loads markdown via `tryparsemarkdowntoblocks`,1
+6. vault timeline module added to the existing `vault` crate module,1
+7. refetch on window `focus` event,1
+d7: auto-approval support,1
+data flow and middleware/tool interactions,1
+error handling and cancellation behavior,1
+integration points and expected public exports,1
+design: stabilize cli and engine contracts,1
+1. canonical command surface,1
+2. python module fallbacks,1
+3. runtime alignment,1
+risks and mitigations,1
+content strategy,1
+risk: breaking legacy local scripts,1
+risk: ci becomes slower,1
+risk: knowledge-hub capability is still only defined in a pending change,1
+1. image source: unsplash api (not dall-e),1
+2. image fetching: at path creation time (not runtime),1
+3. step type: `context_speak` (separate from `speak`),1
+4. answer reveal: always show after evaluation (regardless of score),1
+files changed,1
+design for add feature grid to home page,1
+component integration,1
+data mapping,1
+server action design,1
+risk: merge conflicts during long refactor,1
+trade-off: more import paths,1
+trade-off: more directories to navigate,1
+future work: enum expansion,1
+2) single websocket contract and taxonomy,1
+3) artifact-backed analytics inputs,1
+4) strategy generation fidelity hardening,1
+5) documentation as release-gated artifact,1
+"use cargo-dist orchestration, not hand-maintained release workflow edits",1
+use a custom cargo-dist npm publish job for registry-hosted platform packages,1
+publish npm through trusted publishing,1
+publish crates.io packages separately from cargo-dist binary publishing,1
+keep the workspace version as the single release version,1
+resolved implementation notes,1
+reuse existing `save_theme()` pattern for `save_selected_log()`,1
+add `last_selected_log` field to `dashboardconfig`,1
+validate saved selection against current options in `_default_log_service()`,1
+root-cause trace,1
+"decision: frozen snapshot, not live scrape",1
+test impact,1
+phase 6: final verification,1
+decisione 1: firma di `executeintransactionasync` su iunitofwork,1
+"decisione 4: fix `usefetchdata` (3 bug, comportamento esterno conservato)",1
+decisione 9: estrazione hook conservativa da registrocassadetails / monthlyclosuredetails,1
+decisione 10: smoke test prima dei refactor p2 (ordine vincolante),1
+decisione 11: tipizzazione bones + aria (p3),1
+sync settings unificata (dopo),1
+transazioni backend (dopo),1
+use a manual release version input for the first implementation,1
+apply the dispatch version before packing,1
+keep npm publishing token-based for the first implementation,1
+1) product-surface closure before new feature expansion,1
+schema versioning & metadata,1
+phase 1: module package (30-45 min),1
+fallback semantics,1
+1.5 automatic selection when permission already granted,1
+2. location permission and where it's handled,1
+3. store selection,1
+4. modal close,1
+distance calculation,1
+haversine formula implementation,1
+geolocation flow,1
+styling architecture,1
+css files,1
+key style elements,1
+mobile vs desktop,1
+aria attributes,1
+keyboard navigation,1
+screen reader support,1
+existing components,1
+new utilities,1
+geolocation errors,1
+edge cases,1
+optimization strategies,1
+bundle size,1
+e2e tests (optional),1
+future enhancements,1
+flattened schema shape (v2-flat),1
+worked example (flat input -> canonical output),1
+invariants and invalid handling,1
+depth measurement,1
+schema selection algorithm,1
+publish generated backend packages before the main package,1
+preserve validation gates before publish,1
+key architecture notes,1
+kernel vs user address spaces,1
+2. social authentication integration,1
+3. middleware exemption logic,1
+4. unified auth template strategy,1
+5. profile nudge component,1
+4. storage key convention: `{context}/{entityid}/{filename}`,1
+5. public url construction: `{baseurl}/{key}`,1
+"8. secret management: env vars only, no `.env` commit",1
+decision: classify browser routes by dependency criticality,1
+"decision: degrade at the handler and view boundary, not in shared transport plumbing",1
+decision: keep the shell and navigation renderable without feature data,1
+decision: use inline fallback for read paths and popups for action failures,1
+decision: allow the web process to boot without healthy downstream services,1
+decision: use one shared unavailable-state component first,1
+decision: keep the first unavailable-state implementation copy-only,1
+decision: keep hard-fail semantics for service-backed mutations,1
+1. grouped `config` struct by domain,1
+"3. godotenv loaded inside `load()`, not in `main.go`",1
+design: sdd status engram fallback,1
+"grounded facts (verified against the real code, not gentle-ai's)",1
+`artifactstore` representation (minimal) (adr-2 companion),1
+`resolveengramstatus` flow,1
+helper functions,1
+engram export contract,1
+"test strategy (strict tdd, red-first)",1
+decisions (adrs),1
+"adr-1: fallback fires inside `resolve` at the `sdd-new` branch, not in `selectchange`",1
+"adr-2: origin via a new const + post-`basestatus` override, no enum",1
+1. django-allauth configuration for optional email,1
+d10: admin ui observability tab,1
+d9: dev-start.sh observability flag,1
+decision 1: add fields to existing assstyleconfig struct,1
+portal transit mapping,1
+filesystem bootstrapping,1
+unsafe / abi invariants,1
+`satp` activation and page-table correctness,1
+global `static mut` state,1
+portal memory alignment/size,1
+virtio dma memory lifetime,1
+1. convert `currentseries` / `currentstory` to `ref<string | null>(null)`,1
+2. atomic `chapters` + `currentindex` update inside `loadfrombackend`,1
+3. leave `navigatetostory` as-is,1
+4. test strategy,1
+5. in-container smoke verification,1
+decision 2: field naming convention,1
+d8: observability testing strategy,1
+decision 3: handle margin_v vs margin_vertical conflict,1
+decision 4: wrap_style interpretation,1
+"decision: new route at `/project/:id/results`, tab shown with submissions",1
+decision: de-duplication keyed on `djname`,1
+decision: manual-review alert lists affected emails,1
+"decision: side panel using local state, not url",1
+decision: accepted section ordered by stage then slot,1
+d1: custom metrics via meterregistry injection,1
+d4: operational monitors as @scheduled spring tasks,1
+d5: resilience4j for external api calls,1
+d6: optional grafana dashboards,1
+d7: runtime configuration via tenant config jsonb,1
+1. modal trigger,1
+usage example,1
+storeselectionmodal props,1
+d6: switchboard routes explicit requests only,1
+module brief,1
+interfaces,1
+data flow and constraints,1
+non-negotiables,1
+milestones,1
+assumptions,1
+1. centralize accessibility utilities in a composable + css file,1
+2. use bootstrapvuenext's built-in modal a11y with explicit configuration,1
+"3. map accessibility via overlay controls, not leaflet internals",1
+4. i18n keys for accessibility labels,1
+"5. heading hierarchy enforcement via component-level discipline, not runtime validation",1
+"[serde(default, skip_serializing_if = ""hashmap::is_empty"")]",1
+visual contract,1
+surface decision,1
+visual layer,1
+state coverage,1
+design.md delta plan,1
+canonical skill name,1
+internal skill shape,1
+lane model,1
+ready-profile workflow,1
+compatibility wrapper,1
+project manager boundary,1
+d1: new domain butler named chronicler,1
+d2: retrospective-only initial release,1
+d3: events and episodes are separate primitives,1
+d4: boundary provenance is mandatory,1
+6. make `doctor` the first operational integration point,1
+5. limit file discovery to metadata collection for supported office extensions,1
+"4. use explicit configuration precedence: defaults, file, then environment",1
+migration sql,1
+phase 2: release package (45-60 min),1
+phase 3: transform package (30-45 min),1
+phase 4: orchestration package (20-30 min),1
+phase 5: cleanup & verification (15-20 min),1
+"decision 1: redos uses wall-clock timing, not regex analysis",1
+"decision 2: redos hooks regex methods via direct prototype replacement, not module hooks",1
+decision 3: ssrf host matching is a standalone utility with a `hostmatcher` abstraction,1
+decision 4: ssrf built-in blocklist covers standard private/reserved ranges,1
+decision 5: ssrf hooks node built-in http apis only,1
+decision 6: unsafe eval follows the command injection goal-string pattern,1
+decision 7: config schema uses `boolean | optionsobject` union pattern,1
+design: user roles & profile enhancement,1
+perfiles_ubicaciones,1
+3. initialize sqlite schema eagerly through a dedicated store module,1
+avatar_url,1
+avatars bucket,1
+program shape,1
+upstream archive prerequisites,1
+frozen decisions,1
+acceptance targets,1
+archive strategy,1
+2. cockpit: portionen statt gramm,1
+3. mealslot: quantityinput ohne duplikat,1
+4. mealslot: gruppen-rendering,1
+1. use a layered package structure from the first commit,1
+2. keep the foundational domain model format-neutral,1
+d5: projection is tiered by cost,1
+"d7: corrections are overlays, not source rewrites",1
+component interface,1
+d8: future sources declare chronicler compatibility,1
+the migration,1
+checklist (design is complete when the reviewer can confirm),1
+1. separate module per struct,1
+2. step type as atom enum,1
+3. pipeline holds step list plus execution metadata,1
+"4. envelope returns plain maps, not structs",1
+5. approvalrequest carries enough context for resume,1
+decision 1: single milp with pre-calculated excess pv slots as coarse filter + soc threshold as real gate,1
+"decision 2: boost is per-slot binary, no daily energy budget, gated by soc >= 95%",1
+decision 3: sink reward incentivizes the solver (same for both sink types),1
+decision 4: custom entity is a solver variable with reward and configurable power,1
+decision 5: excess pv sink is a single exclusive choice in settings,1
+decision 6: excess pv detection in kepler uses forecast values only,1
+decision 7: chart visualization,1
+decision 9: configurable soc threshold (default 95%) ensures battery-first priority,1
+decision 10: configuration structure,1
+decision 1: pywhispercpp over whisperkit and mlx-whisper,1
+decision 2: abstract whisperbackend protocol up-front,1
+decision 3: variants schema for `registry/models.yaml`,1
+decision 4: platform-aware backend selection,1
+decision 5: block lifespan on first-run core ml encoder compile,1
+decision 6: simplified localagreement-2 partial consensus in phase 2,1
+decision 7: phase 1 / phase 2 boundary inside one change,1
+decision 8: default ggml quantisation: `q6_k`,1
+decision 9: test mock refactor to backend protocol surface,1
+decision 10: `pywhispercpp` version pinning strategy,1
+design: store selection modal,1
+shared/prompts.py,1
+returns new campaign id; raises on failure (use case handles compensation),1
+domain/ports.py,1
+1. static curated list vs. dynamic discovery,1
+d9: chronicler reads derived tables at request time,1
+data model sketch,1
+evidence access and initial source adapters,1
+chronicler compatibility contract,1
+design: add aca cli,1
+decision 1: cli framework,1
+decision 2: async service adapter pattern,1
+src/cli/adapters.py,1
+decision 3: command module organization,1
+decision 4: interactive revision repl,1
+decision 5: backward compatibility strategy,1
+decision 6: output format,1
+2. tld list composition,1
+keep get_current_user as a thin wrapper for id-only callers (back-compat):,1
+3. configuration management,1
+... (30 total),1
+4. implementation location,1
+5. warmup process changes,1
+decision 1: `listbyfollower` rpc on concertservice,1
+"decision 2: empty request message, auth from context",1
+decision 3: single sql join query,1
+decision 4: flat response with `repeated concert`,1
+quick path (the shape at a glance),1
+construction,1
+"dependency wiring (extend, don't duplicate jwt parsing)",1
+"... existing validation, then:",1
+"d11. test stack: keep current junit4 for this change, no robolectric",1

@@ -1,0 +1,291 @@
+line,number_of_proposals,number_of_repositories
+framework next js 14 app router,5,5
+app tsx root component,4,4
+react 18 3 0,4,4
+react dom 18 3 0,4,4
+build tool vite 7 2 4,19,3
+risk likelihood impact mitigation,5,3
+id integer primary key autoincrement,4,3
+none all changes are modifications to existing files,4,3
+framework next js 15 app router,4,3
+language typescript 5 9,3,3
+error handling and retry logic,3,3
+document version 1 0,3,3
+createdat datetime default now,3,3
+id string id default cuid,3,3
+1 run linter npm run lint,3,3
+language typescript strict mode,3,3
+content text not null,3,3
+app next js app router,3,3
+language typescript 5 9 3,12,2
+language python 3 11,7,2
+language typescript 5 x,5,2
+framework react 18 x,4,2
+types ts typescript types,3,2
+import z from zod,3,2
+medium this task requires,2,2
+layout tsx root layout with metadata,2,2
+test npm run test unit npm run test integration npm run test e2e,2,2
+prettier 3 4 0,2,2
+test integration vitest run src tests integration,2,2
+vitest coverage v8 3 0 0,2,2
+vitest 3 0 0,2,2
+type check tsc noemit,2,2
+test e2e playwright test src tests e2e,2,2
+type checking typescript strict mode,2,2
+gameslice ts core game state,2,2
+build npm run build,2,2
+risk probability impact mitigation,2,2
+language python 3 10,2,2
+3 build verification npm run build,2,2
+1 run development server npm run dev,2,2
+test files to create,2,2
+typescript 5 7 2,2,2
+key text primary key,2,2
+xml version 1 0 encoding utf 8,2,2
+exclude src index ts,2,2
+version 2 0 0,2,2
+export async function get,2,2
+ui library react 18,2,2
+tailwind css for styling,2,2
+run lint and build commands,2,2
+6 all existing tests pass,2,2
+specification created december 18 2025,2,2
+2 validate budget availability,2,2
+all unit tests pass,2,2
+title text not null,2,2
+language typescript 5 7,2,2
+runtime node js 20,2,2
+no console errors in browser,2,2
+no typescript compilation errors,2,2
+layout tsx root layout,2,2
+import image from next image,2,2
+lint npm run lint,2,2
+config py configuration management,2,2
+name text not null,2,2
+created_at timestamp default current_timestamp,2,2
+1 start development server npm run dev,2,2
+type risklevel low medium critical,2,2
+run full test suite,2,2
+mcp servers to assist verification,2,2
+requirements txt python dependencies,2,2
+from pydantic import basesettings,2,2
+framework react 19 2 3,2,2
+index ts re exports,2,2
+const bylayer groupbylayer satellites,2,2
+for let i 0 i sats length i,2,2
+const threshold collision_thresholds layer,2,2
+utils ts helper functions,2,2
+function detectcollisions satellites satellite collision,2,2
+main tsx app entry point,2,2
+for let j i 1 j sats length j,2,2
+collision ts collision detection,2,2
+gameboard tsx main game visualization,2,2
+for const layer of leo meo geo,2,2
+typescript 5 6 0,2,2
+testing vitest react testing library,2,2
+const sats bylayer layer,2,2
+type satellitetype weather comms gps,2,2
+constants ts game configuration,2,2
+type orbitlayer leo meo geo,2,2
+app jsx main app component,2,2
+db ts prisma client,2,2
+ui shadcn ui components,2,2
+user user relation fields userid references id ondelete cascade,2,2
+nextauth_url http localhost 3000,2,2
+schema prisma database schema,2,2
+components reusable ui components,2,2
+uses actions checkout v4,2,2
+zod 3 23 0,2,2
+runs on ubuntu latest,2,2
+vitest 2 0 0,2,2
+types shared typescript types,2,2
+test in chrome firefox safari,2,2
+types react 18 3 0,2,2
+typescript eslint 8 0 0,2,2
+eslint 9 0 0,2,2
+clsx 2 1 0,2,2
+typescript 5 4 0,2,2
+tailwind merge 2 3 0,2,2
+eslint 8 57 0,2,2
+from pydantic import basemodel,2,2
+state management redux toolkit 2 11 2,14,1
+styling tailwind css 4 1 18,14,1
+framework react 19 2 0,14,1
+2 kessler game src store slices gameslice ts,4,1
+state management redux toolkit,4,1
+file src store slices gameslice ts,4,1
+file kessler game src hooks usegamespeed ts,3,1
+typescript compiles without errors,3,1
+backend vercel serverless functions,3,1
+modify src store slices gameslice ts,3,1
+const identifier vertex identifier nodeid split 1 nodeid,3,1
+framework react with redux toolkit,3,1
+build tool vite 7 2 7,3,1
+file kessler game src store slices gameslice ts,3,1
+redux toolkit for state management,3,1
+framework react redux toolkit,3,1
+state management redux toolkit reduxjs toolkit,3,1
+no console errors or warnings,3,1
+1 kessler game src store slices gameslice ts,3,1
+state management redux toolkit reduxjs toolkit 2 11 2,3,1
+npm run build typescript compilation check,3,1
+framework react 19 typescript 5 9,2,1
+1 kessler game src components gameboard orbitvisualization tsx,2,1
+div classname bg slate 800 border border slate 700 rounded xl px 3 py 1 5 w 180px min h 80px,2,1
+medium 150 300 debris,2,1
+const updatedstate store getstate as rootstate game,2,1
+for const obj of objects,2,1
+npm install once if not already installed,2,1
+for doc in satellites,2,1
+styling tailwindcss 4 1,2,1
+1 kessler game src components gameover gameovermodal tsx,2,1
+upstash redis 1 36 0 already installed,2,1
+vercel node 5 5 16 already installed,2,1
+platform macos apple silicon coreml metal acceleration,2,1
+clear requirements with no ambiguity,2,1
+1 kessler game src game types ts,2,1
+src pages marketplace tsx,2,1
+feature 002 toast notifications for critical operations,2,1
+src pages servers tsx,2,1
+mega_teams csv team metadata division conference,2,1
+language javascript jsx react 19,2,1
+easy localized change in a single render function no api changes required the vertex data returned by the backend already includes canonical name via the full arangodb document so the name is available in the frontend payload the fix is purely in the label construction logic inside renderpathgraph,2,1
+2 navigate to the path finder graph view,2,1
+new code show norad id on the first line and the satellite name in parentheses on the second line using a n newline which cytoscape supports when text wrap wrap is set on the node style,2,1
+none the api already returns full satellite documents whose canonical name field is available in the frontend no backend changes needed,2,1
+react app src components graphviewer jsx 1 add text wrap wrap to global node style 2 update label construction in renderpathgraph vertices foreach to include satellite name,2,1
+graph library cytoscape js https js cytoscape org with cytoscape cola layout,2,1
+6 run lint cd react app npm run lint if configured,2,1
+3 enter two norad ids and find a path,2,1
+_id satellites norad 39634,2,1
+no new files no api changes,2,1
+label satname identifier n satname identifier,2,1
+name cosmos 2251 deb,2,1
+location renderpathgraph function inside the vertices foreach block line 1207,2,1
+vertex canonical name is already accessed in the existing label expression line 1207 of graphviewer jsx but only as a fallback when vertex identifier is absent the current logic shows only the identifier norad id because identifier is almost always present and takes precedence,2,1
+file react app src components graphviewer jsx,2,1
+relevant file react app src components graphviewer jsx,2,1
+5 verify other graph views constellation orbital band etc are unaffected,2,1
+the simplest approach is to add it to the global node selector since other graph views don t use multi line labels they all use short labels this avoids duplicating style rules the fallback for non path nodes is that their labels stay on one line because they don t contain n,2,1
+label vertex identifier vertex canonical name nodeid split 1 nodeid,2,1
+to make cytoscape render the newline text wrap wrap must be added to the node style this should be scoped to the node is_path_node selector or the global node selector preferably scoped to avoid affecting all graph views,2,1
+the backend find_shortest_path find_all_paths functions in database graph_analytics py return full arangodb satellite documents as vertices not a projected subset each vertex therefore contains,2,1
+add text wrap wrap to the node is_path_node selector and node node_role source node node_role destination node node_role intermediate node node_role hub for completeness or more cleanly add a dedicated selector for the path view,2,1
+4 verify that each satellite node in the graph shows the norad identifier on one line and the satellite name in parentheses on the second line,2,1
+language javascript jsx react 19 vite,2,1
+const satname vertex canonical name,2,1
+1 start the dev server npm run dev in react app,2,1
+npm run lint eslint validation,2,1
+all necessary types already exist,2,1
+constants ts game constants,2,1
+animation framer motion 12 23 26,2,1
+1 kessler game src app tsx,2,1
+state management react usestate hooks,2,1
+build succeeds without errors,2,1
+1 start the development server,2,1
+python3 scripts verify_trade_stats py,2,1
+docs roster_cap_tool index html,2,1
+framework react 18 x with redux toolkit,2,1
+file kessler game src game types ts,2,1
+state lastcascadeturn state step,2,1
+reduxjs toolkit state management,2,1
+python3 scripts run_all py,2,1
+1 scripts calc_playoff_probabilities py,2,1
+1 start both services start sh,2,1
+timestamp text not null,2,1
+service text primary key,2,1
+test_name text not null,2,1
+service text not null,2,1
+frontend react 19 2 3 vite 7 2 7,2,1
+saved queries panel tsx,2,1
+file src game types ts,2,1
+typescript for type safety,2,1
+file src store slices eventslice ts,2,1
+1 start the development server npm run dev,2,1
+file src components eventlog eventitem tsx,2,1
+4 src app tsx,2,1
+border styling border slate 700,2,1
+2 src store slices gameslice ts,2,1
+details record string unknown,2,1
+1 run typescript compiler npm run build,2,1
+state satellites foreach sat sat age,2,1
+2 run linter npm run lint,2,1
+state debrisremovalvehicles foreach drv drv age,2,1
+4 no typescript errors,2,1
+wt sidebar width 48px min width 48px,2,1
+wt sidebar nav text wt sidebar section title wt sidebar header h1 display none,2,1
+wt nav item justify content center padding 12px 0,2,1
+wt metric card metric value font size 32px,2,1
+media max width 768px,2,1
+letter spacing 0 5px,2,1
+layer leo meo geo,2,1
+constants src game constants ts,2,1
+const radius inner normalizedy outer inner,2,1
+language python 3 12,2,1
+country optional str none,2,1
+frontend react 19 2 3 with vite 7 2 7,2,1
+styling tailwindcss 4 1 18,2,1
+message solar storm cleared removedcount debris from leo,2,1
+5 src hooks usegamespeed ts,2,1
+1 start new game,2,1
+no database schema changes required,2,1
+npm run build verify typescript compilation,2,1
+no major architectural changes required,2,1
+npm run lint check for linting errors,2,1
+run the following commands to ensure code quality,2,1
+div classname flex items center gap 4,2,1
+pnpm verify runs lint typecheck test,2,1
+properties record string schemaproperty,2,1
+build system cmake 3 22,2,1
+mongoose http server on port 8080,2,1
+make j sysctl n hw ncpu,2,1
+type debristype cooperative uncooperative,2,1
+calculate orbital period from mean motion,2,1
+for row in reader,2,1
+pymongo 4 0 0,2,1
+import createfileroute from tanstack react router,2,1
+packages nxus core src,2,1
+3 verify no console errors in browser,2,1
+1 start a new game,2,1
+src store slices gameslice ts game state management,2,1
+kessler game src store slices gameslice ts game state and reducers,2,1
+const satelliterevenue state satellites reduce total sat,2,1
+return total satellite_revenue sat purpose,2,1
+cd react app npm run build,2,1
+ui library tailwind css,2,1
+source_priority unoosa celestrak spacetrack kaggle,2,1
+python3 stats_scripts aggregate_rankings_stats py,2,1
+export const store configurestore,2,1
+export function calculatesurvivalscore days number number,2,1
+export function calculatebudgetmanagementscore budget number number,2,1
+react dom 19 2 3,2,1
+vite 7 2 7,2,1
+backend python 3 11 fastapi uvicorn,2,1
+pdfplumber 0 11 0,2,1
+beautifulsoup4 4 12 0,2,1
+fastapi 0 115 0,2,1
+vitejs plugin react 5 1 2,2,1
+react 19 2 3,2,1
+python dotenv 1 0 0,2,1
+uvicorn standard 0 32 0,2,1
+div classname bg slate 800 border border slate 700 rounded lg p 6,2,1
+dagre 0 8 5,2,1
+file change type description,2,1
+mcp servers recommended for agent verification,2,1
+scripts smoke smoke_generate_draft_2026 sh,2,1
+framework react 19 2 0 with typescript,2,1
+x axis turn number,2,1
+framework next js app router,2,1
+description launch 3 gps satellites by turn 20,2,1
+reduxjs toolkit for state management,2,1
+1 src game types ts,2,1
+const pairkey obj1 id obj2 id obj1 id obj2 id obj2 id obj1 id,2,1
+if checkedpairs has pairkey continue,2,1
+collisions push obj1 obj2 layer,2,1
+const obj1 nearbyobjects i,2,1
+for let i 0 i nearbyobjects length i,2,1
+for let j i 1 j nearbyobjects length j,2,1
+const obj2 nearbyobjects j,2,1
+div classname space y 4,2,1
+no architectural changes required,2,1

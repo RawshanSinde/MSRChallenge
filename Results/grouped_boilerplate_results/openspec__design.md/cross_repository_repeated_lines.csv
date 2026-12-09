@@ -1,0 +1,23 @@
+line,number_of_proposals,number_of_repositories
+layer what to test approach,12,11
+decision choice rejected rationale,3,3
+created_at text not null default datetime now,2,2
+updated_at text not null default datetime now,2,2
+docker compose up d,2,2
+export async function post request nextrequest,2,2
+constraints that shape the design,2,2
+none for the initial implementation,2,2
+use std sync mutex,2,2
+3 phase 3 cleanup,2,2
+none at this time,2,2
+decision choice alternatives considered rationale,2,2
+id uuid primary key default gen_random_uuid,2,2
+title text not null,2,2
+created_at timestamptz not null default now,2,2
+title string json title,2,2
+phase 1 quick wins,2,2
+__init__ py public api exports,2,2
+uses actions checkout v4,2,2
+runs on ubuntu latest,2,2
+no new external dependencies,2,2
+participant db as postgresql,2,2

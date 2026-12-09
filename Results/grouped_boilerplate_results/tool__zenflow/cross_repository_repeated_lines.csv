@@ -1,0 +1,111 @@
+line,number_of_proposals,number_of_repositories
+framework next js 14 app router,5,5
+app tsx root component,4,4
+react 18 3 0,4,4
+react dom 18 3 0,4,4
+build tool vite 7 2 4,19,3
+risk likelihood impact mitigation,5,3
+id integer primary key autoincrement,4,3
+none all changes are modifications to existing files,4,3
+framework next js 15 app router,4,3
+language typescript 5 9,3,3
+error handling and retry logic,3,3
+document version 1 0,3,3
+createdat datetime default now,3,3
+id string id default cuid,3,3
+1 run linter npm run lint,3,3
+language typescript strict mode,3,3
+content text not null,3,3
+app next js app router,3,3
+language typescript 5 9 3,12,2
+language python 3 11,7,2
+language typescript 5 x,5,2
+framework react 18 x,4,2
+types ts typescript types,3,2
+import z from zod,3,2
+medium this task requires,2,2
+layout tsx root layout with metadata,2,2
+test npm run test unit npm run test integration npm run test e2e,2,2
+prettier 3 4 0,2,2
+test integration vitest run src tests integration,2,2
+vitest coverage v8 3 0 0,2,2
+vitest 3 0 0,2,2
+type check tsc noemit,2,2
+test e2e playwright test src tests e2e,2,2
+type checking typescript strict mode,2,2
+gameslice ts core game state,2,2
+build npm run build,2,2
+risk probability impact mitigation,2,2
+language python 3 10,2,2
+3 build verification npm run build,2,2
+1 run development server npm run dev,2,2
+test files to create,2,2
+typescript 5 7 2,2,2
+key text primary key,2,2
+xml version 1 0 encoding utf 8,2,2
+exclude src index ts,2,2
+version 2 0 0,2,2
+export async function get,2,2
+ui library react 18,2,2
+tailwind css for styling,2,2
+run lint and build commands,2,2
+6 all existing tests pass,2,2
+specification created december 18 2025,2,2
+2 validate budget availability,2,2
+all unit tests pass,2,2
+title text not null,2,2
+language typescript 5 7,2,2
+runtime node js 20,2,2
+no console errors in browser,2,2
+no typescript compilation errors,2,2
+layout tsx root layout,2,2
+import image from next image,2,2
+lint npm run lint,2,2
+config py configuration management,2,2
+name text not null,2,2
+created_at timestamp default current_timestamp,2,2
+1 start development server npm run dev,2,2
+type risklevel low medium critical,2,2
+run full test suite,2,2
+mcp servers to assist verification,2,2
+requirements txt python dependencies,2,2
+from pydantic import basesettings,2,2
+framework react 19 2 3,2,2
+index ts re exports,2,2
+const bylayer groupbylayer satellites,2,2
+for let i 0 i sats length i,2,2
+const threshold collision_thresholds layer,2,2
+utils ts helper functions,2,2
+function detectcollisions satellites satellite collision,2,2
+main tsx app entry point,2,2
+for let j i 1 j sats length j,2,2
+collision ts collision detection,2,2
+gameboard tsx main game visualization,2,2
+for const layer of leo meo geo,2,2
+typescript 5 6 0,2,2
+testing vitest react testing library,2,2
+const sats bylayer layer,2,2
+type satellitetype weather comms gps,2,2
+constants ts game configuration,2,2
+type orbitlayer leo meo geo,2,2
+app jsx main app component,2,2
+db ts prisma client,2,2
+ui shadcn ui components,2,2
+user user relation fields userid references id ondelete cascade,2,2
+nextauth_url http localhost 3000,2,2
+schema prisma database schema,2,2
+components reusable ui components,2,2
+uses actions checkout v4,2,2
+zod 3 23 0,2,2
+runs on ubuntu latest,2,2
+vitest 2 0 0,2,2
+types shared typescript types,2,2
+test in chrome firefox safari,2,2
+types react 18 3 0,2,2
+typescript eslint 8 0 0,2,2
+eslint 9 0 0,2,2
+clsx 2 1 0,2,2
+typescript 5 4 0,2,2
+tailwind merge 2 3 0,2,2
+eslint 8 57 0,2,2
+from pydantic import basemodel,2,2

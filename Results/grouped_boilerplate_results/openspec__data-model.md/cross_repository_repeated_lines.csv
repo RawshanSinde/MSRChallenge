@@ -1,0 +1,4 @@
+line,number_of_proposals,number_of_repositories
+type valid states cardinality precision notes,4,2
+boundary input parsed into rejects,3,2
+field type description validation,2,2

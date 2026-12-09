@@ -1,0 +1,2278 @@
+heading,number_of_proposals
+user stories,282
+out of scope,213
+overview,165
+dependencies,159
+success criteria,106
+functional requirements,96
+problem statement,95
+acceptance criteria,84
+technical notes,63
+success metrics,62
+goals,55
+problem,36
+non-functional requirements,34
+constraints,29
+risks,24
+architecture decisions,22
+edge cases,21
+references,12
+implementation notes,9
+architecture,9
+solution,9
+goal,9
+root cause,9
+personas,8
+context,7
+non-goals,7
+scope,7
+testing strategy,6
+background,6
+technical constraints,6
+key files,6
+root cause analysis,5
+risk assessment,5
+us-001: [story title] (p1),5
+acceptance criteria:,5
+us-002: [story title] (p2),5
+fr-001: [requirement],5
+executive summary,5
+quick overview,4
+technical design,4
+technical architecture,4
+definition of done,4
+related documentation,4
+open questions,4
+implementation plan,3
+fr-002: backward compatibility,3
+test plan,3
+glossary,3
+us-004: test coverage (p1),3
+risks & mitigations,3
+test strategy,3
+files to modify,3
+technical approach,3
+integration tests,3
+fr-004: rate limiter for multi-repo sync,2
+us-002: live dashboard stats (p1),2
+fr-003: client component,2
+design direction,2
+"feature: queue search, observability & admin monitoring",2
+risks & mitigation,2
+risks and mitigations,2
+us-001: admin submission search & filter api (p1),2
+us-003: admin submissions list page (p1),2
+in scope,2
+fr-001: admin submissions api enhancement,2
+fr-002: live dashboard stats,2
+fr-003: admin submissions list page,2
+next steps,2
+phase 0: research-driven init (new!),2
+key decisions (from interview),2
+us-003: github projects v2 board integration (p1),2
+implementation phases,2
+estimated effort,2
+us-004: multi-repo distributed sync (p2),2
+acs,2
+us-002: github-to-spec pull sync (p1),2
+us-005: agent teams orchestration skill (p2),2
+us-001: spec-to-github issue sync (push direction) (p1),2
+us-006: deprecated code cleanup (p3),2
+inherited givens,2
+us-005: test coverage (p1),2
+"feature: github sync v2: spec-to-issue, projects v2, multi-repo & agent teams",2
+interview coverage,2
+fr-002: kv storage schema,2
+fr-001: graphql api layer for projects v2,2
+fr-002: spec metadata schema extension,2
+fr-003: backward compatibility,2
+core principles,2
+archive note (2025-11-15),2
+us-003: backwards-compatible cache shape,2
+fr-003: conflict resolution strategy,2
+testing,2
+files modified,2
+quality metrics,2
+vision,2
+key components,2
+architecture overview,2
+feature: repo health check for skill detail pages,2
+fr-001: github repository check,2
+fr-004: submissions stats endpoint,2
+0299: reconciler double-loadconfig fix + stale issue closure,2
+us-003: repo health api endpoint (p1),2
+us-002: close stale github issues,2
+us-003: verify double-loadconfig fix,2
+us-003: responsive & dark mode,2
+file structure,2
+us-002: feature card update,2
+output:,2
+us-001: v-skills security section on homepage,2
+current state,2
+0268: homepage v-skills security section,2
+"bug fix: queue page loading, worker-context race condition, and sequential kv reads",2
+us-001: parallel kv reads in getsubmissionsfresh (p1),2
+us-002: worker-context race condition safety (p1),2
+us-003: queue page initial load data accuracy (p1),2
+fr-001: parallel kv reads,2
+fr-002: worker-context safety,2
+us-004: marketplace api routes (p2),2
+us-003: marketplace dashboard page (p1),2
+us-002: submission queue (p1),2
+us-001: github scanner worker (p1),2
+feature: marketplace scanner dashboard,2
+fr-003: submission api re-hydration,2
+out of scope (v1),2
+goals (v1),2
+user on new vm runs:,2
+benefits,2
+fr-005: sse in-place update handler,2
+us-001: config caching for githubreconciler,2
+us-003: useurlstate hook is batching-safe (p1),2
+e2e tests (playwright),2
+us-002: search and filtering work (p0),2
+non-goals (out of scope),2
+fr-001: microtask-based url param batching,2
+fr-002: no page-level changes required,2
+us-004: sse in-place updates (p1),2
+us-003: server-side paginated queue page (p1),2
+us-002: queue pause ttl safety net (p0),2
+us-001: fix pipeline build blockers (p0),2
+feature: queue pipeline recovery + q page performance overhaul,2
+us-002: judge-skill cli (p1),2
+us-001: securityjudge core (p1),2
+feature: tier 2 llm security judge,2
+e2e tests,2
+us-001: repository health status display (p1),2
+us-002: kv-cached health results (p1),2
+us-001: tab switching works (p0),2
+"implementation (copied tasks from increment tasks.md, filtered by ac-id)",2
+latent risk,2
+affected handlers,2
+fr-003: server-side pagination on get /api/v1/submissions,2
+bug fix: errors page tab switching & url state batching,2
+us-005: submissions stats endpoint (p1),2
+fr-001: useref type fix,2
+fr-002: queue pause ttl,2
+us-003: architecture diagrams from understanding,1
+us-004: pattern detection & adrs,1
+us-005: questions & inconsistencies report,1
+4. missing api documentation,1
+key concepts,1
+us-006: strategy & tech debt inventory,1
+3. unclear repo ownership,1
+us-007: long-running background job support,1
+llm usage strategy,1
+file sampling strategy,1
+purpose,1
+1. authentication pattern inconsistency,1
+example: `/review-needed/questions-for-cto.md`,1
+imaging-solutions-poc,1
+example: `/repos/imaging-solutions-poc/overview.md`,1
+technical questions for cto review,1
+output examples,1
+main apis,1
+checkpoint strategy,1
+2. duplicate user management,1
+patterns used,1
+adaptive context budget,1
+us-002: organization structure synthesis,1
+circuit breaker pattern,1
+us-007: fix missing error handling in provider api responses (p1),1
+us-006: fix jira epic description using wiki markup in adf context (p2),1
+us-005: fix ado work item type and state assumptions (p1),1
+us-004: fix pagination gaps in pull operations (p1),1
+us-003: fix hardcoded branch names in issue bodies (p1),1
+us-002: fix github reconciler profile resolution bypass (p0),1
+us-001: fix production stub code and mock data (p0),1
+fs-398: critical sync integration bug fixes,1
+unit tests,1
+phase 3: testing & validation (t-009 to t-012),1
+phase 2: add auto sync (t-004 to t-008),1
+phase 1: fix reopen bug (t-001 to t-003),1
+sync-worthy transitions,1
+us-001: deep repo understanding,1
+us-003: safety guards against crashes (p0),1
+additional fix: github comment duplication - complete fix (2025-11-24),1
+us-002: auto github sync on status change (p0),1
+us-001: fix reopen desync bug (p0),1
+fix status sync desync bug + auto github sync on status change,1
+rollout,1
+out of scope (part 1),1
+fr-002: analysis pipeline,1
+fr-001: core components (part 1),1
+us-008 criteria,1
+us-007 criteria,1
+us-006 criteria,1
+us-008: fix reconciler data safety gaps (p2),1
+us-009: fix jira idempotency check comparing different formats (p0),1
+us-010: fix config schema inconsistencies (p2),1
+us-011: fix github issue search title format mismatch (p0),1
+phase f: strategy population (quick - 15min),1
+phase e: inconsistency detection (medium - 30min-1hr),1
+phase d: architecture synthesis (medium - 1-2hrs),1
+phase c: organization clustering (medium - 30min-2hrs),1
+phase b: deep repo analysis (slow - hours),1
+phase a: repo discovery (quick - minutes),1
+analysis phases,1
+new folder structure,1
+what we actually need,1
+current output (useless),1
+enhanced living docs - intelligent codebase understanding,1
+us-001: verify sync hierarchy,1
+fs-0526: test jira ado sync hierarchy,1
+increment 0226: toxicskills security content (marketing + youtube),1
+file locations,1
+3. audit logger (`src/core/sync/sync-audit-logger.ts`),1
+2. integration points,1
+1. sync interceptor (`src/core/sync/sync-interceptor.ts`),1
+us-004: sync audit trail,1
+us-003: wrap ado sync with permission checks,1
+us-002: wrap jira sync with permission checks,1
+us-001: wrap github sync with permission checks,1
+core principle: interceptor pattern,1
+0083: sync interceptor pattern - phase 2,1
+priority tiers,1
+us-012: fix ado getadopat sync vs async mismatch (p1),1
+fr-002: removed init responsibilities,1
+us-001: queue position visibility,1
+us-001: tool-agnostic agents.md template (p1),1
+root causes (verified by `sw:code-reviewer`),1
+us-001: versions tab surfaces errors instead of looping shimmer,1
+"us-002: ""update to <x>"" button + bell clear after a successful update from any entry point",1
+sync lifecycle verification,1
+us-001: verify sync item creation and progress,1
+feature: tool-agnostic command references in templates,1
+us-002: tool-agnostic readme template (p1),1
+us-001: fix sse/polling pagination reset (p1),1
+us-003: unified compiler format (p1),1
+us-004: tasks template and claude.md note (p2),1
+feature: add api rate limiting configuration,1
+us-001: add api rate limiting (p1),1
+fs-405: github sync smoke test,1
+us-001: verify public docs sync,1
+"b. ""update to <x>"" button keeps showing after a successful update",1
+a. versions tab is stuck on shimmer,1
+fr-003: no data loss during migration,1
+fr-001: data source priority,1
+us-007: marketplace health monitoring endpoint (p2),1
+us-006: fix discovery cron database_url in worker context (p1),1
+us-005: fix addtopublishedindex race condition (p1),1
+us-004: rebuild published index from surviving kv keys (p1),1
+us-003: migrate getskills() to prisma-primary (p1),1
+us-002: write published skills to prisma skill table (p0),1
+us-001: kv enumeration fallback for published skills (p0),1
+fix strategy,1
+fix: marketplace skill loss - restore kv enumeration + prisma migration,1
+us-005: fix searchshardqueuemessage type,1
+us-004: admin dedup-skills endpoint,1
+us-003: admin refresh-skills endpoint,1
+us-002: enrichment cron dispatches search shard updates,1
+feature: queue page improvements,1
+us-002: raise kv index cap to 2000 (p2),1
+feature: skill star count freshness & search index sync,1
+us-001: event queue sync model (p0),1
+us-005: instant seed mode (p1),1
+us-006: real-world validation tests (p1),1
+test: verify sync deduplication,1
+us-001: sync runs once (p1),1
+feature: replace github seed repo with local fixture for e2e versioning flow,1
+feature: simplify sync-setup and fix quadruple-trigger sync,1
+us-002: simplified sync-setup wizard (p1),1
+us-003: fix search filter state expansion (p1),1
+feature: skill builder - create skill flow,1
+feature: fix investigation/debugging routing gap in detect-intent,1
+us-001: llm correctly classifies investigation prompts (p1),1
+us-002: keyword fallback catches all work-intent patterns (p1),1
+fr-001: no regressions on pure questions,1
+fr-002: mixed-intent prompts route to work,1
+us-004: code quality and security (p1),1
+us-003: driftdetector improvement (p1),1
+us-002: accurate confidence scoring (p1),1
+us-001: llm-based pattern extraction (p0),1
+skill-gen llm pivot: replace keyword matching with llm-based pattern extraction,1
+us-007: cleanup and self-heal for stale plugin entries,1
+"us-006: reversibility, dry-run, and audit",1
+us-005: multi-agent surface awareness when installing/enabling,1
+us-004: list installed skills with explicit enabled/disabled status per scope,1
+us-003: disable an installed skill without removing it,1
+us-002: enable a previously-installed skill without re-installing,1
+us-001: install a skill and have it ready to use immediately,1
+fr-004: page number navigation,1
+fr-003: consistent state expansion,1
+fr-002: kv index scaling,1
+fr-001: stable pagination during live updates,1
+us-004: pagination ux with page numbers (p2),1
+us-001: fetch github stars at publish time,1
+us-sw-001: eval content for specweave skills (p1),1
+us-002: default processing order sort,1
+test plan summary,1
+"us-005: as an external user, i want rate limits to prevent abuse",1
+spec: vskill `codex-bridge` plugin (dual-manifest),1
+us-001: author a cross-runtime plugin,1
+us-002: install in both runtimes,1
+us-003: marketplace registry integrity,1
+non-goals (follow-up increments),1
+feature: radically simplify specweave init,1
+fr-003: deprecation of resolve-structure,1
+us-001: simplified init command (p1),1
+us-002: guided next steps (p1),1
+us-003: simplified config schema (p1),1
+us-004: clean summary banner (p2),1
+us-005: barrel and type cleanup (p2),1
+fr-001: simplified init flow,1
+"us-004: as a platform operator, i want visibility into queue and discovery health",1
+"us-003: as a platform operator, i want the crawler to only submit new/retryable skills",1
+"us-002: as a platform operator, i want published skills to never collide across repos",1
+"us-001: as a platform operator, i want stuck submissions to recover automatically",1
+0258: queue resilience & smart resubmission,1
+fr-003: github_token propagation,1
+fr-002: fetch strategy per source type,1
+fr-001: source parser module,1
+us-005: plugin directory full update (p2),1
+us-004: graceful failure handling (p2),1
+us-003: security scanning on all sources (p1),1
+us-002: sha-based change detection (p1),1
+us-001: source-aware update routing (p1),1
+feature: vskill update: unified skill update across all source types,1
+us-005: state filter sorting,1
+us-004: real-time position updates,1
+us-003: estimated processing time,1
+us-003 criteria,1
+feature: fix skill naming -- strip org/repo prefix from slugs,1
+us-web-002: github commit from web editor (p1),1
+us-002: publish updated package so npx picks up all fixes,1
+us-001: search registry on flat name install (p1),1
+us-002: interactive disambiguation for multiple matches (p1),1
+us-003: non-tty disambiguation (p1),1
+us-004: result ranking with exact match priority (p1),1
+us-005: --yes flag auto-pick (p2),1
+us-001: skills always install to local project by default,1
+feature: skill eval infrastructure,1
+problem analysis,1
+us-cli-001: scaffold evals for a skill (p0),1
+us-cli-002: run evals locally (p0),1
+us-cli-003: eval coverage report (p1),1
+us-cli-004: batch generate evals (p1),1
+us-cli-005: validate evals schema on load (p1),1
+us-web-001: web eval viewer and editor (p1),1
+feature: install command skill discovery & disambiguation,1
+fr-009: platform abstraction api,1
+"simplified tracking (no heartbeat, no watchdog)",1
+ci/cd environment detection,1
+fr-008: non-interactive mode detection,1
+fr-007: sessionend hook flow,1
+fr-006: sessionstart hook flow,1
+us-007: cross-platform compatibility,1
+us-006: sessionstart hook integration,1
+scope of part 2,1
+process lifecycle - part 2: hook integration & cross-platform,1
+fr-003: kv migration,1
+fr-002: collision handling,1
+fr-001: slug generation,1
+us-003: backward-compatible lookup (p2),1
+us-002: kv data migration (p1),1
+us-001: clean skill slug generation (p1),1
+us-004 criteria,1
+us-001: e2e test coverage,1
+us-002 criteria,1
+target files,1
+us-002: search by free-text `q`,1
+us-001: filter by exact repourl,1
+0789: add repourl and q filters to submissions list api,1
+technical decisions,1
+us-002: socket.dev package score,1
+us-001: external report links,1
+0378: external intelligence for security reports,1
+us-005: complete github increment issue labels,1
+us-004: github label preservation,1
+us-003: bug work item type support,1
+us-002: native priority fields set,1
+us-001: ado status tags applied,1
+"fix external sync: tags, status, and work item types",1
+org detection priority,1
+us-004: repository input validation (p1),1
+open-source positioning + account cabinet + private-repo management parity,1
+us-003: root repo github connection as first question (p1),1
+us-002: restructure safety warnings (p1),1
+us-001: non-empty folder detection and workspace setup (p1),1
+feature: rework specweave init ux for non-empty folders and workspace clarity,1
+us-005: react errorboundary for workspace,1
+us-004: workspace error banner upgrade,1
+us-003: safe sse serialization,1
+us-002: retry button event leak fix,1
+us-001: model not found error display,1
+spec: studio error handling,1
+us-006: independent ui state per case (p0),1
+us-005: cancel all running cases (p1),1
+us-004: per-case history saving (p1),1
+us-003: parallel bulk execution with concurrency control (p1),1
+us-003: regression coverage,1
+out of scope (deferred),1
+us-001: run a single test case independently (p0),1
+"bug 4: imported work items go to ""parent"" folder",1
+feature: bulk skill discovery - scale queue ingestion to 60k+,1
+fr-003: keep the response contract,1
+fr-002: replace both call sites,1
+fr-001: new helper module `plugin-discovery.ts`,1
+us-003: no regression in path safety (p1),1
+us-002: mutation refresh still works after enable/disable/install/uninstall (p1),1
+us-001: studio shows the correct list of installed plugins (p1),1
+us-005: add multi-project selection,1
+us-004: fix import organization by area path,1
+us-003: remove team selection from init,1
+us-002: fix double prefix bug,1
+us-001: validate area paths without creating,1
+code locations,1
+bug 5: no multi-project selection,1
+bug 3: team selection is unnecessary,1
+p-1: oss-curious developer (the reassurance path),1
+bug 2: double project prefix in area path validation,1
+bug 1: area path creation instead of validation,1
+ado init flow v2 - critical fixes,1
+us-013: tests + e2e parity (p0),1
+us-012: desktop /account mirror + npx studio parity (p1),1
+us-007: pre-flight permissions page + connect flow (p0),1
+us-006: disconnect flow + confirmation modal (p0),1
+us-004: /account/profile + /account/billing (p0),1
+us-003: /account cabinet shell + sidebar nav (p0),1
+us-002: email substitution sweep (p0),1
+us-001: oss-first pricing copy + email fix (p0),1
+p-5: privacy-conscious developer (the disconnect path),1
+p-4: enterprise admin (the contact path),1
+p-3: power user managing 8 connected repos (the cabinet path),1
+us-002: cancel a running case independently (p0),1
+feature: parallel per-case benchmark execution,1
+us-002: persistent dedup db table (p1),1
+us-003: frontend stops misusing `homepage` as a source-repo url,1
+us-001: shared agent branding constants (p1),1
+feature: skill page works-with colorful agent pills,1
+fr-005: discovery scope guard,1
+fr-004: fix tip at line ~1690,1
+fr-003: find grouping by repourl,1
+fr-002: marketplace-first routing for 3-part and --skill,1
+fr-001: retry + raw fallback in detectmarketplacerepo,1
+us-005: show rate-limit warning on github api 403 (p2),1
+us-004: fix tip message and discovery scope (p1),1
+us-003: group find results by repository (p2),1
+us-002: route 3-part and --skill formats through marketplace check (p1),1
+us-001: resilient marketplace detection (p1),1
+feature: fix marketplace install routing and find grouping,1
+us-004: end-to-end verification on a real skill,1
+us-002: resolver returns null instead of fabricating wrong paths,1
+fr-001: extract shared constants,1
+us-001: studio anchor opens the correct skill.md after install,1
+"feature: vskill source-link provenance: persist sourceskillpath, drop wrong fallbacks",1
+file targets (modified),1
+file targets (new),1
+us-003: persistent brainstorm documents with increment handoff (p1),1
+us-002: structured ideation with cognitive frameworks (p1),1
+us-001: multi-perspective brainstorming before implementation (p1),1
+feature: sw:brainstorm - multi-perspective ideation skill,1
+us-003: real-time error broadcasting in dashboard (p2),1
+us-002: emergency context budget escalation (p1),1
+us-001: proactive prompt health check (p1),1
+feature: prompt-too-long prevention & dashboard visibility,1
+us-003: explicit lsp request detection (p2),1
+us-002: fix session start hook chain (p1),1
+us-002: brand-colored agent pills on skill detail page (p1),1
+fr-002: update homepage imports,1
+us-003: stored results include socket data,1
+us-005: extract duplicated image generation block,1
+us-002: dci block package extraction,1
+us-001: socket.dev dependency enrichment,1
+fr-005: parallel discovery,1
+fr-004: bulk-enqueue endpoint,1
+fr-003: threshold change,1
+fr-002: token threading,1
+fr-001: queue configuration,1
+us-005: parallelize discovery submission loop (p1),1
+us-004: bulk-enqueue admin endpoint (p1),1
+us-003: lower fast-approve threshold (p1),1
+us-002: authenticate github api calls in processing pipeline (p1),1
+us-001: scale queue processing capacity (p1),1
+feature: scale queue throughput for thousands of repositories,1
+us-006: consolidate dynamic gray-matter import to static,1
+us-004: extract duplicated skip_external_sync parsing,1
+fr-003: update skill detail page,1
+us-003: correct adr citation in projectresolutionservice,1
+us-002: remove dead detectmultiprojectmode method,1
+us-001: fix cross-reference generation using unfiltered groups,1
+living docs sync cleanup: bug fixes and dry extraction,1
+us-006: dead code cleanup in sync layer (p2),1
+us-004: unified dispatcher and per-us link types (p1),1
+us-001: provider-agnostic ac sync function (p1),1
+feature: provider-agnostic ac progress sync (github + jira + ado),1
+us-005: trust score backfill,1
+us-004: remove artificial result cap,1
+us-003: admin approve creates skill records,1
+us-002: trust score assignment on publish,1
+us-001: trust score display accuracy,1
+0328: fix trust score calculation & pipeline publishing gaps,1
+us-001: paginated github search (p1),1
+us-003: admin bulk-ingest endpoint (p1),1
+us-001 criteria,1
+feature: cert-tier safety follow-up to 0744,1
+us-002: documentation completeness,1
+us-001: multi-runner install snippets on vskill-platform homepage (p1),1
+scope of part 3,1
+process lifecycle - part 3: testing & documentation,1
+spec: cleanup dead cli commands,1
+fr-004: idempotency,1
+fr-003: structured logging,1
+fr-002: centralized derivation,1
+fr-001: single bulk update statement,1
+us-005: tdd coverage and full-suite no-regression (p1),1
+us-004: architecture test prevents the bug class from recurring (p1),1
+us-003: recompute-version-cert-tiers leaves a cf-tail audit trail (p2),1
+us-002: blocklist unblock respects vendor-org status (p1),1
+us-001: bulk skill backfill endpoint that doesn't time out (p1),1
+us-005: [update youtube script with analytics mention],1
+us-001: github stars in search results (p2),1
+us-004: [update docs with analytics dashboard content],1
+us-003: [wire analytics tracking into execution pipeline],1
+us-002: [preserve project query params in navigation],1
+us-001: [react errorboundary for dashboard pages],1
+0297: dashboard bug fixes & analytics improvements,1
+us-003: runpanel type precision and test coverage (p2),1
+us-002: verdict function type narrowing (p1),1
+us-001: platform security runtime validation (p1),1
+target url structure,1
+us-003: build verification,1
+us-002: skills-related guides migration,1
+us-001: unified skills url namespace,1
+0267: skills documentation url restructure,1
+us-003: comprehensive test coverage for mobile detection pipeline (p1),1
+feature: display github stars in searchpalette,1
+p-001: github-connected skill author (primary),1
+us-001: remove phantom mobile plugin references (p0),1
+us-spe-002: simplify sync-setup wizard (p1),1
+us-008: llm-powered deep analysis,1
+us-007: generic algorithm for any specweave project,1
+us-006: incremental update with change detection,1
+us-004: module & dependency graph generation,1
+us-003: technical debt & inconsistency detection,1
+us-002: adr discovery & synthesis from codebase,1
+us-001: multi-repo deep scan & discovery,1
+intelligent living docs - core engine & analysis (part 1),1
+us-003: type system and bug fixes (p2),1
+us-002: consolidate nested increments (p1),1
+us-001: distributed external sync routing (p1),1
+umbrella sync consolidation,1
+us-spe-004: add project validation to sw:validate (p2),1
+us-spe-003: auto-prefix user story ids (p1),1
+us-spe-001: auto-populate project field during increment creation (p0),1
+p-002: multi-project pragmatist,1
+sync routing evolutionary cleanup,1
+fr-006: test-fixture gating,1
+"fr-005: sibling mount, no sidebar refactor",1
+fr-004: re-scan on workspace.json change,1
+fr-003: state-machine row component,1
+fr-002: renderer-side avatar cache,1
+fr-001: single-call workspace-roots aggregation ipc,1
+us-005: sandbox-pat e2e rig proves the github flow end-to-end (p1),1
+us-004: workspacetree aggregates roots into a connected/disconnected tree (p1),1
+us-003: adopt lucide-react as the single icon library (p1),1
+us-002: build and mount skillcountbadge in the status bar (p1),1
+us-001: mount connectedrepowidget in the sidebar (p1),1
+p-004: future-self maintainer,1
+p-003: privacy-conscious disconnect-first user,1
+us-002: add mobile keywords to auto-install component mapping (p1),1
+fix mobile project detection phantom plugin references and add tests,1
+us-004: expanded search query coverage (p2),1
+us-002: rich module documentation,1
+fr-003: context generation,1
+fr-002: warning display,1
+fr-001: detection mechanism,1
+us-004: halt execution after warning,1
+us-003: provide handoff context,1
+us-002: display session restart warning,1
+us-001: detect plugin installation during session,1
+plugin session restart warning,1
+project/board-based team organization,1
+team content enhancement,1
+module content enhancement,1
+adr naming enhancement,1
+us-004: project/board-based team organization,1
+us-003: comprehensive team documentation,1
+us-001: human-readable adr names,1
+tdd contract,1
+fs-123: intelligent living docs content generation,1
+test regex patterns,1
+technical analysis,1
+us-002: ensure jira board detection works for 2-level (p1),1
+us-001: fix regex to match all increment patterns (p1),1
+fix required,1
+evidence,1
+current regex (broken),1
+fix spec-project-validator hook regex,1
+fr-004: rate limit awareness,1
+fr-003: bulk ingest api,1
+fr-002: persistent dedup,1
+fr-001: github search pagination,1
+us-005: raised ingestion cap and observability (p2),1
+fr-004: execution control,1
+add retry logic to sync operations,1
+key files affected,1
+us-006: bundle rebuild + vskill npm release gate (p1),1
+us-005: css class and file renames,1
+us-004: typescript type and function renames,1
+us-003: skill display with publisher/skill-name format,1
+us-002: ui text and navigation rename,1
+us-001: url rename with backwards-compatible redirects,1
+rename authors to publishers + show publisher/skill-name format,1
+us-001: view recent commits,1
+list last 2 commits,1
+us-005: delete old preview plugin,1
+us-004: add health command,1
+us-003: move organization command to docs plugin,1
+us-002: simplify command names,1
+us-001: merge preview plugin into docs plugin,1
+increment 0102: documentation plugin consolidation,1
+us-005: one-click engine install from studio (p1),1
+us-001: add retry logic to sync operations,1
+us-004: per-skill version input (p1),1
+us-003: backend accepts and routes the engine field (p1),1
+us-002: engine selector ui on createskillpage (p1),1
+us-001: detect installed skill-authoring engines (p1),1
+feature: studio create-skill ui: engine selector + versioning,1
+fr-004: `npx vskill` cli,1
+fr-003: unified scoring algorithm,1
+fr-002: self-auditable skills (s3),1
+fr-001: ssp two-dimensional rating,1
+us-004: public docs & youtube content (p1),1
+us-003: `npx vskill` cli design (p1),1
+us-002: secure skill protocol (ssp) standard draft (p1),1
+us-001: forensic analysis of external skill listing (p1),1
+feature: secure skill standard & marketplace investigation,1
+feature: multi-package-manager documentation update,1
+us-001: batch checkskillupdates in studio api client (p1),1
+us-002: multi-runner examples on verified-skill.com docs site (p1),1
+us-001: pr-based push strategy configuration (p1),1
+us-009: pricing page placeholder on verified-skill.com (p1),1
+us-010: local quota check with offline grace period (p1),1
+open questions (for architect),1
+out of scope (deferred to a future increment),1
+quality gates,1
+feature: pr-based increment closure,1
+us-002: feature branch creation in sw:do and sw:auto (p1),1
+us-005: specweave skill integration (p2),1
+us-003: pr creation and metadata storage via sw:pr (p1),1
+us-004: enterprise environment promotion configuration (p2),1
+feature: stop the studio diff proxy from masking every non-2xx as `502 platform api unavailable`,1
+us-001: real upstream errors reach the studio (p2),1
+us-002: tdd coverage gates the fix (p1),1
+fr-001: pass-through on non-2xx,1
+us-008: tier-aware feature gates in the studio (p0),1
+us-007: github app install flow for private repos (p1),1
+us-006: billing quota endpoint on vskill-platform (p0),1
+us-005: free-tier 50-skill counter and paywall on 51st create (p0),1
+us-004: connected-repo sidebar widget (p0),1
+us-003: smart folder picker with home-directory disambiguation (p0),1
+us-002: sign out and revoke token (p0),1
+us-001: sign in with github via device flow (p0),1
+fr-002: no db migration,1
+fr-001: read-side only,1
+us-003: test coverage (p1),1
+us-002: refuse ambiguous legacy redirects (p1),1
+us-001: canonical link from submission detail page (p1),1
+feature: fix submission published-skill link collision,1
+fr-004: markdown report generation,1
+fr-003: sarif output compliance,1
+fr-002: extended pattern set for project auditing,1
+fr-002: fetch failure stays as 502,1
+feature: webhook path-filter + frontmatter-driven version bumps,1
+us-001: webhook path-filter (p2),1
+us-002: versions tab update indicator (p1),1
+us-010: academy enhancement,1
+us-009: navigation redesign (mega-menu and footer),1
+us-008: landing page sections 6-11 (academy through footer),1
+us-007: landing page sections 1-5 (hero through capabilities),1
+us-006: animation components,1
+us-005: card components,1
+us-004: section layout components,1
+us-003: ui primitive components,1
+us-002: fluid typography system,1
+us-001: design token system expansion,1
+user personas,1
+feature: bold website redesign,1
+us-004: cross-link to updates panel (p2),1
+us-003: one-click update from version history (p1),1
+us-001: update toast on studio load (p1),1
+us-002: frontmatter-driven version bumps (p2),1
+feature: skill update notifications & upgrade flow,1
+us-003: npm uninstall cleanup (p2),1
+us-002: uninstall specweave from a project (p1),1
+us-001: remove a single skill (p1),1
+feature: complete uninstall support,1
+us-002: database state is verifiably free of `0.0.0` rows,1
+us-001: studio never displays `0.0.0` for any skill,1
+diagnosis (verified),1
+us-004: shared config detection supports all formats (p2),1
+us-003: auto-create idempotency checks both formats (p2),1
+us-002: stop-sync routes user-story events to github handler (p1),1
+us-001: ac progress sync reads both metadata formats (p1),1
+fix github issues sync gap,1
+"us-003: residual phantom-row cleanup (p1, already executed)",1
+fr-001: file discovery engine,1
+us-004: audit configuration (p2),1
+us-003: multi-runner examples in vskill cli readme (p1),1
+fr-005: platform query-param pre-fill,1
+us-002: post /git-publish and get /git-remote eval-server routes (p1),1
+us-004: /submit page pre-fills repo url from query param (p1),1
+fr-001: eval-server git routes module,1
+fr-002: subprocess security,1
+fr-003: `usegitremote` hook,1
+fr-004: url normalization utility,1
+"us-007: manual version-bump controls + save refresh + no-jump enforcement (p1, phase 7)",1
+us-003: output formats and ci integration (p1),1
+"us-008: stamp version into local + platform skill content (p1, phase 8)",1
+"us-009: oauth redirect preserves ?repo= query string (p1, phase 8)",1
+"us-010: sleek publishdrawer redesign (p1, phase 9)",1
+"us-011: pending-state metadata (state + age) in submission responses (p1, phase 9)",1
+studio tests discoverability + read-only eval run for installed skills,1
+us-001: eval-cases discoverable from edit + overview,1
+us-001: publish button in studio editorpanel (p1),1
+"us-005: ai-assisted commit message + commit/push for dirty trees (p1, phase 5)",1
+"us-006: sidebar dirty indicator for skills with uncommitted changes (p1, phase 6)",1
+feature: studio: publish (push + open pre-filled submit page),1
+us-008: empty states and error handling,1
+us-007: category icon generation via nano banana pro,1
+us-006: responsive layout,1
+us-005: `vskill studio` cli command,1
+us-004: new skill creation button and flow,1
+us-003: inline skill detail with tabbed panels,1
+us-002: scrollable skill list with search and filter,1
+us-001: master-detail split-pane layout,1
+feature: skill studio full redesign,1
+us-001: cache trending skills in kv stats blob,1
+0377: cache trending skills in kv stats blob,1
+fr-004: assertion source priority,1
+fr-003: multi-run orchestration,1
+us-002: read-only eval run for installed skills,1
+us-003: restore per-case pass/fail visualization on run tab,1
+feature: remove fake seed data from vskill-platform,1
+components,1
+us-002: llm-enhanced analysis on flagged files (p1),1
+us-001: run local security audit (p1),1
+feature: vskill audit - local project security auditing,1
+console.log hot spots,1
+untested integration files,1
+files to split,1
+us-006: enterprise core features,1
+us-005: living docs and claude code alignment,1
+us-004: architectural improvements,1
+us-003: test coverage expansion to 50%,1
+us-002: console.log migration to logger - deferred,1
+us-001: type safety and critical code quality,1
+enterprise readiness refactoring,1
+notes,1
+3-layer architecture,1
+us-001: remove fake skill seed data (p1),1
+us5: v1 to v2 migration,1
+us4: smart project detection,1
+us3: rate limit protection,1
+us2: time range filtering,1
+us1: sync profile management,1
+increment 0011: multi-project sync architecture,1
+fr-004: prisma schema change for repo404count,1
+fr-003: db cleanup script is idempotent,1
+fr-002: agent data structure unchanged,1
+fr-001: file rename preserves git history,1
+us-005: update tests (p1),1
+us-004: write db cleanup script (p1),1
+us-003: harden enrichment 404 handling (p1),1
+us-002: update prisma seed script (p1),1
+us-011: remotion video overhaul,1
+us-012: cross-browser polish and accessibility,1
+increment 0056: fix automatic github sync on increment creation,1
+bug fix: auto-detect github owner/repo in sync-setup wizard,1
+skill trigger index format,1
+e2e test structure,1
+fix vskill install: verification name collision + restore scope prompt,1
+us-platform-001: scope rejection query by repository url,1
+us-vskill-001: pass repourl to blocklist check api,1
+us-vskill-002: restore project vs global scope prompt,1
+us-001: auto-detect github owner/repo from context (p1),1
+us-001: automatic living docs sync on increment creation (p0),1
+feature: massive skill discovery scale-up,1
+us-001: vm-based crawl worker infrastructure (p1),1
+us-002: bulk submission endpoint (p1),1
+us-003: sourcegraph stream api crawler (p1),1
+us-004: github code search with size sharding (p1),1
+us-005: github repo search + graphql batch check (p1),1
+us-004: plugin activation debugging,1
+us-003: lsp implementation (basic),1
+us-002: skill trigger index generation,1
+us-001: plugin activation e2e tests,1
+plugin/lsp activation e2e tests and fixes,1
+us-002: admin route reads the unified cache,1
+us-001: admin counts come from the queue cache,1
+0797: admin dashboard reads from unified queue-stats kv cache,1
+us-005: full claude code plugin directory support in vskill (p1),1
+us-004: migration from claude marketplace (p2),1
+us-003: lazy loading via vskill (p1),1
+us-002: plugin refresh/update via vskill (p1),1
+us-001: new user plugin installation via vskill (p1),1
+feature: switch plugin installation to vskill,1
+feature: docs site promotional overhaul,1
+non-goals / explicit decisions,1
+6. implementation notes,1
+us-006: github events api monitor (p2),1
+us-007: gitlab code search (p2),1
+us-008: npm pagination fix (p1),1
+"feature: docs phase 2: ux, dual activation, plugin accuracy, team-lead section",1
+us-003: backfill the 14 currently-missing top-50 popular skills,1
+us-002: path-resolution candidate fallback,1
+us-001: page-0 off-by-one fix,1
+0787: fix skills.sh crawler popular-skills coverage,1
+us-001: heavy refresh cohort runs to completion every 10 minutes,1
+fr-003: command syntax,1
+fr-002: plugin accuracy,1
+fr-001: dual activation pattern,1
+us-006: mermaid diagram fixes (p2),1
+us-005: navigation improvements (p2),1
+us-004: team-lead documentation section (p2),1
+us-003: fix vskill install commands (p1),1
+us-002: plugin accuracy verification (p1),1
+us-001: dual activation examples (p1),1
+us-005: teammateidle quality hook (p2),1
+us-009: crawl orchestration and monitoring (p1),1
+us-004: direct user-to-teammate interaction (p2),1
+us-003: broadcast messaging (p2),1
+us-002: tmux/iterm2 split-pane mode (p1),1
+us-001: idle agent querying (p1),1
+feature: enhance team-lead to leverage claude code agent teams api,1
+us-005: telemetry counter for sse health (p1),1
+us-004: status indicator in bell tooltip (p1),1
+us-003: toast queue across visibility transitions (p0),1
+us-002: source-origin update tracking (p0),1
+us-001: user-initiated sse diagnostic mode (p0),1
+feature: sse diagnose mode + source-origin update tracking,1
+fr-003: graceful degradation,1
+fr-002: rate limit awareness,1
+fr-001: crawl worker capacity,1
+5. dependencies and notes,1
+us-004: queue ui rolls back to the previous operational design,1
+"us-003: queue backend is truthful, deduplicated, and observable",1
+unit tests (95% coverage target),1
+note 3: idempotency is built-in,1
+note 2: focus on detectexternaltools(),1
+note 1: existing infrastructure is solid,1
+change 3: verify synctoexternaltools() always called,1
+add github placeholder to metadata,1
+extract github profile from config,1
+change 2: early metadata.json creation with github placeholder,1
+change 1: enhance detectexternaltools() to check earlier,1
+architecture changes,1
+verify github issue updated,1
+mark task complete,1
+create increment (auto-syncs),1
+verify (no manual commands needed!),1
+create increment,1
+metric 4: sync reliability,1
+fix y2k-style 3-digit id limit bug,1
+metric 3: time to stakeholder visibility,1
+metric 2: github issue creation rate,1
+metric 1: zero manual sync commands,1
+nfr-004: observability (p1),1
+nfr-003: error handling (p1),1
+nfr-002: reliability (p0),1
+nfr-001: performance (p0),1
+fr-004: metadata update (p0),1
+fr-003: github milestone and issues creation (p0),1
+fr-002: automatic external tool sync (p0),1
+fr-001: automatic living docs sync (p0),1
+us-004: handle missing github configuration gracefully (p1),1
+us-003: preserve task completion sync functionality (p1),1
+us-002: automatic github issue creation on increment creation (p0),1
+note 4: backward compatibility,1
+impact analysis,1
+"us-002: fast, stable filters and search",1
+requirements,1
+us-001: truthful first load with useful default content,1
+4. user stories and acceptance criteria,1
+3. verified findings,1
+2. scope,1
+1. context,1
+us-006: safety measures,1
+us-005: race condition prevention,1
+us-004: status line handler,1
+us-003: living specs handler,1
+us-002: user story completion detection,1
+us-001: lifecycle event detection,1
+safety requirements,1
+status line updates,1
+living specs sync,1
+eda hooks architecture - rock solid implementation,1
+us-001: support feature ids beyond 999,1
+us-002: authenticated e2e tests,1
+us-001: reusable authenticated playwright session,1
+us-002: homepage badge reads from queue cache,1
+us-001: home and queue agree on verified-skill count,1
+0791: align homepage hero counters with /queue stats,1
+fr-004: remove dead code,1
+fr-003: preemptive umbrella config,1
+fr-002: parsedrepo to job repo mapping,1
+fr-001: repo count threshold,1
+us-003: single-repo handling consistency (p2),1
+feature: refactor init repo cloning to use background jobs,1
+us-004: maintain backward compatibility,1
+us-003: support task ids beyond 999,1
+us-002: support user story ids beyond 999,1
+fr-002: rubric scorer,1
+fr-001: llm-based assertion grading,1
+us-007: backward-compatible schema extension (p1),1
+us-001: restore skill studio search functionality (p0),1
+external,1
+internal,1
+bug fix: complete living docs test fixes,1
+us-001: fix content-distributor test assertions (p1),1
+us-002: fix project-detector test assertions (p1),1
+us-003: remove threelayersyncmanager stub (p1),1
+us-002: tdd-locked test coverage for the binding decision (p0),1
+bug 2: activeprofile limits to one project,1
+us-003: live-production smoke verification (p0),1
+fr-001: service-binding-first dispatch,1
+fr-002: no semantic change to the public contract,1
+fr-003: resilient binding lookup,1
+fix vskill non-claude tool skill installation,1
+us-vsk-001: migrate stale skill files to skill.md naming,1
+cost estimate,1
+self-reflection: task t-005 - implement reflection engine,1
+example reflection output,1
+configuration example,1
+5. integration tests,1
+4. configuration schema,1
+3. hook integration,1
+2. reflection engine,1
+1. reflective reviewer agent,1
+components to create,1
+success criteria (this increment),1
+out of scope (future increments),1
+future releases (post-beta),1
+0.12.0-beta scope (critical path mvp),1
+implementation scope (this increment),1
+user stories (summary),1
+key features (summary),1
+us-vsk-002: enforce frontmatter on non-claude installations,1
+us-vsk-003: integrate vskill init into specweave init,1
+us-vsk-004: core sw skills install as subdirectories,1
+us-004: terminal multiplexer configuration,1
+ado permission enforcement and increment-level profile resolution,1
+us-003: skill contributor,1
+us-002: developer wanting to browse available skills,1
+us-001: developer reading readme,1
+"`migration` (3 agents, contract-first)",1
+"`tdd` (3 agents, sequential)",1
+"`testing` (3 agents, parallel)",1
+"`review` (3 agents, parallel)",1
+`full-stack` (3 agents),1
+agent team presets (reference),1
+domain-to-skill agent mapping (reference),1
+us-007: documentation and setup guide,1
+us-006: agent communication protocol,1
+us-005: specweave workflow integration,1
+us-003: agent team presets,1
+us-vsk-005: comprehensive test coverage for non-claude install paths,1
+us-002: contract-first spawning protocol,1
+us-001: agent team formation with domain skills,1
+0197: native agent teams integration,1
+version,1
+us-001: simplify jira folder structure,1
+jira 1-level folder structure fix,1
+us-007: dead code cleanup,1
+us-006: homepage seo structured data,1
+us-005: homepage simplification,1
+us-004: navigation restructure -- mobile,1
+us-003: navigation restructure -- desktop,1
+us-002: studio landing page,1
+us-001: shared videoplayer component,1
+"homepage simplification, studio landing page, and navigation restructure",1
+increment 0016: ai self-reflection system,1
+us-004: non-cloud environment support (p1),1
+us-003: batch closure for stuck increments (p1),1
+us-002: permission-gated bidirectional sync,1
+code-to-spec comparison strategy,1
+status line integration,1
+hook integration,1
+integration points,1
+new commands,1
+6. configuration schema,1
+new cli command,1
+5. sync monitor (`src/cli/commands/sync-monitor.ts`),1
+4. notification manager (`src/core/notifications/`),1
+3. discrepancy detector (`src/core/discrepancy/`),1
+2. permission enforcer (`src/core/sync/permission-enforcer.ts`),1
+1. job scheduler (`src/core/scheduler/`),1
+us-006: sync configuration schema,1
+us-004: proactive notification system,1
+us-001: recurring sync job scheduler,1
+feature: source-link auto-deprecation pipeline + stale-skill backfill,1
+core principle: code is source of truth,1
+0082: unified sync orchestration & code-to-spec discrepancy detection,1
+"us-004: smarter ""works with"" agents",1
+us-003: scan results transparency,1
+us-002: popularity section redesign,1
+us-001: extensible as a pioneering feature,1
+feature: skill studio: prominent create-skill cta on homepage + model selection visibility audit,1
+fr-003: animatedterminal variety,1
+fr-002: tabbed ui for platform pages,1
+yarn,1
+pnpm,1
+bun,1
+npm,1
+fr-001: consistent multi-runner format,1
+smart update decision tree,1
+us-001: stale source visually marked + auto-deprecated on view (p1),1
+us-002: auto-closure from team-lead and auto mode (p1),1
+fr-004: no protocol or proxy changes,1
+us-001: fresh-context closure via subagent (p1),1
+feature: closure subagent system,1
+us-004: unsaved changes guard on navigation,1
+us-003: sticky save bar and keyboard shortcut,1
+us-002: universal file type editing,1
+us-001: file tree stays expanded on file selection,1
+vskill studio file browser fixes,1
+us-006: framework detection and dual auth (p1),1
+us-005: eval suite (p1),1
+us-004: token extraction (p2),1
+us-003: code connect publishing (p1),1
+us-002: design-to-code workflow (p1),1
+us-001: skill setup and category scaffold (p1),1
+feature: figma connect skill - combined mcp + cli,1
+fr-003: per-chunk graceful degradation,1
+us-002: worker fire-and-forget db writes survive isolate termination (p1),1
+"fr-002: parallel fetches, ordered merge",1
+fr-001: client-side chunk size mirrors platform cap,1
+us-003: shared chunking helper to keep call sites dry (p2),1
+us-002: batch resolveinstalledskillids in studio api client (p1),1
+feature: lsp plugin dependency auto-install,1
+feature: studio check-updates batching,1
+fr-002: backward-compatible component contract,1
+fr-001: canonical verified-skill url builder,1
+us-001: repo chip opens verified-skill skill page (p1),1
+feature: desktop verified-skill repository link,1
+fr-002: backward-compatible 24h guard,1
+fr-001: client component contract change,1
+us-004: dedicated stale-source-sweep cron drains backlog hourly (p2),1
+us-003: one-shot backfill clears existing stale-source backlog (p1),1
+bug 1: ado commands bypass permission checks,1
+fix 1: permission check library,1
+us-006: re-verification queue (p2),1
+fr-002: sync_to_github_project handler,1
+feature: fix post-closure sync pipeline,1
+us-001: eliminate dual-path completion architecture (p1),1
+us-002: create sw:sync-docs skill (p1),1
+us-003: add sync_to_github_project handler to lifecyclehookdispatcher (p1),1
+us-004: wire lifecyclehookdispatcher into done skill post-closure (p2),1
+fr-001: single completion path via cli,1
+fr-003: sw:sync-docs skill,1
+fix 2: increment-level profile resolution,1
+background & problem,1
+us-001: multi-project workspace management (p1),1
+us-002: two-category sidebar organization (p1),1
+us-003: anthropic-aligned scope vocabulary (p1),1
+us-004: plugin visibility under available (claude code only) (p1),1
+us-005: plugin-source authoring visibility (claude code only) (p1),1
+us-001: studio works against production by default,1
+hotfix: studio platform-proxy default to verified-skill.com (502),1
+fr-004: `/sw:do` auto-mode integration,1
+fr-003: stop hook enrichment,1
+fr-002: session goal persistence,1
+fr-001: increment scoring function,1
+us-005: `/sw:do` auto-mode context override (p1),1
+us-004: multi-increment intent prioritization (p2),1
+us-003: semantic stop hook feedback (p2),1
+us-002: wire up usergoal in auto session (p1),1
+us-001: intent-based increment selection (p1),1
+feature: context-aware auto mode: intent-based increment selection,1
+us-008: per-test-case history (p1),1
+us-007: frontend api client extensions (p2),1
+us-006: rerun capabilities (p2),1
+us-005: trend visualization (p2),1
+us-004: cross-session run comparison (p1),1
+us-006: standalone authoring skills (p1),1
+us-007: shadowing indication within available (p2),1
+us-008: statusbar cleanup (p2),1
+`asc` cli installation,1
+us-005: enhanced prompt and assertion generation (p2),1
+us-004: multi-run variance analysis (p2),1
+us-003: v2 verdict logic (p1),1
+us-002: rubric scoring (p1),1
+us-001: assertion-based grading (p1),1
+feature: rework skill evaluation system,1
+environment variables,1
+multi-profile,1
+verify,1
+initial setup,1
+authentication,1
+github actions,1
+install script,1
+homebrew (recommended),1
+technical details,1
+fr-001: workspace persistence schema,1
+command modes,1
+us-007: workflow automation,1
+us-006: ci/cd integration (xcode cloud & notarization),1
+"us-005: analytics, finance & subscriptions",1
+us-004: signing & certificates,1
+us-003: build & metadata management,1
+us-002: app store submission workflow,1
+us-001: agent-driven testflight distribution,1
+0246: app store connect cli skill,1
+fr-006: styling discipline,1
+fr-005: deterministic project color dot,1
+fr-004: scanner aggregation,1
+fr-003: workspace rest endpoints,1
+fr-002: optional `evalserveroptions.root`,1
+us-003: history filtering (p1),1
+us-002: baseline-only run mode (p1),1
+us-001: enriched history data model (p1),1
+us-005: update validation hooks for optional frontmatter,1
+us3: clear validation feedback,1
+us2: context-aware plugin detection,1
+us1: environment migration,1
+new behavior:,1
+desired state (after this increment),1
+current behavior:,1
+current state (critical gap),1
+increment 0014: proactive plugin validation system,1
+us-001: remove dead `getskillbyname` mock wiring,1
+feature: remove dead `getskillbyname` mock wiring from versions route test,1
+us-009: update test suite,1
+us-008: update documentation and best practices,1
+us-007: update external tool sync systems,1
+us-006: migrate existing increments (backward compatibility),1
+us-004: remove frontmatter project from templates,1
+component structure,1
+us-003: update living docs sync to use resolution service,1
+us-002: implement centralized project resolution service,1
+us-001: remove frontmatter project field from all code paths,1
+0140: remove frontmatter project field,1
+us-006: test updates,1
+us-005: documentation updates,1
+us-004: config and type simplification,1
+us-003: remove resolve-structure command,1
+us-002: remove migrate-to-umbrella command,1
+us-001: simplified init flow,1
+rationale,1
+simplify init to always use repositories/owner/repo structure,1
+us-002: increment-level profile,1
+us-001: permission enforcement,1
+us4: cli command for manual validation,1
+validation logic,1
+feature: eval run history & a/b benchmarking,1
+add to ci setup:,1
+us-002: vendor discovery runs on cron schedule (p1),1
+us-001: vendor skills bypass discovery dedup (p0),1
+vendor skill freshness,1
+us-003: safe suggestedroot (p1),1
+us-002: narrow temp path detection (p1),1
+us-001: guards before destructive action (p1),1
+bug fix: init guard order and temp path detection,1
+us-002: ai reasoning banner formatting (p1),1
+us-001: preview button crash fix (p1),1
+feature: fix skill studio create skill ui,1
+timeline estimate,1
+rollout plan,1
+documentation updates,1
+ensures plugins ready before running workflows,1
+for ci/cd pipelines,1
+phase 1: marketplace check,1
+for new users,1
+for existing users,1
+migration guide,1
+unit tests (90%+ coverage),1
+typescript interfaces,1
+implementation details,1
+phase 4: installation,1
+phase 3: context plugin detection,1
+3. verify installation,1
+2. run: /plugin install specweave,1
+1. run: /plugin marketplace add specweave,1
+if missing:,1
+check if specweave plugin installed,1
+phase 2: core plugin check,1
+us-001: lsp binary detection on plugin install (p1),1
+feature: vskill cli ux improvements,1
+technical requirements,1
+feature: github reconciler recency window optimization,1
+us-002: show scan findings in rejected skills expanded detail,1
+us-001: show scan findings in blocked skills expanded detail,1
+verification,1
+fr-004: tierbadge label parity,1
+fr-003: past-tense for elapsed launch windows,1
+fr-002: counts import discipline,1
+fr-001: tier-scoped css color tokens,1
+us-004: single user-facing tier vocabulary,1
+us-003: time-bound copy refreshed,1
+us-002: all numeric claims driven by `generated-counts.ts`,1
+us-001: readable certified trust-tier cards in light theme,1
+us-003: full reconciliation flag (p2),1
+us-002: milestone reconciliation cap (p1),1
+us-001: bulk issue state fetch (p1),1
+fr-003: skill.md format preserved,1
+feature: strategic init & project-specific architecture,1
+fr-001: skills directory alignment,1
+us-003: adapter tests updated (p1),1
+us-002: registry documentation alignment (p1),1
+us-001: unified skill directory for all adapters (p1),1
+feature: subdirectory-based skill namespace for non-claude adapters,1
+sharding strategy,1
+index format,1
+us-007: reduced debounce,1
+us-006: client-side swr cache in searchpalette,1
+us-005: client-side highlighting,1
+us-004: full rebuild via admin endpoint,1
+us-003: incremental index updates via queue,1
+us-002: edge search service,1
+us-001: sharded kv search index structure,1
+us-003: shared findingslist component,1
+phase 0 problem: architecture without context,1
+us-005: existing dashboard & trending integration,1
+us-006: copy acs and tasks to user story implementation section,1
+migration script,1
+backward compatibility,1
+migration strategy,1
+phase 1-4 benefits (copy-paste acs/tasks),1
+phase 0 benefits (strategic init),1
+total estimated effort: 78-107 hours (12-17 weeks part-time),1
+phase 1-4: copy-paste acs/tasks (10-15 hours - simpler!),1
+phase 0: research-driven init (60-80 hours),1
+architecture reference,1
+user experience metrics,1
+functional metrics,1
+us-009: testing & migration strategy,1
+us-008: github issue with feature link & bidirectional ac/task sync,1
+us-007: three-layer bidirectional sync with validation,1
+phase 1-4: project-specific tasks (existing),1
+phase 1-4 problem: user stories missing acs and tasks,1
+us-005: architecture decision engine,1
+us-004: repository batch selection with pattern-based filtering,1
+us-003: ultra-smart team detection,1
+us-002: compliance standards detection,1
+us-001: vision & market research engine,1
+bidirectional sync rules (three-layer architecture),1
+subtasks (synced bidirectionally!),1
+acceptance criteria (synced bidirectionally!),1
+us-001: implement authentication (backend),1
+"acceptance criteria (copied from increment spec.md, filtered by frontend)",1
+"acceptance criteria (copied from increment spec.md, filtered by backend)",1
+us-001: implement authentication,1
+phase 1-4: copy-paste acs/tasks to user stories (simplified!),1
+solution approach,1
+feature: edge-first search performance,1
+us-004: nanobanana image generation placeholders,1
+us-004: suggestions.md improvements,1
+us-004: sync errors surface instead of being swallowed,1
+increment 0013: v0.8.0 stabilization & test coverage,1
+us-005: comprehensive test coverage,1
+us-004: fix session-end batch sync,1
+us-003: explicit closure on increment completion,1
+us-002: universal auto-create for all providers,1
+us-001: fix silent event drop in projectservice,1
+0206: universal external sync fix,1
+us-003: existing tests stay green; new tests lock the contract (p2),1
+"us-002: a small ""claude code"" sublabel identifies the tool (p2)",1
+us-001: personal sub-section header shows the folder name (p2),1
+bug reproduction,1
+feature: personal section header uses folder name (parity with project),1
+us-006: stale milestone cleanup command,1
+us-005: metadata schema validation enforced globally,1
+us-003: externallinks and github fields stay consistent,1
+us2: brownfieldanalyzer test coverage,1
+us-002: milestone lifecycle is fully automated,1
+us-001: task completion triggers external sync,1
+fs-400: sync pipeline reliability,1
+us-005: fix process.env across production paths,1
+us-004: search by repository url,1
+us-003: fix external scan dispatch to hetzner vms,1
+us-002: eliminate kv index blob contention,1
+us-001: db-backed submission pipeline,1
+fr-005: command registration,1
+fr-004: json formatting,1
+fr-003: field comparison,1
+fr-002: marketplace entry matching,1
+fr-001: plugin directory scanning,1
+us-004: informative summary output and alias (p1),1
+us1: projectmanager test coverage,1
+us3: brownfieldimporter test coverage,1
+us-003: feature sections redesign,1
+us-002: submitted skills appear in registry,1
+us-002: homepage hero section with video player,1
+us-001: promotional video production with remotion,1
+spec: promotional video & homepage redesign,1
+us-009: release-manager smoke test for end-to-end update flow (p0),1
+us-008: studio-runtime graceful degrade for browser-only users (p1),1
+us-006: settings file persistence layer (p0),1
+us-001: open the preferences window from the menu (p0),1
+p-4: release manager (launch-day only),1
+p-3: browser-only studio user (tertiary),1
+p-2: cautious enterprise user (secondary),1
+p-1: skill author / power user (primary),1
+inherited givens (do not redesign),1
+approach,1
+us-003: auto-deploy on push,1
+us-001: all seed skills visible on production,1
+us4: test infrastructure setup,1
+0240: production deploy & skill visibility,1
+fr-005: no ui changes,1
+fr-004: `resolvesourcelink` precedence,1
+"fr-003: `detectauthoredsourcelink(skilldir: string): {repourl, skillpath}`",1
+fr-002: pure `parsegithubremote(remote: string): string | null`,1
+fr-001: walk-up `.git` discovery,1
+"us-003: detection is fast, safe, and cached per skill.dir for the studio session (p2)",1
+us-002: skills outside git or with non-github remotes keep the copy-chip fallback (p1),1
+us-001: authored skill in github-pushed git repo shows clickable link (p1),1
+technology stack,1
+test organization,1
+test coverage by component,1
+three-layer test pyramid,1
+us5: cli command test coverage,1
+dry run (preview changes),1
+migrate all increments,1
+migrate specific increment,1
+fs-409g: research: sub-agents for skill execution,1
+the documentation crisis,1
+increment 0116: livingspec universal standard,1
+risks + mitigations,1
+us-005: `stripe-refund-auditor` fixture skill (worked example) (p1),1
+us-004: `vskill check <skill>` preflight command (p1),1
+us-003: batch atomic file write in `post /api/skills/create` with path-traversal hardening (p1),1
+us-002: multi-file generation pipeline (5 parallel agents + sequential body) (p1),1
+us-001: manifest schema extension (backwards-compatible) (p1),1
+feature: multi-file skill generation with parallel sub-agents,1
+us-003: fix worker-context module-level race with asynclocalstorage,1
+us-002: parallelize enumeratepublishedskills,1
+us-001: parallelize getstucksubmissions,1
+spec: parallelize remaining sequential kv reads and fix worker-context module-level race,1
+us-001: evaluate sub-agent skill execution,1
+us-003: lazy loading works without vskill,1
+solution: livingspec standard,1
+us-002: plugin init works without vskill,1
+us-001: plugin refresh works without vskill,1
+us-004: updated navigation,1
+us-003: verified skills pillar hub,1
+us-002: extensible skills pillar hub,1
+us-001: skills hub landing page,1
+fr-004: stop-reflect context schema,1
+fr-003: stop-auto context schema,1
+fr-002: decision log schema,1
+fr-001: decision log utility,1
+us-005: decision log cli query tool (p2),1
+us-004: debug mode environment variable (p2),1
+us-003: stop-reflect outcome logging (p1),1
+us-002: stop-auto decision context (p1),1
+existing solutions fall short,1
+directory structure,1
+research documentation,1
+adr (always internal),1
+us-003: update all templates,1
+us-002: remove all frontmatter references from core code,1
+us-001: complete living docs sync migration,1
+0141: frontmatter project removal - part 1: core implementation,1
+documentation platform,1
+e-suffix standard,1
+publication,1
+core specification,1
+implementation levels,1
+docusaurus.config.js integration,1
+documentation platform: docusaurus,1
+ai context protocol,1
+sync/config.yaml,1
+sync protocol,1
+t-001e: implement login endpoint,1
+identifier system with external origin (e-suffix),1
+external task (imported with parent us),1
+t-001: implement login endpoint,1
+internal task (in tasks.md),1
+task schema (internal vs external),1
+external user story (imported),1
+internal user story,1
+user story (internal vs external),1
+external feature (imported),1
+internal feature,1
+feature (feature.md),1
+external epic (imported from jira/ado),1
+internal epic (created locally),1
+epic (epic.md) - internal vs external,1
+document schemas,1
+us-001: structured decision log format (p1),1
+feature: structured decision logging for hook debugging,1
+fr-002: enhanced detector signals,1
+fix 2: correct project extraction,1
+us-007: enable and audit e2e tests (p2),1
+us-006: delete invalid tests (p2),1
+us-005: fix integration test failures (p1 - 3 failures),1
+us-004: fix user-story-issue-builder.test.ts failures (p1 - 3 failures),1
+us-003: fix lock-manager.test.ts failures (p0 - ~20 failures),1
+us-002: fix increment-utils.test.ts failures (p0 - ~18 failures),1
+us-001: audit and categorize all failing tests (p0),1
+feature: test suite audit and systematic fixes,1
+completion status,1
+external references,1
+impact,1
+expected user experience,1
+fix 4: updated json schema,1
+fix 3: correct config generation,1
+fix 1: improved validation message,1
+fr-001: extensibility tier enum,1
+technical solution,1
+us2: correct project-per-team config,1
+us1: clear validation messaging,1
+cause 2: code bug in project extraction,1
+cause 1: unclear messaging,1
+root causes,1
+issue 2: wrong config structure for project-per-team,1
+issue 1: confusing validation messages,1
+increment 0019: jira init improvements,1
+fr-003: client-server sync,1
+fr-002: preferences api,1
+fr-001: preferences json column,1
+us-001: server-persisted theme preference (p1),1
+feature: server-persisted user preferences (theme),1
+test categories,1
+analysis framework,1
+execution strategy,1
+files to analyze,1
+us-006: seed data and existing skills migration (p2),1
+us-005: documentation restructure (p2),1
+us-004: platform statistics for extensibility (p2),1
+us-003: portability matrix (p1),1
+us-002: enhanced detector with dci block detection (p1),1
+us-001: extensibility tier model (p1),1
+key scenarios,1
+feature: extensible skills standard formalization,1
+us-004: visible error feedback on failure,1
+us-003: orphan-cache cleanup fallback,1
+us-002: successful uninstall feedback,1
+us-001: beautiful confirmation dialog,1
+us-001: feature-scoped per-us ado search (p1),1
+bug fix: ado per-us sync scoping,1
+existing code that already works,1
+option b: hook-based trigger,1
+step 10: trigger living docs sync (new!),1
+option a: update specweave-increment.md command (recommended),1
+technical implementation,1
+us-005: auto-close github issue on increment completion,1
+us-004: fallback for manual sync,1
+us-003: permission checking before external sync,1
+us-002: increment creation workflow update,1
+us-001: auto-trigger sync-specs after increment creation,1
+external tool sync on increment start,1
+e2e test files,1
+implementation files,1
+integration test files,1
+unit test files (critical),1
+us-003: dry-run preview mode (p1),1
+us-002: update drifted plugin metadata (p1),1
+us-001: auto-add new plugins to marketplace.json (p1),1
+us-006: extensibility standard analysis (p2),1
+us-004: user session management (p2),1
+us-003: cli submit redirect (p2),1
+us-002: web skill submission (p1),1
+us-001: github login (p1),1
+feature: github oauth registration,1
+fr-003: three-tier verification addresses scanner limitations,1
+"fr-002: standards-first, implementation phased",1
+fr-001: extend existing security scanner foundation,1
+us-012: skill versioning mechanism (p1),1
+us-011: admin management dashboard (p1),1
+us-010: skill submission request system (p1),1
+us-009: version-pinned verification (p1),1
+us-008: secure multi-platform skill installer cli (p1),1
+us-007: verified-skill.com product vision (p1),1
+us-005: contradiction resolution system (p2),1
+fr-003: cloudflare workers compatibility,1
+us-003: skill discovery & evaluation guide (p2),1
+us-001: skills ecosystem security landscape (p1),1
+"feature: skill security, extensibility standard & verified-skill.com",1
+fr-007: /docs/studio page + nav entry + sitemap,1
+fr-006: chapters array regenerated from script timings,1
+fr-005: videoplayer wires the captions src,1
+fr-004: webvtt sidecar generated from script.ts,1
+fr-003: mp4 + webm rendered together; no drift,1
+fr-002: sarah voiceover pipeline produces `public/studio/voiceover.mp3`,1
+fr-001: scene-kit consumption replaces direct primitive imports,1
+us-005: /studio video composition is defined as data (p2),1
+us-004: /docs/studio section exists in global docs nav (p1),1
+us-003: working closed-captions track on /studio video (p1),1
+us-002: sarah voiceover matches hackathon polish tier (p1),1
+fr-001: minimal data collection,1
+"feature: rename /learn to /watch, promote to nav, render the 4 broken learn101 videos with sarah vo",1
+component diagram,1
+read json from stdin (claude code provides this),1
+us-009: integration testing,1
+us-008: keyword-to-plugin mapping expansion,1
+us-007: hook performance optimization,1
+us-006: silent plugin installation mode,1
+us-005: project type detection module,1
+us-004: claude.md embedded router instructions,1
+us-003: cli detect-intent command,1
+us-002: user-prompt keyword detection hook,1
+us-001: session-start project analysis,1
+always approve (auto-loading doesn't block),1
+=== end auto-loading logic ===,1
+"call specweave cli to detect and install (silent, timeout protected)",1
+detect keywords and install plugins before claude processes,1
+=== auto-loading logic (new) ===,1
+plugins/specweave/hooks/v2/dispatchers/user-prompt-submit.sh,1
+us-001: permanent redirect from /learn to /watch (p1),1
+!/bin/bash,1
+official claude code hook mechanism (critical implementation detail),1
+why three layers?,1
+solution: three-layer auto-loading,1
+true auto plugin loading - hook-based automatic installation,1
+fr-005: thumbnail render via remotion `<still>`,1
+fr-004: vtt captions sidecar generation,1
+fr-003: sarah elevenlabs voice,1
+fr-002: script-as-data pattern reused from inc-b,1
+fr-001: permanent redirects via next.config.ts,1
+us-005: real webp thumbnails for every /watch card (p2),1
+us-004: new skills-manager-overview composition for /watch (p2),1
+us-003: render the 4 broken learn101 videos with sarah vo + captions (p1),1
+us-002: watch in global navigation (p1),1
+us-001: refreshed /studio video reflects current studio features (p1),1
+feature: refresh /studio video using scene-kit + sarah vo; create /docs/studio section,1
+us-003: kv shard ttl defense-in-depth (p1),1
+parallel auto mode - multi-agent orchestration extension,1
+nfr-002: performance,1
+nfr-001: test coverage (mandatory),1
+us-010: stop hook parallel awareness,1
+us-009: parallel status dashboard,1
+us-008: merge strategy options,1
+us-007: agent state management,1
+us-006: domain-specific agent flags,1
+us-005: cross-platform compatibility,1
+us-004: automated pr generation,1
+us-003: git worktree isolation,1
+us-002: intelligent flag detection,1
+us-001: parallel agent execution,1
+fs-auto-parallel: parallel auto mode feature set,1
+solution: extend existing auto mode,1
+search paths to fix,1
+us-002: search result existence validation (p1),1
+file scope,1
+us-002: certified-first ordering preserved (p1),1
+us-001: star-based search ranking (p1),1
+fix search ranking to sort by star count,1
+notes for the operator,1
+us-104: phase 2 deploy + ux verification (p1),1
+us-103: backfill state-history in production (p1),1
+us-102: drain stuck hyperframes rows in production (p0),1
+us-101: phase 1 deploy + production verification (p0),1
+context (carried from 0713),1
+users / stories,1
+us-003: configurable budget,1
+us-002: context pressure detection,1
+us-001: turn deduplication,1
+nfr-003: reliability,1
+nfr-004: compatibility,1
+feature: queue page design rollback to app design system,1
+us-001: visual consistency for visitors on /queue (p1),1
+us-001: delete endpoint kv cleanup (p0),1
+fix stale search results returning 404,1
+fr-003: responsive preservation,1
+fr-002: no data flow changes,1
+fr-001: no new components,1
+us-005: cli copy button in video overlay (p1),1
+us-004: enlarged bottom works-with badges (p1),1
+us-003: standalone flaws stat callout (p1),1
+us-002: value proposition above video (p1),1
+us-001: readable hero agent badges (p1),1
+feature: homepage readability redesign,1
+us-005: api client migration to sse,1
+us-004: abort/cancel support for ai edit,1
+us-003: error classification and structured error cards,1
+us-002: progress ui for ai operations,1
+us-001: sse streaming for ai operations,1
+feature: skill studio execution observability,1
+visual regression evidence,1
+manual verification,1
+unit tests (vitest),1
+fr-005: /admin/queue isolation,1
+fr-004: regression e2e guard,1
+fr-003: behavior parity,1
+fr-002: typography matches the app,1
+fr-001: standard token palette only,1
+us-005: regression guard against reintroduction (p2),1
+us-004: queue-specific styling cruft removed (p2),1
+us-003: theme switching feels consistent on /queue (p2),1
+us-002: design tokens unified across the app (p1),1
+us-010: documentation update,1
+flow diagrams,1
+feature: vskill marketplace sync command,1
+2. dependencies,1
+vskill cli (us-vsk-001),1
+us-vpl-002: install counts in search api response (p1),1
+us-vsk-001: flat install-sorted search results (p1),1
+redesign vskill find command with install counts,1
+12. acceptance summary,1
+"11. open questions (resolve at activation, not now)",1
+10. coverage targets,1
+9. test stack,1
+8. architecture decisions required (full adrs in plan.md),1
+7. user stories,1
+6. personas,1
+5. non-goals (out of scope),1
+4. goals,1
+3. problem statement,1
+1. trigger and gating (read first),1
+fix ado/jira sync bugs,1
+spec: workos sso + scim + audit log ui (enterprise tier),1
+us-006: submission-processing guarantee (p1),1
+us-005: drain-window cleanup (j-005) (p3),1
+us-004: recentalertspanel unit tests (j-004) (p2),1
+us-003: spec/code alignment for digest window (j-003) (p2),1
+us-002: ac-us4-04 e2e auto-seed (j-002) (p1),1
+us-001: info-severity dedup gate (j-001) (p1),1
+feature: fix queue observability alerts follow-ups (0807 judge-llm),1
+us-003: verify living-docs sync post-reorganization (p1),1
+us-002: enable multiproject mode (p0),1
+us-001: reorganize specs flag for migrate-to-umbrella (p0),1
+target state,1
+feature: multi-repo docs restructuring,1
+security,1
+vskill-platform (us-vpl-002),1
+us-001: ado process-aware state transitions (p1),1
+session-start flow,1
+fr-001: unique repos computation,1
+fr-002: redesign verification section,1
+fr-001: remove onclick from server component,1
+us-002: improve homepage verification section design (p2),1
+us-001: fix skills page server component crash (p1),1
+homepage verification section,1
+skills page crash,1
+feature: fix skills category crash and improve homepage verification section,1
+breaking changes,1
+migration path,1
+seed data changes,1
+fr-005: auto-categorization engine,1
+fr-004: trust score integration,1
+fr-003: npm downloads filtering,1
+fr-002: stars deduplication,1
+us-007: remove fabricated vskillinstalls from skill detail pages (p1),1
+us-002: ado parent work item linking (p1),1
+us-006: update seed data with real github/npm metrics (p1),1
+us-005: expand categories with auto-categorization (p2),1
+us-004: trust score instead of certscore on dashboard (p2),1
+us-003: github stars deduplication by repo url (p1),1
+us-002: npm downloads only for real packages (p1),1
+us-001: replace vskill installs with unique repos metric (p1),1
+current state (measured from seed-data.ts),1
+feature: homepage metrics accuracy,1
+fr-003: jira configurable close status,1
+fr-002: consistent 3-layer id resolution,1
+fr-001: lazy template caching in adoadapter,1
+us-005: jira transition warning on skip (p2),1
+us-004: ado metadata fallback for closure (p2),1
+us-003: ado process-aware work item types (p1),1
+performance,1
+ui/ux,1
+integrations,1
+feature: fix dashboard sync health & error drilling,1
+us-004: tdd coverage gates the fix (p1),1
+us-003: tierbadge labels are renamed to be honest about meaning (p2),1
+us-002: versions tab shows per-version data that actually differs (p2),1
+us-001: vendor-org skills are certified everywhere (p1),1
+feature: fix certified/verified cert-tier muddle on versions tab,1
+us-006: increase batch throughput,1
+us-005: invalidate stats cache after enrichment,1
+us-004: handle api rate limiting,1
+us-003: track and display data freshness,1
+us-002: atomic enrichment with trending recalc,1
+us-001: allow metrics to decrease,1
+why not just blanket-exempt /stream,1
+us-002: error visibility and drill-down (p1),1
+us-001: accurate sync status display (p1),1
+us-005: add zed entry to vskill registry (p2),1
+interview decisions,1
+us-004: isremoteonly flag for web-only agents (p1),1
+us-003: amazon q developer cli adapter (p1),1
+us-002: warp agent mode adapter (p1),1
+us-001: github copilot cli standalone adapter (p1),1
+feature: cli coverage: add warp + amazon q + split github copilot cli/extension + isremoteonly flag,1
+fr-003: escape kbd affordance,1
+fr-002: page-level escape handler,1
+fr-001: feedback state machine,1
+us-003: predictable next-step affordance after success (p2),1
+us-002: escape returns to results from the detail page (p1),1
+us-001: prominent install feedback inside the install panel (p1),1
+keyword-to-plugin mapping (enhanced),1
+project type detection rules,1
+user-prompt flow,1
+fr-001: unified cert-tier derivation,1
+fr-002: per-version ui data,1
+fr-003: display label resolver,1
+fr-004: backfill endpoint,1
+"import addition (type-only, at top of file)",1
+"code shape (inserted after git hooks, before summary banner in init.ts)",1
+fr-005: silent failure,1
+fr-004: config persistence,1
+fr-002: dynamic imports,1
+fr-001: insertion point in init flow,1
+us-001: auto-launch living docs after init (p1),1
+feature: launch living docs builder as background job from init,1
+notes for executor,1
+diagnosis (verified 2026-06-01),1
+us-004: server-side reliability (p2),1
+us-003: all dashboard pages get real-time updates (p2),1
+us-002: shared sse connection (p1),1
+us-001: real-time increment updates (p1),1
+feature: dashboard real-time sse fix,1
+us-003: stop hook integration,1
+us-002: llm completion evaluation,1
+us-001: success criteria definition,1
+feature: llm-based auto completion evaluation,1
+out of scope (follow-ups),1
+us-002: no double-counting between marketplace and orphan branches,1
+us-001: submit-time discovery finds all skill.md files,1
+us-004: pipeline skips blocked submissions naturally,1
+us-003: unblocking a skill re-queues blocked submissions,1
+us-002: blocking a skill transitions active submissions to blocked,1
+us-001: blocked submissions show blocked state badge,1
+us-002: brownfield repo layout detection,1
+us-001: working sync-setup cli command,1
+feature: fix init sync-setup command + brownfield repo onboarding,1
+us-004: update validation hooks,1
+feature: non-claude skill refresh: frontmatter normalization + vskill update,1
+us-001: proper skill frontmatter for non-claude tools (p1),1
+phase 1: update cli logic,1
+3. per-scenario configuration,1
+2. improved repository configuration flow,1
+1. fix duplicate plugin installation,1
+solution design,1
+user scenarios to support,1
+current issues,1
+increment 0020: enhanced multi-repository github support,1
+feature: delegate plugin registry mutations to claude cli,1
+new way (easier):,1
+old way (still works):,1
+migration notes,1
+phase 4: documentation updates,1
+phase 3: update tests,1
+phase 2: update command documentation,1
+option 2: add explicit --all flag to command,1
+single repository,1
+"option 1: make ""all"" the default (recommended)",1
+us-001: sync all increments by default (priority: p1),1
+user story,1
+one command syncs everything!,1
+or use --all flag (not exposed in command),1
+sync each increment individually,1
+sync all increments by default,1
+reason,1
+increment 0030: intelligent living docs sync,1
+fr-006: name conventions,1
+fr-005: no fork of skill studio,1
+fr-004: security fields never silently dropped,1
+"fr-002: reuse, do not rebuild",1
+fr-001: no specweave coupling,1
+no repository yet,1
+multiple repositories,1
+fr-003: categorydistribution conversion,1
+us-001: detect pipe-to-shell execution patterns (p1),1
+fr-001: metriccard component enhancement,1
+us-005: section reordering and visual connection (p1),1
+us-004: interactive category chart (p2),1
+us-003: hero section cleanup (p1),1
+us-002: pipeline flow visualization (p1),1
+us-001: metric card alignment and navigation (p1),1
+feature: redesign vskill platform homepage,1
+fr-004: null-safety for platform security check,1
+fr-003: extended file fetching in platform,1
+fr-002: updated na-001 regex,1
+fr-001: new scan pattern ci-008,1
+us-004: treat platform security null as warning for marketplace skills (p1),1
+us-003: scan all executable files in platform submission pipeline (p1),1
+us-002: fix wget -qo- regex bypass (p1),1
+bug fix: tier 1 scanner verification gaps,1
+monorepo,1
+us-003: status shows both scopes (p1),1
+us-002: scope-aware docs build & validate (p0),1
+us-001: scope-aware docs preview (p0),1
+feature: docs preview public/internal separation,1
+estimated timeline,1
+us3: brownfield detection,1
+us2: multi-repository setup,1
+us1: greenfield project setup,1
+phase 4: testing & documentation,1
+phase 3: multi-profile support,1
+phase 2: improve setup flow,1
+phase 1: fix duplicate installation,1
+5. smart increment-to-repo mapping,1
+4. profile-based architecture,1
+us-009: vskill release and umbrella sync (p1),1
+us-008: registry publication and discoverability (p2),1
+us-007: e2e cross-tool verification (p1),1
+the opportunity,1
+nfr-004: user experience,1
+nfr-003: pm agent validation quality,1
+nfr-002: diagram quality,1
+nfr-001: documentation quality,1
+fr-005: user onboarding enhancement,1
+fr-004: workflow diagram updates,1
+fr-003: pm agent validation,1
+fr-002: diagram requirements,1
+fr-001: faq page structure,1
+"us5: as a new user, i want improved onboarding so i learn about two-spec architecture from day one",1
+"us4: as a contributor, i want an updated workflow diagram so i understand the correct specweave flow",1
+"us3: as a user, i want pm agent guidance so i'm prompted when i should create a living docs spec",1
+"us2: as a new user, i want visual diagrams so i can quickly understand the architecture",1
+"us1: as a new user, i want a faq page so i can quickly understand the two-spec architecture",1
+the problem,1
+us-006: schema versioning on emitted skills (p1),1
+motivation,1
+summary,1
+increment 0008: user education & faq implementation,1
+fr-004: multi-project awareness,1
+fr-003: claude code log parsing,1
+fr-002: sse real-time updates,1
+fr-001: zero-dependency server,1
+us-011: dashboard infrastructure (p1),1
+us-010: notifications center (p2),1
+us-009: plugin and service management (p2),1
+us-008: configuration editor (p2),1
+us-007: real-time activity stream (p2),1
+us-006: external sync audit (p2),1
+us-005: error tracing (p1),1
+tc-001: backward compatibility,1
+tc-002: technology stack,1
+tc-003: performance,1
+out of scope (explicitly not included),1
+us-005: divergence report per emission (p1),1
+us-004: generator extraction for cli + http reuse (p1),1
+us-003: vskill skill new cli subcommand (p1),1
+us-001: distributable skill-builder skill.md (p1),1
+us-003: backward compatibility,1
+us-002: concurrent write protection,1
+us-001: session-isolated auto mode,1
+per-session state isolation,1
+modified files,1
+new files,1
+us-005: sw:add skill definition,1
+us-004: add command orchestration,1
+us-003: register in umbrella config,1
+us-002: clone repository,1
+us-001: source argument parsing,1
+specweave get cli command,1
+target files (to be updated),1
+preparation documents (increment 0007),1
+acceptance criteria (increment-level),1
+risk 3: diagram rendering issues,1
+risk 2: pm agent false positives,1
+risk 1: user confusion persists,1
+blocker dependencies,1
+external dependencies,1
+internal dependencies,1
+technical metrics,1
+user adoption metrics,1
+deferred to future increments,1
+not in this increment,1
+fr-002: pipelineflow component,1
+fr-004: hero section restructure,1
+us-003: analytics and event tracking (p1),1
+bug: scanner false positives & tier 2 llm timeout,1
+us-003: /learn video hub page (p1),1
+us-002: prose typography update (p1),1
+us-001: light-mode readability fix (p0),1
+feature: verified skill docs redesign + video learning section,1
+fr-003: cli phone-home,1
+fr-002: install tracking endpoint,1
+fr-001: orphan cleanup in submission flow,1
+us-002: install tracking phone-home from cli (p1),1
+us-001: orphan skill cleanup on re-submission (p1),1
+feature: orphan cleanup on re-submission + install tracking phone-home,1
+fr-002: queue timeout budget,1
+fr-001: fs-003 pattern requires filesystem api context,1
+us-002: raise tier 2 llm timeout to support llama-3.1-70b (p1),1
+us-001: fix fs-003 false positives on import paths (p1),1
+fr-003: github url parsing in submit,1
+us-005: render initial video library (p1),1
+fr-002: search alias via commander.js,1
+fr-001: command renaming via commander.js,1
+us-004: update documentation (p1),1
+us-003: submit accepts full github urls (p1),1
+us-002: add search alias for find (p1),1
+us-001: rename init to install (p1),1
+open decisions to resolve during planning,1
+us-003: documented + tested skill-id-format contract,1
+us-002: one-shot backfill for orphaned skills,1
+us-001: plugin-inherited tracking,1
+us-002: verify no excessive api calls during sync,1
+us-001: ac completion auto-posts comments to all platforms,1
+permission presets,1
+module consolidation target,1
+"us-004: ""coming soon"" cards with email capture (p1)",1
+us-006: vskill-platform docs navigation restructure (p1),1
+code location & scope,1
+fr-002: three-layer catalog,1
+us-003: foundation docs for umbrella,1
+us-002: enhanced work item matching,1
+us-001: ado area path to repo mapping,1
+umbrella work item matching & job integration,1
+us-004: close orphaned github issues (p0),1
+us-003: update done skill for all per-us issues (p1),1
+us-002: make completion sync blocking (p0),1
+us-001: fix wrong closure method call (p0),1
+bugfix: external issue closure on increment completion,1
+us-002: path-aware rejection message,1
+us-001: correct branch detection for all scanner functions,1
+fr-005: staleness signal,1
+fr-004: provenance write contract,1
+"fr-003: pricing as data, not code",1
+fr-001: single resolver chokepoint,1
+us-007: specweave docs-site navigation simplification (p1),1
+us-005: env override for early-access models (p2),1
+us-004: picker staleness banner (p2),1
+us-003: per-operation model provenance (p0),1
+us-002: dated pricing snapshot with ci staleness gate (p1),1
+us-001: runtime anthropic catalog (p1),1
+feature: model provenance + anthropic catalog refresh,1
+fr-003: telemetry payload stability,1
+fr-002: visual parity with the platform's primary cta idiom,1
+fr-001: shared install action handler,1
+us-002: readable text on studio skill detail (p2),1
+us-001: primary install button on studio skill detail (p2),1
+us-010: video-doc-spec depth layers (p2),1
+us-009: cross-repo video embedding in docusaurus (p2),1
+us-008: contextual video sidebar widget (p2),1
+id suffix mapping,1
+us-012: full e2e test suite per provider (p1),1
+us-011: config consistency and self-healing (p0),1
+spec: fix plugin caching silent failures,1
+us-004: umbrella-aware docs (p0),1
+us-003: migration rollback (p1),1
+us-002: create additional repos via gh cli (p1),1
+us-001: single-to-umbrella migration command (p0),1
+feature: multi-repo migration tool,1
+"fr-002: override path for ""skill not found"" cases",1
+fr-001: mock surface matches route surface,1
+us-001: restore green test suite for versions api route (p2),1
+bug fix: fix stale mocks in versions api route tests (11 failing),1
+us-005: strict plugin loading,1
+us-004: settings safety,1
+us-003: stale cache cleanup,1
+us-002: error visibility,1
+us-001: plugin installation validation,1
+us-005: fix stale test mocks,1
+us-010: sync setup skill (p1),1
+us-004: remove dead code,1
+us-003: update skill and doc files,1
+us-002: fix save command output,1
+us-001: clean githubsetuptype and issue-tracker flows,1
+stage 2: deep cleanup of single-repo remnants,1
+us-004: unit tests for token passthrough,1
+us-003: token passthrough for other github files,1
+us-002: token passthrough for feature sync,1
+us-001: token passthrough for github client,1
+github cli token passthrough fix,1
+scope boundaries,1
+us-003: ui selector entries (p2),1
+us-002: provider detection in `api-routes.ts` (p1),1
+us-001: lm studio adapter in `eval/llm.ts` (p1),1
+0242: malicious skills registry & security audits dashboard,1
+us-001: public security audits dashboard,1
+us-002: malicious skills registry (blocklist),1
+us-003: installation prevention,1
+us-009: github projects v2 integration (p1),1
+us-008: fix broken label generation (p0),1
+us-007: permission presets (p1),1
+us-006: provider-based module consolidation (p1),1
+us-005: flexible hierarchy mapping (p0),1
+us-004: clean issue title format (p0),1
+us-003: e-to-platform suffix migration (p1),1
+us-002: increment folder platform suffix (p0),1
+us-001: platform suffix id convention (p0),1
+feature: sync architecture redesign,1
+"us-006: as a developer, i want public docs covering cli/hook testing best practices",1
+"us-005: as a developer, i want tdd skills that teach cli integration testing patterns",1
+"us-004: as a developer, i want cli output normalization helpers so i can reliably assert on terminal output",1
+"us-003: as a developer, i want home directory isolation in tests so tests never touch real ~/.specweave/",1
+"us-002: as a developer, i want working cli e2e tests so i can verify cli commands actually work",1
+"us-001: as a developer, i want tiered vitest configs so i can run unit tests fast and e2e tests separately",1
+test infrastructure overhaul,1
+fr-003: install method orchestration,1
+fr-002: canonical skills directory,1
+fr-001: prompt utilities module,1
+us-006: non-interactive mode (`--yes` / `-y` flag) (p1),1
+us-005: pre-install summary and confirmation (p2),1
+us-004: interactive install method selection (p1),1
+us-003: interactive scope selection (p1),1
+us-002: interactive agent target selection (p1),1
+us-001: interactive skill selection (p1),1
+feature: interactive skill installation wizard,1
+priority,1
+us-004: cross-platform scanning,1
+us-004: token cost tracking (p1),1
+us-002: increment management (p1),1
+us-002: vskill update handles local specweave skills (p1),1
+us-002: view public reports feed,1
+us-004: discrepancy detection algorithms,1
+us-003: discrepancy storage structure,1
+us-002: brownfield background job system,1
+us-001: init flow brownfield analysis question,1
+"the ""layered truth"" model",1
+solution architecture,1
+brownfield reality,1
+"the ""code is source of truth"" myth",1
+the problem we're solving,1
+0086: brownfield documentation analysis & discrepancy management,1
+out of scope / notes,1
+api endpoints,1
+database: securityreport model,1
+us-003: admin report moderation,1
+us-001: submit security report,1
+folder structure,1
+0259: community security reports,1
+nfr-003: worker bundle size,1
+nfr-001: contract invariants preserved,1
+fr-003: observability for rollout,1
+fr-002: defense-in-depth envelope check,1
+fr-001: pure-function extraction,1
+us-002: skills/search route shares the same logic (dry) (p2),1
+us-001: studio search returns real results from production (p1),1
+us-006: proactive token refresh in admin layout,1
+us-005: remove localstorage token dependency from admin pages,1
+us-004: admin api route migration,1
+us-003: admin layout with github identity,1
+us-002: admin login page with github sso,1
+us-001: admin authentication middleware,1
+us-006: discrepancy commands,1
+discrepancy schema,1
+us-012: clean uninstall,1
+p-3: cli power user (secondary),1
+"us-010: telemetry, diagnostics & crash reporting",1
+us-009: reusing the existing ui bundle (zero duplication),1
+us-008: windows parity (p1),1
+us-007: native ux polish,1
+us-005: workspace integration,1
+us-004: app lifecycle & native behavior,1
+us-003: auto-update with user consent,1
+us-002: first-run installation experience (macos),1
+us-001: macos native window hosts studio ui,1
+4. user stories & acceptance criteria,1
+out of scope (explicitly deferred),1
+"could (nice-to-have, v1 only if low cost)",1
+in scope (v1),1
+3. scope,1
+p-2: end-user skill installer (secondary),1
+background job configuration,1
+p-1: skill author (primary),1
+2. personas,1
+strategic outcomes,1
+1. vision & problem statement,1
+phase 1 hotfixes verified non-regressed,1
+deferred to 0829-vskill-distribution-and-marketing,1
+in scope for 0828 (phase 1),1
+files changed,1
+us-001: parent repo sync profile,1
+bug fix: parent repo missing from sync profiles,1
+us-001: improve sync error messages,1
+improve error messages,1
+out of scope (phase 1),1
+init flow integration,1
+unify admin auth with github sso,1
+us-005: repo re-submission for platform scanning,1
+us-004: non-tty and auto-select mode handling,1
+fr-002: throttle file schema and location,1
+us-003: inflight processing stage tracking (p1),1
+us-002: expanded retry budget with exponential backoff (p1),1
+us-001: faster stuck detection via 5-minute cron (p1),1
+feature: stuck submission detection,1
+us-006: stats health check (p2),1
+us-005: bulk enrichment recovery (p1),1
+us-004: cron observability & independence (p1),1
+us-003: non-zero trending scores (p1),1
+us-002: fix enrichment pipeline (p0),1
+us-001: resilient stats computation (p0),1
+bugfix: fix homepage zero stats,1
+fr-005: error log rotation,1
+fr-004: config schema extension,1
+fr-003: banner format specification,1
+fr-001: hook registration via specweave init,1
+us-003: gate unregistered plugin installation behind --force,1
+us-005: doctor command flag support (p1),1
+us-004: robust error isolation (p1),1
+us-003: opt-out via config (p2),1
+us-002: 24-hour throttle (p1),1
+us-001: session-start update banner (p1),1
+feature: session-start banner notifier for plugin/skill updates,1
+us-006: parallelize enrichment batch (p2),1
+us-005: batch updatestate for publish flow (p1),1
+us-004: parallelize getmetricswindow reads (p2),1
+us-003: cache detectbranch in kv (p1),1
+us-002: merge setcontenthash into storescanresult (p1),1
+us-001: fire-and-forget metrics and scan log (p1),1
+feature: queue per-item latency optimization,1
+us-003: documentation updates (p2),1
+us-004: user-facing staleness warning (p1),1
+us-005: timeout/error classification (p1),1
+us-006: admin timeout metrics (p2),1
+fr-001: cron schedule change,1
+us-002: display unregistered plugins in picker ui,1
+us-001: discover unregistered plugin directories,1
+feature: marketplace unregistered plugin discovery,1
+us-001: direct metadata-based issue closure,1
+fix github issue auto-closure,1
+file structure after refactor,1
+config schema,1
+us-008: modular code architecture (p2),1
+us-007: error handling & fallback (p1),1
+us-006: symbol caching (p2),1
+us-005: progress feedback & diagnostics (p1),1
+us-004: custom lsp server registration (p2),1
+us-003: lsp server recommendations (p1),1
+us-002: configurable timeouts (p1),1
+us-001: language-aware warm-up (p1),1
+feature: multi-language lsp warm-up & configurable timeouts,1
+configuration,1
+wip definition,1
+us-001: wip gate on increment creation,1
+us-005: stale child repo .specweave cleanup,1
+us-004: test coverage for umbrella resolution functions,1
+us-003: config flag detection is consistent,1
+"us-002: state, logs, and reports write to umbrella root",1
+us-001: dashboard correctly resolves umbrella root,1
+fix umbrella root resolution and prevent stale .specweave in child repos,1
+fr-005: dual threshold design,1
+fr-004: error classification utility,1
+fr-003: inflight kv schema,1
+fr-002: retry budget kv schema,1
+us-011: coexistence with `npx vskill studio` cli,1
+5. non-functional requirements (nfrs),1
+us-001: project overview dashboard (p1),1
+us-005: health monitoring and metrics (p2),1
+fr-001: umbrella detection,1
+us-003: update /sw:docs skill for umbrella awareness (p2),1
+us-002: umbrella detection and guidance when no --project is given (p1),1
+us-001: target child repo docs via --project flag (p1),1
+feature: umbrella-aware project targeting for docs command,1
+us-003: eval freshness timestamp,1
+us-002: complete eval verdict chip mapping,1
+us-001: accurate repo health badge,1
+fix stale/inconsistent skill metadata display,1
+fr-005: metrics accumulation,1
+fr-004: inlinesubmitter batch safety,1
+fr-003: skills.sh state file format,1
+fr-002: checkpoint file format,1
+fr-001: state file convention,1
+us-004: sast scanner pre-flight health check (p1),1
+feature: search performance & scalability for 70k+ skills,1
+us-003: inlinesubmitter safe batching (p1),1
+us-002: skills.sh page resumption (p1),1
+us-001: github-sharded timeout recovery (p1),1
+feature: crawler pipeline reliability and guardrails,1
+us-004: npm discovery verifies skill.md before submission,1
+us-003: internal fallback does not bypass skill.md validation,1
+us-002: batch submission path validates skill.md existence,1
+us-001: repo search discovery verifies skill.md before submission,1
+fr-004: updated error messages,1
+fr-003: sudo-retrying npm install,1
+fr-002: writable prefix detection,1
+fr-001: non-throwing stat in computepluginhash,1
+us-003: clear error messaging when permissions fail (p1),1
+us-002: sudo-aware self-update with auto-elevation (p1),1
+fr-002: project resolution,1
+us-001: full-text search column and index,1
+6. success metrics,1
+us-002: responsive eval-cases grid,1
+feature: enterprise dashboard - real-time observability,1
+us-004: per-us assignment (p1),1
+us-003: confidence-based decisions (p1),1
+us-002: keyword-based auto-detection (p1),1
+us-001: auto-select when only one option (p1),1
+feature: ultra-smart project/board selection,1
+us-002: fix dashboard documentation inconsistencies (p1),1
+us-001: fix cfr threshold boundary (p1),1
+bug fix: fix broken dora metrics pipeline and dashboard,1
+fr-002: execsync for plugin refresh,1
+fr-001: consistent fix behavior,1
+us-002: lockfile integrity auto-fix (p1),1
+us-001: pluginschecker fix support (p1),1
+feature: doctor --fix flag not working for pluginschecker and lockfile integrity,1
+us-001: cleanly rendered status pill,1
+us-002: search service module,1
+technical context,1
+"us-001: as a developer using opencode, i want `specweave update` to route skills correctly",1
+0614: fix update command to use canonical skill routing for non-claude tools,1
+fr-003: width constraint,1
+fr-002: skill.md integration pattern,1
+fr-001: ascii diagram module,1
+us-004: increment skill markdown previews (p2),1
+us-003: plan skill markdown previews (p1),1
+us-002: architect skill markdown previews (p1),1
+us-001: ascii diagram utility functions (p1),1
+feature: askuserquestion markdown previews for specweave skills,1
+us-005: searchpalette ux improvements,1
+us-004: search api upgrade,1
+us-003: kv query cache layer,1
+us-001: silent plugin hash computation (p1),1
+feature: sudo-aware self-update and eisdir fix,1
+us-004: execute production rollout,1
+8. agents & skills,1
+for multi-org token support,1
+for jira permission gate,1
+for jira create command,1
+p3 - enhancement (from github),1
+p2 - important (feature gaps),1
+p1 - critical (missing core features),1
+priority remediation backlog,1
+p3 gaps (future work):,1
+p2 gaps remaining:,1
+p2 gaps resolved:,1
+p1 gaps resolved:,1
+implementation status (v0.33.0),1
+10. unique github features (both missing),1
+9. unique ado features (jira missing),1
+7. profile resolution,1
+us-003: validate complete test suite,1
+6. 2-level structure (multi-project),1
+5. increment generation,1
+4. permission handling,1
+3. sync architecture,1
+2. external item import,1
+1. commands comparison,1
+legend,1
+gap analysis summary,1
+ado vs jira feature parity analysis,1
+10. references,1
+9. out-of-scope reminders (reiterated for implementation clarity),1
+open questions (for architect to resolve in plan.md),1
+assumptions,1
+7. risks & assumptions,1
+.env support for multiple jira instances:,1
+resolution priority:,1
+"1. jira_api_token_{domain} (normalized, e.g., acme for acme.atlassian.net)",1
+2. jira_api_token (default),1
+us-002: complete comprehensive documentation,1
+us-001: create production-ready migration script,1
+0142: frontmatter project removal - part 2: migration & rollout,1
+fr-004: cross-linking pass,1
+fr-003: new dashboard pages,1
+fr-002: features page trim,1
+fr-001: sidebar restructure (sidebars.ts changes only),1
+us-005: build verification and quality (p1),1
+us-004: cross-linking and discoverability (p2),1
+us-003: dashboard documentation expansion (p2),1
+us-002: features page refactoring (p1),1
+us-001: documentation navigation restructure (p1),1
+orphaned files by category (46 total),1
+currently documented dashboard pages (4),1
+dashboard pages in source (16 total),1
+sidebar structure (sidebars.ts),1
+current state analysis,1
+feature: redesign specweave documentation site,1
+fr-003: rate limiting,1
+fr-002: api routes,1
+fr-001: problemreport prisma model,1
+us-004: admin email notification (p2),1
+us-003: view my reports (p2),1
+us-002: submit problem report from standalone page (p1),1
+us-001: submit problem report from skill page (p1),1
+feature: community problem reporting,1
+us-001: accurate skills documentation (p1),1
+feature: fix skills are structured expertise docs page,1
+related increments,1
+us-004: coverage telemetry,1

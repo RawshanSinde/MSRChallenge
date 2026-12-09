@@ -1,0 +1,207 @@
+line,number_of_proposals,number_of_repositories
+no visual assets provided,26,15
+created 2025 08 19,5,4
+created 2025 09 09,4,4
+error handling and user feedback,4,4
+created 2025 08 28,4,4
+error handling and logging,4,3
+created 2025 08 26,3,3
+created 2025 07 27,3,3
+created 2025 09 05,3,3
+created 2025 09 02,3,3
+created 2025 08 12,3,3
+status ready for implementation,5,2
+created 2025 08 06,5,2
+created 2025 07 30,4,2
+created_at timestamp default current_timestamp,3,2
+created 2025 10 07,3,2
+import usestate from react,3,2
+uses actions checkout v4,3,2
+uses pnpm action setup v2,3,2
+uses actions setup node v4,3,2
+id string id default cuid,2,2
+troubleshooting guide for common issues,2,2
+no visual mockups provided,2,2
+installation guide docs installation md,2,2
+video tutorials or screencasts,2,2
+created 2025 10 08,2,2
+content type application json,2,2
+created 2025 08 18,2,2
+error handling and edge cases,2,2
+error handling and http status codes,2,2
+return http 500 with generic message internal server error for unexpected exceptions,2,2
+no validation annotations or custom constructors needed,2,2
+rate limiting or throttling mechanisms,2,2
+no visual assets provided for this backend api feature,2,2
+show personalized message welcome username let s play after successful username submission,2,2
+display loading message on game screen during initial render,2,2
+apply tailwindcss utility classes for responsive layout and spacing,2,2
+display clear validation errors for username format violations,2,2
+auto login for returning users,2,2
+transition from login screen to game screen after welcome message timeout,2,2
+user registration flows or account creation,2,2
+do not use full page navigation or route changes for screen transitions,2,2
+add shadcn ui component library as the primary ui component library for consistent accessible components,2,2
+set up proper typescript configuration for type safety with react components,2,2
+if valid username exists in sessionstorage bypass login screen entirely,2,2
+ensure tailwindcss continues to work with react components for styling,2,2
+structure frontend code in src main resources web following react best practices,2,2
+store username in sessionstorage not localstorage upon successful login,2,2
+show specific error message for invalid characters username can only contain letters numbers and spaces,2,2
+email input fields or email validation,2,2
+continue as or play as different user options for returning users,2,2
+implement show hide logic for login screen and game screen components,2,2
+use key vegas trivia username for consistent storage access across components,2,2
+check sessionstorage for existing username immediately on app initialization,2,2
+use react state to manage which screen is currently visible,2,2
+as a returning user in the same session i want to be automatically logged in when i revisit the app so i can resume playing without re entering my username,2,2
+validate username against offensive language using a client side word filter library or custom implementation,2,2
+retrieve username from sessionstorage on application initialization,2,2
+implement a simple username based authentication system that serves as the entry point to the vegas trivia game allowing users to identify themselves without complex authentication flows while maintaining their identity throughout the browser session using sessionstorage,2,2
+login screen as application entry point,2,2
+as a sales kickoff attendee i want to quickly enter my name and start playing trivia without creating an account or remembering a password so i can immediately engage with the game,2,2
+show specific error message for offensive language detection please choose a different username,2,2
+configure quarkus web bundler to support react framework in the existing setup,2,2
+accept alphanumeric characters a z a z 0 9 and spaces in username field,2,2
+show specific error message for length violations username must be between 2 and 30 characters,2,2
+display banner text welcome to red hat one las vegas trivia prominently at the top,2,2
+clear sessionstorage handling on browser tab window close automatically,2,2
+password fields or password based authentication,2,2
+enforce minimum length of 2 characters and maximum length of 30 characters,2,2
+ensure the login screen is visually appealing and aligns with red hat branding expectations,2,2
+include a labeled username input field using shadcn ui input component,2,2
+provide a start playing button using shadcn ui button component to submit the username,2,2
+allow multi word usernames like john doe or sarah smith,2,2
+backend session management or server side user tracking,2,2
+disable start playing button when username is invalid or empty,2,2
+use shadcn ui form components with built in error display patterns,2,2
+display welcome message for 2 3 seconds before transitioning to game screen,2,2
+manual logout button or logout functionality,2,2
+implement client side validation that runs on input change and form submission,2,2
+do not implement manual logout functionality or storage clearing options,2,2
+remember me checkbox functionality,2,2
+create a full screen login component that displays before any other application content,2,2
+react and shadcn ui integration with quarkus web bundler,2,2
+automatically show game screen for users with existing session,2,2
+oauth2 oidc or third party authentication providers,2,2
+profile editing or username change after initial login,2,2
+apply smooth fade in animation for welcome message appearance,2,2
+do not display continue as username or play as different user options,2,2
+use shadcn ui alert or card component for the welcome message display,2,2
+display field specific error messages below the input field when validation fails,2,2
+multi factor authentication or security questions,2,2
+configure web bundler to handle jsx tsx compilation via deno and esbuild,2,2
+created 2025 11 04,2,2
+why new code is needed,2,2
+created 2025 10 15,2,2
+created 2025 09 15,2,2
+no visual assets provided this is a backend infrastructure feature,2,2
+created 2025 09 14,2,2
+3 all existing tests continue to pass,2,2
+created 2025 12 27,2,2
+from pathlib import path,2,2
+const response await fetch url,2,2
+const starttime date now,2,2
+1 thread safety all interfaces must be thread safe,2,2
+result reporting with statistics,2,2
+dataparser kt main parser interface,2,2
+file validation before processing,2,2
+fun initialize config map string any,2,2
+val metadata map string any,2,2
+fun validate file file validationresult,2,2
+4 logging use provided logger in context,2,2
+2 resource management proper cleanup in shutdown,2,2
+enable file processing with context,2,2
+contract tests for interface implementations,2,2
+define standard contract for all parsers,2,2
+core api module defining interfaces and contracts for all data parsers in the tia etl system this module provides the foundation for the plugin architecture,2,2
+5 transactions handle database transactions properly,2,2
+com tia etl parser api,2,2
+parserlifecycle kt lifecycle management,2,2
+val errors list processingerror,2,2
+3 error handling never throw unchecked exceptions,2,2
+processing context with connections,2,2
+unit tests for all data models,2,2
+fun process context processingcontext processingresult,2,2
+val supportedformats list string,2,2
+created 2025 09 01,2,2
+risk impact probability mitigation,2,2
+created 2025 08 08,2,2
+no visual assets provided for this specification,2,2
+const content await fs readfile filepath utf 8,2,2
+created 2025 07 29,2,2
+1 overview 1 overview,4,1
+created 2026 01 16,3,1
+created 2025 10 05,3,1
+product roadmap users anamariaradulescu herd s3 fallback agent os product roadmap md,3,1
+cloudflare workers documentation https developers cloudflare com workers,3,1
+product mission users anamariaradulescu herd s3 fallback agent os product mission md,3,1
+method path description auth,2,1
+id int auto_increment primary key,2,1
+updated_at timestamp default current_timestamp on update current_timestamp,2,1
+empresa_id int not null,2,1
+created 2025 10 04,2,1
+date 2025 08 18,2,1
+created 2025 08 15,2,1
+this spec was informed by,2,1
+const updatedlist await db,2,1
+const collaborators await getcollaborators listid,2,1
+const db drizzle sql,2,1
+where eq liststable id listid,2,1
+file i o patterns,2,1
+src app page tsx,2,1
+src components roundinputform tsx,2,1
+created 2025 08 20,2,1
+completed 2025 08 06,2,1
+created 2025 08 25,2,1
+meta charset utf 8,2,1
+created 2025 08 04,2,1
+date august 18 2025,2,1
+description git sha leave empty for latest main,2,1
+const timer settimeout async,2,1
+const pagecomponent getpagecomponent entry pagetype,2,1
+uses actions setup python v5,2,1
+12 acceptance criteria 12 acceptance criteria,2,1
+enable isr with revalidation,2,1
+div classname flex items center gap 2,2,1
+import functionpage from components reference functionpage,2,1
+option dry run don t upload just generate locally,2,1
+import program from commander,2,1
+repo langchain ai langchain,2,1
+if config language python,2,1
+runs on ubuntu latest,2,1
+const entry routing slugs slugkey,2,1
+function getpagecomponent pagetype string,2,1
+import link from next link,2,1
+main catch console error,2,1
+apps web components layout header tsx,2,1
+render based on page type,2,1
+python version 3 11,2,1
+import getmanifest from lib ir loader,2,1
+all p0 functional requirements implemented,2,1
+out of scope v1,2,1
+const symbol await getsymbol entry refid,2,1
+import modulepage from components reference modulepage,2,1
+import notfound from next navigation,2,1
+scripts build ir ts,2,1
+find the symbol entry,2,1
+description language to build,2,1
+import getroutingmap getsymbol from lib ir loader,2,1
+import classpage from components reference classpage,2,1
+created 2025 10 10,2,1
+curl i http localhost 8787 production only jpg,2,1
+none uses only cloudflare workers runtime apis,2,1
+curl http localhost 8787 test jpg,2,1
+const headers new headers response headers,2,1
+manual testing with wrangler dev,2,1
+created 2025 08 01,2,1
+created 2026 03 18,2,1
+created 2025 09 11,2,1
+created 2025 08 22,2,1
+date 2026 01 28,2,1
+script defer src https cdn jsdelivr net npm alpinejs 3 x x dist cdn min js script,2,1
+src components gamehistory tsx,2,1
+event management see events system spec,2,1
+schema config schema json,2,1
+path to configuration file,2,1
+whether this variant is enabled,2,1

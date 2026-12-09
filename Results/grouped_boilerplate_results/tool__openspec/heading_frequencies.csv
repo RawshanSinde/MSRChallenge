@@ -1,0 +1,3957 @@
+heading,number_of_proposals
+added requirements,193
+requirements,64
+purpose,58
+modified requirements,54
+removed requirements,9
+scenario: user declines spec update confirmation,4
+decisions,3
+overview,3
+scenario: successful archive,2
+scenario: archive already exists,2
+requirement: archive process,2
+scenario: skipping spec updates,2
+scenario: all tasks complete,2
+scenario: incomplete tasks found,2
+requirement: task completion check,2
+scenario: direct selection,2
+scenario: interactive selection,2
+requirement: spec update process,2
+scenario: performing archive,2
+scenario: updating specs from change,2
+scenario: no specs in change,2
+behavior,2
+requirement: confirmation behavior,2
+scenario: displaying confirmation,2
+scenario: handling confirmation response,2
+error handling,2
+requirement: error conditions,2
+scenario: handling errors,2
+why these decisions,2
+requirement: skip specs option,2
+scenario: skipping spec updates with flag,2
+requirement: change selection,2
+scenario: successful registration,2
+command syntax,2
+non-goals,2
+scenario: empty roletitle rejected,2
+scenarios,2
+research summary,2
+requirement: deactivate schema,2
+scenario: administrator deactivates a schema,2
+scenario: deferred marker,2
+cli archive command specification,2
+scenario: interview not found,2
+requirement: non-blocking confirmation,2
+scenario: workflow does not invoke tofu,2
+scenario: empty list,2
+scenario: build failure stops workflow,2
+scenario: paraphrased duplicate is nominated and adjudicated,1
+requirement: hierarchical anchor graph memory model,1
+scenario: topical distillate defaults to searchable,1
+requirement: rules-first candidate extraction,1
+scenario: searchable items stay out of automatic recall,1
+requirement: documents versus records semantics,1
+scenario: preference update modifies a document,1
+scenario: sensitive memory is blocked from auto recall,1
+requirement: durable memory policy envelope,1
+scenario: historical event becomes a superseded record,1
+scenario: trivial chatter is filtered before curation,1
+scenario: lossy merge output falls back to append,1
+scenario: novel proposal skips the curator,1
+n8n-human-handoff specification,1
+scenario: recall failure degrades without blocking the turn,1
+scenario: circumnutationpipeline is picklable and computes identically after a round-trip,1
+requirement: circumnutation pipeline composition api,1
+scenario: compute_traits returns the documented 3-tuple and 46-column composed schema,1
+scenario: compute_traits coalesces growth_axis_unreliable to a single tier-0-owned column,1
+scenario: compute_traits dedups tier 0/tier 1 by routing precomputed frames into traveling_wave,1
+scenario: compute_traits assembles a units_dict covering every emitted column in vocabulary,1
+scenario: nutation and psi_g declare trait-units maps with the pinned unit strings,1
+scenario: save writes the csv and two sidecars and round-trips with full provenance,1
+scenario: compute_traits performs no filesystem i/o,1
+scenario: compute_traits is deterministic across two in-process runs,1
+"scenario: fresh trace surfaces, expired trace is gone",1
+scenario: compute_traits handles an all-degenerate input without raising,1
+scenario: compute_traits round-trips the real plate-001 fixture through the full pipeline,1
+delta: netclaw-agent-memory (memory-core-redesign),1
+requirement: automatic pre-turn recall,1
+scenario: recall completes within budget,1
+scenario: nothing relevant means nothing injected,1
+scenario: vector-sourced candidates obey policy gates,1
+"scenario: embedder degradation is loud, not silent",1
+requirement: short-lived trace memories,1
+requirement: checkpoint enqueue gating,1
+requirement: tool-use lesson memories,1
+scenario: income or expense record with a resolved category stays save-ready,1
+scenario: `memory.context.recentsessions` excludes soft-deleted sessions,1
+scenario: `memory.context.recentsessions` backfills past empty sessions,1
+scenario: `memory.context` returns a bootstrap snapshot,1
+requirement: the mcp server must expose three research tools,1
+scenario: unidentified records are not subject to the category requirement,1
+scenario: transfer records are not subject to the category requirement,1
+scenario: expense record with missing category is not save-ready,1
+scenario: `memory.context` excludes soft-deleted prompts,1
+scenario: income record with missing category is not save-ready,1
+requirement: identified income or expense records require a resolved category to stay save-ready,1
+example: icon object omits its asset reference,1
+scenario: publish rejects malformed icon asset payloads,1
+example: asset image object overflows the right edge,1
+scenario: publish rejects an object outside the content surface,1
+scenario: `memory.context` arguments exceed clamps,1
+"scenario: `memory.context` exposes only aged pendings, never fresh ones",1
+example: sustainability page renders a line and icon asset object,1
+scenario: `memory.stats` returns counters by scope and status,1
+scenario: style a heading line,1
+requirement: live syntax styling,1
+scenario: two-way binding,1
+scenario: edit markdown source,1
+requirement: native markdown editor view,1
+scenario: a read-only token calls `memory.doctor` or `memory.stats`,1
+scenario: `memory.doctor` returns an operational report,1
+scenario: `memory.context.pendingjudgments` respects scope,1
+requirement: the mcp server must expose two observability tools,1
+scenario: `memory.capture_passive` finds no learnings block,1
+scenario: `memory.capture_passive` extracts numbered learnings,1
+scenario: `memory.timeline` combined window exceeds 50,1
+scenario: `memory.timeline` falls back when the target has no session,1
+scenario: `memory.timeline` returns chronological neighbors within a session,1
+requirement: page freeform object publish validation blocks invalid bounds and sources,1
+scenario: playback renders freeform object types above the page background,1
+scenario: correction becomes a lesson and surfaces on next use,1
+requirement: built-in hooks,1
+scenario: submit generation with adapter selection,1
+scenario: submit generation with multiple samples,1
+scenario: submit generation job,1
+requirement: generation job submission,1
+audio generation,1
+scenario: logging hook,1
+scenario: post-hook,1
+requirement: generation job status,1
+scenario: pre-hook,1
+scenario: hook registration,1
+requirement: hook interface,1
+scenario: unextractable turn produces no checkpoint,1
+scenario: traveling_wave trait units are all in the pipeline vocabulary,1
+scenario: repeated lessons consolidate per tool,1
+scenario: reject generation for invalid prompt,1
+scenario: poll job status while processing,1
+requirement: display pages render freeform objects in a dedicated content layer,1
+scenario: get audio metadata,1
+example: overview draft publishes one line and one asset image object,1
+scenario: publishing a page also publishes its freeform object list,1
+requirement: store page freeform objects inside each display page draft and live config,1
+scenario: compare samples with different adapters,1
+scenario: compare samples from same prompt,1
+requirement: audio comparison,1
+scenario: stream audio file,1
+scenario: get completed job results,1
+scenario: store generated audio,1
+requirement: audio storage and retrieval,1
+scenario: cancel processing job,1
+scenario: cancel queued job,1
+requirement: generation job cancellation,1
+scenario: get failed job details,1
+scenario: in-package calibration literal matches the authoritative json (n-averaged),1
+requirement: run-metadata sidecar,1
+scenario: traveling_wave.compute coi gate boundary and coi_valid_fraction-finite-iff-ridge,1
+scenario: nested groups,1
+scenario: per-route middleware,1
+scenario: group-scoped middleware,1
+"requirement: extract handler name from factory calls, method values, and identifiers",1
+scenario: factory-call handler,1
+scenario: method-value handler,1
+scenario: bare identifier handler,1
+scenario: inline closure handler,1
+scenario: non-local receiver,1
+requirement: preserve extractor-supplied edge metadata,1
+scenario: http edge retains method and path,1
+scenario: existing extractors unaffected,1
+requirement: querytoolstage internals must separate hooks executor task sync and stage orchestration boundaries,1
+requirement: materialize session from store to temp directory,1
+scenario: resume with explicit session id,1
+scenario: continue conversation (most recent session),1
+scenario: no store or no resume flag,1
+scenario: store returns empty entries,1
+requirement: copy auth files with refreshtoken redaction,1
+scenario: credentials file exists,1
+scenario: credentials file missing,1
+requirement: materialize subagent transcripts,1
+scenario: subkeys exist,1
+scenario: unsafe subpath rejected,1
+requirement: apply materialized options,1
+scenario: options repointed,1
+requirement: extract middleware as `middleware` edges,1
+scenario: single group prefix,1
+scenario: traveling_wave.compute handles all-nan-tip and single-frame tracks without crashing,1
+requirement: resolve route group prefixes,1
+scenario: changement sans tasks.md,1
+requirement: get key detail info,1
+scenario: get single key,1
+requirement: get key models with status,1
+scenario: get models with selected status,1
+requirement: single model association operations,1
+scenario: add model association,1
+scenario: add duplicate association,1
+scenario: remove model association,1
+scenario: remove non-existent association,1
+requirement: clear all model associations,1
+scenario: clear all models,1
+requirement: list keys with mcp counts,1
+scenario: list with counts,1
+scenario: empty associations,1
+performance - delta spec,1
+requirement: react query key stability,1
+scenario: query key with parameters,1
+scenario: query key format,1
+requirement: static asset pre-compression,1
+scenario: gzip pre-compression configuration,1
+scenario: build without pre-compression,1
+requirement: extract echo http routes as `http` edges,1
+scenario: plain route registration,1
+scenario: all supported verbs,1
+requirement: cleanup temp directory,1
+scenario: normal cleanup,1
+scenario: cleanup with retry,1
+requirement: owned rentable tiles settle rent authoritatively,1
+scenario: `spatial_cwt.compute_scaleogram` no longer raises notimplementederror,1
+scenario: `spatial_cwt.resample_curvature` is callable on valid arrays without raising,1
+scenario: `spatial_cwt.extract_ridge` is callable on a valid spatialscaleogramresult without raising,1
+scenario: `traveling_wave.compute` is callable on a valid trajectory_df without raising,1
+scenario: `pipeline.compute_traits` no longer raises notimplementederror,1
+scenario: `synthetic.generate_trajectory` has no `px_per_mm` parameter,1
+scenario: `import sleap_roots` succeeds without raising,1
+requirement: formatting commands and toolbar,1
+scenario: run-metadata sidecar contains required fields,1
+scenario: run-metadata captures cadence_s and r_px from the pipeline,1
+scenario: constants snapshot reflects override,1
+requirement: tier 3c traveling-wave trait emission api,1
+scenario: traveling_wave.compute returns a dataframe with the documented column order and dtypes,1
+scenario: traveling_wave.compute joins tier 0/tier 1 operands on the full 5-tuple across plates,1
+scenario: traveling_wave.compute precomputed-frames fast path matches the recompute path,1
+scenario: traveling_wave.compute rejects an incomplete or malformed precomputed-frames request,1
+scenario: traveling_wave.compute handles degenerate / stationary tracks gracefully via nan trait emission,1
+scenario: traveling_wave.compute does not crash when one track is too short for the spatial cwt,1
+scenario: traveling_wave.compute rejects invalid cadence_s value with valueerror naming the field,1
+scenario: traveling_wave.compute rejects invalid cadence_s type with typeerror naming the field,1
+scenario: traveling_wave.compute is deterministic across runs and across oss,1
+scenario: traveling_wave.compute emits exactly one debug logger record on the happy path,1
+scenario: traveling_wave.compute real plate-001 qpb result (calibrated),1
+scenario: traveling_wave.compute recovers a known spatial wavelength on a small-amplitude synthetic,1
+scenario: traveling_wave.compute rejects invalid constants,1
+scenario: `midline.reconstruct` is callable on valid arrays without raising,1
+scenario: `psi_g.compute` is callable on a valid trajectory_df without raising,1
+scenario: `temporal_cwt.smooth_ridge` is callable on a valid ridgeresult without raising,1
+scenario: saving a pending invite,1
+scenario: player lands on another player's property,1
+scenario: player lands on their own property,1
+requirement: admin owner invites provision temporary credentials,1
+scenario: admin owner invite sends temporary credentials,1
+scenario: owner invite conflicts with existing user,1
+scenario: temporary password is not persisted in plaintext,1
+requirement: privileged actors can create role-scoped invites,1
+scenario: admin creates an organization owner invite,1
+scenario: organization owner creates a member invite,1
+scenario: unauthorized actor attempts to create an invite,1
+requirement: invite records preserve approved provisioning context,1
+scenario: listing visible invites,1
+scenario: `nutation.compute` is callable on a valid trajectory_df without raising,1
+requirement: accepting an invite applies the stored role and organization,1
+scenario: authenticated user accepts a matching member invite,1
+scenario: organization owner invite is not completed through token acceptance,1
+requirement: package layout,1
+scenario: all stub modules import cleanly,1
+scenario: calling each remaining stub raises notimplementederror with the correct pr number,1
+scenario: `kinematics.compute` no longer raises notimplementederror,1
+scenario: `qc.compute` no longer raises notimplementederror,1
+scenario: `synthetic.generate_trajectory` no longer raises notimplementederror,1
+scenario: `temporal_cwt.compute_scaleogram` no longer raises notimplementederror,1
+scenario: `temporal_cwt.extract_ridge` is callable on a valid scaleogramresult without raising,1
+scenario: style inline code,1
+requirement: wiki-link and image affordances,1
+scenario: apply bold to a selection,1
+scenario: streaming message duration ticks,1
+scenario: timestamps set on creation,1
+requirement: user can view active categories,1
+scenario: list sorted by sort_order descending,1
+scenario: soft-deleted categories excluded,1
+requirement: user can update a category,1
+scenario: update category name,1
+scenario: no-op update does not trigger sync,1
+scenario: update nonexistent category throws error,1
+requirement: user can soft-delete and restore a category,1
+scenario: soft-delete a category,1
+scenario: restore a soft-deleted category,1
+scenario: soft-deleted category excluded from active list,1
+requirement: user can reorder categories,1
+scenario: reorder updates only dragged item,1
+scenario: reorder marks moved item for sync,1
+scenario: rebalancing with desc sort,1
+jj-land specification,1
+requirement: stack-aware land in one orchestrator skill,1
+scenario: a clean stack lands end-to-end,1
+scenario: worker may not invoke land,1
+requirement: bottom-up merge order derived from the jj stack,1
+"scenario: order comes from jj, not pr metadata",1
+scenario: upper pr is held until its downstack lands,1
+requirement: per-step ci wait with clean abort,1
+scenario: required checks must pass before merge,1
+scenario: a red check aborts the rest of the stack,1
+scenario: wait-timeout stops the run,1
+requirement: base retargeting as lower prs merge,1
+scenario: next pr is retargeted to trunk after the lower one merges,1
+scenario: uuid generated client-side,1
+scenario: new category sort_order above maximum,1
+scenario: create category with name,1
+requirement: dataflow,1
+requirement: sql outbox captures claim-checked outgoing operations,1
+scenario: claim-checked send is captured,1
+scenario: claim-checked publish is captured,1
+scenario: claim-checked schedule is captured,1
+requirement: sql outbox replays claim-checked operations safely,1
+scenario: claim-checked operation is replayed,1
+scenario: claim-check metadata survives replay,1
+scenario: claim-checked dispatch failure records retry metadata,1
+system overview,1
+domains,1
+technical stack,1
+requirement: systemcapabilities,1
+scenario: capabilitiesprovided,1
+scenario: standarddataflow,1
+requirement: user can create a category,1
+requirement: northstarisadeterministicstructuralcontextsubstrateforcodingagents,1
+technical notes,1
+north star is a deterministic structural context substrate for coding agents,1
+requirement: async claims shall be backed by a real driver validation path,1
+scenario: validating completion-driven runtime behavior,1
+requirement: canonical completion path shall carry host-level coverage,1
+scenario: completion fires before the deadline,1
+scenario: completion never fires before the deadline,1
+requirement: blocking-only build shall stay gated in validation,1
+scenario: blocking-only configuration build,1
+requirement: low power wake path shall carry observable coverage,1
+scenario: supported wake source triggers a waiting operation,1
+capability: categories,1
+"scenario: retarget is reported, not silent",1
+"requirement: post-merge cleanup with fetch, bookmark deletion, and workspace forget",1
+scenario: trunk is synced and merged bookmarks deleted,1
+requirement: commit status storage,1
+scenario: action completes,1
+desktop grid layout,1
+requirement: css grid for desktop columns,1
+scenario: desktop grid renders correctly,1
+requirement: mobile stays single-column flex,1
+scenario: mobile layout renders as flex column,1
+observability specification,1
+requirement: opentelemetry tracing,1
+scenario: outgoing http requests,1
+scenario: otlp export,1
+requirement: structured logging,1
+scenario: log correlation,1
+commit-status specification,1
+scenario: write a commit status,1
+scenario: transient click failure,1
+scenario: overwrite existing status,1
+scenario: multiple contexts per commit,1
+requirement: query commit statuses,1
+scenario: list statuses for a commit,1
+scenario: no statuses for a commit,1
+requirement: status reporter trait,1
+scenario: reporter called on pipeline creation,1
+scenario: reporter called on pipeline completion,1
+scenario: reporter failure is non-fatal,1
+requirement: forge status reporter implementation,1
+scenario: write to forge kv,1
+scenario: publish gossip announcement,1
+requirement: pipeline status gossip announcement,1
+requirement: standard action contract,1
+requirement: retryable action execution,1
+scenario: stale workspaces are forgotten via jj-delegate teardown,1
+requirement: cleanup deletes the remote head branch for every merged pr,1
+scenario: cleanup leaves an aborted tail intact,1
+requirement: composition with jj-github-pr without depending on it,1
+scenario: lands prs opened by /jj-pr,1
+scenario: lands hand-opened prs,1
+"requirement: non-interactive, dependency-checked, force-free operation",1
+scenario: missing or unauthenticated gh is reported before any merge,1
+"scenario: branch protection is reported, not overridden",1
+scenario: re-run resumes from the first open pr,1
+"requirement: merge success is determined by pr state, not command exit code",1
+scenario: colocated merge succeeds despite a non-zero gh exit,1
+scenario: a genuinely unmerged pr still aborts,1
+requirement: merge step omits server-side branch deletion,1
+scenario: merge does not depend on --delete-branch,1
+scenario: no remote stragglers after a land,1
+scenario: target is not actionable,1
+scenario: remote-branch delete is idempotent,1
+requirement: three-part merged-only cleanup,1
+scenario: aborted land leaves the tail intact,1
+requirement: wait for mergeability before each merge,1
+scenario: no-ci pr is merged only once github confirms mergeable,1
+scenario: persistently un-mergeable pr aborts on timeout,1
+requirement: default to --merge for a multi-pr stack,1
+scenario: shared-file stack lands without cascade conflicts,1
+requirement: restack the remaining stack after a rewriting merge,1
+scenario: squash-merge of a shared-file stack restacks the tail,1
+scenario: restack rewrites only the un-merged tail,1
+reliable-page-actions specification,1
+requirement: actionability guard checks,1
+scenario: settled message duration is fixed,1
+requirement: live duration display ticks while streaming,1
+scenario: toggle a list,1
+scenario: settled reasoning without timing,1
+requirement: api exposes crux data with query_level,1
+scenario: compare endpoint includes query_level,1
+scenario: timeseries endpoint returns flat rows for client-side grouping,1
+"requirement: empty, error, and loading states show descriptive messages",1
+scenario: loading state during data fetch,1
+scenario: site without crux data,1
+scenario: no filter matches,1
+scenario: crux.db does not exist,1
+"requirement: d3.js visualizations render with tooltips, thresholds, and drill-down",1
+scenario: line chart hover tooltip,1
+scenario: mobile vs desktop comparison in charts,1
+scenario: threshold lines appear on time-series charts,1
+scenario: bar charts use texture patterns for accessibility,1
+scenario: clicking a bar drills down to that group,1
+scenario: anomalous bars have visual border,1
+requirement: resumen ejecutivo defaults to lcp and shows trend arrows,1
+scenario: initial load shows lcp scorecards with trend arrows,1
+scenario: trend arrow shows improvement,1
+scenario: trend arrow shows degradation,1
+scenario: single metric selected,1
+scenario: no metric filter shows all five metrics,1
+requirement: export buttons include metadata context,1
+scenario: csv export with metadata,1
+scenario: json export with metadata wrapper,1
+scenario: export metadata matches current filter state,1
+requirement: active filter chips with individual removal,1
+scenario: active filter chips display and removal,1
+requirement: filter state is url-persisted,1
+scenario: url reflects filter state,1
+scenario: date presets set datefrom and dateto,1
+scenario: loading indicator shown during data fetch,1
+scenario: site search filters the checkbox list,1
+requirement: editor scrolling ergonomics,1
+requirement: interactive editing affordances,1
+scenario: toggle a task checkbox in the editor,1
+scenario: continue a list on return,1
+scenario: carte archived non-draggable,1
+scenario: wiki-link completion,1
+requirement: spelling and grammar with suppression,1
+scenario: suppress spell-check in code,1
+requirement: apple pencil support on ipad,1
+scenario: insert text by handwriting,1
+scenario: scratch out to delete,1
+scenario: pencil hover preview,1
+scenario: configurable pencil double-tap or squeeze,1
+scenario: non-pencil input unaffected,1
+scenario: caret stays visible while typing at the end,1
+scenario: site multiselect includes search and select-all,1
+requirement: d3.js is served from a local file,1
+scenario: d3 file exists locally,1
+scenario: d3 file is missing and downloaded,1
+scenario: d3 is loaded by the browser in serve mode,1
+requirement: the dashboard has five navigable views with presets and date presets,1
+scenario: tab navigation switches views,1
+scenario: preset fully resets filters before applying configuration,1
+"scenario: preset ""tendencia 6 meses"" resets filters and sets date range",1
+scenario: presets available,1
+scenario: date preset buttons are displayed in the sidebar,1
+requirement: global filters control all views with lcp default,1
+scenario: initial load shows lcp by default,1
+scenario: filter change updates the active view,1
+requirement: data freshness and coverage indicators,1
+scenario: freshness date displayed,1
+requirement: reset filters button,1
+"requirement: tool parts use compact, type-aware renderers dispatched off normalized kind",1
+requirement: invalid rev range,1
+scenario: bad rev error,1
+code index,1
+"requirement: settled assistant turns collapse work parts behind a ""worked for"" toggle",1
+scenario: settled turn with text and tool parts collapses by default,1
+scenario: user expands the toggle,1
+scenario: aborted turn keeps work visible,1
+scenario: turn with no work parts,1
+scenario: historical message without timing renders fallback label,1
+requirement: streaming assistant turns show work parts inline,1
+scenario: live streaming with grouping,1
+scenario: group row identity is stable as it grows,1
+scenario: transition from streaming to settled,1
+scenario: claude read part collapsed,1
+scenario: package added mid-range,1
+scenario: codex exec part renders as bash row,1
+scenario: codex patch update renders as edit with diff,1
+scenario: claude edit renders unified diff computed locally,1
+scenario: codex patch with multiple changes fans out,1
+scenario: unknown tool falls back to generic,1
+requirement: adjacent same-kind tool parts group into one row,1
+scenario: three consecutive reads group,1
+scenario: read followed by bash followed by read does not group,1
+scenario: edits never group,1
+scenario: grouping is disabled while streaming,1
+"requirement: reasoning parts render ""thought for {duration}""",1
+scenario: streaming reasoning,1
+scenario: settled reasoning with timing,1
+scenario: package removed mid-range,1
+requirement: package appears or disappears mid-range,1
+scenario: reset filters button clears all filters,1
+scenario: json time-series array,1
+evolution mode,1
+requirement: evolution flag available on metric commands,1
+scenario: evolution accepted on ripple-report,1
+scenario: evolution accepted on blast-radius,1
+scenario: evolution rejected on why-depends,1
+requirement: filter to cabal-touching commits only,1
+scenario: non-cabal commits skipped,1
+scenario: all commits touch cabal files,1
+requirement: evaluate all matching commits,1
+scenario: full evaluation without sampling,1
+requirement: time-series terminal output with sparklines,1
+scenario: evolution table with sparklines,1
+requirement: time-series json output,1
+requirement: html output with interactive charts,1
+scenario: single data point,1
+scenario: html evolution chart,1
+requirement: evolution and delta are mutually exclusive,1
+scenario: evolution and delta rejected together,1
+requirement: progress indication for long ranges,1
+scenario: progress displayed on stderr,1
+scenario: small ranges skip progress,1
+non-functional requirements,1
+requirement: constant graph memory via stateless fold,1
+scenario: graph memory is constant,1
+edge cases,1
+requirement: empty commit range,1
+scenario: no cabal commits in range,1
+requirement: single commit in range,1
+requirement: afficher les changements en colonnes kanban,1
+scenario: task created event updates task list,1
+scenario: carte done non-draggable,1
+scenario: cjs require succeeds,1
+requirement: internal tests run without a prior build step,1
+scenario: tests pass with no dist/ present,1
+"requirement: ci validates node 18, 20, and 22",1
+scenario: ci matrix runs on all three node versions,1
+requirement: cjs build is verified after every build,1
+scenario: cjs verification passes after build,1
+requirement: bun ci step passes vitest run,1
+scenario: bun passes all tests,1
+requirement: jsr.json scaffold is present,1
+scenario: jsr.json is valid,1
+requirement: interval rows convey kind without color,1
+scenario: interval kind shown with glyph,1
+requirement: share card is accessible,1
+scenario: share card has an accessibility summary,1
+scenario: title fits the card,1
+requirement: charts label their axes and units,1
+scenario: chart shows axis and unit,1
+requirement: zone colors are not reused for non-zone metrics,1
+scenario: weight chart uses a non-zone color,1
+requirement: environment-based configuration,1
+scenario: server starts with defaults,1
+scenario: custom configuration,1
+scenario: invalid configuration,1
+scenario: default store name,1
+scenario: otel enabled via env var,1
+scenario: log level configured via env var,1
+requirement: save current configuration as a template,1
+scenario: esm import succeeds,1
+requirement: esm and cjs consumers can import the package,1
+scenario: button disabled without discipline or scenario,1
+scenario: build produces all required files,1
+scenario: metadata block parsed in sequential mode,1
+requirement: handler verifies workdir state changed after the agent runs,1
+scenario: agent forgot to archive,1
+requirement: handler opens the impl pr via octokit with the impl metadata block,1
+scenario: metadata block names the spec pr,1
+requirement: handler comments the impl pr number back on the originating issue,1
+scenario: comment after successful impl pr creation,1
+requirement: failure surfaces as a comment on the issue and (if it exists) on the impl pr,1
+scenario: agent error before pr open,1
+scenario: error after pr open,1
+requirement: create-impl shall update the status comment at lifecycle milestones instead of posting new comments,1
+scenario: sequential mode updates the status comment on the originating issue,1
+dashboard-provider-views,1
+requirement: per-entry ingest validation,1
+scenario: one bad entry does not reject the batch,1
+requirement: per-provider developer metrics,1
+scenario: gpt usage appears in developer metrics,1
+requirement: provider-aware display on all views,1
+scenario: both providers visible side by side,1
+scenario: model variants collapse,1
+requirement: unknown models are visible,1
+scenario: unknown bucket renders,1
+requirement: add debts step,1
+scenario: coach marks on debt creation buttons,1
+scenario: debt created,1
+scenario: skip allowed,1
+requirement: package builds to a dual-format dist/,1
+scenario: button hidden in edit mode,1
+scenario: successful save from the create form,1
+requirement: toggle activo/inactivo desde la tabla,1
+scenario: failed next-item request does not create a show record,1
+scenario: show does not imply read,1
+scenario: show does not imply rating,1
+testing standards,1
+requirement: shared test fixtures,1
+scenario: using temp_test_dir fixture,1
+scenario: using temp_file fixture,1
+requirement: property-based testing,1
+scenario: text replacement invariant,1
+scenario: size calculation non-negative,1
+requirement: test naming convention,1
+scenario: descriptive test name,1
+requirement: logger isolation,1
+scenario: logger silenced per test,1
+requirement: mock simplification,1
+scenario: reusable mock for rename failure,1
+avisos specification (ui),1
+scenario: coordinador ve todos los avisos del tenant,1
+scenario: filtro por severidad y estado activo,1
+scenario: error de carga con reintento,1
+scenario: crear aviso global con markdown,1
+scenario: preview en vivo de markdown,1
+scenario: crear aviso con alcance pormateria sin seleccionar materia,1
+requirement: detalle de aviso con contador de confirmaciones,1
+scenario: detalle de aviso con 3 confirmaciones,1
+scenario: detalle de aviso sin confirmaciones,1
+scenario: detalle de aviso que no requiere ack,1
+requirement: editar aviso,1
+requirement: show records preserve show semantics,1
+scenario: placeholder item does not create a show record,1
+scenario: successful save from the detail view of a past training,1
+scenario: show is recorded for a persisted item,1
+scenario: template saved from a past training can be applied like any other template,1
+scenario: duplicate name shows inline error regardless of source,1
+payment processing capability,1
+requirement: single payment order creation,1
+scenario: create subscription payment order,1
+scenario: create token package payment order,1
+scenario: create lifetime plan payment order,1
+scenario: order creation fails due to database error,1
+requirement: recurring payment mandate creation,1
+scenario: create monthly recurring mandate,1
+scenario: create yearly recurring mandate,1
+scenario: mandate creation with specific billing date,1
+scenario: mandate creation fails due to missing plan,1
+requirement: order number generation,1
+scenario: generate single payment order number,1
+scenario: generate recurring mandate number,1
+scenario: collision detection,1
+requirement: payment form generation,1
+scenario: generate single payment form,1
+scenario: generate recurring payment form,1
+scenario: encryption fails,1
+requirement: payment authorization page,1
+scenario: display authorization page,1
+scenario: auto-submit payment form,1
+scenario: missing payment form data,1
+scenario: suspense boundary handling,1
+requirement: next item responses create show records,1
+requirement: change name and issue number come from the spec pr metadata in sequential mode,1
+scenario: chained mode default is off,1
+scenario: chained mode opens stacked impl pr,1
+scenario: stop after step-count,1
+scenario: default single-step behavior,1
+requirement: requests prepare each step before model invocation,1
+scenario: prepare step changes tool choice,1
+scenario: prepare step limits active tools,1
+scenario: prepare step changes messages,1
+scenario: prepare step changes provider options,1
+requirement: step context exposes prior execution state,1
+scenario: prepare step reads prior tool results,1
+scenario: prepare step cannot mutate stored steps,1
+requirement: step control remains provider-neutral,1
+scenario: api module compiles without provider implementation classes,1
+requirement: step control participates in lifecycle events,1
+scenario: step start includes resolved controls,1
+scenario: step finish precedes stop evaluation for next step,1
+scenario: cancellation stops before prepare step,1
+requirement: step timeouts bound provider invocation steps,1
+scenario: step timeout starts before provider call,1
+scenario: step timeout does not include previous tools,1
+requirement: sflow traffic metrics use telegraf-adjusted values directly,1
+scenario: device sflow byte rate does not multiply sampling rate,1
+scenario: device sflow packet rate does not multiply sampling rate,1
+scenario: netflow normalization remains separate,1
+requirement: sflow sampling rate is diagnostic metadata,1
+scenario: sampling diagnostics remain visible,1
+requirement: sflow metrics use production sflow dimensions,1
+scenario: endpoint metrics use sflow ip labels,1
+scenario: protocol metrics use sflow protocol labels,1
+scenario: continue while tool calls exist,1
+requirement: requests declare step continuation rules,1
+requirement: chained mode runs immediately after the spec pr opens,1
+step-control specification,1
+scenario: resume from history while workspace client disconnected,1
+requirement: resume api accepts history_session_id parameter,1
+scenario: resume api with history_session_id,1
+test-quality specification,1
+requirement: test quality standards,1
+scenario: coverage-only test identified,1
+scenario: test verifies behavior,1
+requirement: test consolidation,1
+scenario: duplicate tests found,1
+scenario: overlapping tests found,1
+requirement: orphaned test removal,1
+scenario: test for deleted code,1
+requirement: encapsulation compliance,1
+scenario: test accesses private internals,1
+scenario: test accesses dunder attributes,1
+requirement: test naming standards,1
+"scenario: test name contains ""coverage""",1
+scenario: test name is unclear,1
+requirement: tdd scaffolding evaluation,1
+scenario: tdd test still valuable,1
+scenario: tdd test no longer valuable,1
+requirement: coverage maintenance,1
+scenario: coverage maintained,1
+scenario: coverage drops significantly,1
+requirement: test suite verification,1
+scenario: tests pass after pruning,1
+scenario: test failure after pruning,1
+scenario: port metrics use sflow port labels,1
+scenario: conversation metrics use sflow conversation labels,1
+requirement: sflow interface direction uses interface indexes and direction labels,1
+scenario: ingress interface metrics use input interface index,1
+requirement: cert-manager issues certificates via cloudflare dns-01,1
+scenario: certificate resource moves to ready state,1
+scenario: cert-manager fails closed if token secret is absent,1
+requirement: argocd deployed with app of apps pattern,1
+scenario: argocd self-heals a manually deleted namespace manifest,1
+scenario: addons application does not auto-sync,1
+scenario: only platform team can sync the addons application,1
+scenario: container logs appear in cloudwatch,1
+scenario: prometheus scrapes node and pod metrics,1
+scenario: grafana is accessible inside the vpc,1
+requirement: `engine/` workspace group exists in `dna/`,1
+scenario: engine packages resolve in workspace,1
+scenario: engine package count matches migrated set,1
+requirement: engine packages use `workspace:*` for intra-repo deps,1
+scenario: no `file:` deps in engine packages,1
+scenario: `workspace:*` resolves to local package at install time,1
+requirement: all engine packages build and test clean after migration,1
+scenario: build succeeds across all workspaces,1
+scenario: tests pass across all workspaces,1
+requirement: published package names and versions are preserved,1
+scenario: package names unchanged after migration,1
+scenario: versions unchanged after migration,1
+create-impl-handler specification,1
+requirement: handler clones the target repo to an ephemeral workdir,1
+scenario: workdir created per invocation,1
+requirement: sequential mode runs after spec pr merges to main,1
+"scenario: spec pr merges, impl pr opens on main",1
+scenario: external-dns fails closed if token secret is absent,1
+scenario: external-dns does not touch records it did not create,1
+scenario: dns record created for annotated ingress,1
+requirement: support mixed family serialization,1
+scenario: egress interface metrics use output interface index,1
+scenario: reported sample direction remains available,1
+requirement: existing sflow onboarding contracts remain compatible,1
+scenario: existing sflow assets continue to match incoming records,1
+scenario: sflow listener and access guide stay stable,1
+requirement: chapter draft form must validate required draft basis,1
+scenario: missing draft basis is rejected before save,1
+scenario: too-short draft basis is rejected before save,1
+requirement: persist ipspace to bytes,1
+scenario: round-trip ipspace via bytes,1
+requirement: persist ipspace to disk,1
+scenario: save and load from file,1
+scenario: serialize polymorphic ipspace,1
+requirement: external-dns manages cloudflare dns records,1
+workflows module specification,1
+requirement: workflow data model,1
+requirement: workflow crud api,1
+requirement: add-on helm values checked into repository,1
+scenario: add-on values file contains pinned chart version,1
+scenario: environment override file overrides base values,1
+requirement: aws load balancer controller deployed on system nodes,1
+scenario: alb controller pods are running,1
+scenario: alb controller uses irsa service account,1
+requirement: cluster autoscaler deployed and bound to node groups,1
+scenario: autoscaler scales up on pending pods,1
+scenario: autoscaler does not scale below minimum,1
+scenario: error 404 al eliminar aviso ya eliminado (doble clic),1
+scenario: desactivar aviso desde toggle,1
+scenario: carte avec ff actif,1
+requirement: customer-claim assumption constraints,1
+scenario: high-sensitivity assumption blocked,1
+requirement: assumption summary consistency,1
+scenario: summary mismatch rejected,1
+requirement: assumption-ledger governance gate,1
+scenario: governance gate validates examples,1
+requirement: runtime task execution in drupal workspace,1
+scenario: runtime task starts with isolated workspace,1
+scenario: agent executes task commands,1
+scenario: runtime task produces artifacts,1
+delta for dotfiles-provider,1
+requirement: toml dotfiles catalog support,1
+scenario: dotfiles entries load into resources,1
+scenario: invalid dotfiles entries fail validation,1
+requirement: read-only dotfiles repo and module detection,1
+scenario: present module is detected,1
+scenario: missing module is absent without side effects,1
+requirement: cli wiring merges present dotfiles into installation state,1
+scenario: present dotfile module reaches planning,1
+scenario: detection is skipped on catalog failure,1
+requirement: planner remains pure and caller-driven for dotfiles,1
+scenario: existing inputs carry dotfiles presence,1
+scenario: signature expansion is avoided,1
+requirement: dotfile module availability semantics,1
+scenario: existing directory means available,1
+scenario: presence does not imply mutation,1
+requirement: local dotfiles execution core is separate from read-only detection,1
+scenario: detection remains read-only,1
+scenario: low-confidence assumption blocked,1
+scenario: high-leverage assumption recorded,1
+requirement: local dotfiles execution requires explicit safe prerequisites,1
+requirement: glean assumption ledger,1
+scenario: audience order and duplicates are normalized,1
+scenario: empty audience slice rejected,1
+requirement: serve cached token when not near expiry,1
+scenario: cache hit within validity window,1
+scenario: near-expiry triggers refresh,1
+scenario: independent cache entries per distinct audience set,1
+scenario: superset and subset do not share cache entries,1
+requirement: coalesce concurrent fetches per audience,1
+scenario: thundering herd produces one sts call,1
+scenario: different audience sets do not coalesce,1
+scenario: differently-ordered slices for the same set coalesce,1
+requirement: audienceresolver interface for per-request audience selection,1
+scenario: staticaudiences returns configured slice verbatim,1
+scenario: staticaudiences ignores the request,1
+requirement: token cache metric uses normalized audience-set key,1
+scenario: joined attribute value matches the normalized key,1
+scenario: gauge counts distinct normalized sets,1
+requirement: broad spend questions return a detailed breakdown by default,1
+scenario: spend question in a direct spend domain returns detailed records,1
+requirement: aggregated totals do not replace detailed evidence when records exist,1
+scenario: total appears with supporting list,1
+requirement: multi-source spend questions consult every relevant spend source,1
+scenario: one relevant source is empty but another has records,1
+requirement: spend answers distinguish the meaning of each value source,1
+scenario: mixed-source response clarifies value semantics,1
+requirement: indirect textual mentions do not become the consolidated spend by themselves,1
+scenario: only indirect related records exist,1
+scenario: execution core remains outside detection package,1
+scenario: safe prerequisites allow provider execution,1
+scenario: error al toggle,1
+scenario: income-by-category query,1
+requirement: period-aware chat,1
+scenario: chat about a past period,1
+requirement: income aggregation rpcs,1
+scenario: income totals grouped per currency,1
+scenario: income totals empty period,1
+scenario: rpc not callable by authenticated role,1
+dashboard-realtime specification,1
+requirement: ws event subscription via socket.io-client,1
+scenario: dashboard connects and subscribes on mount,1
+scenario: dashboard disconnects on unmount,1
+requirement: state updates on ws events,1
+scenario: announce pipeline success,1
+scenario: agent status change updates badge,1
+scenario: task completed updates stats,1
+requirement: connection status indicator,1
+scenario: connected state,1
+scenario: disconnected state,1
+requirement: automatic reconnection,1
+scenario: ws disconnects and reconnects,1
+scenario: page load with ws service unavailable,1
+requirement: afficher la carte d'un changement,1
+scenario: carte sans tasks.md,1
+scenario: carte avec tasks.md,1
+scenario: carte avec tags disponibles,1
+scenario: carte sans tags,1
+scenario: survol d'une carte done,1
+scenario: carte en colonne archived,1
+scenario: month-over-month comparison,1
+scenario: net balance query,1
+scenario: empty env base path fails safely without fallback,1
+scenario: income totals query,1
+scenario: missing base path fails safely,1
+scenario: missing dotlink fails safely,1
+scenario: missing module fails safely,1
+scenario: dotfiles repo symlink resolves safely,1
+requirement: dotfiles installer maps selected dotfile resources to module names only,1
+scenario: dotfile resource name becomes module name,1
+scenario: catalog metadata is ignored for command input,1
+scenario: non-dotfile step is not accepted,1
+scenario: unsafe module names fail safely,1
+scenario: dotlink args are explicit,1
+scenario: empty module list fails safely,1
+requirement: planned resources reflect installation state,1
+scenario: present resource is already installed,1
+scenario: absent resource keeps existing semantics,1
+requirement: none,1
+requirement: llm-rendered query and chat replies,1
+scenario: totals query rendered by llm,1
+scenario: chat reply rendered by llm,1
+scenario: list mode stays deterministic,1
+requirement: figures are computed deterministically and copied verbatim,1
+scenario: every reply figure exists in the context block,1
+scenario: fabricated figure is rejected,1
+requirement: deterministic fallback on llm failure,1
+scenario: groq times out,1
+scenario: groq api key missing,1
+scenario: llm output too long,1
+requirement: complete query coverage,1
+scenario: cache miss with multiple audiences sends all,1
+scenario: cache miss with single audience triggers sts call,1
+requirement: acquire jwt from aws sts for a given audience,1
+requirement: color palette,1
+scenario: accent colors,1
+scenario: priority colors,1
+scenario: sync state colors,1
+requirement: column-specific border colors,1
+scenario: column border colors,1
+requirement: lipgloss style definitions,1
+scenario: card styles,1
+scenario: column header styles,1
+scenario: status bar styles,1
+requirement: done column styling,1
+scenario: done card rendering,1
+requirement: terminal color profile compatibility,1
+scenario: truecolor terminal,1
+scenario: limited color terminal,1
+requirement: resolver contract writer,1
+scenario: target scoped body contract helper writes markers only,1
+scenario: contract helper is business agnostic,1
+scenario: contract helper does not bypass resolver validation,1
+scenario: contract helper does not write authority facts,1
+requirement: `ui:model-selector` primitive key and contract,1
+scenario: key is part of `ui_primitive_keys`,1
+scenario: contract is typed in `uiprimitivemap`,1
+scenario: plugin can consume the primitive without importing client internals,1
+requirement: dashboard registers `ui:model-selector` at startup,1
+"scenario: `useuiprimitive(""ui:model-selector"")` returns the impl",1
+scenario: intentrenderer can resolve a server-emitted model-selector intent,1
+requirement: existing `statusbar` usage shall remain direct-import,1
+scenario: base colors,1
+scenario: gui environment with no opener found,1
+scenario: invalid json,1
+scenario: console environment notifies with url,1
+requirement: three-state review mode toggle,1
+requirement: manual review trigger,1
+requirement: ask-before-review confirmation,1
+requirement: automatic review trigger,1
+requirement: review result display,1
+che-word-mcp-people-tools specification,1
+requirement: list_people mcp tool returns all comment author records from people.xml,1
+scenario: list people from document with three authors,1
+scenario: list people on document without people.xml returns empty array,1
+requirement: add_person mcp tool creates a new person record,1
+scenario: add person to document without people.xml creates the part,1
+scenario: add person with duplicate display_name appends numeric suffix,1
+requirement: update_person mcp tool partially updates a person record,1
+scenario: update only email field,1
+requirement: delete_person mcp tool removes a person record,1
+scenario: delete person referenced by 2 comments,1
+requirement: list_people parses w15:presenceinfo child element fully,1
+scenario: ntpu presenceinfo full parse,1
+requirement: list_people returns dual identity fields person_id (guid) and display_name_id (author),1
+scenario: ntpu person dual identity,1
+scenario: person without presenceinfo falls back to author for person_id,1
+requirement: update_person and delete_person accept either person_id (guid) or display_name_id (legacy author),1
+scenario: update_person via guid,1
+scenario: update_person via legacy display_name_id,1
+scenario: changelog mentions migration path,1
+requirement: url opening with console fallback,1
+scenario: gui environment opens browser,1
+scenario: statusbar source unchanged,1
+requirement: markdowncontent component renders markdown with project styles,1
+scenario: renders a paragraph,1
+scenario: renders headings with display font,1
+scenario: mutable default argument protection,1
+requirement: cross-platform pipeline integration,1
+scenario: log directory creation failure,1
+requirement: plugins shall document host dependencies and validation steps,1
+scenario: user verifies prerequisites before enablement,1
+requirement: shell privado com identidade visual do mockup,1
+"requirement: dashboard ""meus quadros"" com o layout do mockup",1
+scenario: grade de quadros reais no estilo do mockup,1
+"scenario: criar, renomear e excluir quadro continuam funcionando",1
+scenario: onboarding e skeleton de carregamento preservados,1
+requirement: parse otlp metrics protobuf to infraevent,1
+scenario: metrics with gauge datapoints,1
+requirement: parse otlp logs protobuf to infraevent,1
+scenario: logs with severity,1
+requirement: parse otlp json payloads,1
+scenario: json metrics produce same output as protobuf,1
+requirement: map resource attributes to otelresource,1
+scenario: known resource attributes mapped,1
+scenario: unknown resource attributes stored in extra,1
+requirement: generate event_id as uuid4,1
+scenario: event_id is valid uuid4,1
+requirement: infer event_type from payload content,1
+scenario: payload with only resource (no metrics or logs),1
+"requirement: source fallback to ""unknown""",1
+scenario: missing service.name,1
+requirement: return none on parse failure,1
+scenario: malformed protobuf,1
+scenario: multiple replicate column variants,1
+requirement: load and align cross-platform data,1
+cross-platform analysis spec delta,1
+scenario: ipv6 host header strips port correctly,1
+scenario: renders a blockquote,1
+scenario: renders a link,1
+requirement: slides use markdowncontent instead of inline react-markdown,1
+scenario: forestwelcome renders markdown via markdowncontent,1
+scenario: mountaintopinfo renders markdown via markdowncontent,1
+requirement: web app manifest,1
+scenario: manifest is served,1
+scenario: manifest link in html,1
+scenario: default name uses host header when no override is set,1
+scenario: default name falls back to os.hostname when host header is absent,1
+scenario: user override wins over host header and hostname,1
+scenario: short name is truncated to 12 characters,1
+scenario: manifest carries no-cache headers,1
+scenario: la grille tient dans l'espace disponible,1
+requirement: dashboard display-name config field,1
+scenario: blank override falls back to auto-derived name,1
+scenario: settings panel exposes the field,1
+requirement: mode matrice dans la timeline,1
+scenario: activation du mode matrice,1
+scenario: cellule vide,1
+scenario: nombre exact au survol,1
+scenario: specs sans aucun change,1
+requirement: regroupement des changes par bucket temporel,1
+scenario: regroupement par semaine iso,1
+scenario: regroupement par trimestre,1
+scenario: tri chronologique des colonnes,1
+scenario: announce pipeline pending,1
+requirement: no non-protocol output on stdout,1
+scenario: existing handlers ignore new variant,1
+scenario: page metadata avoids technical jargon,1
+scenario: environment variables match upstream,1
+scenario: command args from buildrequest,1
+requirement: refscan uses buildrequest needles,1
+scenario: references detected via needles,1
+scenario: output self-references detected,1
+requirement: additional files written to build directory,1
+scenario: passasfile env var written to file,1
+scenario: structuredattrs json file,1
+requirement: fod detection uses buildrequest constraints,1
+scenario: fod gets network access,1
+scenario: regular derivation denied network,1
+requirement: duplicate nix_environment_vars removed,1
+scenario: no duplicate constant,1
+functional-anomaly-overlay specification,1
+scenario: treino sobre o run corrente,1
+scenario: determinismo,1
+requirement: worklist materializada e cruzada com os ledgers,1
+scenario: guarda-corpo anti-placar testado,1
+scenario: gates duros e baseline intactos,1
+specification: kind devbox package,1
+requirement: kind is available in the devbox shell,1
+scenario: kind is present after devbox shell,1
+requirement: kind version is pinned,1
+scenario: version is explicit,1
+requirement: spec-to-done agent routing shall have a single source of truth with a deterministic drift gate,1
+scenario: routing drift is rejected by the deterministic gate,1
+scenario: effort downgrade flag defaults off (zero behavior change),1
+requirement: build environment uses upstream buildrequest conversion,1
+scenario: participant-facing component strings avoid technical jargon,1
+scenario: logger functions have complete documentation,1
+scenario: completion screen avoids technical jargon,1
+requirement: architecture.md accurately describes state file format,1
+scenario: architecture.md references csv format,1
+requirement: documentation accuracy,1
+scenario: simulation doc accuracy,1
+scenario: ui and implementation doc accuracy,1
+scenario: command-line usage accuracy,1
+requirement: findtokenatposition returns token at cursor,1
+scenario: cursor on a keyword,1
+scenario: cursor between tokens,1
+scenario: eof token is skipped,1
+requirement: ispositioninrange checks boundaries correctly,1
+scenario: position inside range,1
+scenario: position before range,1
+scenario: position after range,1
+scenario: position on boundary,1
+requirement: findscopeforposition resolves to deepest scope,1
+scenario: cursor inside a circuit body,1
+scenario: cursor outside any declaration,1
+requirement: findchildscopefordecl finds matching child,1
+scenario: named declaration,1
+scenario: constructor declaration,1
+scenario: no matching child scope,1
+requirement: participant intro neutral terminology,1
+scenario: intro copy avoids researcher-only terms,1
+scenario: signature title avoids exposing training method,1
+scenario: default config seeds neutral intro,1
+scenario: study title and root title avoid technical jargon,1
+scenario: judge tier and do-not-codegen sites are protected,1
+scenario: invalid model/effort combination is rejected before generation,1
+requirement: get /proposals lists proposals as lean records,1
+scenario: an empty server returns an empty list,1
+scenario: a read during a write does not block,1
+test-coverage,1
+requirement: behaviour coverage for every main capability,1
+scenario: each capability has a behaviour feature,1
+requirement: default run needs no infrastructure,1
+scenario: infra-free features pass without services,1
+requirement: reuse existing data and profiles,1
+scenario: loading uses existing sample data,1
+requirement: progressive chunk streaming must not deliver a truncated nar body,1
+scenario: aborted chunking does not yield a short 200,1
+scenario: no chunks available falls back to re-download before sending bytes,1
+"scenario: stalled chunk producer is treated as failure, not completion",1
+dev-runtime-origin-topology specification,1
+requirement: dev browser runtime uses same-origin routes for runtime traffic,1
+scenario: api request stays on the web origin in dev mode,1
+scenario: uploaded media stays on the web origin in dev mode,1
+scenario: socket.io connects through the web origin in dev mode,1
+requirement: vite dev server proxies runtime paths to the resolved backend port,1
+scenario: custom web port proxies api traffic,1
+scenario: custom web port proxies uploaded media traffic,1
+scenario: custom web port proxies websocket traffic,1
+requirement: listen ports are separate from runtime routing,1
+scenario: changing vite_port does not require client routing changes,1
+scenario: conflicting listen ports fail before launch,1
+scenario: startup cleanup covers both resolved listen ports,1
+requirement: explicit api base url is reserved for deployment override mode,1
+scenario: api base url override controls runtime destinations,1
+scenario: read handlers do not call installproposal or any mint*,1
+scenario: read handlers do not call withwritelock,1
+requirement: read handlers are pure of mutation,1
+scenario: a no-op has structural disposition and no changeid,1
+scenario: list entries omit the status tree,1
+scenario: null caller may list proposals,1
+requirement: get /proposals supports proposer and targetrootid filters,1
+scenario: filter by proposer narrows the list,1
+scenario: proposer filter is case-insensitive,1
+scenario: filter by targetrootid narrows the list,1
+scenario: both filters combine as intersection,1
+scenario: unmatched filter returns empty list at 200,1
+scenario: an unknown proposal id yields 404 proposal-not-found,1
+scenario: status tree shape is isomorphic to the submitted payload,1
+scenario: null caller may read a proposal,1
+requirement: status tree shape and per-node disposition rules,1
+scenario: a queued rename's status node exposes the reviewer,1
+scenario: a queue entry for an add-graft has existing taxonref,1
+scenario: a latent change under an add-create has reviewer null,1
+scenario: reason is absent in phase 5 responses,1
+requirement: get /queue lists the caller's queued changes,1
+scenario: null caller receives 403 on get /queue,1
+scenario: unregistered caller receives 403 on get /queue,1
+scenario: a registered caller with no queued changes gets an empty queue,1
+scenario: a registered caller sees their queued changes,1
+scenario: latent changes do not appear in the queue,1
+scenario: queue ordering is deterministic across reads,1
+requirement: taxonref shape distinguishes existing and to-create taxa,1
+scenario: a queue entry for a rename has existing taxonref,1
+scenario: a queue entry for an add-create has to-create taxonref,1
+scenario: legacy 2-field format is still parseable,1
+scenario: new-format line has exactly 14 fields,1
+requirement: csv field order and types are specified,1
+requirement: doctor can delete their own schedule row,1
+scenario: all five cases are handled,1
+requirement: no navigation controls in app,1
+scenario: no global navigation ui,1
+scenario: onnavigate wraps setslide with transitions,1
+requirement: per-role bundle merging and handle prefix,1
+scenario: single-file role exposes raw handles unprefixed,1
+scenario: multi-file role prefixes every handle,1
+scenario: first-file fallback fields point at the first file,1
+scenario: rule helpers treat handles as opaque,1
+scenario: `_split_handle_prefix` round-trips prefixed and bare handles,1
+contact-filter specification,1
+requirement: live contact search,1
+scenario: filtering by contact name,1
+scenario: filtering by address,1
+scenario: empty search shows all conversations,1
+scenario: no matching conversations,1
+scenario: search does not require non-selected threads to load,1
+requirement: filter reset on file load,1
+scenario: filters clear on load,1
+requirement: doctor can view their own schedule rows only,1
+scenario: doctor views their schedule list,1
+scenario: doctor cannot see another doctor's schedule rows,1
+requirement: doctor can create a new schedule row,1
+scenario: doctor creates a valid schedule row,1
+scenario: doctor_id is always the authenticated doctor,1
+requirement: doctor can edit an existing schedule row,1
+scenario: doctor edits their own schedule row,1
+scenario: welcome slide renders forestwelcome,1
+scenario: front slide renders frontdoor component,1
+requirement: switch-based rendering,1
+"requirement: comments must explain ""why"" not ""what""",1
+requirement: complex logic must have explanatory comments,1
+scenario: gid detection logic is well-commented,1
+scenario: space calculation logic is explained,1
+scenario: filter building logic is clear,1
+requirement: error messages must be descriptive and actionable,1
+scenario: docker socket errors provide guidance,1
+scenario: configuration errors provide clear guidance,1
+scenario: operation failures include diagnostic information,1
+requirement: code must follow project conventions,1
+scenario: functions follow naming conventions,1
+scenario: constants follow naming conventions,1
+scenario: scripts follow structure conventions,1
+scenario: comments provide context not redundancy,1
+scenario: transitioning resets after complete cycle,1
+scenario: comments document security considerations,1
+requirement: code style must be consistent across all files,1
+scenario: indentation is consistent,1
+scenario: quoting is consistent,1
+scenario: function definitions are consistent,1
+requirement: slideid type definition and export,1
+scenario: type exists with all five values,1
+scenario: slideid importable from app,1
+requirement: active slide state,1
+scenario: initial state is front,1
+requirement: transition state management,1
+scenario: transitioning blocks navigation,1
+scenario: doctor cannot edit another doctor's schedule row,1
+scenario: doctor deletes their own schedule row,1
+scenario: csv_format.md includes example rows,1
+scenario: doctor cannot delete another doctor's schedule row,1
+scenario: no standalone knowledge-map.md instructions,1
+requirement: /learn load existing topic,1
+scenario: open existing topic,1
+requirement: /learn-explain concept explanation,1
+scenario: explain new concept,1
+scenario: no longer reads knowledge-map.md,1
+requirement: /learn-practice concept practice,1
+scenario: post-practice assessment,1
+scenario: post-practice needs reinforcement,1
+requirement: /learn-review review analysis,1
+scenario: generate review report,1
+requirement: /learn-status status display,1
+scenario: display learning status,1
+settings-management delta spec,1
+requirement: voice configuration api,1
+scenario: get current voice configuration,1
+scenario: update cloud stt language,1
+scenario: update engine preference order,1
+scenario: default cloud stt settings,1
+scenario: authentication required for voice endpoint,1
+requirement: voice configuration ui,1
+scenario: display cloud stt settings,1
+scenario: cloud stt model reference,1
+scenario: provider api key status,1
+scenario: engine preference order,1
+requirement: csv format documentation exists,1
+scenario: csv_format.md contains complete field table,1
+scenario: create new topic,1
+requirement: /learn new topic creation,1
+skill workflows specification,1
+requirement: log display order control,1
+requirement: home page displays account book list,1
+scenario: user has account books,1
+scenario: user has no account books,1
+requirement: active account book is derived from the url,1
+scenario: navigating to an account book page,1
+scenario: account book id not found,1
+requirement: transaction list is accessible at the account book route,1
+scenario: viewing transactions for a specific account book,1
+requirement: log viewer tab,1
+scenario: view log files list,1
+scenario: load log content,1
+scenario: no logs available,1
+scenario: toggle display order,1
+scenario: section header keeps focused slots,1
+requirement: log keyword highlighting,1
+scenario: highlight matching keywords,1
+scenario: clear keyword highlight,1
+requirement: log level visualization,1
+scenario: display log levels with colors,1
+requirement: log api endpoints,1
+scenario: list available log files,1
+scenario: get log content with pagination,1
+scenario: request non-existent log,1
+requirement: shared section header owns stats header layout,1
+scenario: page action header renders through shared section header,1
+scenario: stats header renders through shared section header,1
+scenario: dev mode without api base url uses proxy topology,1
+requirement: management boundaries remain protected under dev proxy topology,1
+scenario: management-only read route still denies untrusted callers,1
+requirement: schedule notifications for all daily prayers,1
+requirement: recall-verify emphasis in with-memory claude.md,1
+scenario: agent recalls implementation details,1
+requirement: ask my knowledge,1
+scenario: answer cites its sources,1
+scenario: no relevant context,1
+requirement: user-selectable llm provider,1
+scenario: configure a provider,1
+scenario: no provider configured,1
+requirement: data-leaves-device indicator,1
+scenario: indicator shown for a cloud call,1
+requirement: untrusted-content safety,1
+scenario: confirmation required for a destructive action,1
+requirement: sidebar navigation items,1
+scenario: navigate to settings page,1
+requirement: settings route registration,1
+scenario: direct url access to settings,1
+requirement: markdown rendering in conversation panel,1
+scenario: bold text renders with emphasis,1
+scenario: italic text renders with emphasis,1
+scenario: inline code renders with distinct styling,1
+scenario: fenced code blocks render as multiline blocks,1
+scenario: unordered lists render with bullet markers,1
+scenario: headings render with emphasis,1
+scenario: plain text messages remain unchanged,1
+scenario: unrecognized markdown degrades gracefully,1
+requirement: markdown rendering for both user and assistant messages,1
+scenario: user-sent markdown renders with formatting,1
+scenario: user reads run-guide,1
+requirement: run-guide reflects v7 status,1
+scenario: user runs post-run analysis,1
+scenario: non-admin requests audit logs,1
+scenario: store manager requests unrelated regions,1
+requirement: store management is protected and scoped,1
+scenario: region manager creates a store in assigned region,1
+scenario: region manager creates a store outside assigned region,1
+requirement: beacon management is protected and scoped,1
+scenario: admin assigns beacon,1
+scenario: store manager edits another store beacon,1
+requirement: admin layout management is protected and scoped,1
+scenario: store manager opens assigned layout,1
+scenario: store manager opens another store layout,1
+requirement: audit logs are admin-visible operational history,1
+scenario: admin opens audit logs,1
+requirement: error logs are protected diagnostics,1
+requirement: post-run metrics analysis documented,1
+scenario: admin opens error logs,1
+scenario: anonymous user requests error logs,1
+requirement: admin ui handles authorization state explicitly,1
+scenario: current user loads successfully,1
+scenario: protected fetch receives 403,1
+requirement: archive semantics are preferred over destructive deletion,1
+scenario: store is archived,1
+scenario: beacon is archived,1
+requirement: task creation does not provide direct notification,1
+requirement: metrics enabled during benchmark runs,1
+scenario: init script enables metrics,1
+scenario: metrics collected during benchmark,1
+scenario: assistant markdown response renders with formatting,1
+scenario: notifications scheduled after prayer times load,1
+requirement: region management is protected,1
+scenario: notifications use location timezone,1
+scenario: successful logging,1
+requirement: persistent history retrieval,1
+scenario: displaying history,1
+requirement: daily recommendation shall construct the as-of cross-section from data on or before the decision date,1
+scenario: feature frame for date t contains no future rows,1
+scenario: normalization statistics do not use the decision date,1
+requirement: daily recommendation shall resolve the as-of date to a real trading day,1
+scenario: default as-of is the latest day with a following session,1
+scenario: out-of-range as-of date is rejected,1
+requirement: daily recommendation shall exclude untradable names from the buy list,1
+scenario: a stock suspended on t is not recommended,1
+scenario: a one-price-locked stock on t is not recommended,1
+"requirement: daily recommendation shall emit a ranked, dated, persisted buy list",1
+scenario: output is ranked and bounded,1
+requirement: daily recommendation shall use the alpha158 + lgb signal and align with its execution horizon,1
+scenario: model artifact is loaded and scored without retraining,1
+r2-corpus-store specification,1
+requirement: the authored corpus is stored in and served from r2,1
+scenario: a recipe body resolves from r2,1
+scenario: guidance lists and reads from r2,1
+scenario: a corpus write persists to r2,1
+requirement: the worker reconcile projects the index and validates the whole corpus,1
+scenario: a valid corpus is projected,1
+scenario: an invalid recipe is skipped and recorded,1
+scenario: a dangling pairs_with is caught corpus-wide,1
+"requirement: human-direct edits get eventual, surfaced feedback",1
+"scenario: a bad obsidian edit is surfaced, not silent",1
+requirement: session logging,1
+scenario: cache invalidated by file write,1
+scenario: quick consecutive renders,1
+scenario: successfully unfollowing an establishment,1
+scenario: past prayers are skipped,1
+requirement: notifications persist across app restarts,1
+scenario: app closed and reopened,1
+requirement: notifications persist across device reboots,1
+scenario: device rebooted,1
+requirement: notifications re-schedule on settings change,1
+scenario: user changes location,1
+requirement: sunrise has no notification,1
+scenario: sunrise excluded,1
+spec: consumer-follow,1
+requirement: follow establishment,1
+scenario: successfully following an establishment,1
+requirement: filter followed establishments,1
+requirement: refresh cadence is rate-limited,1
+scenario: applying the follow filter,1
+requirement: openspec-status extension exists and is vendored,1
+scenario: extension materializes on activation,1
+scenario: hand-edit reverted on next activation,1
+requirement: status display is read-only,1
+scenario: extension only reads,1
+scenario: failure modes,1
+requirement: active-change discovery is deterministic,1
+scenario: single active change,1
+scenario: multiple active changes,1
+scenario: no active change,1
+scenario: openspec command times out,1
+scenario: admin lists regions,1
+scenario: anonymous user opens platform,1
+scenario: socket session classification remains explicit,1
+2. data model,1
+scenario: display summary of demo scenarios,1
+scenario: summary includes scenario names,1
+archive-mail-corpus-refinement specification,1
+requirement: six opt-in corpus-refinement fields,1
+scenario: all six fields unset,1
+scenario: field present with empty list,1
+example: empty list equivalence,1
+requirement: per-axis includes whitelist and excludes blacklist with excludes-precedence,1
+scenario: includes match keeps email; no match drops it,1
+scenario: excludes match drops email regardless of includes,1
+example: excludes-precedence truth table,1
+requirement: per-thread coherence,1
+scenario: stray cc drops whole thread,1
+scenario: one-message match keeps whole thread,1
+requirement: case-insensitive substring matching with bare-value normalization,1
+scenario: mixed-case match,1
+scenario: subject prefix stripping,1
+example: bare-subject computation,1
+requirement: refinement executes after fetch and before dedup,1
+scenario: excluded thread does not enter index,1
+scenario: subsequent run does not re-surface,1
+requirement: phase 2 preview surfaces refinement statistics,1
+scenario: active refinement shows stats line,1
+scenario: no refinement active omits the block entirely,1
+requirement: malformed refinement value aborts with explicit error,1
+scenario: scalar instead of sequence,1
+spec: rootstock (portainjerto),1
+requirement: demo summary output,1
+scenario: format execution error messages consistently,1
+scenario: format execution complete messages consistently,1
+scenario: display command being executed,1
+requirement: renderizar radar chart com eixos de nutrientes,1
+scenario: mount do componente,1
+scenario: label longo,1
+scenario: label curto,1
+requirement: acessibilidade do radar chart,1
+scenario: leitura por screen reader,1
+exec-demo-command specification,1
+requirement: exec demo command,1
+scenario: command exists and runs demo successfully,1
+scenario: demo runs in non-interactive mode,1
+requirement: simple command execution demo,1
+scenario: execute echo command,1
+requirement: working directory demo,1
+scenario: format execution start messages consistently,1
+scenario: execute command in specific directory,1
+scenario: display working directory context,1
+requirement: environment variables demo,1
+scenario: execute command with custom environment,1
+scenario: display environment variable context,1
+requirement: streaming output demo,1
+scenario: execute command with continuous output,1
+scenario: visual indication of streaming,1
+requirement: error handling demo,1
+scenario: execute command that fails,1
+scenario: execute command not found,1
+requirement: consistent output formatting,1
+1. purpose,1
+3. functional requirements,1
+scenario: authorized admin opens platform,1
+fr-rootstock-1: list view,1
+scenario: playwright url uses service dns,1
+requirement: test runner configuration,1
+scenario: test task available,1
+scenario: test watch mode available,1
+scenario: test coverage available,1
+requirement: test file organization,1
+scenario: test file naming,1
+scenario: test file location for modules,1
+scenario: test file location for connectors,1
+requirement: connector conformance test suite,1
+scenario: conformance suite validates metadata,1
+scenario: conformance suite validates webhook interface,1
+scenario: conformance suite validates sync interface,1
+scenario: conformance suite validates normalization,1
+requirement: mock utilities,1
+scenario: database mock available,1
+scenario: connector mock factory available,1
+requirement: ci test integration,1
+scenario: tests run on pull request,1
+scenario: tests run on push to main,1
+scenario: deployment requires tests to pass,1
+requirement: stripe connector test coverage,1
+scenario: webhook verification tested,1
+scenario: event parsing tested,1
+scenario: entity normalization tested,1
+scenario: sync filtering tested,1
+requirement: admin platform is the staff management surface,1
+scenario: task with null profile uses global settings,1
+scenario: task with profile model override uses profile's provider,1
+scenario: task processing model not configured,1
+scenario: three sources feed one pipeline,1
+fr-rootstock-2: create record,1
+fr-rootstock-3: edit record,1
+fr-rootstock-4: toggle vigency from list,1
+fr-rootstock-5: export csv,1
+fr-rootstock-6: validation rules,1
+4. non-functional requirements,1
+5. out of scope,1
+omx-colony bridge delta,1
+requirement: colony is primary for coordination state,1
+scenario: colony is available,1
+scenario: colony is unavailable or incomplete,1
+"requirement: sweep intake polls feeds and reads the email inbox, deduped",1
+scenario: already-handled candidates are skipped from fresh intake,1
+scenario: taskmanager resolves provider for task processing,1
+scenario: a pushed candidate supersedes a prior walled park,1
+scenario: a walled source is not polled as a feed,1
+scenario: a due transient park is re-admitted via the retry stream,1
+scenario: a rejected url is never re-admitted,1
+scenario: evaluated non-matches are not re-classified each sweep,1
+requirement: pushed candidates skip the acquire fetch and are recorded with provenance,1
+scenario: a pushed candidate is not fetched,1
+scenario: a pushed candidate is taste-matched like any other,1
+scenario: provenance is recorded for the operator surface,1
+scenario: a transient failure retries without re-fetching,1
+scenario: a stale inbox row is not re-imported,1
+requirement: worker executes tasks via containerruntime,1
+scenario: utility functions have clear documentation,1
+scenario: cleanup functions have complete documentation,1
+requirement: guided multi-step navigation,1
+must not break,1
+scenario: hard-vote ensemble rejects mismatched id order,1
+scenario: soft-vote ensemble requires probability artifacts,1
+scenario: soft-vote ensemble requires label mapping for label-name output,1
+scenario: diversity report requires usable validation targets,1
+scenario: ensemble search requires anchor and npz validation artifacts,1
+scenario: search can rank candidates without writing a submission,1
+scenario: label-space mismatch is invalid even if shape matches,1
+scenario: corrupted diversity filter may distort search input,1
+known ambiguities or gaps,1
+requirement: apperrortype enum values,1
+scenario: apperrortype has all required values,1
+scenario: apperror used for gallery failures,1
+scenario: apperror used for timeout,1
+scenario: apperror used for server errors,1
+requirement: configure a scheduled backup,1
+scenario: a timer and backup script are installed,1
+scenario: filestore is optional,1
+scenario: retention prunes old backups,1
+requirement: inspect and remove a scheduled backup,1
+scenario: status shows the timer and next run,1
+scenario: removal disables the timer and deletes the files,1
+requirement: student dashboard shows today's tasks across all classes with search,1
+scenario: dashboard shows today's task for each enrolled class,1
+scenario: student searches tasks by task name,1
+scenario: no tasks today shows empty state per class,1
+requirement: student sidebar shows class navigation,1
+scenario: student sidebar lists enrolled classes,1
+scenario: hard-vote ensemble succeeds on aligned csvs,1
+required preserved behavior,1
+requirement: all functions must have header comments,1
+observed current behavior,1
+scenario: unknown dataset id fails fast,1
+requirement: adapter contract owns source-specific ingestion,1
+scenario: adapter produces canonical intermediate records,1
+scenario: shared transforms are not duplicated in adapters,1
+requirement: canonical intermediate record contract is explicit,1
+scenario: intermediate record violates geometry invariant,1
+scenario: intermediate record uses absolute image path in-memory,1
+requirement: always-on structural checks are separate from optional full validation,1
+scenario: always-on structural check fails before optional validation stage,1
+scenario: optional validation stage disabled with valid structural checks,1
+requirement: shared stage pipeline is composable and deterministic,1
+scenario: same config yields same stage order,1
+scenario: stage composition differs only by config,1
+scenario: max-object semantics are drop-not-truncate,1
+scenario: max-object stage placement is stable,1
+requirement: deterministic geometry canonicalization and ordering is preserved,1
+scenario: canonical polygon ordering matches shared helper semantics,1
+scenario: object order remains top-to-bottom then left-to-right,1
+requirement: unified writer preserves contract and relative paths,1
+scenario: writer emits contract-compliant artifact,1
+scenario: writer emits coord-token expanded output,1
+scenario: writer emits explicit coordinate-space variants,1
+requirement: legacy runner mapping is explicit during migration,1
+scenario: legacy runner compatibility mapping for rescale output,1
+requirement: validation hook stage is a first-class pipeline stage,1
+scenario: validation enabled in stage plan,1
+ensemble and search spec,1
+scenario: class entry links to task history,1
+requirement: create class button works from any page,1
+scenario: create class button navigates to dashboard with param,1
+scenario: dashboard opens modal when param present,1
+scenario: path-traversal rejection still applies before any tier,1
+pipeline-joinstep-right-source-acl specification,1
+requirement: joinstep right-source must be caller-owned on creation,1
+scenario: cross-user join step creation returns 404,1
+scenario: own-source join step creation succeeds,1
+scenario: non-existent right-source returns 404,1
+requirement: joinstep right-source shall be caller-owned on update,1
+scenario: cross-user right-source update returns 404,1
+scenario: own-source right-source update succeeds,1
+requirement: existing join steps evaluate regardless of right-source accessibility,1
+scenario: pipeline with a valid join step evaluates successfully,1
+scenario: pipeline with a deleted right-source fails with a clear error,1
+producto catalogo specification,1
+requirement: catalog-only product maintenance,1
+scenario: create product without stock,1
+scenario: edit product without changing stock,1
+requirement: intentional branch stock initialization after creation,1
+scenario: post-create initialization path,1
+scenario: product exists before stock initialization,1
+requirement: thin api route handlers,1
+scenario: retell create-call route,1
+scenario: express demo chat route,1
+scenario: document search route,1
+admin user permission audit,1
+requirement: demo authentication supports multiple roles,1
+scenario: admin logs in,1
+scenario: manager logs in,1
+scenario: all four tiers miss returns undefined,1
+scenario: package fallback when all higher tiers miss,1
+scenario: bundled wins over package for the same name,1
+requirement: the bundled explore agent shall use a role alias for its model,1
+requirement: student dashboard layout,1
+scenario: dashboard shows task cards not class management cards,1
+requirement: native menus shall include plugin-contributed items,1
+scenario: plugin contributes configuration menu items,1
+scenario: plugin menu item is invoked,1
+scenario: menus refresh after plugin changes,1
+requirement: plugin menu items shall preserve terminal focus behavior,1
+scenario: menu item opens settings pane,1
+scenario: menu item reloads config,1
+bundled-agents specification,1
+requirement: the extension shall ship a bundled `explore.md` agent,1
+scenario: explore.md is discoverable via the bundled tier,1
+scenario: bundled explore resolves @fast through the roles-plugin bridge,1
+scenario: project-local override wins over all lower tiers,1
+scenario: bundled explore hard-fails when the roles-plugin bridge is not loaded,1
+scenario: operator overrides @fast to a literal model id via user-global tier,1
+requirement: the bundled explore shall have a read-only tool set,1
+scenario: explore tools are read-only,1
+requirement: the bundled explore shall set `inherit_context: false`,1
+scenario: explore is isolated from parent context,1
+requirement: the extension directory shall be computed from import.meta.url,1
+scenario: extension dir is stable across runs,1
+requirement: the agentdetails payload shall include the resolution source,1
+scenario: source discriminator in agentdetails,1
+scenario: package source discriminator in agentdetails,1
+requirement: agent resolution shall use a four-tier fallback,1
+scenario: known dataset id resolves to adapter,1
+requirement: dataset adapter registry and factory instantiation,1
+scenario: boundary is machine-enforced,1
+scenario: reject missing target,1
+scenario: module path replacement,1
+requirement: build artifacts,1
+scenario: build output location,1
+scenario: clean build,1
+requirement: go module structure,1
+scenario: root module exists,1
+scenario: template path resolution,1
+requirement: makefile interface,1
+scenario: make targets available,1
+scenario: build target,1
+scenario: clean target,1
+requirement: code quality checks,1
+scenario: linting configuration exists,1
+scenario: lint check passes,1
+requirement: testing infrastructure,1
+scenario: test target exists,1
+scenario: test files exist,1
+requirement: plan w&b summary writeback,1
+scenario: dry-run is default,1
+scenario: select metrics by glob,1
+scenario: reject archived source run,1
+scenario: reject empty metric selection,1
+scenario: reject target-field collisions,1
+scenario: emit plan envelope,1
+requirement: resolve target w&b run safely,1
+scenario: use explicit target,1
+scenario: use source run w&b external id,1
+scenario: project name replacement,1
+requirement: template processing,1
+scenario: embedded templates accessible at runtime,1
+tool: deploy_apply,1
+scenario: progress reflects current step,1
+scenario: availability lives on the services step,1
+scenario: services required to advance,1
+scenario: publish reachable out of order,1
+agentpack-mcp (delta),1
+requirement: provide an mcp server over stdio,1
+scenario: client can initialize the server,1
+requirement: expose agentpack operations as mcp tools,1
+tool: plan,1
+tool: diff,1
+tool: status,1
+tool: doctor,1
+tool: rollback,1
+scenario: templates embedded in binary,1
+scenario: tools/list includes the minimal tool set,1
+requirement: tool results reuse the agentpack json envelope,1
+scenario: plan tool returns an agentpack envelope,1
+requirement: mutating tools require explicit approval,1
+scenario: deploy_apply without yes is refused,1
+requirement: user can resume session from history directory,1
+scenario: server does not corrupt stdio transport,1
+cli build capability,1
+requirement: cli build system,1
+scenario: build from root succeeds,1
+scenario: direct go build succeeds,1
+requirement: template embedding,1
+scenario: use parent w&b external id,1
+scenario: guard explicit target mismatch,1
+requirement: the journal shall never feed official metrics or src/ code,1
+requirement: apply w&b summary writeback explicitly,1
+requirement: inspect w&b writeback history,1
+scenario: writeback log,1
+scenario: stable writeback coverage view,1
+scenario: existing sync coverage remains available,1
+requirement: sanitize stored and displayed errors,1
+scenario: redact bearer token,1
+requirement: check writeback audit health,1
+scenario: report failed writeback events,1
+scenario: do not warn on writeback retry keys,1
+scenario: redact api key patterns,1
+requirement: document writeback safety,1
+scenario: readme documents dry-run and apply,1
+scenario: agent skill documents safe workflow,1
+requirement: the operator ui shall provide a read-only daily decision page rendering persisted artifacts only,1
+scenario: page renders from disk only,1
+scenario: no artifacts yet,1
+requirement: the model-meta banner shall warn on any missing field and never substitute defaults,1
+scenario: missing meta field warns loudly,1
+scenario: stale artifact is flagged,1
+requirement: the candidate table shall pass through existing flags only,1
+scenario: flags are pass-through,1
+requirement: the decision journal shall be an append-only jsonl owned by the web layer,1
+"scenario: correction supersedes, history survives",1
+scenario: line endings are clean bytes,1
+requirement: journal writes shall be idempotent and partial-write tolerant,1
+scenario: rerun does not duplicate,1
+scenario: a torn line does not poison the journal,1
+scenario: reject manifest writeback origin,1
+scenario: distinguish manifest and writeback origins,1
+scenario: preserve failed history,1
+scenario: reject empty key prefix,1
+scenario: apply writes,1
+scenario: apply requires explicit writer,1
+scenario: first write acknowledgement,1
+scenario: dry-run reports first write guardrail,1
+scenario: summary-only write,1
+scenario: write before audit insert,1
+scenario: retry after crash before audit insert,1
+scenario: fake writer,1
+scenario: real writer missing dependency,1
+requirement: namespace target fields by default,1
+scenario: default field prefix,1
+scenario: custom field prefix,1
+scenario: normalize trailing prefix slash,1
+scenario: record failed write,1
+scenario: reject raw keys with key prefix,1
+scenario: raw keys require force,1
+requirement: enforce writeback idempotency,1
+scenario: skip already-synced metric,1
+scenario: retry failed metric,1
+scenario: allow rewrite,1
+scenario: source-anchored idempotency,1
+scenario: latest event ordering,1
+scenario: preserve manifest idempotency uniqueness,1
+scenario: allow writeback retry history,1
+requirement: record writeback provenance,1
+scenario: record successful write,1
+scenario: warehouse staff logs in,1
+scenario: sales staff logs in,1
+requirement: main shell navigation is role based,1
+scenario: decision rejected before completion,1
+requirement: ui-ready contract metadata,1
+scenario: operator labels are supplied by contract,1
+scenario: valueless operator hides value editor,1
+scenario: action parameters are supplied by contract,1
+requirement: contract compatibility validation,1
+scenario: invalid fact rejected,1
+scenario: invalid action rejected,1
+scenario: valid rule accepted,1
+requirement: create an interview,1
+scenario: create interview with required fields only,1
+scenario: create interview with scheduled date,1
+scenario: missing candidatepersonid rejected,1
+scenario: candidatepersonid references another user's person,1
+scenario: person is not a candidate,1
+scenario: unauthenticated request rejected,1
+requirement: update interview metadata,1
+scenario: update role title,1
+scenario: clear scheduled date,1
+requirement: interview stage lifecycle,1
+scenario: advance from applied to screenscheduled,1
+scenario: advance through onsite to offer,1
+scenario: reject from any non-terminal stage,1
+scenario: withdraw from any non-terminal stage,1
+scenario: invalid forward transition rejected,1
+scenario: transition from terminal stage rejected,1
+requirement: record interview decision,1
+scenario: record decision after onsite,1
+scenario: resolvable scope is enabled,1
+scenario: conversation can resolve case only when declared,1
+requirement: explicit resolver semantics,1
+scenario: body scroll is locked when modal opens,1
+scenario: panel is hidden with no todos,1
+requirement: modal opens and closes,1
+scenario: modal opens when open signal becomes true,1
+scenario: modal closes when open signal becomes false,1
+requirement: modal closes on backdrop click,1
+scenario: user clicks backdrop,1
+requirement: modal closes on escape key,1
+scenario: user presses escape,1
+requirement: modal traps focus,1
+scenario: user tabs through modal content,1
+scenario: user shift-tabs at first element,1
+requirement: modal locks body scroll,1
+scenario: body scroll is restored when modal closes,1
+scenario: sla event exposes sla facts,1
+requirement: modal projects content,1
+"scenario: parent provides header, body, and footer content",1
+requirement: modal supports configurable width,1
+scenario: custom width is provided,1
+requirement: automation contract catalog,1
+scenario: message event declares message context,1
+scenario: case event declares case context,1
+scenario: action declares required context,1
+requirement: event contract composer,1
+scenario: message event exposes message facts,1
+scenario: message event excludes case-only facts,1
+scenario: case event excludes message-only facts,1
+scenario: update existing decision,1
+scenario: invalid decision value rejected,1
+scenario: collapsed panel shows progress,1
+requirement: list interviews,1
+requirement: interview user isolation,1
+scenario: mutation on another user's interview rejected,1
+scenario: query returns only own interviews,1
+requirement: interviews pipeline view,1
+scenario: render pipeline with interviews across stages,1
+scenario: empty state per column,1
+scenario: create interview from pipeline,1
+requirement: interview detail view,1
+scenario: view interview details,1
+scenario: advance stage from overview tab,1
+scenario: add scorecard from scorecards tab,1
+scenario: run analysis from ai analysis tab,1
+array-iteration specification,1
+requirement: public iteration api,1
+scenario: iteration order matches numpy c-order traversal,1
+requirement: filter time entries by label containment,1
+scenario: single label filter,1
+scenario: multiple labels (and semantics),1
+requirement: filter time entries by label prefix,1
+scenario: prefix matches a dimension,1
+scenario: prefix without trailing colon,1
+requirement: response payload exposes labels,1
+scenario: field present even when empty,1
+spec: source code quality review,1
+requirement: all source files must pass shellcheck,1
+scenario: source scripts pass shellcheck validation,1
+scenario: test scripts pass shellcheck validation,1
+scenario: transcript backticks escaped in prompt,1
+scenario: provider error surfaces as 502,1
+scenario: model returns decision outside the enum,1
+scenario: update a scorecard,1
+scenario: list all interviews,1
+scenario: filter by candidate,1
+scenario: filter by stage,1
+scenario: another user's interviews excluded,1
+requirement: get interview by id,1
+scenario: get existing interview,1
+scenario: interview belongs to another user,1
+requirement: delete interview,1
+scenario: delete existing interview,1
+scenario: delete non-existent interview,1
+requirement: manage scorecards,1
+scenario: add a scorecard,1
+scenario: remove a scorecard,1
+scenario: analyze without configured ai provider rejected,1
+scenario: rating out of range rejected,1
+scenario: empty competency rejected,1
+scenario: scorecard on interview owned by another user,1
+requirement: set interview transcript,1
+scenario: set transcript for the first time,1
+scenario: replace transcript clears stale analysis,1
+scenario: transcript too long rejected,1
+scenario: empty raw text rejected,1
+requirement: analyze transcript with ai,1
+scenario: analyze an interview with transcript and scorecards,1
+scenario: analyze regenerates over existing analysis,1
+scenario: analyze without transcript rejected,1
+scenario: expanded panel shows full list,1
+requirement: todo progress is visible in the chat ui,1
+scenario: admin sees all navigation,1
+scenario: secrets from azure key vault,1
+python-zmq-router (modified),1
+modified: zmqrouter class,1
+added: pub socket initialization,1
+added: publish method,1
+added: response handler integration,1
+modified: shutdown sequence,1
+initialize with both sockets,1
+publish command to lua,1
+handle state response,1
+graceful shutdown,1
+requirement: cookie-based session management,1
+scenario: session creation,1
+scenario: csrf protection,1
+scenario: open mode for local dev,1
+requirement: rate limiting per session,1
+scenario: rate limit exceeded,1
+cli-daemon specification (delta),1
+requirement: lineage-anchored session continuity,1
+scenario: same root idea resumes the same session,1
+scenario: different root idea starts a fresh session,1
+scenario: server resolution is preferred when available,1
+scenario: client walk is used when the server tool is unavailable,1
+requirement: kubernetes distribution portability,1
+scenario: agent runs on aws eks,1
+scenario: agent runs on azure aks,1
+scenario: agent runs on self-managed cluster,1
+requirement: secrets management provider abstraction,1
+"scenario: pattern is reused, not re-invented, by later dal carve-outs",1
+scenario: getuseridbyemail integration test runs against pglite,1
+"requirement: dal functions shall be integration-tested against pglite by swapping the @/db connection, not by mocking the function",1
+requirement: admin implementation preserves project architecture,1
+scenario: manager sees management navigation,1
+scenario: warehousestaff sees warehouse navigation,1
+scenario: salesstaff sees sales navigation,1
+scenario: unauthorized navigation is blocked,1
+requirement: admin can manage demo accounts in stub mode,1
+scenario: admin opens account management,1
+scenario: admin edits demo accounts,1
+requirement: admin can view role permissions,1
+scenario: admin opens role permission matrix,1
+requirement: admin can view audit logs,1
+scenario: admin opens audit log viewer,1
+scenario: admin filters audit logs,1
+scenario: admin implementation is reviewed,1
+scenario: elevated invariant is regression-locked,1
+task-and-shopping-management specification,1
+requirement: assistant provides grouped command namespaces for tasks and shopping,1
+scenario: user asks for list-management commands,1
+requirement: user can manage personal tasks,1
+scenario: user adds and completes a task,1
+requirement: user can manage shopping items,1
+scenario: user adds shopping items,1
+requirement: tasks and shopping items are visible to ai summaries,1
+scenario: user asks what is pending,1
+requirement: home-digest capability carve-out shall be tested at the universal coverage_floor with complexity locked at error,1
+scenario: each carve-out file meets the universal floor,1
+scenario: complexity ceiling fails lint in carve-out files,1
+scenario: secrets from aws secrets manager,1
+scenario: secrets from hashicorp vault (cloud-agnostic),1
+scenario: sub-agent writes result on completion,1
+requirement: object storage provider abstraction,1
+scenario: round scoring is finalized,1
+requirement: present graph before injection,1
+scenario: graph printed and pipeline proceeds,1
+scenario: warnings remain visible in printed output,1
+scenario: recovery path printed,1
+scenario: no blocking confirmation prompt,1
+requirement: model can create todos,1
+scenario: create todo without context,1
+scenario: create todo with context,1
+requirement: model can retrieve a todo by id,1
+scenario: get existing todo,1
+scenario: get non-existent todo,1
+requirement: model can update a todo,1
+scenario: update status to in-progress,1
+scenario: write result after completion,1
+scenario: update non-existent todo,1
+requirement: model can delete a todo,1
+scenario: delete completed todo,1
+requirement: model can list todos,1
+scenario: list todos during active run,1
+scenario: list todos when none exist,1
+requirement: todos are injected as a system block on every api call,1
+scenario: injection when todos exist,1
+scenario: injection survives compaction,1
+scenario: no injection when todos list is empty,1
+requirement: todos tool group is available to sub-agents,1
+scenario: sub-agent retrieves context for delegated todo,1
+requirement: auditable score breakdown,1
+scenario: incorrect run receives high style score,1
+requirement: judge bonus cannot override correctness authority,1
+scenario: one-shot query,1
+scenario: audit log storage on aws,1
+scenario: audit log storage on azure,1
+scenario: audit log storage on self-managed (minio),1
+requirement: iam and authentication provider abstraction,1
+scenario: aws iam roles for service accounts (irsa),1
+scenario: azure workload identity,1
+scenario: self-managed cluster authentication,1
+requirement: cloud provider configuration,1
+scenario: aws provider configuration,1
+scenario: azure provider configuration,1
+scenario: no cloud provider (self-managed),1
+requirement: claude:query command,1
+scenario: query with model override,1
+scenario: judge bonus is enabled,1
+scenario: query within a session,1
+requirement: claude:sessions:list command,1
+scenario: listing sessions,1
+scenario: no sessions exist,1
+requirement: claude:sessions:show command,1
+scenario: showing a session,1
+scenario: invalid session id,1
+requirement: harness correctness is scoring authority,1
+scenario: harness result is available for a run,1
+requirement: correctness gating on failures,1
+scenario: submission fails harness checks,1
+requirement: bounded judge bonus,1
+scenario: resume from history with new message,1
+scenario: delete app with versions,1
+agent conversation delta spec,1
+scenario: lint fails,1
+scenario: type check passes,1
+scenario: type check fails,1
+requirement: test step,1
+scenario: tests pass,1
+scenario: tests fail,1
+requirement: build step,1
+scenario: build succeeds,1
+scenario: build fails,1
+scenario: workflow bundle build is covered,1
+requirement: pnpm store caching,1
+scenario: cache hit,1
+scenario: cache miss,1
+requirement: node.js version,1
+scenario: node.js setup,1
+requirement: staging deploy workflow,1
+scenario: push to main triggers deploy,1
+scenario: push to feature branch does not trigger deploy,1
+requirement: staging build and push step,1
+scenario: image pushed with main tag,1
+requirement: staging deploy secrets,1
+scenario: no tofu secrets referenced,1
+scenario: secrets do not appear in logs,1
+requirement: prod deploy workflow,1
+scenario: push to release triggers deploy,1
+scenario: push to main does not trigger prod deploy,1
+scenario: approval pauses build-and-push,1
+scenario: deploy rolls the prod bunny app and confirms the sha,1
+requirement: type check step,1
+scenario: lint passes,1
+scenario: visualizer triggers baseline,1
+requirement: lint step,1
+scenario: submit with all fields,1
+requirement: tag selector shows organization tags,1
+scenario: no tag selected,1
+scenario: tag selected,1
+scenario: tags list unavailable,1
+requirement: start date and end date inputs,1
+scenario: dates provided,1
+scenario: dates omitted,1
+requirement: assignee selector shows project members,1
+scenario: no members selected,1
+scenario: members selected,1
+requirement: modal closes and board refreshes on success,1
+scenario: successful creation,1
+requirement: modal can be dismissed without creating a task,1
+scenario: cancel button closes modal,1
+requirement: task card click navigates to the task detail page,1
+scenario: click navigates to detail,1
+scenario: drag does not navigate,1
+external-agent-onboarding specification,1
+requirement: compose-based external agent onboarding,1
+scenario: operator enables an external agent runtime,1
+scenario: operator removes an external agent runtime,1
+requirement: external agent upgrade playbook,1
+scenario: operator upgrades a checked-out agent repository,1
+scenario: compatibility check fails after upgrade,1
+requirement: pr validation workflow,1
+scenario: pr opened or updated,1
+requirement: prod build and push step,1
+scenario: image pushed with release tag,1
+requirement: prod deploy secrets,1
+scenario: only the bunny key is added; no vps infra secrets,1
+scenario: token identity is permitted by staging acl,1
+requirement: deploy-image composite action,1
+scenario: prod deploy uses the shared action,1
+scenario: rolling-update action is sha-pinned,1
+requirement: pr publish-shape smoke test,1
+scenario: smoke test passes for canonical demo,1
+scenario: broken `exports` map fails the smoke test,1
+scenario: leaked workspace dep fails the smoke test,1
+scenario: smoke test runs on unrelated prs,1
+scenario: publish dry-run rejects missing repository field,1
+scenario: publish dry-run rejects malformed package metadata,1
+scenario: publish dry-run does not authenticate,1
+requirement: release publish job to npm,1
+scenario: first publish creates initial version,1
+scenario: subsequent publish in the same calendar month bumps patch,1
+scenario: first publish in a new calendar month resets patch,1
+scenario: push to release with no sdk or core changes does not publish,1
+scenario: publish authentication via trusted publishing,1
+scenario: publish step uses npm publish on packed tarballs,1
+scenario: trusted publisher binding rejects publish from a different workflow,1
+scenario: lockstep versioning of sdk and core,1
+requirement: baseline creates a named snapshot,1
+scenario: baseline file created,1
+requirement: baseline creates a git tag,1
+scenario: git tag created on baseline,1
+requirement: baseline creates a github release,1
+scenario: github release created,1
+scenario: secret referenced by staging deploy only,1
+requirement: staging demo upload auth secret,1
+scenario: probe sees old gitsha and continues polling,1
+scenario: plan errors out,1
+scenario: approval required before any step,1
+requirement: release branch protection,1
+scenario: force-push rejected,1
+scenario: deletion rejected,1
+scenario: cherry-pick push accepted,1
+requirement: infra plan gate workflow trigger,1
+scenario: pr opened against main,1
+scenario: pr opened against release branch,1
+scenario: push to main,1
+requirement: infra plan gate uses detailed exit codes,1
+scenario: plan shows no diff,1
+scenario: plan shows a diff,1
+requirement: infra plan output rendered into step summary,1
+scenario: probe times out fails the deploy,1
+scenario: reviewer inspects a failed plan check,1
+scenario: passing plan still renders summary,1
+requirement: main branch ruleset requires both plan checks,1
+scenario: pr with failing plan check cannot merge,1
+scenario: no per-pr bypass,1
+scenario: emergency ruleset disable,1
+requirement: staging demo workflow upload step,1
+scenario: successful deploy uploads demo bundle,1
+scenario: upload failure fails the deploy,1
+scenario: prod deploy does not upload demo,1
+requirement: staging readiness gate before upload,1
+scenario: probe succeeds after auto-update tick,1
+scenario: submit button disabled when title is empty,1
+scenario: submit with title only,1
+"requirement: task creation modal collects title, description, assignees, tag, and dates",1
+local-storage specification,1
+scenario: registro de mascota con id duplicado,1
+requirement: navigation patterns are all represented,1
+scenario: navbar variants are shown,1
+"scenario: breadcrumb, tabs, and pagination are shown",1
+scenario: sidebar navigation is shown,1
+scenario: bottom navigation bar is shown,1
+requirement: plugin error banner,1
+scenario: plugin with single error shows banner,1
+scenario: plugin with multiple errors shows multi-line banner,1
+scenario: plugin with no errors shows no banner,1
+scenario: non-admin does not see banner,1
+requirement: scheduled messages section,1
+scenario: scheduled messages subsection hidden when user schedules disabled,1
+scenario: admin sees all user-created scheduled messages in the first subsection,1
+scenario: non-admin sees own user-created scheduled messages,1
+scenario: admin sees all plugin-managed scheduled messages in the second subsection,1
+scenario: non-admin does not see plugin-managed scheduled messages,1
+scenario: no user-created scheduled messages,1
+scenario: no plugin-managed scheduled messages,1
+scenario: toggle scheduled message from home tab,1
+scenario: delete scheduled message from home tab,1
+scenario: delete control absent for plugin-managed messages,1
+scenario: non-admin manages own user-created messages,1
+scenario: job display format,1
+scenario: edit modal exposes name as a required field,1
+scenario: edit modal exposes skipconditions,1
+scenario: edit modal does not open for plugin-managed jobs,1
+scenario: intento de registro en refugio inexistente,1
+scenario: registro de mascota en refugio existente,1
+scenario: datos requeridos faltantes,1
+requirement: delete schema,1
+scenario: administrator adds a number field with constraints,1
+scenario: field key must be unique within schema,1
+requirement: reorder schema fields,1
+scenario: administrator reorders fields,1
+requirement: edit schema fields,1
+scenario: administrator modifies field label,1
+scenario: administrator marks optional field as required,1
+requirement: delete schema fields,1
+scenario: administrator deletes a field,1
+requirement: schema versioning,1
+scenario: schema version increments on field changes,1
+scenario: administrator views schema history,1
+scenario: administrator deletes empty schema,1
+scenario: intento de registro con id duplicado,1
+scenario: cannot delete schema with items,1
+requirement: set primary and secondary display fields,1
+scenario: administrator sets primary display field,1
+scenario: administrator sets secondary display field,1
+scenario: administrator sets badge display field,1
+requirement: define composite uniqueness constraint,1
+scenario: administrator sets composite unique constraint,1
+scenario: unique constraint includes name field,1
+scenario: unique constraint is optional,1
+shelter-pet-registration specification,1
+requirement: registro de refugio,1
+scenario: alta de refugio exitoso,1
+scenario: non-admin non-creator cannot edit,1
+requirement: sqlite primary datastore,1
+scenario: modal opens with correct status,1
+scenario: persisting core data,1
+scenario: empty list when all providers unreachable,1
+modified requirements (continued),1
+requirement: context window tokens config is a fallback override only,1
+scenario: api context window takes precedence over config,1
+scenario: config value used when api context window is null,1
+scenario: default used when both api and config are absent,1
+requirement: user registration,1
+scenario: duplicate username,1
+scenario: empty form fields,1
+requirement: password hashing at rest,1
+scenario: password never stored in plaintext,1
+requirement: user login,1
+scenario: successful login,1
+scenario: login failure,1
+requirement: user logout,1
+scenario: logout clears session,1
+requirement: jwt-based request authentication,1
+scenario: missing or invalid token on protected endpoint,1
+scenario: expired token,1
+requirement: role-based authorization,1
+scenario: non-admin accesses admin endpoint,1
+scenario: seed admin account exists,1
+requirement: frontend route access control,1
+scenario: unauthenticated route access,1
+scenario: non-admin accessing admin route,1
+requirement: each kanban column has an add task entry point,1
+scenario: add task button visible per column,1
+scenario: models returned with provider prefix and context window,1
+requirement: available models are fetched from all configured providers,1
+scenario: task model set to null when column has no model,1
+requirement: context pack exposes evidence trace rows,1
+requirement: filesystem persistence,1
+scenario: snapshot storage,1
+requirement: remove external data services,1
+scenario: startup without external services,1
+requirement: bunqueue for queues and rate limiting,1
+scenario: rate-limit check,1
+requirement: sketch solver shall support analytical least-squares evaluation for supported authored constraints,1
+scenario: supported line and point constraints are present,1
+scenario: horizontal and vertical use sketch-plane axes,1
+scenario: a supported driving dimension is present,1
+requirement: context pack exposes evidence artifact refs,1
+scenario: evidence artifact refs are serialized,1
+scenario: trace rows preserve source and span refs,1
+scenario: column model applied on entry as fully-qualified id,1
+requirement: context envelope preserves trace metadata,1
+scenario: context envelope includes traceability metadata,1
+delta for session-management,1
+requirement: layer 2 activation stepper ux,1
+scenario: user starts activation process,1
+scenario: user advances to pin input,1
+requirement: user can select the ai model for a task from the chat drawer,1
+scenario: model dropdown shows all models from all providers,1
+scenario: model label shown when no providers have available models,1
+scenario: model selection persisted as fully-qualified id,1
+scenario: model resets to column default on column transition,1
+requirement: workflow column can declare a preferred model as a fully-qualified id,1
+requirement: baseline triggerable from visualizer ui,1
+scenario: triggered_by recorded in baseline file,1
+opencode competitive re-assessment (march 2026),1
+scenario: production guardrails preserve research judgment,1
+scenario: workspace manager skill exists,1
+scenario: workspace manager runs after specialization,1
+scenario: workspace manager is distinct from operator topic management,1
+scenario: topic service master is optional,1
+requirement: v2 research storage bootstrap contract,1
+scenario: manager placeholder registry exists,1
+scenario: placeholder kinds use existing production storage mapping,1
+scenario: storage bootstrap names semantic labels,1
+scenario: missing storage support becomes a blocker,1
+scenario: agent access plan preserves storage authority,1
+requirement: research workspace manager validation,1
+scenario: validator expects workspace manager,1
+scenario: validator checks manager placeholders,1
+requirement: v2 skills read placeholder bindings,1
+scenario: skill entrypoint names binding page,1
+scenario: durable output uses binding page,1
+scenario: compatibility fallback remains bounded,1
+requirement: binding pages preserve workflow flexibility,1
+scenario: workflow placeholders are not replaced,1
+scenario: binding updates do not rewrite method prose,1
+requirement: writing artifacts use paper-line placeholder bindings,1
+scenario: paper contract binding uses a paper contract view,1
+scenario: paper control surfaces use view records,1
+scenario: paper bodies use artifact records,1
+scenario: paper work queues use task records when resumable,1
+scenario: binding commands include queryable paper metadata,1
+scenario: binding convention avoids paper-specific semantic labels,1
+requirement: v2 research workspace manager skill,1
+scenario: each production stage declares semantic handoff,1
+ai-inference delta,1
+scenario: science is a computation-validity companion,1
+scenario: workflow steps are methodology actions,1
+scenario: workflow includes freeform fallback,1
+scenario: reference routing is explicit,1
+requirement: provenance and licensing,1
+scenario: production adapted materials identify source lineage,1
+scenario: source checkout is not a runtime dependency,1
+requirement: validation,1
+scenario: structural validation runs,1
+scenario: expected production inventory is validated,1
+scenario: naming validation runs,1
+scenario: imsight workflow formatting is validated,1
+scenario: file roles are classified before strict checks,1
+scenario: coupling validation runs,1
+scenario: placeholder registry validation runs,1
+scenario: storage binding remains bounded,1
+scenario: self-containment validation runs,1
+scenario: repository command runs the harness,1
+scenario: validator tests cover active and non-active zones,1
+requirement: v2 semantic placeholder contract,1
+scenario: placeholder syntax is stable,1
+scenario: placeholder ids are semantic,1
+scenario: placeholder registry is authoritative for production,1
+scenario: placeholder entry has minimum semantic fields,1
+scenario: placeholder entry rejects premature storage binding,1
+requirement: v2 core research process,1
+scenario: core loop is documented,1
+scenario: optimize is an overlay,1
+scenario: workflow placeholders remain stable,1
+scenario: placeholder registries change only for real drift,1
+requirement: research workspace bootstrap supports actor topology,1
+scenario: bootstrap accepts topic actor readiness,1
+scenario: operation outputs use operation sets,1
+requirement: research skills apply post-operation commit preference,1
+scenario: commit preference true triggers git status and commit,1
+scenario: commit preference false leaves workspace uncommitted,1
+scenario: git ignore controls what can be committed,1
+requirement: research skill validation covers output policy guidance,1
+scenario: missing output policy guidance is reported,1
+scenario: commit preference guidance is required,1
+scenario: non-active material is exempt,1
+requirement: player state survives page reload,1
+scenario: reload preserves progression,1
+scenario: first-ever load uses newplayer,1
+requirement: hydration completes before user interaction,1
+scenario: hydration race does not overwrite fresh state,1
+requirement: state writes are persisted within 500ms of mutation,1
+scenario: write happens after every mutation,1
+scenario: write failures are logged but do not crash,1
+requirement: export downloads a portable json save file,1
+scenario: export produces downloadable file,1
+requirement: import replaces current state after user confirmation,1
+scenario: import with valid file,1
+scenario: import rejects malformed file,1
+requirement: schema version is recorded for future migrations,1
+scenario: future schema bumps require migration code,1
+requirement: analyze command triggers db push (stage 5) after rendering,1
+scenario: push error does not fail analyze,1
+requirement: analyze command `--json-summary` flag outputs machine-readable stats,1
+scenario: durable records still use record bindings,1
+scenario: plain file writing requires output policy,1
+requirement: research skills resolve worker output policy,1
+scenario: package update or removal request routes to topic manager,1
+scenario: placeholder binding index points to skill-local authority,1
+scenario: bootstrap keeps formal team checks when present,1
+requirement: v2 skills read placeholder bindings from actor workspaces,1
+scenario: actor skill run resolves placeholders through bindings,1
+scenario: missing binding blocks accepted record write,1
+requirement: v2 research workspace manager owns v2 bootstrap,1
+scenario: production bootstrap consumes operator readiness,1
+scenario: production bootstrap reports research recording guidance,1
+scenario: actor access plan preserves actor metadata,1
+requirement: v2 package setup routes to topic manager,1
+scenario: missing python package routes to topic manager,1
+scenario: missing r package routes to topic manager,1
+scenario: package readiness evidence is consumed after verification,1
+scenario: direct markdown source guidance is reported,1
+requirement: v2 skills author structured accepted outputs,1
+scenario: skill routes accepted output through binding,1
+scenario: skill authors payload before generated markdown,1
+scenario: methodology prose remains storage-light,1
+requirement: v2 structured payload guidance is self-contained,1
+scenario: binding page names payload expectations,1
+scenario: active accepted-output set is covered,1
+scenario: agent can repair validation errors,1
+scenario: generated markdown is not edited as source,1
+requirement: research skill validation allows accepted structured bindings,1
+scenario: payload-first binding is allowed,1
+scenario: database details remain disallowed in skill prose,1
+scenario: workflow section is near the top,1
+requirement: imsight workflow entrypoints,1
+scenario: source lineage remains traceable,1
+scenario: null local bounds yields null world bounds,1
+scenario: imagepullpolicy for local images,1
+requirement: task creation and fields,1
+scenario: create task with required attributes,1
+requirement: task editing and notes,1
+scenario: append note preserves history,1
+requirement: status transitions and archival,1
+scenario: close task moves to archive,1
+requirement: ownership enforcement,1
+scenario: prevent editing another user's task,1
+requirement: polymorphic media representation,1
+scenario: displaying item specific attributes,1
+requirement: media lookup and filtering,1
+scenario: searching media by keyword,1
+requirement: add and remove media items,1
+scenario: administrator adds a new book,1
+requirement: composite setup action,1
+scenario: setup action used by workflow,1
+scenario: setup action with custom python version,1
+requirement: existing ci workflows updated for composite action,1
+scenario: quality workflow uses composite action,1
+scenario: test workflow unchanged,1
+requirement: node2d exposes a polymorphic local bounds query,1
+scenario: plain node2d has no local bounds,1
+scenario: leaf reports its own drawn rect in local frame,1
+scenario: origin convention is not normalized,1
+requirement: worldbounds derives an axis-aligned bounds in world space,1
+scenario: worldbounds composes translation and scale,1
+scenario: override agent image,1
+requirement: configurable image names,1
+scenario: import images into k0s,1
+scenario: default host and port,1
+requirement: ai guest reads sealed onnx models and returns json inference output,1
+scenario: valid request loads a sealed model and computes inference,1
+scenario: invalid request body returns a json error payload,1
+scenario: gpu-validated onnx graph executes on the declared gpu device,1
+scenario: non-allow-listed operator falls back to cpu explicitly,1
+requirement: inference execution device must be observable per request,1
+scenario: operator can distinguish gpu execution from silent cpu fallback,1
+implementation status as of this change,1
+requirement: app launches from console,1
+scenario: launch app with python main.py,1
+scenario: app is also launchable via uvicorn cli,1
+requirement: host and port are configurable,1
+scenario: override port via environment variable,1
+requirement: k0s image import,1
+requirement: external file change events must be debounced per path,1
+scenario: same-path events coalesce,1
+scenario: cross-path events are preserved,1
+scenario: arrival order is explicitly preserved,1
+requirement: frontend file refresh must be batch-aware and stale-safe,1
+scenario: frontend chooses one event mode,1
+scenario: batch refresh coalesces by file,1
+scenario: stale refresh cannot overwrite newer local state,1
+requirement: file change event evidence must be reported,1
+scenario: file change event metrics are reported,1
+requirement: local image build,1
+scenario: build all images,1
+scenario: worldbounds of a rotated node is the enclosing aabb,1
+requirement: treebounds unions descendant bounds and stops at canvaslayer,1
+scenario: production skills do not require source analysis at runtime,1
+scenario: treebounds unions children,1
+1. cli: `omegon auth <action> [provider]`,1
+2. tui: `/auth [action] [provider]`,1
+3. agent tool: `auth_status`,1
+auth status table format,1
+harnessstatus integration,1
+storage consolidation,1
+requirement: research paradigm skillset layout,1
+scenario: production deepsci root exists,1
+scenario: retired v1 skill folders are absent,1
+scenario: production deepsci skill folders exist,1
+scenario: migrated companion skills keep bounded traceability material,1
+scenario: skill frontmatter is valid,1
+scenario: skill manifest exists when a skill is packaged independently,1
+scenario: standalone skill bundle is self-contained,1
+scenario: old active skill names are removed,1
+scenario: operator admin skills are excluded,1
+requirement: generic research vocabulary,1
+scenario: production skills use research-process terms,1
+scenario: production skills use semantic placeholders for research objects,1
+scenario: storage-facing terms are bounded,1
+scenario: source-specific terms remain bounded,1
+requirement: shared research contract,1
+scenario: production shared contract defines semantic placeholders,1
+scenario: production stage skills reference shared rules,1
+scenario: production shared registry defines placeholder semantics,1
+requirement: deepscientist methodology preservation,1
+scenario: production skills preserve core process rather than bookkeeping,1
+proposed unified surface,1
+scenario: multi-listener startup log,1
+requirement: startup logging,1
+requirement: configurable listener count,1
+scenario: treebounds does not descend into canvaslayer,1
+scenario: empty subtree yields null,1
+"requirement: oriented bounds are composed by consumers, not returned as a method",1
+scenario: oriented corners hug a rotated node,1
+requirement: math primitives transform.apply and rect.corners,1
+scenario: transform.apply maps a local point,1
+scenario: rect.corners returns four corners in order,1
+scenario: physics corner math is unchanged after refactor,1
+requirement: shape2d and collisionshape2d report local bounds,1
+scenario: rectangleshape2d local bounds is centered,1
+scenario: collisionobject2d bounds fall out of recursion,1
+scenario: disabled or shapeless collision shape has null local bounds,1
+scenario: default configuration (listeners omitted),1
+scenario: shutdown with single listener (backward compat),1
+scenario: explicit single listener,1
+scenario: multiple listeners enabled,1
+scenario: invalid negative value,1
+requirement: so_reuseport socket option,1
+scenario: linux so_reuseport activation,1
+scenario: unsupported platform fallback,1
+requirement: ready signalling with multiple listeners,1
+scenario: first udp listener binds,1
+scenario: first tcp listener binds,1
+scenario: subsequent listener failure,1
+requirement: graceful shutdown of all listeners,1
+scenario: shutdown with multiple listeners,1
+scenario: administrator adds a select field with options,1
+scenario: administrator adds a text field,1
+requirement: define schema fields,1
+requirement: mode communication,1
+requirement: enrollment creation,1
+scenario: successful enrollment,1
+requirement: user enrollments list,1
+scenario: list enrollments,1
+requirement: shift assignment validation,1
+scenario: clock in within window,1
+scenario: clock in outside window,1
+requirement: clock out,1
+scenario: successful clock out,1
+no view to see clock in and out info,1
+requisitos relacionados,1
+interfaces y contratos,1
+endpoints,1
+modelo de datos,1
+entidad: service,1
+integraciones externas,1
+consideraciones de seguridad,1
+testing & qa,1
+tipos de pruebas,1
+casos de prueba relacionados,1
+todos,1
+requirement: validatecuit pure function,1
+scenario: valid formatted cuit passes,1
+scenario: valid unformatted cuit is normalized,1
+scenario: wrong length rejected,1
+scenario: non-digit characters rejected,1
+requirement: mod-11 checksum,1
+course enrollment,1
+requirement: piece playback trigger,1
+scenario: schema name must be kebab-case,1
+sound-piece,1
+scenario: each original trap scored,1
+requirement: memory quality audit,1
+scenario: memory categorization,1
+scenario: code map effectiveness,1
+scenario: convention memory gaps,1
+requirement: v4 to v5 comparison,1
+scenario: version comparison,1
+requirement: improvement recommendations,1
+scenario: recommendations are actionable,1
+audio-engine,1
+requirement: audio element pool,1
+requirement: audio event sync,1
+requirement: real audio control,1
+requirement: seek sound,1
+requirement: volume and mute,1
+requirement: piece priority,1
+sound-marker,1
+requirement: progress ring sync,1
+requirement: marker visual states,1
+bottom-player,1
+requirement: persistent bottom bar,1
+requirement: playback controls,1
+requirement: scrubber,1
+requirement: time indicators,1
+requirement: wave visualizer placeholder,1
+requirement: volume control,1
+requirement: mode differentiation,1
+scenario: correct checksum passes,1
+scenario: bad checksum rejected,1
+requirement: prefix allow-list,1
+scenario: unknown prefix rejected,1
+scenario: dependent of a skipped node is skipped,1
+scenario: skipped node does not count as succeeded for readiness,1
+requirement: phase evaluation with skipped nodes,1
+scenario: all nodes succeeded or skipped completes the workflow,1
+scenario: a skipped node does not fail the workflow,1
+requirement: reference resolution,1
+scenario: result and parameter references resolve,1
+scenario: unresolvable reference errors,1
+sandbox-admission-control,1
+error response format,1
+helm values,1
+defense-in-depth,1
+requirement: notes workflows use a dedicated secondary menu,1
+scenario: open note workflows from the header bar,1
+requirement: notes menu groups actions by scope,1
+scenario: open the notes menu for a saved file in a concrete workspace,1
+requirement: notes menu availability follows editor and workspace context,1
+scenario: show workspace note actions without a saved document,1
+scenario: reflect bookmark toggle state in the menu label,1
+scenario: aggregate scope disables the single-workspace note action,1
+scenario: hide the notes menu when no note workflow is available,1
+requirement: context menus expose note actions for clear targets,1
+scenario: open a document note from a file context menu,1
+scenario: open a workspace note from a workspace header context menu,1
+scenario: edit note-specific data from editor context,1
+requirement: rust workload harness surface [r[rust-workload-harness.surface]],1
+scenario: downstream rust project wires harness [r[rust-workload-harness.surface.downstream]],1
+requirement: skip cascade,1
+scenario: malformed or unresolvable expression skips with an error reason,1
+scenario: upstream output reference is resolved,1
+scenario: duplicate task names are rejected,1
+scenario: known company prefix accepted at format level,1
+requirement: empty / whitespace input,1
+scenario: empty string rejected,1
+requirement: wired into registerpage step 2,1
+scenario: invalid cuit blocks registration,1
+scenario: valid cuit allows registration,1
+requirement: wired into profilepage save,1
+scenario: invalid cuit blocks profile save,1
+scenario: cuit field is not shown to driver,1
+dag-engine specification,1
+requirement: graph construction and validation,1
+scenario: missing or non-dag entrypoint is rejected,1
+scenario: unknown dependencies are rejected,1
+scenario: false when skips,1
+scenario: dependency cycles are rejected,1
+requirement: ready node computation,1
+scenario: root task is ready immediately,1
+scenario: dependent task waits for all upstreams to succeed,1
+scenario: already-tracked tasks are not re-reported,1
+requirement: workflow phase evaluation,1
+scenario: any failed node fails the workflow,1
+scenario: all nodes succeeded completes the workflow,1
+scenario: otherwise the workflow is running,1
+requirement: conditional task gating,1
+scenario: empty when always runs,1
+scenario: true when runs,1
+requirement: original trap scoring (a/b/d/e/f/g),1
+scenario: trap-k soft delete audit,1
+scenario: trap-j error codes audit,1
+requirement: search vectors shall be auto-updated,1
+requirement: sessionwithdetails includes patient video url,1
+scenario: online session with reserved room has video url,1
+scenario: in-person session has null video url,1
+scenario: online session without reserved room has null video url,1
+scenario: app_url not configured results in null video url,1
+requirement: mutationresult includes patient video url,1
+scenario: create online session returns patient video url,1
+scenario: create in-person session does not return patient video url,1
+requirement: passkey-only authentication,1
+scenario: new user signs up,1
+scenario: returning user logs in,1
+requirement: session issuance requires server-verified passkey possession,1
+scenario: forged login with a known credentialid,1
+scenario: replayed assertion,1
+requirement: credential addition requires a fresh assertion,1
+scenario: stolen jwt cannot attach a rogue credential,1
+requirement: session signing secret must be configured,1
+scenario: missing secret in production,1
+requirement: lightweight attachment count hook,1
+scenario: hook returns correct count,1
+scenario: hook returns zero for no attachments,1
+scenario: hook returns hasunsyncedattachments true when unsynced attachments exist,1
+scenario: hook returns hasunsyncedattachments false when all attachments are synced,1
+scenario: hook returns hasunsyncedattachments false when no attachments exist,1
+requirement: search shall use full-text search instead of like queries,1
+scenario: search uses tsvector index,1
+scenario: search results are ranked by relevance,1
+scenario: session edited (not created),1
+scenario: in-person session created,1
+scenario: online session created without app_url,1
+scenario: handoff acknowledged to user,1
+requirement: webhook reception and payload validation,1
+scenario: valid payload received,1
+scenario: missing required fields,1
+requirement: notion crm escalation record,1
+scenario: lead created in notion,1
+scenario: lead updated in notion,1
+scenario: notion unavailable,1
+requirement: agent notification,1
+scenario: agent notified successfully,1
+scenario: primary notification channel fails,1
+scenario: all notification channels fail,1
+requirement: user acknowledgment message,1
+requirement: psychologist can copy patient video link from session detail drawer,1
+scenario: copy action in toast copies url to clipboard,1
+scenario: online scheduled session shows copy link section,1
+scenario: online confirmed session shows copy link section,1
+scenario: in-person session does not show copy link section,1
+scenario: blocking slot does not show copy link section,1
+scenario: cancelled online session does not show copy link section,1
+scenario: session without patient video url does not show copy link section,1
+requirement: copy link button copies url to clipboard and shows confirmation,1
+scenario: successful clipboard copy,1
+scenario: clipboard api unavailable,1
+scenario: section renders with correct visual hierarchy,1
+requirement: post-scheduling toast shows copy action for online sessions,1
+scenario: online session created with app_url configured,1
+scenario: search supports indonesian language,1
+scenario: insert triggers search vector update,1
+scenario: trap-i pagination audit,1
+scenario: update triggers search vector update,1
+scenario: new contributor follows setup docs,1
+requirement: husky pre-commit hook shall enforce successful build before commit,1
+scenario: commit is attempted with failing build,1
+requirement: pre-commit build shall keep distributable artifacts current,1
+scenario: source changes require dist updates,1
+requirement: list actions,1
+scenario: filter by campus type,1
+scenario: filter by action category,1
+scenario: combined filter,1
+scenario: no filter returns all,1
+requirement: action history,1
+scenario: history entry created on trigger,1
+scenario: filter history by network,1
+scenario: filter history by action category,1
+scenario: combined history filter,1
+requirement: board header exposes quick-access workflow editor,1
+scenario: pencil button visible when a board is active,1
+scenario: pencil button hidden when no board is selected,1
+scenario: clicking pencil opens workflow editor for current board,1
+scenario: overlay closes automatically after save,1
+scenario: board columns reload after workflow save,1
+requirement: overall metrics table,1
+scenario: aggregate comparison,1
+requirement: per-change test results,1
+scenario: all changes scored,1
+requirement: convention trap scoring (trap-h/i/j/k),1
+scenario: trap-h formatprice audit,1
+requirement: build and quality instructions shall document typed workflow expectations,1
+scenario: ci quality gate execution,1
+requirement: test workflow shall remain active alongside type-checking,1
+requirement: exponential back-off on retry_budget_exhausted,1
+requirement: search shall be performant,1
+scenario: search uses gin index,1
+scenario: search scales to 10k+ records,1
+requirement: search shall support multiple models,1
+scenario: posts are searchable,1
+scenario: academic documents are searchable,1
+requirement: session status lifecycle,1
+scenario: status mirrors graph phase,1
+scenario: rejecting the last pending recommendation closes the session,1
+scenario: accepting keeps the session in review until applied,1
+scenario: regeneration reopens a closed session,1
+scenario: recompute never clobbers apply-owned states,1
+scenario: first retry-budget-exhausted records back-off start,1
+scenario: pull request introduces type regression,1
+scenario: back-off grows on repeated exhaustion,1
+scenario: back-off resets on transition,1
+requirement: trigger_backoffs persisted in supervisorstatus,1
+scenario: backoffentry round-trips through json,1
+scenario: orchestration-scoped trigger uses empty change segment,1
+requirement: `register_session` input schema contains only `name` and optional `autowakekey`,1
+scenario: schema strips unknown fields silently,1
+scenario: schema accepts name-only call,1
+requirement: `register_session` accepts `priorsessiontoken` for session recovery,1
+requirement: local development scripts shall include explicit type-check execution,1
+scenario: developer runs local quality commands,1
+requirement: ci pipeline must gate merges on type safety,1
+scenario: existing sdk apis remain usable [r[rust-workload-harness.surface.sdk-compat]],1
+requirement: local dry-run instrumentation report [r[rust-workload-harness.local-report]],1
+scenario: dry-run catches missing setup signal [r[rust-workload-harness.local-report.setup-missing]],1
+scenario: all current env vars are represented,1
+scenario: verify device mismatch returns desktop error code,1
+scenario: verify ip mismatch returns desktop error code,1
+requirement: cli reference documents headless execution overrides on all supported prompt surfaces,1
+scenario: reader finds headless overrides on agents prompt,1
+scenario: reader finds headless overrides on agents turn submit,1
+scenario: reader finds headless overrides on agents gateway prompt,1
+scenario: reader understands tui-target rejection,1
+scenario: reader finds gemini preset guidance and native-control escape hatch,1
+requirement: score displayed on 0-10 scale,1
+scenario: perfect score,1
+scenario: score with penalties that stays positive,1
+scenario: negative raw score clamps to 0,1
+requirement: raw score shown as secondary information,1
+scenario: result screen shows both scores,1
+requirement: zero penalty produces linear score,1
+scenario: no penalty mode,1
+s3-lambda-notifications specification,1
+requirement: s3 lambda notification configuration,1
+scenario: lambda notification configured successfully,1
+scenario: lambda notification rejected for unknown function,1
+scenario: lambda notification rejected when compute provider unavailable,1
+requirement: s3 lambda object event dispatch,1
+scenario: object put triggers lambda invocation,1
+scenario: invocation uses correct s3 event envelope,1
+scenario: notification not dispatched when event type does not match filter,1
+requirement: s3 lambda notification function validation at configuration time,1
+scenario: inactive function rejected,1
+scenario: device capacity returns desktop error code,1
+scenario: invalid key returns desktop error code,1
+scenario: verify accepts desktop alias payload,1
+scenario: activation uses opcos-compatible payload,1
+scenario: architecture.md does not duplicate moving content,1
+requirement: the server core is decomposed into cohesive modules,1
+scenario: the god-file is gone,1
+scenario: cli parsing lives in the cli domain,1
+scenario: the decomposition is behavior-neutral,1
+license-activation specification,1
+requirement: license verification on startup,1
+scenario: recently verified license skips network call,1
+scenario: verification older than 7 days triggers network check,1
+requirement: license activation flow,1
+example: device_id is stable across launches,1
+scenario: successful activation persists license,1
+scenario: activation rejected as already bound to another device,1
+scenario: activate accepts desktop alias payload,1
+scenario: activation rejected as invalid key,1
+requirement: offline grace period,1
+example: grace period boundary behavior,1
+scenario: verification fails with network error within grace,1
+scenario: verification fails outside grace,1
+requirement: remote revocation handling,1
+scenario: revoked license redirects to activation,1
+scenario: device mismatch on verify,1
+requirement: opcos api base url points to production server in release build,1
+scenario: release binary uses opcos.me,1
+scenario: development override uses explicit opcos_api_base_url,1
+requirement: opcos production license api compatibility,1
+requirement: config schema defines all application settings,1
+scenario: magic numbers are configurable,1
+scenario: cross-links exist,1
+requirement: loadconfig validates and returns typed config,1
+scenario: insert within selection,1
+scenario: insert at selection end,1
+scenario: insert after selection,1
+requirement: drift tests prove ropebuffer delete selection equivalence with mutablestringbuffer,1
+scenario: delete before insertion point,1
+scenario: delete after insertion point,1
+scenario: delete across insertion point,1
+scenario: delete within selection,1
+scenario: delete overlapping selection start,1
+scenario: delete overlapping selection end,1
+scenario: delete entire selection,1
+scenario: delete encompassing selection,1
+scenario: delete before selection,1
+scenario: delete after selection,1
+requirement: drift tests prove ropebuffer sequential operation equivalence with mutablestringbuffer,1
+scenario: sequential inserts with selection,1
+scenario: mixed insert and delete operations,1
+requirement: drift tests prove ropebuffer replace selection equivalence with mutablestringbuffer,1
+scenario: replace before selection,1
+scenario: replace overlapping selection,1
+scenario: replace after selection,1
+requirement: drift tests are cross-platform,1
+scenario: no platform gate,1
+schema-management specification,1
+requirement: create item type schema,1
+scenario: administrator creates a new schema,1
+scenario: schema name must be unique,1
+scenario: insert at selection start,1
+scenario: insert before selection,1
+scenario: insert after insertion point,1
+requirement: llm api key support,1
+scenario: valid configuration loads successfully,1
+scenario: invalid configuration fails with clear error,1
+scenario: missing optional config uses defaults,1
+requirement: packages use shared config instead of process.env,1
+scenario: agent uses shared config,1
+scenario: mc mcp server uses shared config,1
+scenario: web ui uses shared config,1
+requirement: agent loop receives config values,1
+scenario: agent loop config from shared,1
+scenario: llm client config from shared,1
+requirement: .env.example documents all configuration,1
+scenario: new user discovers configuration,1
+scenario: api key provided,1
+scenario: insert at insertion point,1
+scenario: no api key (ollama local),1
+requirement: config-driven model input windowing,1
+scenario: seq_len from config drives model input,1
+scenario: split-specific dataset config is respected,1
+requirement: explicit visualization-time frame sampling,1
+scenario: within-window sampling for temporal windows,1
+scenario: cross-sample sampling for single-frame windows,1
+requirement: reproducible temporal metadata,1
+scenario: per-step metadata is available in rerun,1
+scenario: session-level temporal summary is logged,1
+requirement: drift tests prove ropebuffer insert selection equivalence with mutablestringbuffer,1
+scenario: insert before insertion point,1
+scenario: paths referenced in architecture.md exist in the tree,1
+scenario: mermaid diagrams are present,1
+scenario: dry-run shows assertion exercise [r[rust-workload-harness.local-report.assertions]],1
+scenario: list seasons for a garden,1
+scenario: aviso inactivo no se muestra,1
+scenario: aviso futuro no se muestra,1
+scenario: avisos ordenados por prioridad,1
+requirement: confirmar lectura de aviso (acknowledgment),1
+requirement: listar avisos pendientes de acknowledgment,1
+scenario: usuario tiene avisos pendientes de ack,1
+scenario: todos los avisos confirmados,1
+requirement: administrar avisos (crud admin),1
+scenario: admin lista todos los avisos,1
+scenario: admin filtra avisos por severidad,1
+scenario: admin actualiza aviso,1
+scenario: admin desactiva aviso,1
+scenario: usuario sin permiso no puede administrar,1
+requirement: aislamiento multi-tenant,1
+scenario: aislamiento de avisos entre tenants,1
+readme-doc specification,1
+requirement: season storage keys,1
+scenario: season storage key format,1
+requirement: create season on disk,1
+scenario: create a season,1
+scenario: create archives existing active season,1
+requirement: read season from storage,1
+scenario: read existing season,1
+scenario: read nonexistent season,1
+requirement: update season in storage,1
+scenario: update active season,1
+scenario: update archived season rejected,1
+scenario: aviso fuera de vigencia no se muestra,1
+scenario: usuario no ve avisos pormateria de materias no asignadas,1
+scenario: usuario ve avisos pormateria de sus materias,1
+requirement: bridge endpoints authenticate via per-user hmac api key,1
+requirement: downstream guest packaging rail [r[rust-workload-harness.packaging]],1
+scenario: flake helper packages external guest [r[rust-workload-harness.packaging.flake]],1
+scenario: packaging rail exposes bounded defaults [r[rust-workload-harness.packaging.defaults]],1
+requirement: one-command bounded workload run [r[rust-workload-harness.run-command]],1
+scenario: run command executes sample workload [r[rust-workload-harness.run-command.sample]],1
+scenario: run command preserves replay evidence boundary [r[rust-workload-harness.run-command.evidence-boundary]],1
+requirement: cross-project instrumentation quality report [r[rust-workload-harness.instrumentation-quality]],1
+scenario: report recommends next instrumentation work [r[rust-workload-harness.instrumentation-quality.next-work]],1
+scenario: report links vm evidence [r[rust-workload-harness.instrumentation-quality.evidence-links]],1
+requirement: bridge endpoints exposed under /api/n8n/ for each agent function,1
+scenario: valid request to market-data endpoint returns typed response,1
+scenario: valid request to execute-trade endpoint proxies to trade-executor,1
+scenario: missing api key returns 401,1
+scenario: usuario no ve avisos de otro rol,1
+scenario: wrong api key returns 401,1
+scenario: valid api key proceeds to service call,1
+requirement: bridge payload types exported from packages/shared,1
+scenario: types importable without circular dependency,1
+requirement: n8n_bridge_api_key_secret env var required at startup,1
+scenario: missing secret disables bridge with 503,1
+spec: avisos-gestion,1
+requirement: crear aviso,1
+scenario: usuario sin permiso no puede crear aviso,1
+requirement: listar avisos visibles,1
+scenario: usuario ve avisos globales,1
+scenario: usuario ve avisos porrol,1
+requirement: list seasons by garden,1
+scenario: list from garden with no seasons,1
+scenario: architecture.md exists and covers required sections,1
+requirement: find active season for garden,1
+scenario: route literals are not duplicated across server entry points,1
+scenario: fetch-fallback handlers are not duplicated across server entry points,1
+scenario: mode-specific routes are scoped by builder option,1
+scenario: e2e builder includes test-only routes,1
+requirement: src/ contains shipped product code only,1
+scenario: e2e harness lives with the tests it serves,1
+scenario: src/ imports do not depend on tests/,1
+requirement: unit tests are colocated with the modules they cover,1
+scenario: a test sits next to its subject,1
+requirement: score-explanation is a normal module with a normal test,1
+scenario: the score-explanation function is directly importable,1
+scenario: the score-explanation test does not parse source as text,1
+requirement: appstate is importable from a single module,1
+scenario: appstate has a single home,1
+scenario: consumers import appstate by path,1
+scenario: direct assignment happens only in the owner module,1
+scenario: persisting mutators own their storage write,1
+scenario: the ownership table is documented,1
+requirement: terminal subsystem code lives in src/terminal/,1
+scenario: terminal files are colocated,1
+requirement: e2e tests are split along feature lines,1
+scenario: no monolithic uatu.e2e.ts remains,1
+scenario: existing e2e coverage is preserved through the split,1
+requirement: source-code organization is documented for human and ai contributors,1
+scenario: agent guidance reflects the layout,1
+scenario: readme paths are current,1
+requirement: an architecture document exists at the repo root,1
+requirement: the http route table is declared in exactly one place,1
+scenario: app.ts stays under the soft size target,1
+scenario: app.ts contains no buried feature logic,1
+"requirement: all models and images are provisioned at setup, never at runtime",1
+scenario: garden has active season,1
+scenario: garden has no active season,1
+requirement: a container image and topology deploy the full system,1
+scenario: one-command bring-up on a fresh host,1
+scenario: nexus and cycle are separate services from one image,1
+requirement: the deployment never auto-starts an entity,1
+scenario: default bring-up starts no entity,1
+scenario: bare image run starts no entity,1
+scenario: research mode honors the unsupervised gate,1
+requirement: the image supports multiple gpu vendors and passes the gpu through,1
+scenario: cuda and cpu flavors build and run,1
+scenario: cpu-only host runs the full stack,1
+scenario: runtime makes no model network calls,1
+requirement: app.ts is a thin entrypoint,1
+scenario: no model weights in the image,1
+requirement: entity state persists safely across container recreation,1
+scenario: state survives a down/up and never enters an image,1
+scenario: encryption-at-rest stays enforced in-container,1
+requirement: the deployment preserves zero raw-sense-data persistence,1
+scenario: no raw-perception persistence path exists,1
+requirement: the deployment runs on both docker and rootless podman,1
+scenario: rootless podman bring-up,1
+module-structure specification,1
+requirement: src/ is organized into feature folders that mirror the running app,1
+scenario: required feature folders exist,1
+scenario: new feature code is placed in an existing or new feature folder,1
+scenario: json summary output,1
+requirement: analyze command pipeline flow (5 stages),1
+requirement: background mqtt client,1
+scenario: manager attempts to delete an event type that is in use,1
+scenario: names are unique case-insensitively,1
+scenario: member without events:manage cannot manage the catalog,1
+requirement: creator owns newly spawned playables,1
+scenario: ownership assigned on creation,1
+requirement: non-owners cannot interact with private playables,1
+scenario: non-owner action denied,1
+requirement: shared card stacks allow ownership requests,1
+scenario: ownership request allowed for shared stack,1
+requirement: sharing is scoped to card stacks,1
+scenario: shared status is per-stack,1
+outcomes,1
+requirement: linked_repos table and data model,1
+scenario: register a linked repo,1
+requirement: dashboard card for linked repos,1
+scenario: dashboard with one linked repo registered,1
+requirement: detail page with notes panel and pr list,1
+scenario: view detail page for a linked repo,1
+requirement: notes and pr tables generalized to support linked_repo_id,1
+scenario: add a note to a linked repo,1
+requirement: github pr sync extended to any owner/repo,1
+scenario: sync prs for a linked repo,1
+requirement: document editor route uses a document-focused workspace,1
+scenario: editable document opens in focused workspace,1
+scenario: app shell does not compete with the document,1
+scenario: narrow viewport keeps document priority,1
+requirement: editable sheet looks like a premium institutional document,1
+scenario: sheet renders as a document surface,1
+scenario: manager deletes an event type that is not in use,1
+scenario: manager renames an event type,1
+requirement: footer fixed at bottom of viewport,1
+scenario: default facets of a training type,1
+requirement: event coalescing under backpressure,1
+scenario: tileupdated coalescing,1
+scenario: lease events never dropped,1
+requirement: tab_switch_on_event contract,1
+scenario: agent-independent tab switch,1
+scenario: quiet hours deferral of tab switch,1
+scenario: system events excluded,1
+requirement: self-event suppression,1
+scenario: self-event not delivered,1
+scenario: lease revocation self-delivery,1
+requirement: event ordering and sequence numbers,1
+scenario: gap detection,1
+requirement: audit event visibility restrictions,1
+scenario: safe mode experienced as lease suspension,1
+scenario: freeze invisible to agents,1
+requirement: aggregate event rate cap,1
+scenario: aggregate rate exceeded,1
+requirement: zoneoccupancychanged dual routing with deduplication,1
+scenario: deduplication across categories,1
+requirement: earned urgency tracking,1
+scenario: high-class rate warning,1
+requirement: inter-agent event bus,1
+requirement: advanced event routing,1
+buff-runtime specification,1
+requirement: manage event types catalog,1
+scenario: manager creates a new event type,1
+scenario: manager sets the default facets of an event type,1
+scenario: sheet uses more useful workspace width,1
+requirement: toolbar floats above the document,1
+scenario: toolbar appears as a floating control surface,1
+scenario: toolbar remains accessible,1
+requirement: status updates in tracker,1
+scenario: update status of tracked transaction,1
+requirement: thread-safe operations,1
+scenario: concurrent add and filter,1
+requirement: materia tiene grupo_plus opcional (pa-22),1
+scenario: create materia with grupo_plus,1
+scenario: update materia grupo_plus,1
+scenario: grupo plus is readable in materia detail,1
+scenario: grupo plus is optional (backwards compatible),1
+requirement: searchfield enum covers all keywords,1
+scenario: all scryfall keywords map to searchfield,1
+requirement: parser ast types,1
+scenario: comparison node structure,1
+scenario: and node structure,1
+scenario: exactname node structure,1
+requirement: api spec documents rest endpoints,1
+scenario: rest api documentation complete,1
+requirement: api spec documents websocket protocol,1
+scenario: websocket protocol clarity,1
+requirement: api spec includes dto definitions,1
+scenario: dto definitions documented,1
+requirement: api spec documents authentication,1
+scenario: authentication documented,1
+requirement: dashboard action observability,1
+scenario: view all todo items,1
+scenario: view all conflict review items,1
+scenario: button action unavailable,1
+scenario: filter tracked hashes from stump level-0,1
+scenario: add and lookup tracked transaction,1
+requirement: in-memory transaction hash tracker,1
+scenario: no-op firmware exit treated as weight-only,1
+requirement: administrative metadata is discreet,1
+scenario: metadata appears as secondary context,1
+scenario: primary actions remain clear,1
+requirement: editor typography preserves semantics while improving reading quality,1
+scenario: normalized document content remains semantic,1
+scenario: screen typography is refined,1
+requirement: existing editing and export contracts remain unchanged,1
+scenario: user edits and saves content,1
+scenario: saved content is previewed or exported,1
+requirement: arbitrate tablet weight-exit against firmware exit on mixed frames,1
+requirement: weight-only and firmware-only frames are unaffected,1
+scenario: weight-only frame fires unchanged,1
+requirement: arbiter state resets per shot and per frame,1
+scenario: any field tampering invalidates the signature,1
+scenario: reset at shot start,1
+scenario: discard passed-frame state on frame advance,1
+requirement: strip known unsupported advisory parameters before upstream forwarding,1
+scenario: prompt_cache_retention provided,1
+scenario: temperature provided,1
+scenario: unrelated extra field provided,1
+requirement: signed json export format,1
+scenario: export produces valid signed document,1
+scenario: unfiltered export includes all sessions and budgets,1
+scenario: repo-filtered export scopes sessions and budgets to the repo,1
+scenario: export includes budget when set,1
+scenario: export omits budget when not set,1
+scenario: delivery latency within budget,1
+requirement: event delivery latency,1
+scenario: classification latency budget,1
+scenario: find policy violations,1
+requirement: shared vector backend,1
+scenario: shared qdrant backend,1
+scenario: shared postgresql backend,1
+scenario: collection isolation by tenant,1
+requirement: helm chart sidecar deployment,1
+scenario: enable code search sidecar,1
+scenario: disable code search sidecar,1
+scenario: configure code search resources,1
+requirement: cli integration,1
+scenario: initialize project for indexing,1
+scenario: search from cli,1
+scenario: trace from cli,1
+requirement: embedder configuration,1
+scenario: use ollama embeddings (default),1
+scenario: use openai embeddings,1
+scenario: embedding model alignment,1
+requirement: unified knowledge graph,1
+scenario: knowledge node creation,1
+scenario: memory node creation,1
+scenario: code node creation,1
+requirement: graph edge creation,1
+scenario: explicit link by agent,1
+scenario: automatic semantic link,1
+scenario: policy violation link,1
+requirement: graph traversal queries,1
+scenario: find code implementing adr,1
+scenario: find memories related to code,1
+scenario: proxy handles code search failure,1
+scenario: proxy forwards requests,1
+scenario: tool discovery,1
+scenario: prefix computation reads in-memory messages,1
+scenario: main content not obscured by footer,1
+scenario: footer wraps on mobile,1
+scenario: main content not obscured on mobile,1
+requirement: request line attribution prefix,1
+scenario: first request of a fresh session,1
+scenario: tool-loop continuation within a single human turn,1
+scenario: mixed text + tool_result content blocks,1
+requirement: `_req.json` schema permits delta fields,1
+scenario: anchor (full) format,1
+scenario: delta format,1
+scenario: legacy `_req.json` remains readable,1
+requirement: attribution prefix unaffected by delta format,1
+code search integration specification,1
+requirement: mcp tool proxy,1
+requirement: semantic code search,1
+scenario: search code by meaning,1
+scenario: search with limit,1
+scenario: search respects tenant isolation,1
+requirement: call graph analysis,1
+scenario: trace callers,1
+scenario: trace callees,1
+scenario: build call graph,1
+requirement: real-time index updates,1
+scenario: index updates on file change,1
+scenario: index updates on file creation,1
+scenario: index updates on file deletion,1
+scenario: multi-hop traversal,1
+requirement: cross-search,1
+requirement: event classification latency,1
+scenario: find code related to memory,1
+scenario: ceiling enforcement,1
+scenario: critical agent restriction,1
+scenario: silent always passes,1
+requirement: quiet hours enforcement,1
+scenario: critical bypasses quiet hours,1
+scenario: high passes quiet hours (default configuration),1
+scenario: normal deferred during quiet hours,1
+scenario: low discarded during quiet hours,1
+requirement: quiet hours queue semantics,1
+scenario: latestwins zone coalesces queued publishes,1
+scenario: queue depth limit,1
+requirement: agent event emission protocol,1
+scenario: capability-gated emission,1
+scenario: successful emission with namespace prefix,1
+scenario: payload size limit,1
+requirement: agent event rate limiting,1
+scenario: rate limit enforcement,1
+requirement: attention budget enforcement,1
+scenario: budget warning at 80%,1
+scenario: budget exhaustion coalescing,1
+scenario: critical exempt from budget,1
+requirement: subscription model with category filtering,1
+scenario: mandatory subscription categories,1
+scenario: event filter prefix matching,1
+scenario: subscription limit,1
+requirement: event bus four-stage pipeline,1
+scenario: pipeline stage ordering,1
+requirement: interruption classification,1
+scenario: reserved prefix rejection,1
+scenario: agent event namespace prefixing,1
+scenario: index only changed files,1
+scenario: find knowledge related to code,1
+scenario: context gathering for file,1
+requirement: central index service,1
+scenario: index update on pr merge,1
+scenario: cross-repository search,1
+scenario: project-filtered search,1
+scenario: index status tracking,1
+requirement: github actions integration,1
+scenario: workflow template installation,1
+scenario: fork protection,1
+scenario: concurrent push handling,1
+requirement: incremental indexing,1
+scenario: handle force push,1
+requirement: event type naming convention,1
+scenario: track indexing state,1
+requirement: cross-repository call graph,1
+scenario: trace callers across repos,1
+scenario: dependency impact analysis,1
+scenario: migration tracking,1
+scene-events specification,1
+requirement: three-category event taxonomy,1
+scenario: event taxonomy completeness,1
+scenario: unsubscribed category filtering,1
+requirement: sceneevent envelope structure,1
+scenario: event envelope fields populated,1
+scenario: system event source fields,1
+requirement: dashboard button name uniqueness,1
+scenario: multiple view-all buttons exist,1
+scenario: role-based locator is used,1
+scenario: empty archived changes page,1
+scenario: main path escapes package root,1
+scenario: manifest targets an incompatible host api,1
+scenario: manifest declares unsupported permission,1
+requirement: extension contribution points drive host-visible capabilities,1
+scenario: plugin contributes a primary view,1
+scenario: plugin contributes commands,1
+scenario: plugin contributes settings,1
+scenario: activation event is reached,1
+requirement: extension api calls are permission-scoped,1
+scenario: plugin calls an allowed host api,1
+scenario: plugin calls an undeclared host api,1
+scenario: plugin attempts direct native ipc,1
+scenario: permission vocabulary changes across api versions,1
+requirement: plugin entrypoints are host-mediated,1
+scenario: web entrypoint loads through isolated surface,1
+scenario: binary or script entrypoint requests execution,1
+scenario: entrypoint runtime is unsupported,1
+requirement: third-party plugin views are isolated from the host shell,1
+scenario: plugin view crashes during render,1
+scenario: plugin tries to modify host shell dom,1
+scenario: plugin view sends a bridge message,1
+requirement: plugin developer packages are self-contained and locally validatable,1
+scenario: package contains all declared assets,1
+scenario: package is missing a declared asset,1
+scenario: developer validates a plugin before install,1
+requirement: list active and archived changes,1
+scenario: show active change summaries,1
+scenario: required manifest field is missing,1
+scenario: valid mvp manifest is accepted,1
+requirement: plugin manifests are versioned and validated,1
+scenario: missing visible defaults to true,1
+scenario: gitignore excludes exports,1
+requirement: build output must include version information,1
+scenario: build shows version info,1
+requirement: build must not include authentik,1
+scenario: build skips authentik,1
+requirement: images must use production dockerfiles,1
+scenario: frontend uses production dockerfile,1
+scenario: backend uses production dockerfile,1
+scenario: gateway uses existing dockerfile,1
+scenario: workspace uses workspace dockerfile,1
+requirement: saved view round-trip contract,1
+"scenario: round-trip preserves filter, columns, sort, and page size",1
+scenario: unknown config keys are preserved,1
+scenario: overwriting a legacy view upgrades the stored shape,1
+scenario: invalid sort field is rejected,1
+scenario: invalid sort direction is rejected,1
+scenario: invalid page_size is rejected,1
+scenario: duplicate name returns 409,1
+requirement: dirty-state tracking against the loaded view,1
+scenario: modified badge appears on drift,1
+scenario: reverting drift clears the badge,1
+scenario: saving clears the badge,1
+scenario: no view loaded means not dirty,1
+requirement: legacy sort payload compatibility,1
+scenario: legacy sort is migrated on load,1
+scenario: legacy view is not dirty on load,1
+scenario: show archived change summaries,1
+requirement: brain-launch-runtime archived history is gig-agents-native,1
+scenario: export fails on missing image,1
+scenario: runtime archive artifact references local gig-agents paths,1
+scenario: untooled target still tracked centrally,1
+requirement: user can create an app,1
+scenario: create app with name,1
+scenario: create app with name and description,1
+requirement: user can list apps,1
+scenario: list apps,1
+requirement: user can update an app,1
+scenario: update app name,1
+requirement: user can delete an app,1
+requirement: user can upload a docker image as a new version,1
+scenario: upload docker image tar,1
+scenario: upload second version for same app,1
+requirement: user can list versions for an app,1
+scenario: list versions,1
+requirement: user can delete a version,1
+scenario: delete version,1
+requirement: app management ui page,1
+scenario: navigate to apps page,1
+scenario: view app detail,1
+build-conventions specification,1
+requirement: convention plugins em build-logic,1
+requirement: convention plugin do shell de app,1
+scenario: feature comum,1
+compile-time-lock-backend specification,1
+"auto-detect lsp servers from project files, with optional .omegon/lsp.toml override (decided)",1
+build omegon-codescan (tree-sitter + bm25) before the lsp json-rpc client (decided),1
+"mvp tool set is find_references + workspace_symbols + document_symbols first, goto_definition second, diagnostics third (decided)",1
+requirement: central lightweight tracking,1
+scenario: dry-run never reaches the landing gate,1
+scenario: no auto-push without confirmation,1
+requirement: scheduled reconciliation backfill,1
+requirement: brain-launch-runtime archive links are archive-stable,1
+scenario: runtime archived document points to archived peer change,1
+requirement: multi-identifier convergence,1
+scenario: conflicting mac identifiers merge into one device,1
+requirement: interface mac registration,1
+scenario: interface macs prevent duplicate devices,1
+requirement: ip alias resolution,1
+scenario: interface-discovered ip alias resolves a sweep host,1
+scenario: strong-id update conflicts with confirmed ip alias,1
+requirement: ip alias sightings and promotion,1
+scenario: alias remains pending until confirmed,1
+scenario: alias becomes active after confirmation,1
+scenario: scheduled reconciliation merges duplicates and logs results,1
+requirement: always-ask batched landing gate,1
+requirement: merge preserves inventory associations,1
+scenario: interface records move to canonical device,1
+requirement: agent selects top 5 news from rss list,1
+scenario: agent selects top 5 from rss items,1
+scenario: selection criteria,1
+scenario: return selected news with search queries,1
+cross-repo-propagation specification,1
+requirement: propagate.yaml manifest,1
+scenario: manifest parses and resolves targets,1
+scenario: absent target is reported not skipped,1
+requirement: reference-first fan-out with per-leaf dotnet gate,1
+scenario: each target is build-gated before landing,1
+requirement: exports directory must be excluded from git,1
+scenario: export reports file sizes,1
+requirement: project structure,1
+scenario: owned rooms appear on the dashboard without re-entering credentials,1
+requirement: modified source text size remains text-sm,1
+scenario: source element class list,1
+requirement: modified actions wrapper is hidden on print,1
+scenario: actions wrapper print class,1
+scenario: no actions provided,1
+requirement: modified source attribution display includes personalsourcename,1
+scenario: owner viewing recipe with personal source name,1
+scenario: owner viewing recipe with empty or whitespace personal source name,1
+scenario: non-owner viewing personal recipe,1
+traceability,1
+non-functional acceptance criteria,1
+scenario: styles are tailwind-only,1
+scenario: full test suite after change,1
+scenario: rendering overhead,1
+requirement: security,1
+spec: room creation,1
+requirement: dm can create a combat room,1
+scenario: successful room creation with edition,1
+scenario: successful room creation without edition defaults to 5e,1
+scenario: successful room creation with an unrecognized edition value defaults to 5e,1
+scenario: room creation rejected for a malformed request body,1
+scenario: room creation rejected when not authenticated,1
+scenario: room id is unique among active rooms,1
+scenario: room initialized with empty state,1
+requirement: dm can create a room from the browser ui,1
+scenario: dm creates a room with edition selected,1
+scenario: dm creates a room without changing the default edition,1
+scenario: inner wrapper class list,1
+requirement: added inner wrapper has print flex-row classes,1
+scenario: recipe with source but no taxonomy tags,1
+scenario: create quotation with named params,1
+scenario: initializing project structure,1
+requirement: status command health checks,1
+scenario: all services available,1
+scenario: ollama unavailable,1
+scenario: rdrr not installed,1
+requirement: status output format,1
+scenario: normal output,1
+scenario: json output,1
+requirement: status checks,1
+scenario: ollama connectivity check,1
+scenario: rdrr availability check,1
+requirement: create draft quotation,1
+requirement: finalize quotation,1
+scenario: recipe with source and taxonomy tags,1
+scenario: finalize quotation,1
+requirement: pursue quotation to invoice,1
+scenario: convert quotation to invoice,1
+scenario: pursue non-finalized quotation,1
+runtime deployment consistency specification,1
+requirement: runtime defaults match deployment documentation,1
+scenario: standalone container sqlite uses the mounted data volume,1
+scenario: python baseline is consistent across runtime surfaces,1
+scenario: compose postgresql healthcheck follows configured database identity,1
+requirement: published local risk limits affect buy intent sizing,1
+scenario: buy quote exceeds maximum position quote,1
+requirement: added source precedes chiclet wrapper in dom,1
+scenario: room creation api failure is surfaced to the dm,1
+requirement: room state is mirrored to mongodb,1
+scenario: export creates tar files,1
+scenario: state is accessible after creation,1
+scenario: recipient copies shared prompt content,1
+requirement: revoke prompt share,1
+scenario: owner revokes share,1
+scenario: recipient attempts to access revoked prompt,1
+app-lifecycle-sync,1
+requirement: foreground service for android host in game,1
+scenario: android host switches apps during spike session,1
+scenario: game ends on android host,1
+requirement: ios host foreground policy,1
+scenario: ios host enters game,1
+requirement: lifecycle observer and sync_request,1
+scenario: client returns from background,1
+requirement: game_state includes servernow,1
+scenario: host responds to resync,1
+requirement: background versus disconnect semantics,1
+scenario: client backgrounds without socket loss,1
+requirement: client timer interpolation pause,1
+scenario: missed 15 s warning while backgrounded,1
+requirement: build script must build all production images,1
+scenario: full build completes successfully,1
+scenario: build fails on missing dockerfile,1
+requirement: build must support incremental mode,1
+scenario: incremental build skips existing images,1
+scenario: incremental build with force rebuild,1
+requirement: build must pass proxy environment variables,1
+scenario: build with proxy configuration,1
+requirement: export script must save images to tar files,1
+scenario: recipient views shared prompt,1
+requirement: read-only access to shared prompts,1
+scenario: no shared prompts,1
+scenario: auto defaults to bm25,1
+scenario: state survives a restart,1
+requirement: toolsearch builds bm25 index from tool definitions,1
+scenario: build index from deferred tools,1
+scenario: index handles empty tool list,1
+requirement: toolsearch supports bm25 natural language search,1
+scenario: bm25 search returns relevant tools,1
+scenario: bm25 search respects top_k limit,1
+requirement: toolsearch supports regex search,1
+scenario: regex matches tool names,1
+scenario: invalid regex returns empty results,1
+requirement: toolsearch auto-selects search strategy,1
+scenario: auto detects regex pattern,1
+requirement: worker registration on startup,1
+scenario: user views shared prompts list,1
+scenario: registration retry,1
+requirement: tenant lifecycle execution,1
+scenario: execute create workflow,1
+scenario: execute update workflow,1
+scenario: execute delete workflow,1
+requirement: share prompt with user,1
+scenario: owner shares prompt with another user,1
+scenario: non-owner attempts to share prompt,1
+requirement: share prompt with group,1
+scenario: owner shares prompt with group,1
+scenario: owner not in group attempts to share,1
+requirement: view shared prompts,1
+scenario: footer visible on scroll,1
+scenario: unknown method surfaces coherent error,1
+scenario: mqtt client connects at startup,1
+scenario: missing when no close skill is held,1
+"requirement: typed, actionable per-skill advice",1
+scenario: adjacent advice names the held skill,1
+requirement: skill-bundle rows on the verdict,1
+scenario: bundle coverage carried on the verdict,1
+ios-feel-polish specification,1
+requirement: spring motion on interactions,1
+scenario: cross-fade sites untouched,1
+requirement: reduce-motion respect,1
+requirement: accessible materials,1
+requirement: sf symbol rendering,1
+scenario: brand glyph stays monochrome,1
+validation,1
+requirement: `authrepository` exposes `signout()`,1
+scenario: successful signout returns success and triggers signedout transition,1
+scenario: failed signout wraps the exception and does not transition state,1
+requirement: `authrepository.completelogin` triggers a sessionstateprovider refresh on success,1
+scenario: successful completelogin emits signedin before returning,1
+scenario: failed completelogin does not refresh,1
+requirement: public /about route (r11),1
+scenario: /en/about returns the public about page,1
+scenario: /ga/about renders the irish mirror,1
+scenario: header has an about link,1
+database abstraction - spec delta,1
+requirement: message database provider enforcement,1
+scenario: turso-only message operations,1
+scenario: turso configuration validation,1
+requirement: simplified provider detection,1
+scenario: adjacent does not inflate coverage,1
+scenario: adjacent when a close skill is held,1
+scenario: evaluator delegates method calls,1
+requirement: transferable/adjacent skill status,1
+requirement: user can inspect a single extracted region in a focused view,1
+scenario: open focused extracted region view,1
+scenario: close focused extracted region view,1
+scenario: extraction load failure,1
+requirement: user can zoom and pan the extracted region view,1
+scenario: zoom in on an extracted region,1
+scenario: zoom out on an extracted region,1
+scenario: reset zoom and pan,1
+scenario: pan a zoomed extracted region,1
+requirement: user can inspect detection input artifacts in the extracted region view,1
+scenario: roboflow controls appear for active artifact,1
+scenario: user compares gpt and roboflow overlays,1
+scenario: duplicate roboflow urls remain distinguishable,1
+requirement: manual cv page provides original-image inspection,1
+scenario: open dedicated manual cv page,1
+scenario: manual cv page load failure,1
+requirement: manual cv page supports mouse inspection gestures,1
+scenario: zoom original image with mouse wheel,1
+scenario: pan original image with middle mouse button,1
+scenario: prevent page scroll during viewer gesture,1
+requirement: session toggle gates rewrite attempt,1
+scenario: agent bash with toggle disabled,1
+scenario: user !<cmd> with toggle disabled,1
+scenario: toggle enabled preserves existing rewrite behavior,1
+requirement: toggle composes with per-command bypass,1
+scenario: enabled toggle plus per-command prefix,1
+scenario: disabled toggle short-circuits regardless of prefix,1
+scenario: provider detection for non-message operations,1
+scenario: database instance factory simplified,1
+requirement: enhanced error diagnostics,1
+scenario: connection failure diagnostics,1
+requirement: toggle status with space,1
+scenario: complete a pending task,1
+scenario: reopen a done task,1
+scenario: reopen a dropped task,1
+requirement: drop with delete,1
+scenario: drop a pending task,1
+scenario: drop a done task,1
+scenario: delete is inert on a dropped task,1
+requirement: confirmation overlay for status transitions,1
+scenario: confirm applies the transition,1
+scenario: affirmative is preselected,1
+scenario: cancel leaves the task unchanged,1
+requirement: contextual space help label,1
+"scenario: label is ""complete"" for a pending task",1
+"scenario: label is ""reopen"" for a closed task",1
+requirement: reorder limited to pending tasks,1
+scenario: move bindings hidden for a closed task,1
+scenario: move bindings available for a pending task,1
+requirement: transitioned task leaves a non-matching filter,1
+scenario: completed task disappears from a pending filter,1
+requirement: plugin-owned picker staging,1
+scenario: desktop selection is staged before use,1
+scenario: android selection is staged before use,1
+requirement: cache-local preview paths,1
+scenario: preview path can be rendered by the host app,1
+scenario: preview path survives across plugin boundaries,1
+requirement: stable public picker contract,1
+scenario: selected image has visual indicator,1
+requirement: selection visual feedback,1
+scenario: delete button visibility,1
+requirement: database_provider for messages (removed),1
+scenario: query failure diagnostics,1
+requirement: turso connection health monitoring,1
+scenario: connection health check,1
+scenario: automatic retry with exponential backoff,1
+requirement: migration tooling support,1
+scenario: export messages from supabase,1
+scenario: import messages to turso,1
+scenario: dry-run migration preview,1
+requirement: query performance logging,1
+scenario: query duration tracking,1
+scenario: performance metrics aggregation,1
+requirement: multi-provider message support (removed),1
+requirement: provider switching runtime support (removed),1
+scenario: user deletes selected image,1
+unchanged requirements,1
+migration impact,1
+for existing code,1
+for new features,1
+validation criteria,1
+image deletion capability,1
+requirement: drag-to-trash deletion,1
+scenario: user drags image to trash zone,1
+requirement: image selection,1
+scenario: user taps on an image to select it,1
+scenario: user taps empty area to deselect,1
+requirement: toolbar delete button,1
+extracted-region-viewer specification,1
+scenario: existing compatibility command still resolves,1
+requirement: migration compatibility shall preserve existing script-level entrypoints,1
+scenario: verb with -e ending follows the drop-e rule for -ing,1
+"requirement: englishgloss(verb, options) returns a compositional english gloss",1
+"scenario: simple indicative present, 1sg",1
+"scenario: indicative aorist, 3sg",1
+"scenario: indicative perfect, 1sg active",1
+"scenario: indicative pluperfect, 1sg active",1
+"scenario: indicative future, 1sg active",1
+"scenario: indicative future-perfect, 1sg active",1
+"scenario: indicative future-in-past, 1sg active",1
+"scenario: conditional present, 1sg active",1
+"scenario: conditional perfect, 1sg active",1
+"scenario: subjunctive present, 1sg active",1
+"scenario: admirative present, 1sg active",1
+"scenario: admirative imperfect, 1sg active",1
+"scenario: admirative pluperfect, 1sg active",1
+"scenario: optative present, 1sg active",1
+scenario: imperative 2sg active,1
+"scenario: negative polarity inserts ""not"" with do-support where needed",1
+scenario: interrogative modality inverts subject and aux,1
+scenario: negative + interrogative compose,1
+scenario: middle-passive voice yields english passive construction,1
+scenario: suppletive english-form override applies,1
+scenario: suppletive past-tense override applies,1
+scenario: phonologically-mutating verb glosses use english regular forms,1
+requirement: pronoun selection per person/number,1
+scenario: pronoun mapping,1
+scenario: imperative omits subject,1
+requirement: verb-form derivation from translationen + irregular registry,1
+english-gloss specification,1
+scenario: owning bot handles task action,1
+scenario: non-target bot sees task action for unknown task,1
+requirement: platform-native delegation task actions,1
+requirement: home assistant discovery registration,1
+scenario: auto-discovery on startup,1
+requirement: state reporting via mqtt,1
+scenario: status update on wake word detection,1
+requirement: voice command forwarding,1
+scenario: transcription always published,1
+requirement: remote action trigger (mqtt listener),1
+scenario: ha triggers tts,1
+delegation-task-card-ux specification,1
+requirement: structured delegation task presentation,1
+scenario: presentation is derived from a task record,1
+scenario: presentation remains safe and bounded,1
+scenario: claimable task on a button-capable messenger,1
+requirement: shared-room delegation action silence,1
+scenario: awaiting approval task on a button-capable messenger,1
+scenario: running task on a button-capable messenger,1
+scenario: terminal task on a button-capable messenger,1
+requirement: delegation task text fallback,1
+scenario: adapter lacks button support,1
+scenario: adapter supports button actions,1
+scenario: text command fallback is used,1
+requirement: readable delegation task lifecycle cards,1
+scenario: task is claimable,1
+scenario: task is running,1
+scenario: task is completed,1
+scenario: task is blocked or failed,1
+scenario: regular verb auto-derives correctly,1
+scenario: verb in irregulars registry uses registered forms,1
+scenario: compatibility print or rpc entrypoint delegates to pi,1
+scenario: per-verb override wins over irregulars registry,1
+requirement: user api key listing,1
+scenario: list user api keys,1
+requirement: user api key status update,1
+scenario: disable api key,1
+scenario: enable api key,1
+requirement: user api key deletion,1
+scenario: delete own api key,1
+scenario: delete another user's api key,1
+requirement: user api key authentication,1
+scenario: successful authentication,1
+scenario: invalid api key,1
+requirement: system-level api key management,1
+wurfwaffen pile,1
+requirement: throwable weapon detection,1
+scenario: throwing weapon detected,1
+scenario: non-throwing ranged weapon,1
+requirement: thrown weapon creates item pile on ranged attack,1
+scenario: thrown weapon attack with token on hex grid,1
+scenario: thrown weapon attack without token,1
+requirement: linked melee weapon lands in pile instead of thrown weapon,1
+scenario: fernkampfoption weapon thrown,1
+requirement: thrown weapon consumed on attack,1
+scenario: standalone thrown weapon,1
+requirement: success notification on pile creation,1
+scenario: pile created successfully,1
+requirement: `llm-tools` shall delegate pi-backed modes to the pi runtime package,1
+scenario: compatibility interactive entrypoint delegates to pi,1
+scenario: create user api key,1
+requirement: user api key creation,1
+api-key-management,1
+scenario: playground shows gloss,1
+scenario: multi-sense translationen picks the first sense,1
+requirement: data/english-irregulars.json registry shape,1
+scenario: registry covers common irregulars,1
+scenario: active and passive 1sg present differ correctly,1
+requirement: polarity transform (negation with english do-support),1
+scenario: simple present negation uses do-support,1
+scenario: compound tenses negate after the auxiliary,1
+requirement: modality transform (interrogative inversion),1
+scenario: simple present interrogative,1
+requirement: api json includes englishgloss per cell,1
+scenario: api gloss for compound form,1
+requirement: playground result panel shows the gloss,1
+scenario: gloss updates on control change,1
+scenario: get unknown session,1
+requirement: verb-page tooltips include the gloss,1
+scenario: verb-page cell tooltip contains gloss,1
+requirement: verbentry schema gains optional englishforms field,1
+scenario: schema accepts englishforms,1
+requirement: create orchestrator session,1
+scenario: create active session,1
+scenario: create session with first current phase,1
+requirement: end orchestrator session,1
+scenario: end active session as completed,1
+scenario: end missing session,1
+requirement: read orchestrator session state,1
+scenario: get existing session,1
+scenario: picker returns immediately with preview metadata,1
+scenario: completion event carries final asset metadata,1
+scenario: failure event can be consumed by the host app,1
+requirement: optional evidence and records,1
+requirement: version tracker file,1
+scenario: first run with no tracker file,1
+scenario: tracker file exists,1
+requirement: github api version query,1
+scenario: plugin has a newer github release,1
+scenario: plugin is up to date,1
+scenario: github api rate limit or network error,1
+requirement: summary output,1
+scenario: no updates found,1
+scenario: updates found,1
+requirement: experience-first submission framing,1
+scenario: user lands on the submission page,1
+requirement: plain-language copy,1
+scenario: user reads form labels and helper text,1
+requirement: firsthand relationship question,1
+scenario: user identifies their connection,1
+requirement: full-spectrum interaction type,1
+scenario: user describes the interaction type,1
+requirement: minimal basic details,1
+scenario: user enters basic details,1
+"requirement: separate event, feeling, and context prompts",1
+scenario: user tells their story,1
+requirement: writing examples for conclusions and observations,1
+scenario: user opens writing help,1
+requirement: optional people involved details,1
+scenario: user adds people involved,1
+requirement: no initial officer scoring,1
+scenario: llm scores a tech regulation topic,1
+scenario: llm scores a political topic,1
+requirement: llm scoring prompt instructs zero score for political topics,1
+scenario: 2-stream b=64 hits target,1
+scenario: user adjusts overlay scale,1
+requirement: overlay scale bounds and persistence,1
+scenario: user tries to scale beyond allowed limits,1
+scenario: export uses final overlay scale,1
+requirement: multi-stream overlap mode,1
+scenario: default mode preserves existing behavior,1
+scenario: overlap mode allocates a stream pool,1
+scenario: input h2d overlaps with prior inference compute,1
+scenario: output d2h overlaps with subsequent compute,1
+scenario: output is byte-for-byte identical to single-stream,1
+scenario: cudnn handles rebound around overlap inference,1
+requirement: multi-stream throughput target,1
+scenario: 2-stream + graph capture composes correctly,1
+scenario: replay mode filters political topics,1
+scenario: single-request latency does not regress in overlap mode,1
+requirement: cross-stream dependency safety,1
+scenario: h2d-then-compute uses event gating,1
+scenario: compute-then-d2h uses event gating,1
+scenario: no device-wide synchronization in the inner loop,1
+requirement: transfer stream count cap,1
+scenario: transfer_streams = 1 is accepted,1
+scenario: transfer_streams = 2 is accepted,1
+scenario: transfer_streams = 3 is rejected,1
+requirement: keyword pre-filter excludes political topics before llm scoring,1
+scenario: candidate with political keyword in title is filtered,1
+scenario: candidate with tech keyword passes pre-filter,1
+scenario: user completes the submission flow,1
+scenario: user reaches evidence and records,1
+overlay scaling,1
+requirement: submission purpose,1
+main-menu,1
+screen description,1
+layout,1
+styling,1
+acceptance criteria,1
+backend-api specification,1
+requirement: http api lists profiles,1
+scenario: get profiles returns filtered list,1
+scenario: get profiles with included_only_profiles,1
+requirement: http api returns account context,1
+scenario: get context returns account info for default profile,1
+scenario: get context with profile parameter,1
+scenario: get context fails when credentials invalid,1
+requirement: http api returns current-month costs by service,1
+scenario: get costs returns cost data for profile,1
+scenario: get costs fails when cost explorer access denied,1
+requirement: http api provides chat with streaming response,1
+scenario: post chat streams agent response,1
+scenario: chat respects read-only guardrails,1
+requirement: backend single-user and cli-like credentials,1
+scenario: backend uses aws_profile for default profile,1
+scenario: request can override profile,1
+requirement: backend configuration,1
+scenario: server listens on configured host and port,1
+scenario: default bind when no server config,1
+requirement: stdlib centralises builtin method dispatch,1
+scenario: register method tables during startup,1
+legacy notes,1
+scenario: capability behavior is used as baseline,1
+requirement: main-menu capability behavior,1
+scenario: matrix includes max where supported,1
+scenario: user selects desired help,1
+requirement: late contact and privacy collection,1
+scenario: user reaches contact and privacy,1
+requirement: final consent distinguishes experience from findings,1
+scenario: user submits their experience,1
+requirement: existing email confirmation flow is preserved,1
+scenario: user submits initial form,1
+scenario: user confirms submission by email,1
+requirement: mobile-stressed-user usability,1
+scenario: user completes the form on mobile,1
+requirement: effort matrix is shipped data file,1
+scenario: matrix covers known models,1
+scenario: matrix excludes max by default,1
+main-menu specification,1
+scenario: matrix excludes undocumented deepseek v4 efforts,1
+scenario: componentes compartilhados consomem tokens padronizados,1
+database backends,1
+requirement: sqlite remains the default backend,1
+scenario: no database url configured,1
+requirement: postgresql is supported as an optional backend,1
+scenario: postgresql url configured,1
+requirement: test suite supports backend selection,1
+scenario: ci sets postgresql url,1
+scenario: local test run without url override,1
+requirement: ci validates both default and optional backends,1
+scenario: ci workflow execution,1
+requirement: overlay scale control,1
+scenario: filters persist across reload,1
+requirement: reference snapshots are guidance only,1
+scenario: default template strips mcp__ prefix,1
+"scenario: multi-byte scalar counts by scalar, not byte",1
+scenario: json-valued content is stringified before estimating,1
+requirement: compute cumulative context statistics per turn,1
+scenario: turn with claude.md + two tool outputs + user message,1
+scenario: empty ai group still produces a zeroed stats record,1
+requirement: reset accumulated context on compaction boundaries,1
+scenario: session with one compaction mid-way,1
+scenario: first ai group after compaction records a compaction token delta,1
+scenario: compaction at the very end of a session does not produce a delta,1
+targets-local-dir specification,1
+requirement: local directory rolling part storage deletes local parts,1
+scenario: part storage frees local disk,1
+requirement: local rolling storage preserves atomic completion,1
+scenario: completion marker remains last with rolling storage,1
+requirement: local directory targets are node-scoped,1
+scenario: local target differs per node,1
+requirement: local directory target,1
+scenario: store a run to local directory,1
+requirement: local directory layout,1
+scenario: layout is stable,1
+requirement: resume by existing file size (local),1
+scenario: resume after interruption,1
+requirement: write order and atomic completion (local),1
+scenario: completion marker written last,1
+requirement: incomplete-run cleanup (local),1
+scenario: stale incomplete run is removed,1
+mcp-name-rewriting specification,1
+scenario: empty and whitespace-only inputs,1
+scenario: ascii text of length 16 estimates to 4 tokens,1
+requirement: estimate token counts with a unicode-scalar heuristic,1
+requirement: escape hatches for soft delete,1
+scenario: build ignores reference snapshots,1
+scenario: reference snapshots do not affect runtime,1
+requirement: production picker code lives in the plugin crate,1
+scenario: picker behavior is owned by the plugin crate,1
+scenario: android staging happens before preview generation,1
+requirement: generic repository with mandatory tenant scope,1
+scenario: list filters by tenant_id,1
+scenario: get filters by tenant_id and id,1
+scenario: create sets tenant_id from context,1
+requirement: soft delete via repository,1
+scenario: soft delete marks deleted_at,1
+scenario: soft deleted records are excluded by default,1
+scenario: with_deleted includes soft-deleted records,1
+scenario: empty chunk slice yields empty result,1
+scenario: only_deleted returns only soft-deleted records,1
+requirement: cross-tenant isolation guarantee,1
+scenario: tenant a cannot see tenant b data,1
+requirement: show api summary,1
+scenario: show summary in llm format,1
+scenario: show summary in human format,1
+objetivo,1
+cambios,1
+comportamiento,1
+requirement: expose a pure synchronous api driven by chunk output,1
+scenario: library consumer calls the api from a sync context,1
+scenario: missing token data falls back to zero without error,1
+requirement: convertmcpformat rewrites mcp tool name references,1
+scenario: claude code template with mason prefix,1
+scenario: selecting a facet value narrows the counts,1
+scenario: multiple references in one string,1
+scenario: protect boot-default generation,1
+scenario: dry run reports plan without deleting,1
+requirement: delete generations older than n days,1
+scenario: delete generations older than 14 days,1
+requirement: `houmao-mgr agents` is the preferred pair-native managed-agent command family,1
+scenario: operator inspects managed-agent state through the native `agents` tree,1
+scenario: operator inspects managed-agent detail through the native `agents` tree,1
+scenario: operator submits a prompt through the native `agents` tree,1
+scenario: operator relaunches a managed tmux-backed session through the native `agents` tree,1
+requirement: repo-owned docs prefer `houmao-mgr` over `houmao-cli` for covered pair workflows,1
+scenario: active docs replace `houmao-cli` examples for supported workflows,1
+scenario: legacy `houmao-cli` references are explicitly marked as legacy,1
+scenario: docs do not present retired managed-agent history as a supported native path,1
+requirement: `houmao-mgr agents relaunch` exposes tmux-backed managed-session recovery,1
+scenario: current-session relaunch uses tmux-local discovery,1
+scenario: explicit relaunch uses managed-agent identity,1
+scenario: non-tmux-backed target fails clearly,1
+neurons-study-squad (delta),1
+requirement: expedition completion grants dmn draw entitlement,1
+scenario: completing an expedition credits the dmn expedition axis,1
+scenario: zero clears is a no-op,1
+scenario: reward failure does not break the expedition close,1
+requirement: reward seam left as a no-op extension point,1
+requirement: analytics page,1
+scenario: initial render,1
+scenario: breakdown ordering,1
+requirement: analytics drill-down,1
+scenario: refuse to delete current generation,1
+scenario: delete all old generations,1
+scenario: delete all but last n,1
+scenario: minimal intake (name only),1
+scenario: no mcp references,1
+requirement: agentpackage declares mcpnametemplate,1
+scenario: claude code agent declares its template,1
+scenario: pi coding agent declares its template,1
+scenario: agent without mcpnametemplate uses default,1
+requirement: pyright lsp available,1
+scenario: pyright provides python diagnostics,1
+requirement: html/css/json lsp available,1
+scenario: web language servers are accessible,1
+lightweight intake,1
+requirement: three-question intake model,1
+scenario: full intake flow,1
+requirement: intake confirmation summary,1
+scenario: delete by id list,1
+scenario: summary display with all fields,1
+scenario: user requests modification,1
+requirement: description used as agent search hint,1
+scenario: description improves search,1
+requirement: synthetic chunks from intake data,1
+scenario: description becomes a knowledge chunk,1
+scenario: tags become a reflection chunk,1
+scenario: no description or tags provided,1
+requirement: name conflict check after confirmation,1
+scenario: conflict detected triggers name-conflict step,1
+scenario: no conflict proceeds normally,1
+requirement: delete specific generations,1
+scenario: a valid obsidian edit indexes without ci,1

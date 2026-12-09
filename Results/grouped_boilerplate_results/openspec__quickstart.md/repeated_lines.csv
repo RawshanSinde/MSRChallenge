@@ -1,0 +1,26 @@
+line,number_of_proposals,number_of_repositories
+status ready for implementation,2,2
+from pdf_extractor import extract_text,3,1
+cargo build p ego domain,3,1
+rust toolchain latest stable,3,1
+export vision_model google gemma 3 4b,3,1
+uv run python m audio_processor sample data audio test mp3 format markdown,2,1
+cargo test package ego persistent entity,2,1
+cargo build package ego persistent entity,2,1
+for result in results results,2,1
+def progress_handler current total,2,1
+existing tests pass cargo test,2,1
+verify no external infrastructure is required,2,1
+expected build succeeds no runtime dependencies leaked into domain crate,2,1
+expected all tests pass no regressions in existing tests,2,1
+existing workspace compiles cargo build,2,1
+uv run ruff check,2,1
+uv run pre commit install,2,1
+uv run pre commit run all files,2,1
+assert_eq events len 1,2,1
+1 module not found error,2,1
+print f caught expected error e,2,1
+cabal exec openapi codegen,2,1
+input fixtures petstore json,2,1
+cabal build openapi codegen,2,1
+output client src generated,2,1

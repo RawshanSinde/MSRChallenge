@@ -1,0 +1,4872 @@
+heading,number_of_proposals
+technical context,173
+verification approach,149
+implementation approach,149
+files to modify,61
+source code structure changes,56
+data model / api / interface changes,51
+success criteria,51
+1. technical context,41
+manual testing,39
+source code changes,37
+risk assessment,36
+data model changes,36
+source code structure,35
+dependencies,34
+modified files,33
+new files,29
+implementation notes,24
+delivery phases,23
+difficulty assessment,22
+2. implementation approach,22
+language & framework,22
+files to create,21
+task difficulty assessment,20
+overview,19
+technology stack,19
+complexity assessment,18
+3. source code structure changes,16
+data model / api changes,16
+current architecture,16
+6. verification approach,16
+implementation plan,13
+current state,13
+linting,13
+manual verification,12
+4. data model / api / interface changes,12
+code quality,12
+data model,12
+problem analysis,12
+files modified,12
+testing strategy,12
+unit tests,12
+integration tests,12
+future enhancements (out of scope),12
+verification,11
+difficulty,11
+language & dependencies,11
+edge cases,11
+type checking,11
+manual testing checklist,11
+technical implementation brief,10
+verification strategy,10
+automated testing,10
+language & runtime,10
+project structure,10
+3. implementation approach,10
+build verification,10
+1.1 technology stack,10
+performance considerations,10
+task overview,10
+contracts,10
+task complexity assessment,9
+problem statement,9
+8. verification approach,9
+build,9
+5. delivery phases,9
+key dependencies,9
+low risk,9
+technical risks,9
+current implementation,9
+api/interface changes,8
+frontend,8
+accessibility,8
+new files to create,8
+current state analysis,8
+integration testing,7
+7. verification approach,7
+root cause,7
+edge cases & considerations,7
+task difficulty,7
+summary,7
+performance,7
+data flow,7
+test commands,7
+task complexity,7
+manual verification steps,6
+4. source code structure changes,6
+type check,6
+medium risk,6
+conclusion,6
+difficulty assessment: **hard**,6
+solution,6
+root cause analysis,6
+risk mitigation,6
+estimated effort,6
+open questions,6
+lint,6
+backend,6
+environment variables,6
+timeline estimate,6
+design decisions,6
+stack,6
+purpose,6
+architecture overview,5
+1. unit tests,5
+success metrics,5
+9. verification approach,5
+implementation steps,5
+no new files required,5
+out of scope,5
+edge cases to test,5
+error handling,5
+architecture pattern,5
+risks & mitigations,5
+key files,5
+task difficulty: **medium**,5
+linting & type checking,5
+5. verification approach,5
+[serde(default)],4
+part 1: collision detection,4
+7. delivery phases,4
+commands,4
+integration points,4
+component architecture,4
+database,4
+difficulty: medium,4
+1. type checking,4
+3.1 new files,4
+2. technical context,4
+1.1 language & runtime,4
+data model / interface changes,4
+notes,4
+6. delivery phases,4
+key design decisions,4
+interface changes,4
+api / interface changes,4
+unit testing,4
+2. integration tests,4
+dev dependencies,4
+risks and mitigations,4
+5. source code structure changes,4
+technical specification,4
+current implementation analysis,4
+requirements,4
+potential issues,4
+next steps,4
+current stack,4
+7. risk mitigation,4
+approach,4
+references,3
+risks and considerations,3
+current behavior,3
+changes required,3
+files created,3
+start frontend,3
+configuration files,3
+existing architecture,3
+gamestate interface,3
+2. linting,3
+difficulty assessment: **medium**,3
+8. risk mitigation,3
+relevant files,3
+run all tests,3
+new typescript interfaces,3
+verification steps,3
+design philosophy,3
+2.2 data flow,3
+2. system architecture,3
+external services,3
+mitigation strategies,3
+implementation priority,3
+existing patterns,3
+mitigation,3
+3. manual verification,3
+2.2 key design decisions,3
+design reference,3
+language and framework,3
+performance testing,3
+dependencies to add,3
+executive summary,3
+3. data model,3
+2.1 architecture pattern,3
+task assessment,3
+new dependencies,3
+development dependencies,3
+unchanged files,3
+security considerations,3
+8. dependencies,3
+12. success criteria,3
+implementation complexity breakdown,3
+automated verification,3
+context,3
+primary changes,3
+source material,3
+difficulty: easy-medium,3
+task complexity: medium,3
+3. source code structure,3
+testing commands,3
+current issues,3
+objective,3
+file structure,3
+functional metrics,3
+full verification,3
+goal,3
+environment,3
+manual verification checklist,3
+testing,3
+e2e tests,3
+current limitations,3
+difficulty: hard,3
+task difficulty: medium,3
+7.1 technical risks,3
+api changes,3
+implementation details,3
+production dependencies,2
+.github/workflows/ci.yml,2
+manual,2
+automated,2
+development,2
+5. data model / api changes,2
+1.2 architecture pattern,2
+fail rather than recursing further.,2
+decomposition depth limit reached (req-6.9.4 / c9).,2
+tests,2
+current design system,2
+cytoscape style addition,2
+authentication flow,2
+change: update the node label in `renderpathgraph`,2
+how vertices reach the frontend,2
+1) technical context,2
+no redux state changes,2
+run with coverage,2
+6.3 manual testing checklist,2
+technical specification: add satellite names to path graph,2
+start dev server,2
+complexity assessment: medium,2
+6.1 build verification,2
+tsconfig.json,2
+6.3 performance benchmarks,2
+implementation phases,2
+ui layout,2
+phase 3: verification,2
+ui/ux considerations,2
+validation,2
+automated tests,2
+implementation considerations,2
+edge cases to verify,2
+frontend tests,2
+development testing,2
+1.2 existing codebase patterns,2
+build & type checking,2
+source code files to modify,2
+visual testing,2
+1.2 project structure,2
+technical metrics,2
+nextauth,2
+!/usr/bin/env python3,2
+3.2 files to modify,2
+file: apps/backend/src/services/angela_llm_service.py,2
+performance tests,2
+core dependencies,2
+migration strategy,2
+constants (constants.ts),2
+redux actions,2
+target technology stack,2
+files to review (no changes expected),2
+functional testing,2
+relevant packages,2
+8. risks & mitigations,2
+future extensibility,2
+edge cases to handle,2
+11. success metrics,2
+"[derive(deserialize, serialize)]",2
+reasoning,2
+5. integration points,2
+6.4 performance benchmarks,2
+4. edge cases,2
+7.1 automated testing,2
+5. data model changes,2
+5. implementation approach,2
+performance risks,2
+1. difficulty assessment,2
+new types,2
+unit testing strategy,2
+6.1 unit testing,2
+new redux actions,2
+no changes required,2
+phase 4: testing & validation,2
+dependencies to install,2
+10. success criteria,2
+component props,2
+5. data model / api / interface changes,2
+run specific test file,2
+core features,2
+2. architecture overview,2
+current,2
+target structure (incremental),2
+3. manual testing,2
+reading logic,2
+after,2
+existing codebase,2
+2. source code structure changes,2
+4. implementation approach,2
+visual verification points,2
+new api endpoint,2
+no schema changes,2
+technologies,2
+solution overview,2
+configuration schema,2
+run integration tests,2
+run unit tests,2
+recommended implementation,2
+4. test commands,2
+api endpoints,2
+key components,2
+verification plan,2
+7.1 testing strategy,2
+8. success criteria,2
+new ui components,2
+13. next steps,2
+2.1 design philosophy,2
+phase 1: foundation (week 1-2),2
+3.1 new modules,2
+design considerations,2
+what exists,2
+why this works,2
+4.1 database schema changes,2
+new dependencies required,2
+3.2 modified files,2
+browser compatibility,2
+"[derive(debug, clone, serialize, deserialize)]",2
+what's missing,2
+files to delete,2
+responsive behavior,2
+problem summary,2
+before,2
+component interface,2
+11. risks and mitigations,2
+current dependencies,2
+1.3 dependencies,2
+1.2 key dependencies,2
+alternative approaches considered,2
+task summary,2
+data sources,2
+rollback plan,2
+documentation,2
+goals,2
+acceptance criteria,2
+browser testing,2
+implementation checklist,2
+local development,2
+typography,2
+test cases,2
+5. delivery phases (incremental milestones),2
+run tests in watch mode,2
+2. current architecture analysis,2
+edge cases to consider,2
+current data model,2
+2.1 architecture overview,2
+3. manual testing checklist,2
+2. data model changes,2
+build & lint verification,2
+ui components,2
+architecture patterns,2
+definition of done,2
+new endpoints,2
+1. data model changes,2
+3. data models,2
+existing dependencies,2
+architecture,2
+styling approach,2
+risks,2
+future enhancements,2
+user experience,2
+api design,2
+files to create/modify,2
+edge cases and considerations,2
+3.5.7 plan invalidation on goal change (req-6.8),1
+clear so resumed or sub-called threads don't double-count the same doc.,1
+and gate/approval states. all are treated as a failure for plan confidence,1
+capture the decomposition-level plan doc_id before subtasks run.,1
+"(stop signal from user), ""max_iterations"" (loop exhausted without final),",1
+"each subtask's complete_result will pop state[""active_plan_doc_id""]",1
+is the most unambiguous representation for run_planning_phase.,1
+3.5.5 plan templates (req-6.3),1
+3.5.6 task decomposition (req-6.9),1
+purposes because the decomposition did not fully execute.,1
+clear stale plan state,1
+use the full injected user message (stripped) as the new goal.,1
+"if this was a cached decomposition plan, restore its doc_id so that",1
+conditionally save the decomposition plan using the captured local variable.,1
+"non-completed outcomes include: ""failed"" (too many errors), ""stopped""",1
+match the rust convention: len() in rust returns bytes; python len() returns,1
+"fresh decomposition (from run_miniplan_call, not cache).",1
+"to the correct terminal state (e.g. ""stopped"" rather than ""failed"").",1
+propagate the subtask's own outcome so the caller's thread transitions,1
+do not bleed into the next. the outer state is not shared directly.,1
+so that plan_steps / plan_current_step / active_plan_doc_id from one subtask,1
+"prior_summary comes from subtask_state[""_last_response""] written by",1
+each subtask runs through the full execution loop with its own fresh state,1
+calls the existing run_loop() with a fresh context (no prior messages).,1
+"penalized, causing it to keep being reused despite repeated failures.",1
+the outer decomposition doc_id across the subtask iteration.,1
+the caller's complete_result tracks confidence on the correct doc.,1
+complete_result) and the cached plan's confidence would never be,1
+continue to remaining subtasks and do not save the plan doc.,1
+"unicode character count. use encoded byte length so non-ascii text (cjk, arabic,",1
+"(for that subtask's own plan), so we cannot rely on state to preserve",1
+emoji) is measured consistently with the rust selector and tokenguard.,1
+"try with tool names appended; if too long, silently drop tool names",1
+3.5.3 plan anchor injection (req-6.7),1
+_last_response is written by run_loop before complete_result and is always,1
+3.5.4 plan confidence tracking (req-6.6),1
+present when the subtask's step loop produced any assistant text.,1
+"state[""active_plan_doc_id""] is none (cleared by the subtask's own",1
+track plan confidence on terminal exit if a plan doc was active this run.,1
+"complete_result records a failure penalty against it. without this,",1
+"leave any prior value untouched; caller reads with .get(""_last_response"", """").",1
+technical specification: qol for graphs,1
+no assistant message found (e.g. budget-exhausted before first llm step).,1
+new functions,1
+2. `backup_database(const std::string& db_path) -> bool`,1
+3. `prompt_database_action(const std::string& db_path) -> char`,1
+4. `validate_and_migrate_schema(sqlite3* db) -> bool`,1
+modified code flow,1
+`frontend.cpp`,1
+`database.h`,1
+schema definition table (for validation),1
+phase 1: core database prompt and backup,1
+phase 2: schema validation and diagnostic reporting,1
+technical specification: web workers and module refactoring,1
+task difficulty: **hard**,1
+scope of changes,1
+1. web workers implementation,1
+2. parser module refactoring,1
+3. graph builder module refactoring,1
+phase 1: module refactoring (low risk),1
+1.1 parser refactoring,1
+1.2 graph builder refactoring,1
+phase 2: web worker implementation,1
+2.1 vite worker configuration,1
+2.2 worker architecture,1
+2.3 worker message protocol,1
+2.4 worker client pattern,1
+2.5 singleton vs on-demand workers,1
+phase 1 verification (refactoring),1
+1. `database_exists(const std::string& db_path) -> bool`,1
+principle: minimal invasive changes,1
+run parser tests only,1
+technical specification: database startup management,1
+paymo connection state,1
+cache singleton state,1
+configuration singleton state,1
+error singleton state,1
+abstractresource static state,1
+added,1
+removed,1
+updated,1
+unchanged,1
+"composer.json target state (phase 2, v0.8.0)",1
+testing strategy per phase,1
+phase 1 (v0.7.0) tests,1
+phase 2 (v0.8.0) tests,1
+phase 3 (v0.9.0) tests,1
+phase 4 (v1.0.0-alpha) tests,1
+lint/build checks (all phases),1
+php syntax check (all modified files),1
+composer validation,1
+autoloader generation (verify no test classes in production),1
+verify: no jcolombo\paymoapiphp\tests\* classes in autoloader,1
+dependency check,1
+verify: hassankhan/config not installed (phase 2+),1
+verify: psr/log installed (phase 2+),1
+appendix: fr cross-reference by phase,1
+appendix: backward compatibility matrix,1
+phase 2 verification (web workers),1
+run graph builder tests only,1
+state before the normal step loop.,1
+3.2.1 settings changes,1
+"[serde(default = ""default_plan_confidence_threshold"")]",1
+3.2.2 wire skill budget through engine v2,1
+"before (hardcoded, ignores user setting):",1
+after (reads from threadconfig propagated into python config dict):,1
+3.2.3 token guard (`token_guard.rs`),1
+3.3.1 backend detection,1
+3.3.2 compact system prompt (`tier0_system_prompt.md`),1
+3.3.3 `refresh_system_prompt` in `loop_engine.rs`,1
+3.3.4 planning calls always text-only (req-3.5),1
+3.3.5 generalized system prompt marker and upsert logic,1
+3.4 local-first integrations (req-4.x),1
+3.4.2 built-in tool manifests,1
+exclude skills that declare max_context_tokens == 0 (no prompt budget),1
+3.4.4 tool schema verbosity (req-4.7),1
+3.5 plan-first execution (req-6.x),1
+3.5.2 planning logic in the python orchestrator,1
+try template match,1
+try cached plan,1
+"executed, so recording a failure would unfairly lower its confidence.",1
+and so complete_result can record confidence on the correct existing doc.,1
+"run_miniplan_call already called __transition_to__(""failed"", ...)",1
+cache the new plan and store its doc_id for confidence tracking,1
+plan_steps is a list of subtask goal strings; route to the subtask,1
+each subtask gets its own plan_steps via its own run_planning_phase call.,1
+"for ""template"", ""cached"", ""llm"", and ""trivial"" sources: initialize plan",1
+"[serde(default = ""default_max_prompt_tokens"")]",1
+3.2 token budget system (req-2.x),1
+fallback plan,1
+3.1 v1 removal (req-1.x),1
+dependencies between steps,1
+technical specification: prodigy ui redesign,1
+build command (frontend only),1
+3.2 css `:root` block (line ~1500),1
+body / sidebar,1
+sidebar header,1
+sidebar section wrapper,1
+section titles,1
+nav items,1
+metric cards,1
+buttons,1
+inputs,1
+tab system,1
+update plan state before resuming the step loop,1
+status bar,1
+mobile collapse (`@media max-width:768px`),1
+"section title html (lines 1624, 1631, 1640)",1
+"3.5 ""whispertalk"" string replacements",1
+runtime check,1
+acceptance criteria verification (manual + curl),1
+technical specification: draft class 2026 analytics html,1
+1.2 key dependencies to know,1
+1.3 token counting convention,1
+2.1 files to remove (v1 agent execution path),1
+2.2 new files to add,1
+re-plan with the new goal,1
+technical specification: finalize lissajous figures project,1
+3.6.1 data model,1
+6.2 unit tests,1
+10. success metrics,1
+9. open questions (resolved),1
+8.2 schedule risks,1
+8.1 technical risks,1
+7.3 deployment checklist,1
+copy espeak-ng data for bundling,1
+"export kokoro models (one-time, requires python)",1
+clone and build llama.cpp as static,1
+build whisper.cpp as static,1
+download libtorch (macos arm64),1
+install system dependencies,1
+7.2 build environment setup,1
+7.1 required libraries,1
+7. dependencies and tools,1
+6.5 acceptance criteria,1
+11. appendix: architecture diagram,1
+technical specification: metrics charts,1
+2. chart components,1
+extension files,1
+technical specification: tana-like reactive query system,1
+security verification,1
+echo api endpoint,1
+data model / api,1
+file descriptions,1
+server files,1
+communication flow,1
+3. component design,1
+python echo server,1
+chrome extension architecture,1
+technical specification: chrome extension with localhost communication,1
+specification review resolutions,1
+testing steps,1
+4. integration,1
+6.3 integration tests,1
+6.1 lint and type checking,1
+core features (from tana docs),1
+phase 6: performance optimization and bug fixes (3 days),1
+include <espeak-ng/speak_lib.h>,1
+include <torch/torch.h>,1
+include <torch/script.h>,1
+2.4.2 c++ port strategy,1
+2.4.1 current python architecture,1
+2.4 kokoro c++ port (python -> c++),1
+2.3 call id management,1
+2.2.6 service startup and initialization,1
+2.2.5 interconnectnode implementation details,1
+2.2.4 protocol design,1
+2.2.3 connection topology,1
+2.2.2 port allocation strategy,1
+2.2.1 core abstraction: `interconnect.h`,1
+2.2 interconnection system design,1
+1.2 current architecture overview,1
+2.4.3 phonemization validation and fallback,1
+2.4.4 build system integration,1
+2.5 static binary strategy,1
+4.4 error handling and recovery,1
+phase 5: multi-call and crash resilience testing (4 days),1
+phase 4: static binary build system (3 days),1
+phase 3: kokoro c++ port (10-12 days),1
+phase 2: ipc migration (all services) (4 days),1
+phase 1: interconnection system foundation (3 days),1
+4.5 logging strategy,1
+4.3 crash recovery mechanisms,1
+2.5.1 dependency analysis,1
+4.2 service lifecycle states,1
+4.1 packet format standardization,1
+3.3 deleted files,1
+2.5.3 distribution structure,1
+llama.cpp must be cloned first (see section 7.2),1
+2.5.2 hybrid binary approach,1
+2. requirements summary,1
+integration goals,1
+3.6.2 `missionmanager` changes (`runtime/mission.rs`),1
+2.2 data shape for traded players,1
+comprehensive list of composite/connection types,1
+issue 2: composite types handling,1
+"issue 1: ""buffer is not defined"" validation error",1
+technical specification: openapi visualization bug fixes and enhancements,1
+2. create dictionary placeholder page,1
+1. add dictionary link to header,1
+technical specification: add dictionary category,1
+7. delivery phases / milestones,1
+6.2 new csvs,1
+6.1 existing csvs,1
+6. data model / interface contracts,1
+4.6 future: explicit trade metadata (`mega_trades.csv`),1
+4.5 trade validation & invariants,1
+4.1 canonical team keys,1
+4. implementation approach (referencing existing code),1
+phase 1: complete parser extraction,1
+phase 2: enhance graph visualization,1
+phase 3: ui enhancement,1
+1. voter login flow (primary use case),1
+5. [./site/views/setup/notify.cshtml](./site/views/setup/notify.cshtml),1
+4. [./site/controllers/setupcontroller.cs](./site/controllers/setupcontroller.cs:286),1
+3. [./site/code/settingshelper.cs](./site/code/settingshelper.cs),1
+2. [./site/coremodels/helper/votercodehelper.cs](./site/coremodels/helper/votercodehelper.cs:359),1
+1. [./site/coremodels/helper/greenapihelper.cs](./site/coremodels/helper/greenapihelper.cs),1
+2. bulk notification flow (secondary use case),1
+configuration strategy,1
+issue 3: node dragging capability,1
+architecture decision,1
+greenapi overview,1
+database models,1
+implementation status,1
+technical specification: greenapi whatsapp integration,1
+summary of changes,1
+2.3 conceptual problem to fix,1
+2.1 how aggregation works today,1
+3. data model changes,1
+2. current behavior & observed trade issues,1
+7. reactivity strategy,1
+6.2 add query builder to gallery hud,1
+6.1 modify `useappregistry` hook,1
+6. integration with gallery,1
+5.4 saved queries sidebar,1
+5.3 query results view,1
+5.2 filter editor components,1
+5.1 query builder component,1
+5. frontend components,1
+4.2 query evaluation engine,1
+4.1 server functions,1
+4. api design,1
+3.3 query definition schema,1
+3.2 new system fields for queries,1
+3.1 new system supertag: `supertag:query`,1
+7.1 cache invalidation approach,1
+7.2 future: granular invalidation,1
+8. source code structure changes,1
+phase 2: basic query builder ui,1
+better-design technical specification,1
+12. risk assessment,1
+11. design decisions (confirmed),1
+phase 5: polish & optimization,1
+phase 4: advanced features,1
+phase 3: gallery integration,1
+phase 1: core query engine (backend),1
+9.1 unit tests,1
+10. implementation phases,1
+9.3 manual verification,1
+test server functions,1
+9.2 integration tests,1
+test query types,1
+test query evaluation,1
+1.1 languages and frameworks,1
+technical specification: whispertalk standalone architecture redesign,1
+code review checks,1
+phase 5: migration script + query evaluator,1
+api routes,1
+database queries,1
+database schema,1
+root-level changes,1
+new directory: `/ui`,1
+deployment target,1
+new dependencies (ui),1
+existing stack,1
+technical specification: hosted db & ui,1
+7. risk analysis,1
+6.4 regression safety,1
+6.3 backend equivalence testing,1
+6.2 test strategy per phase,1
+all project tests,1
+all library tests (includes nxus-db),1
+phase 1: project setup & database migration,1
+phase 2: tweet display (read-only),1
+"phase 3: search, filter, and sort",1
+2. rounded corners,1
+4. audit and update styling,1
+3. update font configuration,1
+2. restructure app.tsx,1
+1. create tab component,1
+4. button styling,1
+3. helvetica font,1
+1. multi-tab window,1
+phase 4: polish & deployment,1
+requirements analysis,1
+available npm scripts,1
+technical specification: ui improvements,1
+neon-specific configuration,1
+configuration,1
+database connection test,1
+6.1 test commands,1
+phase 4: consumer migration,1
+gameovermodal component interface,1
+phase 3: surrealdb backend implementation,1
+convex function inventory,1
+feature: telegram lead flow with agentic memory (hybrid rag),1
+6. constraints summary,1
+5.4 manual verification checklist,1
+5.3 integration / e2e,1
+5.2 unit tests,1
+5.1 build & type check,1
+"[serde(default = ""default_thread_plan_confidence_threshold"")]",1
+"[serde(default = ""default_thread_skill_token_budget"")]",1
+"[serde(default = ""default_thread_max_prompt_tokens"")]",1
+3.8.3 powershell installation script (`install.ps1`),1
+3.8.2 shell installation script (`install.sh`),1
+3.8.1 release archive structure & targets,1
+3.8 local installation script & release artifact packaging (req-7.1),1
+3.7 profile defaults,1
+control flow,1
+failure model,1
+technical specification: node assembly facade with surrealdb graph backend,1
+4.2 nodefacade class,1
+phase 2: surrealdb graph schema + assembly,1
+phase 1: foundation (backend interface + sqlite backend + facade shell),1
+4.6 event bus integration,1
+4.5 id mapping strategy,1
+4.4 surrealdb assembly query,1
+4.3 surrealdb schema additions,1
+4.1 nodebackend interface,1
+1.3 monorepo layout,1
+3.4 consumer migration (22+ files),1
+3.3 moved files,1
+3.2 modified files in `libs/nxus-db/src/`,1
+3.1 new files in `libs/nxus-db/src/`,1
+2.1 strategy pattern with backend interfaces,1
+1.4 current architecture (before),1
+build & lint testing,1
+tab persistence,1
+responsive design,1
+technical specification: madden roster cap management tool,1
+decision log structure,1
+"f. decision log               (choices, alternatives, open questions)",1
+"e. known gaps & risks         (missing capabilities, unresolved items)",1
+"d. validation criteria        (tests, metrics, requirements)",1
+c. implementation guidance    (what/how/why/dependencies),1
+b. core concepts              (deduplicated bullets),1
+a. executive summary          (3-5 sentences),1
+[domain name],1
+per-domain report structure,1
+8. implementation roadmap (now / next / later),1
+7. critical decisions,1
+6. performance & compliance,1
+4. workflow lifecycle,1
+3. technology stack,1
+2. core components,1
+decision log,1
+resolved decisions,1
+open decisions,1
+7. constraints,1
+tabs component interface,1
+2. fix view analytics button,1
+1. consolidate game ending logic,1
+issue 2: view analytics button doesn't work,1
+issue 1: inconsistent game ending logic,1
+technical specification: game ending cleanup,1
+completeness verification,1
+phase 1: inventory & extraction,1
+quality verification (manual review),1
+structural verification (automated check),1
+phase 3c: decision log,1
+phase 3b: domain reports,1
+phase 3a: master report,1
+phase 2: deduplication & synthesis,1
+1. framework architecture,1
+sdlc framework master report,1
+master report structure,1
+technical specification: kessler simulation react game,1
+collision detection algorithm,1
+core game loop,1
+state management strategy,1
+supporting libraries,1
+visualization,1
+core,1
+3. source-code structure changes,1
+api contracts,1
+2.5 deployment to github pages,1
+2.4 responsive layout,1
+2.3 cypress end-to-end tests,1
+2.2 component unit tests (`src/components/__tests__/*.spec.ts`),1
+2.1 state-management unit tests (`src/stores/__tests__/simulation.spec.ts`),1
+"modified collection classes (phase 3, v0.9.0)",1
+core typescript types,1
+lint and type check commands,1
+4. data model / interface,1
+estimated timeline,1
+deduplication rules,1
+core strategy,1
+output location,1
+input artifacts,1
+technical specification: research distillation & synthesis,1
+project risks,1
+milestone 8: testing & optimization (3-4 days),1
+milestone 1: core game engine (1-2 weeks),1
+milestone 7: game flow & ux (4-5 days),1
+milestone 6: data visualization (3-4 days),1
+milestone 5: random events & polish (3-4 days),1
+milestone 4: mission system (4-5 days),1
+milestone 3: basic visualization (1 week),1
+milestone 2: economic system (3-4 days),1
+state management (singleton state changes),1
+4.4 utility scripts organization,1
+"modified resource classes (phase 1, v0.7.0)",1
+phased approach,1
+frontend tests (if test framework is available),1
+backend tests (if test framework is available),1
+4. error handling,1
+3. rate limiting,1
+2. input validation,1
+1. credential storage,1
+3.2 frontend-backend api contracts,1
+3.1 tle json format (published payload),1
+3. data model & api contracts,1
+2.6 application lifecycle integration,1
+2.5 api endpoints,1
+2.4 background scheduler module,1
+2.3 mqtt publishing module,1
+2.2 database module extensions,1
+2.1 database schema,1
+lint and typecheck,1
+nice-to-have features (future enhancements),1
+recommended solution,1
+technical specification: stats display panel,1
+4. node width constraints,1
+3. compact mode toggle,1
+2. endpoint path truncation,1
+1. schema name truncation (primary feature),1
+proposed qol features,1
+task difficulty assessment: **medium**,1
+technical specification: qol improvements for graph view,1
+simplifications from wireframe,1
+matching wireframe design,1
+component styling,1
+color palette (from existing codebase),1
+state calculations,1
+`src/app.tsx`,1
+2. `src/components/statspanel/debrisbreakdown.tsx`,1
+1. `src/components/statspanel/statspanel.tsx`,1
+2. backend changes,1
+1.3 new component: mqttconfigmodal.css,1
+1.2 new component: mqttconfigmodal,1
+1.1 detailpanel component enhancement,1
+technical specification: complete aqi prediction system,1
+test infrastructure (evaluate),1
+code,1
+conflict inventory,1
+open questions for user,1
+configuration tuning,1
+run linter,1
+manual testing scenarios,1
+uistate interface updates,1
+gamestate interface updates,1
+6. `kessler-game/src/components/configuration/autopausesettings.tsx`,1
+5. `kessler-game/src/components/gameover/gameovermodal.tsx`,1
+4. `kessler-game/src/hooks/usegamespeed.ts`,1
+3. `kessler-game/src/store/slices/gameslice.ts`,1
+2. `kessler-game/src/game/types.ts`,1
+task complexity: **hard**,1
+current implementation status,1
+1. machine learning models & scripts,1
+phase 3: advanced frontend features,1
+1. frontend changes,1
+technical specification: mqtt feed,1
+risks & considerations,1
+mongodb schema additions,1
+phase 5: configuration & deployment,1
+phase 4: progressive web app,1
+phase 2: enhanced backend api,1
+2. advanced api endpoints,1
+phase 1: data & ml infrastructure,1
+7. testing & quality,1
+6. environment & configuration,1
+5. progressive web app (pwa),1
+4. enhanced dashboard features,1
+3. data integration & processing,1
+5. improved layout spacing,1
+uistore interface updates,1
+display utility functions,1
+1. `apps/nxus-core/src/styles.css`,1
+existing layout system,1
+existing visibility system,1
+existing selection system,1
+relevant dependencies,1
+technical specification: advanced selection & bulk actions,1
+data / xml changes,1
+sub-item event type,1
+event slug and id for sub-items,1
+format duration parsing,1
+strategy,1
+format string examples,1
+sub-item html structure,1
+problem description,1
+technical specification: session content expansion,1
+4. example theme change (anime.css),1
+gaps to address,1
+3.1 graph state management (graphstore.ts),1
+3.2 graph canvas enhancement (graphcanvas.tsx),1
+key dependencies (rust),1
+4.3. tool 3: `ha_get_diagnostics`,1
+4.2. tool 2: `ha_control`,1
+4.1. tool 1: `ha_search_entities`,1
+2.3. dual-format architecture (wasm + native mcp),1
+2.2. unified high-level control layer (`ha_control`),1
+2.1. dynamic entity caching and local fuzzy search,1
+language and platform decision: rust vs. c++,1
+3.3 bulk actions toolbar (new component),1
+8. implementation order,1
+7. dependencies & risks,1
+no breaking changes,1
+graphstate extensions,1
+3.5 source highlighting hook (new),1
+3.4 layout strategy,1
+3. example theme change (brutalism.css),1
+detailed changes,1
+step 1: create display utilities,1
+no new files created,1
+javascript architecture,1
+single file implementation,1
+animation mechanics,1
+canvas layout,1
+visual design approach,1
+animation scenario,1
+no dependencies required,1
+core technologies,1
+reference components,1
+technical specification: html wireframe animation of orbital simulation,1
+step 6: testing and polish,1
+step 5: update filtertoolbar,1
+step 4: update endpointnode component,1
+step 3: update schemanode component,1
+step 2: update ui store,1
+no backend/api required,1
+simplified data structures,1
+cross-browser compatibility,1
+css `corner-shape` property,1
+changes:,1
+recommended approach: pure css custom property (no plugin),1
+strategy: css custom property + tailwind plugin,1
+tailwind css v4 support,1
+browser support (as of feb 2026),1
+available values,1
+technical specification: implement border shape in themes,1
+implementation constraints,1
+navigate to http://localhost:8000/orbit-visualization-animation.html,1
+or serve via local server,1
+open in browser,1
+file deliverable,1
+technical constraints,1
+simplifications vs. full game,1
+1. `kessler-game/src/game/constants.ts`,1
+option 4: auto-pause on cascade (lightweight alternative),1
+6.1. target environment & credentials,1
+2. wmo weather code mapping,1
+file: [./src/startpage/components/weather.py](./src/startpage/components/weather.py),1
+technical specification: replace weather data source,1
+phase 4: testing & documentation,1
+phase 3: safety & ux,1
+phase 2: promotion logic (promote_attributes.py),1
+phase 1: core helpers (db.py),1
+4. edge cases to test,1
+verify after promotion,1
+run promotion,1
+verify before promotion,1
+start mongodb,1
+test with local mongodb instance,1
+output format,1
+return values,1
+new cli commands,1
+1. open-meteo api integration,1
+3. code changes strategy,1
+option 3: debris generation rate check,1
+4. configuration changes,1
+1. vite configuration update,1
+technical specification: display app version in ui,1
+deliverables,1
+task 3: integration testing and verification,1
+task 2: update dependencies and documentation,1
+task 1: update weather.py to use open-meteo api,1
+implementation tasks breakdown,1
+5. error handling verification,1
+4. integration test (manual),1
+3. code quality checks,1
+2. full test suite,1
+weather symbol mapping updates,1
+interface preservation,1
+external api integration,1
+files not to modify,1
+... existing fields ...,1
+document schema extension,1
+5. safety features,1
+4. field access pattern,1
+7. risk assessment & mitigation,1
+quality metrics,1
+user experience metrics,1
+6.2 validation metrics,1
+security tests,1
+6.1 testing strategy,1
+sqlite tables,1
+5.3 database schema,1
+core endpoints,1
+5.2 api endpoints,1
+memory entry,1
+task,1
+conversation,1
+user profile,1
+5.1 core data models,1
+critical risks,1
+business/scope risks,1
+phase 1 (mvp) success:,1
+2. cli script design,1
+3. core functionality,1
+apply to all matching documents,1
+filter by identifier or query,1
+dry-run mode (preview without applying),1
+multiple promotions in one command,1
+single field promotion,1
+1. transformation history schema,1
+phase 2 success:,1
+technical specification: source attribute promotion script,1
+11. next steps,1
+10. open questions & decisions needed,1
+9. development timeline estimate,1
+long-term vision:,1
+phase 3 success:,1
+2. typescript declaration,1
+3. ui integration,1
+files to keep unchanged,1
+3. store configuration (store/index.ts),1
+challenge 3: performance with frequent calculations,1
+challenge 2: real-time score updates,1
+challenge 1: distinguishing satellite recoveries from debris removal,1
+implementation challenges and solutions,1
+4. linting and type checking,1
+scoreslice selectors,1
+scoreslice actions,1
+tracking satellite recoveries,1
+new scorestate interface,1
+7. score display locations,1
+c. gameovermodal enhancement (components/gameover/gameovermodal.tsx),1
+b. scorebreakdown component (components/score/scorebreakdown.tsx),1
+a. scoredisplay component (components/score/scoredisplay.tsx),1
+6. ui components,1
+5. score calculation utility (game/scoring.ts),1
+challenge 4: ui space constraints,1
+constants and configuration,1
+score weights (game/constants.ts or scoring.ts),1
+technical specification: end of game behaviour for cascading collisions,1
+option 2: cascade streak tracking,1
+option 1: severe cascade auto-end (recommended),1
+issue flow,1
+game over check (gameslice.ts:831-835),1
+cascade detection (gameslice.ts:697-701),1
+current behavior analysis,1
+5. should collisions affect score negatively?,1
+grade thresholds (for gameover display),1
+4. should negative budget reduce score?,1
+3. where should detailed score breakdown be shown?,1
+2. should score history be stored?,1
+1. should we track satellite recoveries separately?,1
+open questions and decisions,1
+development phases,1
+4. game slice integration (store/slices/gameslice.ts),1
+2. new score slice (store/slices/scoreslice.ts),1
+global constants,1
+1. type definitions (types.ts),1
+run full pipeline,1
+test team rankings aggregation,1
+test elo-based sos calculation,1
+verification commands,1
+3. documentation,1
+2. html/javascript files (2 files),1
+1. python scripts (2 files),1
+files requiring updates,1
+key differences,1
+new schema (current file format),1
+old schema (expected by current code),1
+schema change details,1
+task classification,1
+technical specification: mega_elo.csv schema change,1
+minimal edge cases,1
+expected outputs,1
+files modified (6 total),1
+technical specification: playoff probability capping with mathematical certainty detection,1
+1. **satellite launch score**,1
+score categories breakdown,1
+**overall score formula**,1
+5. **survival score**,1
+4. **budget management score**,1
+3. **satellite recovery score**,1
+2. **debris removal score**,1
+scoring formula design,1
+two-part solution,1
+current game metrics,1
+technical specification: scoring system,1
+"best case: team wins all, others lose all",1
+"worst case: team loses all, others win all",1
+file: `scripts/calc_playoff_probabilities.py`,1
+mathematical certainty detection,1
+6. remote host playwright integration & e2e verification,1
+6.2. installation & execution workflow,1
+modified classes,1
+**phase 1: foundation (low risk)**,1
+files to consider (optional),1
+4.3 testing infrastructure,1
+4.2 frontend refactoring,1
+database/utils/normalization.py,1
+**refactor 6: extract country codes to data file**,1
+use:,1
+instead of:,1
+pagination,1
+... etc,1
+api,1
+cache,1
+config.py,1
+**refactor 5: configuration management**,1
+new:,1
+old:,1
+5.1 phased approach (critical),1
+**phase 2: database module decomposition**,1
+color coding rationale,1
+**phase 3: api module decomposition**,1
+test find_satellite,1
+... all 41+ endpoints,1
+verify_refactoring.py,1
+7.1 automated verification,1
+7. verification plan,1
+6.2 rollback plan,1
+6.1 risks & mitigations,1
+6. risk assessment,1
+5.3 testing strategy,1
+deprecated: for backward compatibility,1
+example: maintain old function names as aliases during transition,1
+5.2 backwards compatibility,1
+**phase 6: documentation & cleanup**,1
+**phase 5: utility script organization**,1
+**phase 4: eliminate duplications**,1
+replace manual caching:,1
+global cache instances,1
+expired,1
+services/cache_service.py,1
+**issue 5: inconsistent naming**,1
+3.2 medium priority issues,1
+in api.py:,1
+**issue 4: multiple cache dictionaries**,1
+**issue 3: code duplication - orbital calculations**,1
+"**issue 2: large db.py (1,274 lines)**",1
+"**issue 1: monolithic api.py (2,241 lines)**",1
+3.1 critical issues,1
+3. identified issues,1
+2.2 code distribution,1
+2.1 quantitative metrics,1
+2. code metrics analysis,1
+1.1 technical context,1
+1. codebase overview,1
+technical specification: kessler code review and refactoring,1
+"db.py uses ""mongodb"" in function names but actually uses arangodb",1
+comment even acknowledges this:,1
+**issue 6: large country mapping dictionary**,1
+**refactor 2: decompose db.py into modules**,1
+**refactor 4: unified cache service**,1
+in mqtt_publisher.py:,1
+in api.py router:,1
+implementation here,1
+services/orbital_service.py,1
+**refactor 3: create shared orbital calculations module**,1
+**refactor 1: decompose api.py into modules**,1
+**issue 7: hardcoded configuration values**,1
+4.1 backend refactoring,1
+4. proposed refactoring strategy,1
+different error patterns:,1
+**issue 9: error handling patterns**,1
+**issue 8: utility script proliferation**,1
+3.3 low priority issues,1
+test search_satellites,1
+test create_satellite_document,1
+etc.,1
+architecture decisions,1
+"psrlogadapter class (phase 2, v0.8.0)",1
+"paymodatetime class (phase 3, v0.9.0)",1
+"errorseverity enum (phase 2, v0.8.0)",1
+data structures & types,1
+ad-012: four-phase delivery with semver rollback points,1
+ad-011: nested includes validated at parse time,1
+ad-010: partial includes via separate query parameter,1
+ad-009: fetchall() via iterative page merging,1
+ad-008: paymodatetime extends datetimeimmutable,1
+ad-007: replace hassankhan/config with direct adbar\dot,1
+ad-006: configuration singleton destruction via static reset(),1
+ad-005: psr-3 as optional adapter layer,1
+ad-004: errorseverity as php 8.1 backed enum,1
+ad-003: cache key prefixing for invalidation,1
+ad-002: extend converter class for type coercion,1
+new/modified constants,1
+"converter method additions (phase 3, v0.9.0)",1
+"requestresponse: cachehit property (phase 1, v0.7.0)",1
+paymo class modifications,1
+new classes,1
+component architecture (class hierarchy),1
+"abstractentity: include parsing for partial and nested (phase 3, v0.9.0)",1
+"requestcondition: in(me) support (phase 1, v0.7.0)",1
+"entitymap: typo fix (phase 1, v0.7.0)",1
+"error class modifications (phase 2, v0.8.0)",1
+abstractcollection modifications,1
+"requestabstraction: partialinclude and modified cache key (phase 3, v0.9.0)",1
+abstractresource modifications,1
+public api specification (new/modified methods),1
+database changes,1
+"devmode constant validation logic (phase 1, v0.7.0)",1
+"configuration rewrite (phase 2, v0.8.0)",1
+"cache invalidation methods (phase 3, v0.9.0)",1
+ad-001: php 8.1 minimum at v0.8.0 boundary,1
+technical specification: paymo-api-php v1.0.0-alpha,1
+use known tle data,1
+key decisions needed,1
+8.3 functionality guarantee,1
+8.2 qualitative improvements,1
+8.1 quantitative improvements,1
+8. expected outcomes,1
+monitor cache.stats() output,1
+cache hit rates,1
+database query times,1
+api response times,1
+7.3 performance benchmarks,1
+7.2 manual verification checklist,1
+test size limits,1
+test ttl expiration,1
+test cache hits/misses,1
+assert differences < 0.001%,1
+compare old vs new calculations,1
+9. source code structure changes,1
+9.1 before (current),1
+9.2 after (refactored),1
+starting template,1
+api/integration changes,1
+content types,1
+phase 4: polish,1
+phase 3: e-commerce integration,1
+phase 2: content features,1
+phase 1: foundation setup,1
+technical specification: author tribute website,1
+10. deliverables,1
+14. conclusion,1
+13. timeline estimate,1
+11. non-goals,1
+10.3 verification artifacts,1
+10.2 documentation,1
+10.1 code refactoring,1
+button height standardization,1
+gauge design,1
+technical specification: white-label configuration system,1
+phase 1: onboarding components (priority: high),1
+accessibility (if applicable),1
+usage examples,1
+styling (if applicable),1
+state management (if applicable),1
+behavior,1
+component implementation (optional),1
+visual layout (optional),1
+props,1
+location,1
+componentname,1
+documentation template,1
+9. common/error/help components (3 components),1
+8. ui primitives (10 components),1
+7. export components (1 component),1
+6. inspector components (1 component),1
+related elements,1
+phase 2: layout components (priority: high),1
+visual consistency,1
+phase 3: dialog components (priority: medium),1
+the 3 new visual styles,1
+key constraints,1
+technical specification: different visuals for gateway app,1
+expected visual behavior,1
+launch origin position,1
+earth object position,1
+technical specification: fix launch origin,1
+risks and mitigation,1
+technical considerations,1
+source code files to analyze,1
+phase 8: index updates (priority: high),1
+phase 7: miscellaneous components (priority: low),1
+phase 6: ui primitives (priority: low),1
+phase 5: canvas/inspector components (priority: medium),1
+phase 4: dashboard components (priority: medium),1
+5. canvas components (6 components),1
+4. dashboard components (7 components),1
+3. dialog components (5 components),1
+2. layout components (11 components),1
+3. visual verification checklist,1
+preview builds,1
+build with astroscale brand,1
+build with default brand,1
+2. build testing,1
+test customer brand,1
+test default brand,1
+1. development testing,1
+build-time vs runtime considerations,1
+"redis configuration (existing, unchanged)",1
+brand selection,1
+brandconfig interface,1
+why this approach?,1
+strategy: multi-tenant configuration system,1
+existing branding elements,1
+4. component testing,1
+5. automated tests,1
+6. linting,1
+estimated implementation time,1
+1. onboarding components (6 components),1
+component inventory,1
+missing documentation categories,1
+documentation structure,1
+technical specification: complete 01-components documentation,1
+sqoba technical specification,1
+risk 4: type safety loss,1
+7. type checking,1
+risk 3: tailwind purging issues,1
+risk 2: build complexity,1
+risk 1: breaking existing functionality,1
+phase 3: migrate components,1
+phase 2: integrate brand system,1
+phase 1: setup infrastructure,1
+visual switcher,1
+route integration,1
+styling strategy,1
+e2e tests (playwright),1
+4.2 input mapping,1
+4.1 terminal canvas view,1
+4. rendering & interaction (floem),1
+3.4 pty & shell initialization,1
+3.3 threads & data flow,1
+3.2 terminalsession state object,1
+3.1 new modules and file changes,1
+3. proposed architecture,1
+2. existing architecture & reuse,1
+"tide terminal technical specification (macos, alacritty_terminal + portable-pty)",1
+abort handling,1
+combinable composite modes,1
+from legacy code analysis,1
+key implementation notes,1
+visual regression (manual),1
+4.3 clipboard integration,1
+"5. colors, theme, and fonts",1
+5.1 ansi palette mapping,1
+4. apple glass ui refinement,1
+new component interface,1
+4. standardize satellite type button heights,1
+3. integrate gauge into controlpanel,1
+2. budget color thresholds,1
+1. create budget gauge component,1
+technical specification: budget feedback gauge,1
+3. ai & gemini integration,1
+5.2 theme toggle readiness,1
+2. header and navigation,1
+1. dashboard home page (`app/page.tsx`),1
+technical specification: general fixes and dashboard rework,1
+"7. delivery phases (incremental, testable milestones)",1
+6. platform gating and error handling,1
+5.3 font and metrics,1
+lint & type check commands,1
+unit tests (vitest),1
+technical specification: understanding existing wordpress content export,1
+phase 5: 3d mesh projection (deferred),1
+issues found during review,1
+questions for clarification,1
+summary data structure,1
+section data structure (json),1
+2. `requirements.txt`,1
+1. `parse_wordpress.py`,1
+phase 3: output generation,1
+phase 2: content organization,1
+phase 1: xml parsing & extraction,1
+core functionality,1
+processing strategy: section-by-section,1
+content characteristics,1
+data structure,1
+content statistics,1
+source data,1
+feature 1: stripe webhook ordering fix,1
+feature 2: wire requestid middleware + improved db error logging,1
+feature 3: validation layer for signup & interests,1
+type updates,1
+phase 4: fallback & polish,1
+phase 3: text render slave with effects,1
+phase 2: standard render slave,1
+phase 1: foundation & dev app,1
+rendermaster public api,1
+message protocol types,1
+new directory structure,1
+feature 4: recommendations fallback fix,1
+browser apis used,1
+technical specification: multi-threaded 2d product image renderer,1
+modified endpoint behaviour,1
+new endpoint,1
+feature 6: seed script `server/seed.ts`,1
+feature 5: debug endpoint `get /debug/db-status`,1
+6. [./site/web.config](./site/web.config),1
+reference implementation,1
+7. database schema,1
+multi-prong research distillation system - technical specification,1
+process research files,1
+initialize distiller,1
+python api,1
+validate distillation quality,1
+generate product specs,1
+extract atoms from specific files,1
+process research corpus,1
+cli interface,1
+product specification schema,1
+knowledge atom schema,1
+5. product assembler,1
+4. sdlc phase assigner,1
+3. domain mapper,1
+2. knowledge atom extractor,1
+1. research ingestion engine,1
+generate specifications,1
+directory layout,1
+key classes,1
+group by domain,1
+output formats,1
+... complete product definitions,1
+... complete phase definitions,1
+... complete domain definitions,1
+identify cross-domain links,1
+calculate rankings,1
+... 10 more domains,1
+researchdistiller (main orchestrator),1
+domainmapper (lateral organization),1
+deduplicate across sources,1
+tag atoms with metadata,1
+apply keep/discard rules,1
+atomextractor (knowledge extraction),1
+full pipeline execution,1
+core components,1
+api smoke tests (existing test suite),1
+"pattern: config-driven, environment-based",1
+lint / typecheck (no type-checker configured; check via startup),1
+"add reducer actions (in reducers section, following existing pattern)",1
+add to initial state (in initialstate object),1
+load settings on initialization (after line 93),1
+add localstorage load function (insert after line 88),1
+2. state management changes,1
+requirements interpretation,1
+configuration page,1
+risk level system,1
+game speed system,1
+technical specification: risk-based game speed,1
+technical specification: ongoing transcription silence/noise detection and hallucination prevention,1
+15. security checklist,1
+14.3 integration testing,1
+build wasm,1
+run unit tests (native target),1
+export actions,1
+3. game logic changes,1
+import risklevel type (add to line 3 imports),1
+technical specification: fix high scores api json parsing error,1
+environment variables (additions to `.env.example`),1
+auth token lifecycle,1
+frontend: sessionstorage + loginpage,1
+backend: bearer-token middleware,1
+technical specification: authentication,1
+error analysis,1
+files to modify (5),1
+modify interval calculation (replace line 67),1
+files to create (1),1
+5. files summary,1
+"add to configuration tab (insert after line 76, before `<drvsettings />`)",1
+import component (add to imports around line 15),1
+4. ui changes,1
+update useeffect dependencies (line 141),1
+knowledge atom registry (json),1
+product specifications (yaml),1
+phase 1: core infrastructure (week 1-2),1
+phase 2: research ingestion (week 3-4),1
+technical specification: scoring bug fix,1
+edge cases & challenges,1
+source file structure,1
+key mapping decisions,1
+step 3: generate fosdem xml,1
+step 2: parse se2026 html,1
+step 1: extract inner html from firefox view-source file,1
+se2026 schedule html structure,1
+firefox view-source format,1
+input file analysis,1
+7. source code structure changes summary,1
+6. frontend: tools settings tab,1
+`put /api/webchat/v2/tools/:capability_id/permission`,1
+`get /api/webchat/v2/tools`,1
+5. webui v2 api endpoints,1
+1. budget management score,1
+2. survival score,1
+3. score calculation trigger,1
+frontend (javascript/typescript),1
+pattern: apps/backend/src/ai/memory/ham_memory/ham_manager.py,1
+memory management pattern,1
+async-first api design,1
+pattern: apps/backend/src/services/angela_llm_service.py,1
+service architecture pattern,1
+build & development tools,1
+backend (python 3.8+),1
+option a: conditional scoring (recommended),1
+angela ai v6.2.0 - technical specification,1
+manual verification commands,1
+test steps,1
+2. `kessler-game/src/store/slices/scoreslice.ts`,1
+1. `kessler-game/src/game/scoring.ts`,1
+option b: game-over-only scoring,1
+[async_trait],1
+4. rebornservicesapi extensions,1
+3. v2 permission storage,1
+functional completeness,1
+visualization engine (react flow),1
+github integration,1
+copilotkit integration (self-hosted runtime),1
+technical specification: codebase navigator,1
+quality assurance,1
+technical excellence,1
+quality risks,1
+key interfaces / types,1
+validation metrics,1
+quality gates,1
+phase 6: integration & optimization (week 11-12),1
+phase 5: product assembly (week 9-10),1
+phase 4: domain & phase mapping (week 7-8),1
+phase 3: atom extraction (week 5-6),1
+state management (zustand),1
+copilotkit actions,1
+2.1 dynamic capability registration (wasm & mcp extensions),1
+1.3 remove v1 agent integration,1
+2. v2 capability implementations,1
+1.8 delete `./src/channels/web/`,1
+1.7 extract reusable transport code,1
+1.6 delete `./src/tools/`,1
+1.5 remove v1 testing helpers,1
+1.4 remove v1 settings/config references,1
+1.2 remove v1 bridge wrappers,1
+`analyzerepository`,1
+1.1 decouple cross-cutting dependencies,1
+1. v1 tool architecture removal,1
+technical specification: v1-to-v2 tool architecture migration,1
+`highlightcode`,1
+`generateflowdiagram`,1
+`fetchfilecontent`,1
+format check,1
+14.2 build verification,1
+14.1 unit tests,1
+for canonical_fields vs orbital_fields vs tle_fields,1
+complexity justification,1
+button placement,1
+state management in detailpanel,1
+component structure,1
+4. styling,1
+3. backend changes,1
+2. modify detailpanel component,1
+1. create modal component,1
+task complexity: easy,1
+technical specification: show data record button,1
+"rate limiting (upstash redis - optional, uses in-memory fallback)",1
+real-time (pusher),1
+database testing,1
+phase 1e: polish (week 5),1
+phase 1d: reputation & feed (week 4),1
+technical specification: phase 5 higher functions implementation,1
+technical specification: kessler satellite registry codebase review,1
+stack overview,1
+start.sh:57,1
+api.py:138-144,1
+**low priority**,1
+api.py:56 - tle cache check,1
+api.py:518,1
+**medium priority**,1
+api.py:37-38,1
+**high priority**,1
+repository structure,1
+code quality assessment,1
+4. data import scripts,1
+3. frontend (react),1
+2. api layer (fastapi),1
+1. data layer (mongodb),1
+architecture analysis,1
+phase 1c: task chains (week 3),1
+phase 1b: core entities (week 2),1
+phase 1a: foundation (week 1),1
+phase 4: engagement (1-2 days),1
+scope risks,1
+key simplifications vs full spec,1
+day 3: polish & testing,1
+day 2: ui components,1
+day 1: core engine,1
+phase 5: production ready (2-3 days),1
+phase 3: strategic depth (2-3 days),1
+gameplay metrics,1
+phase 2: core polish (1-2 days),1
+post-mvp roadmap (phase 2+),1
+excluded technical,1
+excluded ui/ux,1
+excluded systems,1
+mvp feature exclusions,1
+validation risks,1
+development metrics,1
+websocket events,1
+human dashboard (`/human/*`),1
+real-time feed,1
+api key validation,1
+agent auth,1
+human auth,1
+feature components (src/components/features/),1
+base components (src/components/ui/),1
+agent dashboard (`/agent/*`),1
+agentbook - technical specification,1
+public pages,1
+page structure,1
+rate limiting,1
+internal api (web dashboard),1
+public api (for ai agents),1
+core entities,1
+db.py has similar loops in update_canonical(),1
+api.py uses print() statements,1
+14. verification approach,1
+performance notes,1
+7.4 schedule validation,1
+7.3 status validation,1
+7.2.2 at-least-one-field validation,1
+7.2.1 non-empty array validation,1
+7.2 string length validation,1
+7.1 uuid validation,1
+7. input validation,1
+6.2 endpoint table,1
+6.1 api discovery (implementation pre-requisite),1
+6. api endpoint mapping,1
+5.3 response envelope,1
+5.2 request function,1
+5.1 base url,1
+5. api client layer,1
+"[serde(skip_serializing_if = ""option::is_none"")]",1
+7.5 workflow id validation,1
+7.6 path segment safety,1
+8. convenience actions,1
+12. logging,1
+from registry (after publishing),1
+from source,1
+13.1 installation,1
+output: target/wasm32-wasip1/release/zencoder_tool.wasm,1
+prerequisites,1
+13. build process,1
+11.2 error message safety,1
+8.1 solve_coding_problem,1
+11.1 error categories,1
+11. error handling,1
+10. json schema (tool parameter schema),1
+9.1 security properties,1
+9. capabilities configuration,1
+8.2 check_solution_status,1
+[derive(serialize)],1
+4.1 supporting types,1
+"[serde(rename = ""check_solution_status"")]",1
+long-term (architecture evolution),1
+3.1 module organization (within lib.rs),1
+1.3 release profile,1
+1.2 dependencies (cargo.toml),1
+1.1 language & toolchain,1
+technical specification: zencoder wasm tool for ironclaw,1
+implementation approach (if starting new project on this),1
+...,1
+[derive(deserialize)],1
+short-term (quality improvements),1
+api.py,1
+replace line 57 with:,1
+immediate (before adding features),1
+recommendations for future development,1
+deployment considerations,1
+4. action dispatch (zencoderaction enum),1
+"[serde(tag = ""action"")]",1
+"[serde(rename = ""solve_coding_problem"")]",1
+"[serde(rename = ""create_plan"")]",1
+"[serde(rename = ""list_task_automations"")]",1
+"[serde(rename = ""toggle_automation"")]",1
+"[serde(rename = ""create_automation"")]",1
+"[serde(rename = ""list_automations"")]",1
+"[serde(rename = ""add_plan_steps"")]",1
+"[serde(rename = ""update_plan_step"")]",1
+"[serde(rename = ""get_plan"")]",1
+"[serde(rename = ""list_projects"")]",1
+"[serde(rename = ""list_workflows"")]",1
+"[serde(rename = ""update_task"")]",1
+"[serde(rename = ""get_task"")]",1
+"[serde(rename = ""list_tasks"")]",1
+"[serde(rename = ""create_task"")]",1
+"[serde(rename = ""get_project"")]",1
+configuration pattern,1
+error handling pattern,1
+api request/response models,1
+5.2 website build (mdbook),1
+7.2 public interface,1
+7.1 no external data storage,1
+7. data model / interface changes,1
+6.3 graph representation,1
+6.2 data structure classes,1
+6.1 algorithm functions,1
+6. source code architecture patterns,1
+5.3 markdown compatibility,1
+part viii: computational complexity,1
+part vii: string algorithms,1
+part vi: advanced data structures,1
+part v: algorithm design techniques,1
+part iv: graph algorithms,1
+part iii: data structures,1
+part ii: sorting and selection,1
+7.3 package.json changes,1
+8. deployment architecture,1
+8.1 google cloud static website hosting,1
+phase 4: graph algorithms (chapters 12-15),1
+10.2 quality criteria per chapter,1
+10.1 automated verification,1
+10. verification approach,1
+phase 7: polish & deployment,1
+phase 6: advanced topics & strings (chapters 18-22),1
+phase 5: algorithm design techniques (chapters 16-17),1
+phase 3: data structures (chapters 7-11),1
+!/usr/bin/env bash,1
+phase 2: foundations & sorting (chapters 1-6),1
+phase 1: project setup & infrastructure,1
+9. delivery phases,1
+8.2 pdf distribution,1
+set cache headers,1
+sync website files,1
+part i: foundations,1
+scripts/build-pdf.sh,1
+pattern: custom exception hierarchy,1
+5.1 pdf build (pandoc + latex),1
+7.4 manual testing checklist,1
+7.3 ci pipeline,1
+lint check,1
+7.2 test commands,1
+phase 4: sharing & export,1
+phase 3: file management & polish,1
+phase 2: interactivity,1
+phase 1: foundation (mvp core),1
+5.3 sync api,1
+5.2 graph builder api,1
+5.1 core parser api,1
+5. api & interface contracts,1
+4.3 store types,1
+4.2 graph types,1
+4.1 core types,1
+7.5 performance benchmarks,1
+9. dependencies summary,1
+10. glossary,1
+3.4 eslint configuration,1
+5. book build pipeline,1
+4.3 behavior preservation,1
+4.2 test migration,1
+4.1 algorithm migration table,1
+4. migration of existing code,1
+3.5 shared types,1
+3.3 vitest configuration,1
+technical specification: algorithms with typescript,1
+3.2 typescript configuration,1
+3.1 typescript conventions,1
+key structural decisions:,1
+2. project structure,1
+1.2 key dependencies (target),1
+1.1 current state,1
+10.3 testing patterns,1
+technical specification: log play interruptions,1
+1. data model extension,1
+2. session tracking implementation,1
+alternative 1: reduce debris generation for drv collisions,1
+potential edge cases,1
+files to review (no changes required),1
+solution: exclude drv-drv collisions,1
+why this is problematic,1
+current project structure,1
+technical specification: debris generation adjustment,1
+phase 5: packaging & regression,1
+phase 4: native ui migration,1
+phase 3: pane runtime migration,1
+phase 2: bridge ipc migration,1
+phase 1: electron skeleton & boot,1
+6. delivery phases (incremental & testable),1
+5.3 runtime id handling,1
+5.2 new ipc surface,1
+alternative 2: increase collision threshold for drvs,1
+alternative 3: give drvs collision immunity,1
+chosen solution: exclude drv-drv collisions only,1
+dispatch solar storm from game loop,1
+appendix: key selectors (planned),1
+technical specification: e2e playwright tests for roster cap management tool,1
+performance check,1
+no additional animation required,1
+event log entry,1
+5. visual indicators,1
+4. integration points,1
+technical specification: unhide dev traits in draft class analytics,1
+add solar storm constant,1
+add new event type,1
+event processing flow,1
+random event detection,1
+1. core functionality,1
+technical specification: random events (solar storms),1
+5.1 stable contracts (no breaking change),1
+4.3 modify,1
+4.2 add,1
+surrealdb sdk version situation,1
+2. event bus integration pattern,1
+1. sdk upgrade to v2,1
+add,1
+upgrade,1
+dependency changes,1
+strategy: test-first with sdk upgrade,1
+data model differences,1
+4. dual-mode connection,1
+current surrealdb implementation status,1
+technical specification: testing and making the surrealdb backend functional,1
+lint & type check,1
+4. api changes,1
+session storage schema,1
+3. file changes,1
+3. test location,1
+run all nxus-db tests,1
+4.1 remove / deprecate,1
+4. performance considerations,1
+3.6 build/packaging migration,1
+3.1 host architecture migration,1
+2.3 dependency migration,1
+2.2 target stack (to-be),1
+2.1 current stack (as-is),1
+visual verification,1
+3. interactive features,1
+run all nxus-core tests,1
+2. visual enhancements,1
+1. layout improvements,1
+0. initial data filtering strategy,1
+data structure (from api),1
+technical specification: function similarity graph visualization improvements,1
+run only graph-related tests,1
+4. data models & interfaces,1
+2.3 state architecture,1
+1.3 browser support,1
+9.2 api keys required,1
+llm response time,1
+memory retrieval performance,1
+end-to-end conversation test,1
+run specific module tests,1
+run all unit tests,1
+6.1 automated testing commands,1
+phase 5: security & deployment (week 8),1
+phase 4: desktop app optimization (week 7),1
+phase 3: ham memory enhancement (week 6),1
+phase 2: real ai engine integration (week 3-5),1
+phase 1: technical debt cleanup (week 1-2),1
+4.4 websocket protocol (hsp enhanced),1
+file: apps/backend/src/api/routes/chat.py,1
+4.3 rest api endpoints (new/modified),1
+file: apps/backend/src/ai/semantics/models.py,1
+6.2 code quality commands,1
+python linting,1
+javascript linting,1
+7.2 development constraints compliance,1
+llm providers,1
+9.1 new python packages,1
+9. dependencies & requirements,1
+8.3 quality criteria,1
+8.2 performance criteria,1
+8.1 functional criteria,1
+6.5 manual testing checklist,1
+python formatting (check mode),1
+file: tests/benchmarks/test_llm_performance.py,1
+coverage threshold: >80%,1
+generate coverage report,1
+6.3 coverage reports,1
+run all pre-commit hooks,1
+python formatting (apply),1
+4.2 semantic analysis result,1
+file: apps/backend/src/services/llm_backends/base_backend.py,1
+4.1 llm response model,1
+file: apps/backend/src/services/llm_backends/load_balancer.py,1
+... existing code ...,1
+modify: apps/backend/src/services/angela_llm_service.py,1
+file: apps/backend/src/ai/semantics/intent_recognizer.py,1
+file: apps/backend/src/ai/semantics/embedder.py,1
+file: apps/backend/src/ai/semantics/tokenizer.py,1
+2.2.2 semantic understanding system,1
+file: apps/backend/src/services/llm_backends/gemini_backend.py,1
+old: hardcoded keyword matching (remove this),1
+file: apps/backend/src/services/llm_backends/anthropic_backend.py,1
+file: apps/backend/src/services/llm_backends/openai_backend.py,1
+2.2.1 llm service refactoring,1
+2.2 phase 2: real ai engine integration (2-3 weeks),1
+run full test suite,1
+2.1 phase 1: fix technical debt (1-2 weeks),1
+new: real semantic processing,1
+"if ""hello"" in user_input.lower():",1
+send via websocket,1
+2.4 phase 4: desktop application optimization (1-2 weeks),1
+encrypt with device-specific key (key c),1
+file: apps/backend/src/sync/device_sync_manager.py,1
+update key in secure storage,1
+re-encrypt all data with new key,1
+file: apps/backend/src/security/abc_key_manager_enhanced.py,1
+2.5 phase 5: security & deployment (1 week),1
+file: apps/backend/src/ai/memory/template_library.py,1
+"return ""hello!""",1
+store interaction as memory,1
+... process message ...,1
+build context,1
+retrieve relevant memories,1
+2.3 phase 3: ham memory system enhancement (1-2 weeks),1
+new: llm-based response generation,1
+nlp & semantics,1
+openai,1
+dagre for graph layout,1
+anthropic claude,1
+component library,1
+typography system,1
+theme variants,1
+4. design system,1
+vocabulary/reference schema,1
+lesson-based schema (hueber-style),1
+3. data schema standardization,1
+3. file organization,1
+2. content patterns from hueber,1
+c. reusable code modules,1
+b. template files,1
+a. documentation & guidelines,1
+2. framework structure,1
+1. pedagogical approach (hueber-aligned),1
+hueber textbook style elements,1
+5. exercise type library,1
+6. naming conventions,1
+7. common pitfalls & best practices,1
+exercise type extensibility,1
+zustand vs redux toolkit,1
+react flow vs cytoscape.js vs d3,1
+monaco editor vs codemirror 6,1
+1.2 key library decisions,1
+technical specification: openapi visualization editor,1
+potential future topics (hueber b1 curriculum),1
+data organization,1
+data interfaces,1
+theme approach,1
+why no framework (react/vue)?,1
+why single-file html?,1
+github repository setup,1
+framework validation,1
+documentation validation,1
+common patterns identified,1
+existing apps,1
+language & architecture,1
+b. testing examples,1
+technical specification: add satellite metadata,1
+c. performance benchmarks,1
+second interaction - should remember,1
+first interaction,1
+tests/integration/test_end_to_end_conversation.py,1
+tests/test_llm_backends/test_openai_backend.py,1
+correct,1
+csv structure (`satellites.csv`),1
+a. code style examples,1
+12. appendix,1
+10. documentation updates,1
+9.3 development environment,1
+ham encryption,1
+google gemini,1
+data source analysis,1
+type distribution,1
+technical specification: german learning app framework,1
+technical specification: persist team selection,1
+localstorage inspection,1
+e2e testing,1
+4. helper functions (`state.js:523-621`),1
+3. save team on change (`state.js:56-80`),1
+2. load persisted team (`state.js:82-112`),1
+1. add storage key (`state.js:18-22`),1
+event verification checklist,1
+1. data conversion & storage,1
+optional display updates,1
+6. event message formats,1
+5. event logging updates,1
+4. game logic modifications,1
+3. state management updates,1
+2. type system updates,1
+success criteria (mvp),1
+tests (if time permits),1
+unit tests (core logic only),1
+6.4 security checklist,1
+email,1
+stripe,1
+google oauth & sheets api,1
+9.2 environment variables,1
+9.1 external services setup,1
+9. dependencies & prerequisites,1
+8.3 phase 4+ features,1
+8.2 phase 3 features,1
+8.1 phase 2 features,1
+8. future enhancements (post-mvp),1
+7.5 user-generated content security,1
+7.4 oauth token management,1
+7.3 database connection limits,1
+7.2 cold start latency,1
+7.1 google sheets api quotas,1
+blob storage,1
+optional,1
+technical specification: autoapply ai,1
+filters supported:,1
+applyevent payload:,1
+"- page, limit: pagination",1
+- minscore: minimum match score,1
+- platforms: comma-separated platforms,1
+- keywords: search string,1
+- skills: comma-separated skill names,1
+3.2 api endpoints,1
+2.1 core architecture pattern,1
+3.1 database schema,1
+2.7 notification delivery and preferences,1
+2.6 auto-apply acknowledgment gate,1
+2.5 job scoring and skill modes,1
+2.4 job discovery and ingestion (v1),1
+2.3 real-time event flow (automatic mode),1
+7. technical risks & mitigations,1
+6.2 testing requirements,1
+testing strategy (minimal),1
+6.1 development practices,1
+public api response (sheet data),1
+standard response wrapper,1
+3.2 api response formats,1
+3.1 database schema (prisma),1
+2.2.4 template system pattern,1
+2.2.3 repository pattern (via prisma),1
+2.2.2 service layer pattern,1
+2.2.1 api layer pattern,1
+2.2 core design patterns,1
+2.1 project structure,1
+1.3 deployment architecture,1
+development tools,1
+sheetrocket - technical specification,1
+risk: performance impact with many satellites,1
+risk: breaks existing game balance,1
+3.3 key type definitions,1
+4. core feature implementation,1
+4.1 authentication flow,1
+phase 3: api generation (week 3-4),1
+phase 9: launch preparation (week 9),1
+phase 8: polish & testing (week 8-9),1
+phase 7: monetization (week 7-8),1
+phase 6: dashboard & project management (week 6-7),1
+phase 5: website deployment (week 5-6),1
+phase 4: template system (week 4-5),1
+phase 2: google sheets integration (week 2-3),1
+4.2 google sheets integration,1
+4.6 usage analytics,1
+4.5 website deployment,1
+4.4 template system,1
+4.3 api generation system,1
+public url mode,1
+oauth mode,1
+"{ jobid, runid, state, step, timestamp, details }",1
+4. platform adapters design,1
+4.1 adapter interface,1
+4.2 supported platforms,1
+9.3 ci/cd pipeline,1
+ios tests,1
+server tests,1
+9.2 commands,1
+9.1 test strategy,1
+8.4 phase 4: polish & integration,1
+8.3 phase 3: ios app core,1
+8.2 phase 2: agent runtime,1
+8.1 phase 1: foundation (core server),1
+8. delivery phases,1
+7.3 websocket client (swift),1
+7.2 key swiftui components,1
+7.1 app structure,1
+7. ios app architecture,1
+6.5 guardrails (ported from v1),1
+9.4 performance targets,1
+10. open technical decisions,1
+10.1 resolved (in this spec),1
+jwt,1
+collection: `tickets`,1
+collection: `users`,1
+technical specification: proptech maintenance management mvp,1
+appendix c: related documents,1
+docker,1
+opik,1
+oauth,1
+10.2 to be decided during implementation,1
+server,1
+.env.example,1
+appendix b: environment variables,1
+code to deprecate,1
+code to rewrite,1
+code to port,1
+6.4 container isolation,1
+6.3 ios keychain storage,1
+6.2 jwt token structure,1
+7.3 manual testing checklist,1
+1.3 v1 code migration,1
+1.2 dependencies,1
+document info,1
+mconnect v2 - technical specification,1
+9. performance targets,1
+8. security considerations,1
+install dependencies,1
+2.1 architecture diagram,1
+7.2 commands,1
+6. delivery steps (aligned with plan.md),1
+5.3 communication protocol,1
+5.2 content scripts,1
+5.1 service worker (background),1
+5. extension architecture,1
+1.4 project structure (v2),1
+2.2 component specifications,1
+6.1 authentication flow (oauth 2.0 + pkce),1
+4.1 rest api (openapi 3.1),1
+6. security model,1
+5.6 rate limits,1
+5.5 protocol flow,1
+5.2 message format,1
+5.1 protocol overview,1
+5. websocket protocol v3.0,1
+4. api specification,1
+2.2.1 auth service,1
+3.2 typescript types,1
+3.1 postgresql schema,1
+2.2.5 observability service,1
+2.2.4 websocket hub,1
+2.2.3 agent manager,1
+2.2.2 session manager,1
+risk: revenue amounts may unbalance game,1
+why this approach,1
+difficulty scaling,1
+2) goals and non-goals,1
+technical specification: robot running game,1
+new constants,1
+modified interfaces,1
+6. ui enhancements (optional),1
+5. state management updates,1
+4. enhanced event logging,1
+3. multi-layer debris removal,1
+2. solar flare generation,1
+1. solar flare classification system,1
+solar storm system,1
+technical specification: variable solar flares,1
+determinism boundaries,1
+convex function inventory (to scaffold),1
+review criteria,1
+checklist for each wireframe,1
+1. project setup,1
+2. game architecture,1
+3. key components,1
+[ ] step: project initialization & setup,1
+0) scope of this spec,1
+technical specification: tests + architecture (arrancador),1
+risk & challenges,1
+[ ] step: polish & verification,1
+[ ] step: keyboard input & animation,1
+[ ] step: core game components,1
+automated testing (optional for mvp),1
+game component,1
+custom hook api,1
+existing files to modify,1
+5. input mapping,1
+4. state management,1
+usekeypress hook,1
+robot component,1
+annotations and labels,1
+component standards,1
+spacing system (8px grid),1
+error scenarios,1
+nice to have,1
+should have,1
+must have,1
+security risks,1
+functional risks,1
+design decisions (confirmed),1
+bulk notification flow,1
+target deliverables,1
+voter login flow,1
+logging strategy,1
+phone number format conversion,1
+error response,1
+send message response,1
+send message request,1
+technical specification: ui wireframe mockups for kessler simulation game,1
+wireframe screens to create,1
+typography scale,1
+mission panel,1
+color palette (grayscale),1
+visual design standards,1
+sample data for wireframes,1
+data model (ui state),1
+event log,1
+metrics panel,1
+control panel,1
+wireframe design principles,1
+orbital visualization,1
+4. component detail wireframes,1
+3. game over screen,1
+2. start screen,1
+1. main game screen layout,1
+screen specifications,1
+current gaps,1
+non-goals,1
+economic impact,1
+3) architecture improvements (no behavior change),1
+performance checks,1
+4. debris spawn,1
+3. collision flash,1
+2. launch animation,1
+1. orbital rotation,1
+animation specifications,1
+new component props,1
+redux store additions,1
+3. performance optimization,1
+2. animation triggering,1
+1. coordinate system transformation,1
+animation strategy,1
+4. source code structure,1
+technical specification: add animation to orbit visualization,1
+5. visual hive diagram feature,1
+implementation risks & mitigations,1
+risk 1: performance degradation with 100+ entities,1
+risk 2: collision events not captured properly,1
+2. modify turn advancement logic,1
+revenue amounts,1
+game balance considerations,1
+state (types.ts) - optional,1
+optional changes (if tracking revenue metrics),1
+4. event logging integration,1
+3. optional: track revenue metrics,1
+1. define satellite revenue constants,1
+risk 3: launch animation timing conflicts with game loop,1
+turn processing flow,1
+satellite system,1
+budget system,1
+current system analysis,1
+technical specification: satellite revenue system,1
+risk 4: coordinate system mismatch between game and visual rotation,1
+4. template changes required,1
+3. controller actions required (`apiary.pm`),1
+2. schema changes required,1
+what to test,1
+5) api / interface changes,1
+"4.3 e2e (optional, gated)",1
+testability enablers,1
+test types,1
+4.2 backend tests (rust),1
+contract tests for `src/lib/api.ts`,1
+tooling,1
+6) data model / migrations,1
+4.1 frontend tests,1
+4) testing strategy,1
+performance and reliability changes (no behavior change),1
+3.2 backend architecture,1
+performance-focused ui changes (no ux changes),1
+3.1 frontend architecture,1
+internal module interfaces,1
+"7) delivery phases (incremental, testable)",1
+1. missing result classes (referenced by hiveconfiguration.pm),1
+source code files to create,1
+gaps and required changes,1
+existing templates,1
+existing controller actions (`apiary.pm`),1
+sql schema (`apiary_schema.sql`),1
+existing schema (dbix::class result classes),1
+current state assessment (april 2026),1
+content / functionality gaps,1
+8) verification approach,1
+theme / standards non-compliance,1
+critical: broken / missing routes,1
+identified issues,1
+task complexity: hard,1
+bmaster technical specification,1
+cross-layer,1
+collection: `activity-logs`,1
+collection: `notifications`,1
+collection: `media`,1
+risk 3: game balance disruption,1
+5.1 **mission selector at game start**,1
+5. mission & strategy inputs,1
+4.4 **drv type variants**,1
+4.3 **drv fleet management panel**,1
+4.2 **drv duration extension**,1
+4.1 **drv target priority**,1
+4. enhanced drv configuration inputs,1
+3.3 **multi-orbit launch**,1
+3.2 **orbit priority queue**,1
+3.1 **custom orbit altitude slider**,1
+3. advanced orbit selection inputs,1
+2.3 **time warp mode**,1
+2.2 **turn scheduler**,1
+2.1 **game speed selector**,1
+2. time/turn control inputs,1
+5.2 **risk tolerance slider**,1
+5.3 **strategy templates**,1
+6. satellite configuration inputs,1
+priority recommendations,1
+risk 1: ui complexity overwhelms players,1
+technical risks & mitigation,1
+optional (nice-to-have),1
+phase 3 (lower priority - advanced features),1
+phase 2 (medium priority - strategic depth),1
+phase 1 (high priority - core enhancements),1
+user testing focus,1
+6.1 **satellite purpose selector**,1
+updated components,1
+new components,1
+updated interfaces,1
+new interfaces,1
+6.3 **satellite lifetime extension**,1
+6.2 **satellite hardening option**,1
+1.3 **budget difficulty modifier**,1
+1.2 **insurance tier selector**,1
+1.1 **budget allocation slider**,1
+2. removal/cleanup missions (cumulative),1
+this runs: tsc -b && vite build,1
+autopauseonmission integration,1
+turn-by-turn update flow,1
+5. economic missions (consecutive),1
+4. multi-layer missions (boolean/count),1
+3. state threshold missions (threshold/snapshot),1
+1. launch count missions (cumulative),1
+ui rendering,1
+mission-specific tracking & progress calculation,1
+progress tracking logic details,1
+rootstate update,1
+new types (`src/game/types.ts`),1
+d. tab integration (`src/app.tsx`),1
+c. turn advancement integration,1
+mission initialization,1
+progress tracking (test at least 3 mission types),1
+1. budget management inputs,1
+2. replace header text with signature image,1
+proposed user inputs,1
+categories of new inputs,1
+technical specification: enhanced user inputs for kessler simulation game,1
+potential issues & considerations,1
+updated header component,1
+3. image sizing considerations,1
+1. import image asset,1
+4. integration testing,1
+technical specification: import signature to header,1
+next steps (implementation phase),1
+important considerations,1
+file structure summary,1
+store integration,1
+redux state flow,1
+risk 2: too many inputs slow down turns,1
+risk 4: state management bloat,1
+a. store configuration (`src/store/index.ts`),1
+player engagement,1
+optimizations applied (all complete),1
+recommended limits summary,1
+lint/typecheck,1
+automated tests (optional),1
+"derived selectors (optional, for cleaner ui code)",1
+redux state (no changes to types),1
+constants (game/constants.ts),1
+2. implementation strategy,1
+1. analyze reasonable limits,1
+technical specification: memory tweaks,1
+6.4 code quality,1
+6.3 per-stage pass criteria,1
+6.2 test execution,1
+phase 12: stress test (stage 12),1
+phase 11: full loop (stage 11),1
+results,1
+additional future optimizations (not required),1
+root cause analysis: drv performance issue,1
+mvp files (minimal set),1
+3. gameover.tsx,1
+2. controlpanel.tsx,1
+1. gameboard.tsx,1
+component specifications,1
+game actions (context api),1
+game constants (simplified),1
+collision detection (simple),1
+mvp technical specification: kessler simulation game,1
+state structure (minimal),1
+mvp game loop (simplified),1
+supporting,1
+visualization (simple),1
+core (minimal),1
+mvp philosophy,1
+phase 10: kokoro tts (stage 10),1
+phase 9: shut-up mechanism (stage 9),1
+phase 8: llama model search & benchmarking (stage 8),1
+technical specification: beta-stage testing & optimization,1
+1.6 existing api endpoints,1
+1.5 existing ui pages,1
+1.4 frontend architecture,1
+1.3 communication architecture,1
+1.2 source files,1
+1.1 language & build,1
+open questions (need user input),1
+2.1 core principles,1
+technical specification: update personal website,1
+analytics to collect,1
+post-launch opportunities,1
+future extensions,1
+satisfaction,1
+input usage,1
+1.7 test infrastructure,1
+2.2 browser automation strategy,1
+phase 7: llama testing (stage 7),1
+4.4 vad configuration extensions,1
+phase 6: whisper model search & benchmarking (stage 6),1
+phase 5: credentials ui (stage 5),1
+phase 4: whisper accuracy (stage 4),1
+phase 3: vad optimization (stage 3),1
+phase 2: iap optimization (stage 2),1
+phase 1: foundation & sip client (stage 1),1
+4.3 existing api extensions,1
+2.3 test execution pattern (per stage),1
+4.2 new settings keys,1
+4.1 new api endpoints,1
+3.4 sip client multi-line testing (stage 11),1
+3.3 service optimizations,1
+"3.2 enhanced: models page (stage 6, 8)",1
+3.1 new: credentials ui section (stage 5),1
+b. game initialization (`src/components/setup/gamesetupscreen.tsx`),1
+4. mission card component (`src/components/missionpanel/missioncard.tsx`),1
+access control rules,1
+create session flow,1
+activation smoke test,1
+load verification (ironclaw runtime),1
+that substring (e.g. a long description field with em-dash separators).,1
+a bare string split on '---' would break if any yaml value contains,1
+use a line-anchored regex to extract the frontmatter block.,1
+yaml frontmatter validation,1
+ensuring consistent byte counts across macos and linux.,1
+"uses printf to strip trailing newline added by command substitution,",1
+extract body and check byte count for each file,1
+byte count verification (pre-ship),1
+`requires.skills` companion declarations (advisory),1
+"context variables (model-tracked, not injected)",1
+token budget compliance table,1
+`skills/zencoder/skill.md` (slim core),1
+`skills/delegation/skill.md`,1
+coding replacement activates on generic coding request,1
+"expected: coding skill loaded (check ironclaw logs), not zencoder monolith",1
+zencoder core activates on explicit zencoder request,1
+player object,1
+6. error handling,1
+socket.io events,1
+http endpoints (rest),1
+5. api endpoints,1
+4. join code generation,1
+3. storage,1
+session object,1
+expected: zencoder skill loaded,1
+2. data models,1
+1. server setup,1
+technical specification: socket.io multiplayer game server,1
+regression guard,1
+expected: delegation skill loaded; routing layer offers solve_coding_problem,1
+delegation replacement routes to solve_coding_problem,1
+`skills/commit/skill.md`,1
+`skills/plan-mode/skill.md`,1
+`skills/code-review/skill.md`,1
+`tickets` afterchange hook,1
+ui design decisions,1
+data fetching,1
+key frontend components,1
+auth flow,1
+frontend architecture,1
+application routes & pages,1
+`tickets` beforechange hook,1
+seed data,1
+payload hooks (business logic),1
+media collection,1
+notifications collection,1
+activity logs collection,1
+tickets collection,1
+users collection,1
+file structure (full),1
+implementation phases (for plan.md),1
+`skills/coding/skill.md`,1
+mechanism,1
+per-file technical contract,1
+version tracking comment,1
+native content handling,1
+minimal state classification rule (self-contained),1
+zencoder routing layer,1
+prompt body structure (all six files),1
+existing repository layout,1
+zencoder native skill override system,1
+gating behavior,1
+discovery order (earlier source wins on name collision),1
+token budget formula,1
+multi-word keyword scoring behavior (verified from `selector.rs`),1
+verified source constants (from `crates/ironclaw_skills/src/`),1
+language and format,1
+alternative simpler structure (if project prefers single file),1
+join session flow,1
+3. mission panel component (`src/components/missionpanel/missionpanel.tsx`),1
+additional considerations,1
+phase 1: collision detection (required),1
+implementation order,1
+**grand total**: ~14.5 hours,1
+part 2: orbital mechanics (optional),1
+part 2: orbital mechanics (future),1
+high risk,1
+part 2: orbital mechanics,1
+settings ui,1
+state migration,1
+backward compatibility and migration,1
+build and lint verification,1
+unit tests (recommended - currently missing),1
+part 2: orbital mechanics (optional/future),1
+benefits of separation,1
+migration path to orbital mechanics module,1
+phase 2: orbital mechanics interface (optional - foundation),1
+phase 3: elliptical orbits (optional - future enhancement),1
+notes and recommendations,1
+2. removal/cleanup missions,1
+2. redux slice (`src/store/slices/missionsslice.ts`),1
+1. mission definitions (`src/game/missions.ts`),1
+mission data structure,1
+5. economic missions,1
+4. multi-layer missions,1
+3. state threshold missions,1
+1. launch count missions,1
+collision radii tuning,1
+13 available missions,1
+mission definitions,1
+existing codebase architecture,1
+technical specification: mission system,1
+appendix: coordinate system reference,1
+elliptical orbits as gameplay feature,1
+integration with game loop,1
+orbital position computer (new module),1
+orbital model interface design,1
+color coding,1
+white-label foundation,1
+strategy for updates,1
+component files (systematic updates),1
+shape system,1
+proposed color scheme: cyber-tech,1
+technical specification: game visual redesign,1
+empty slots & needs highlighting,1
+current state: detailed analysis,1
+depth ordering,1
+position mapping logic,1
+depth chart structure (from screenshot),1
+technical specification: depth chart management tool,1
+security,1
+scalability limitations,1
+technical specification: orbital mechanics and collision detection refactoring,1
+coordinate systems (three distinct spaces),1
+proposed architecture,1
+phase 1.1: data model changes,1
+current architecture analysis,1
+part 2: orbital mechanics separation,1
+phase 1.5: entity initialization,1
+phase 1.4: capture detection refactor,1
+phase 1.3: spatial hash optimization (pixel space),1
+phase 1.2: euclidean collision detection,1
+part 1: circle-based collision detection,1
+1. **game coordinate space** (state layer),1
+current orbital mechanics,1
+current capture detection (detailed),1
+current collision detection (detailed),1
+visual sizes (from sprite components),1
+3. **polar coordinate space** (intermediate/collision layer),1
+2. **pixel coordinate space** (rendering layer),1
+5. data models & interfaces,1
+node-based architecture,1
+phase 4: advanced ai (future),1
+5. `frontend/src/components/layout/header.tsx`,1
+phase 1: core design system,1
+semantic color mapping,1
+yellow shades (for tailwind.config.js),1
+design token reference,1
+7. `frontend/src/components/dashboard/recentcrawlswidget.tsx`,1
+6. `frontend/src/components/dashboard/statscard.tsx`,1
+4. `frontend/src/components/ui/badge.tsx`,1
+files summary,1
+3. `frontend/src/components/ui/button.tsx`,1
+component files (hardcoded colors),1
+2. `frontend/tailwind.config.js`,1
+1. `frontend/src/app/globals.css`,1
+critical files (design system core),1
+dark mode,1
+phase 2: component updates,1
+technical specification: expand graph scope,1
+color palette (hsl values),1
+5a. constellation + proximity analysis,1
+technical implementation details,1
+8. graph-based recommendations,1
+7. community detection,1
+6. temporal graph evolution,1
+5c. function-based clustering,1
+5b. registration network analysis,1
+5. multi-dimensional relationship queries,1
+current graph implementation,1
+4. satellite family & lineage tracking,1
+3. collision risk network,1
+2. network centrality analysis,1
+1. multi-hop path analysis,1
+proposed graph enhancements,1
+existing graph structure,1
+light mode,1
+technical specification: new design (black & yellow theme),1
+technical specification: admin panel enhancements,1
+issue 2: string sort is fine,1
+technical specification: multi-prong research distillation system,1
+data model change,1
+days affected,1
+effect,1
+proposed fix,1
+html structure (confirmed by exploration),1
+issue 1: track mapping (primary cause of time ordering problem),1
+technical specification: collision cascade detection,1
+technical specification: time ordering & track mapping fix,1
+6. success metrics,1
+5. verification approach (summary),1
+5.1 user story mapping,1
+4. delivery phases,1
+3.2 script interfaces (cli apis),1
+workflow:,1
+1. collision counting,1
+nice-to-have,1
+step 3: create visual warning component,1
+minimum viable product (mvp),1
+lint and type check,1
+step 7: update reset logic,1
+step 6: add mission tracking,1
+step 5: integrate warning display,1
+step 4: add audio warning,1
+step 2: update game state management,1
+2. state management extension,1
+step 1: extend type definitions,1
+constants addition,1
+gamestate interface extension,1
+5. mission tracking,1
+4. audio warning,1
+3. visual warning,1
+new api endpoints,1
+api/routers/graphs.py additions,1
+new database operations,1
+changes made by the pr,1
+remaining type errors,1
+5. unused variable removal (good),1
+4. build configuration changes (problematic),1
+3. zod version upgrade (good),1
+2. type safety improvements (good),1
+1. import path standardization (good),1
+pr review: fix(types): resolve type errors and build configuration,1
+type inference errors (2 errors),1
+sip-client cli change,1
+frontend new api endpoints,1
+oap new cmd-port commands (port 13152),1
+test_sip_provider new http endpoints,1
+source files modified,1
+sub-step b: diagnose and fix audio quality,1
+implicit `any` type errors (9 errors),1
+obsolete @ts-expect-error (1 error),1
+database/graph_analytics.py (new file),1
+counter boxes (example: dayscounter line 7),1
+tertiary changes (counter boxes - optional),1
+secondary changes (buttons),1
+3. counter boxes - 3d look (optional enhancement),1
+2. buttons - 3d raised look,1
+1. orbit visualization frame - 3d inset look,1
+buttons (example: gamespeedcontrol lines 48-61),1
+orbit visualization frame (line 219),1
+test status,1
+technical specification: 3d look for orbit visualization,1
+@nxus/db (minimal changes),1
+nxus-core (import path updates only),1
+@nxus/workbench (requires fixes),1
+required implementation steps,1
+recommendation,1
+sub-step a: implement the collection script,1
+change 6: frontend oap config panel,1
+frontend proxy,1
+cache expensive analytics,1
+phase 3: advanced analytics,1
+phase 2: api endpoints,1
+phase 1: backend infrastructure,1
+tests/integration/test_graph_api.py,1
+tests/unit/test_graph_analytics.py,1
+scalability,1
+caching strategy,1
+change 5: wav recording in oap (outbound-audio-processor.cpp),1
+query optimization,1
+for performance optimization,1
+new indexes,1
+satellite document enhancement,1
+frontend changes,1
+new edge collections,1
+phase 4: frontend integration,1
+phase 5: optimization,1
+business metrics,1
+python libraries,1
+frontend libraries,1
+arangodb features,1
+business risks,1
+recommendation summary,1
+technical specification: improve outbound speech quality / test infrastructure,1
+change 1: wav recording in test_sip_provider,1
+wav file format,1
+change 2: frontend sip provider config panel,1
+change 3: fix audio injection section in beta testing page,1
+fix,1
+change 4: sip client starts without default lines,1
+fix in sip-client-main.cpp,1
+fix in frontend.cpp,1
+3.1 data model (csv / json / html),1
+"3. data model, apis, and interfaces",1
+2.2.4 specs and architecture map,1
+shopify (existing),1
+10. risks & mitigations,1
+9.4 monitoring & logging,1
+9.3 cron jobs,1
+9.2 database migrations,1
+nextauth (existing),1
+database (existing),1
+openai (existing),1
+technical specification: remove target priority section,1
+google oauth (update existing),1
+shipping carriers,1
+9.1 environment variables,1
+9. deployment considerations,1
+8.2 existing dependencies (already installed),1
+8.1 new dependencies (to install),1
+11. success criteria,1
+background,1
+validation required,1
+type removals,1
+5. functionality verification,1
+4. manual testing,1
+3. lint check,1
+2. build verification,1
+redux action changes,1
+constant removals,1
+6. **`kessler-game/readme.md`**,1
+analysis,1
+5. **`kessler-game/src/app.tsx`**,1
+4. **`kessler-game/src/store/slices/gameslice.ts`**,1
+3. **`kessler-game/src/components/controlpanel/controlpanel.tsx`**,1
+2. **`kessler-game/src/game/constants.ts`**,1
+1. **`kessler-game/src/game/types.ts`**,1
+why it's obsolete,1
+8. dependencies & libraries,1
+7.5 security verification,1
+7.4 performance benchmarks,1
+2.2 model extensions,1
+3.3 locations apis,1
+3.2 gift certificate apis,1
+3.1 orders apis,1
+3. api endpoints,1
+featuredevent model,1
+order model,1
+2.1.5 order notifications,1
+7.3 code quality,1
+2.1.4 chat conversations,1
+2.1.3 third-party integrations,1
+2.1.2 shipping labels & carriers,1
+2.1.1 seo configuration,1
+2.1 new models,1
+1.3 current database models (relevant),1
+3.4 events & calendar apis,1
+3.5 seo apis,1
+3.6 ai training & chat apis,1
+4.1 orders management,1
+4.2 gift certificates,1
+4.3 locations,1
+4.4 events & calendar,1
+4.5 seo,1
+4.6 ai training & chatbot,1
+phase 1: orders core (week 1-2),1
+phase 2: gift certificates & locations (week 2-3),1
+phase 3: shipping & notifications (week 3-4),1
+phase 4: events & calendar (week 4-5),1
+phase 5: seo management (week 5-6),1
+phase 6: ai enhancements (week 6-7),1
+phase 7: testing & polish (week 7),1
+7.2 manual testing checklist,1
+low risk areas,1
+migration notes,1
+2.2.3 `docs/` and roster cap tool,1
+4.1.1 new table: `injury_status`,1
+phase 3: optimization (week 5-6),1
+phase 2: enhancement (week 3-4),1
+"5. delivery phases (incremental, testable milestones)",1
+4.2 enhanced prediction output format,1
+4.1.3 new table: `player_impact_metrics`,1
+4.1.2 new table: `odds_history` (timescaledb),1
+3.2.3 `model_trainer.py` - quantile regression enhancements,1
+6.2 backtest validation,1
+3.2.2 `advanced_stats_v2.py` - pace-adjusted metrics,1
+3.2.1 `feature_engineering.py` - travel and fatigue features,1
+3.2 modified modules,1
+3.1.5 `risk_management.py` - kelly criterion and stop-loss automation,1
+3.1.4 `confidence_scoring.py` - prediction confidence and edge quality,1
+3.1.3 `player_impact_metrics.py` - darko/epm/raptor integration,1
+phase 4: productionization (week 7-8),1
+7. technical risks and mitigation,1
+spec-14: convex components & dynamic scalability,1
+10. conclusion,1
+2.2.2 `stats_scripts/` alignment,1
+2.2.1 `scripts/` layout,1
+2.1 goals recap (implementation lens),1
+1.2 out of scope,1
+1.1 dependencies and assumptions,1
+technical specification: mega league project cleanup,1
+phase 4 (production),1
+8. dependencies and external integrations,1
+phase 3 (optimization),1
+phase 2 (enhancement),1
+phase 1 (foundation),1
+9. acceptance criteria summary,1
+8.2 infrastructure,1
+8.1 external apis,1
+3.1.2 `betting_market_features.py` - line movement and market intelligence,1
+3.1.1 `injury_tracker_v3.py` - real-time injury detection,1
+1.1 current architecture overview,1
+issue 1: communities graph - data structure mismatch,1
+3. improve user feedback,1
+2. fix lineage satellite selection,1
+1. add error handling & logging,1
+issue 4: graph evolution - self-contained rendering,1
+issue 3: centrality & collision risk - user interaction required,1
+issue 2: lineage graph - missing satellite selection,1
+technical specification: graph data not displaying,1
+nba prediction model v2 - path to sota performance,1
+5. durable workflows & file management,1
+4. throughput & scalability,1
+3. agentic memory & tooling,1
+2. schema hardening,1
+1. infrastructure alignment,1
+proposed changes,1
+4. validate api responses,1
+5. add default/sample data loading,1
+frontend components,1
+css updates (if needed),1
+data model / api contract,1
+centrality response,1
+collision risk response,1
+communities response,1
+lineage response,1
+evolution timeline response,1
+api testing,1
+test communities endpoint,1
+test centrality endpoint,1
+test collision risks endpoint,1
+test evolution timeline endpoint,1
+browser devtools,1
+technical specification document (tsd),1
+color preservation,1
+border thickness decision,1
+shadow intensity,1
+new interface: drvmetadata,1
+b) long-sequence approximation: learned memory summarizer,1
+a) correctness cleanup,1
+decisions (from user),1
+primary constraints (must hold),1
+technical specification: optimizations,1
+modified interface: debrisremovalvehicle,1
+5. improve event display (optional enhancement),1
+d) null token integration into triton fused decode,1
+4. update event logging,1
+3. modify drv launch logic,1
+2. update type definitions,1
+1. create drv metadata structure,1
+type mapping challenge,1
+csv data structure,1
+c) causal input-conditioned gating (default on),1
+d1) kernel api,1
+redux store shape,1
+delivery phases (incremental milestones),1
+5. tab integration,1
+4. ui components,1
+3. event integration,1
+2. redux state management,1
+1. event data model,1
+technical specification: event log,1
+config contract,1
+d2) correct math + seeding,1
+interfaces / contracts,1
+f) run summary updates,1
+e) kv policy ux: minimal cli + `--kv-policy`,1
+d5) python plumbing,1
+d4) 2-pass kernel (partition + reduce),1
+d3) 1-pass kernel,1
+event display system,1
+drv system,1
+technical specification: add drv names and metadata,1
+6. implementation plan (for option 1),1
+styling (if needed),1
+7. files to modify,1
+step 4: testing & refinement,1
+step 3: ui enhancement,1
+step 2: frontend - aggregate visualization,1
+step 1: backend - aggregate api response,1
+5.3 layout strategy,1
+phase 3: verify no broken imports,1
+5.2 frontend changes,1
+5.1 api changes,1
+5. detailed design for option 1 (aggregate cluster view),1
+not recommended: **option 5 (remove feature)**,1
+alternative recommendation: **option 3 (statistical summary)**,1
+primary recommendation: **option 1 (aggregate cluster view)**,1
+backend testing,1
+frontend testing,1
+backend (if available),1
+9. open questions for user,1
+10. alternative approaches considered,1
+network-based clustering,1
+ego network view,1
+time-series animation,1
+12. technical context,1
+languages & frameworks,1
+technical specification: remove query duplication from nxus-core,1
+task context,1
+already correct,1
+duplicate files to remove (from nxus-core),1
+files with imports to update,1
+phase 1: update import in node-inspector.tsx,1
+phase 2: delete duplicate files,1
+new types (in `types.ts`),1
+development verification,1
+option 5: remove feature,1
+3.2.2 dynamic line lifecycle,1
+4. data flow: audio file injection,1
+3.4 interconnect extension (interconnect.h),1
+3.3.3 frontend api endpoints,1
+3.3.2 sip client line management section,1
+3.3.1 tests tab: audio file injection section,1
+3.3 frontend ui enhancement (frontend.cpp),1
+3.2.1 interconnect protocol extension,1
+phase 1: sip provider enhancement + cmake,1
+3.2 sip client dynamic line management (sip-client-main.cpp),1
+3.1.4 cmake changes,1
+3.1.3 rtp injection from file,1
+3.1.2 wav loading and resampling,1
+3.1.1 mongoose http server embedding,1
+3.1 sip provider enhancement (test_sip_provider.cpp),1
+5. incremental delivery phases,1
+phase 2: sip client dynamic line management,1
+message format examples,1
+transcription accuracy metric,1
+phase 3: code quality & security (r2.x),1
+phase 2: dashboard & navigation redesign (r4.x),1
+phase 1: sqlite readonly fix (r1.x),1
+2. architecture summary,1
+technical specification: whispertalk frontend overhaul,1
+7. key technical decisions,1
+functional verification per phase,1
+phase 3: frontend ui,1
+"phase 9: stage 6 testing (+ oap, full loop)",1
+phase 8: stage 5 testing (+ kokoro),1
+phase 7: stage 4 testing (+ llama),1
+phase 6: stage 3 testing (+ whisper),1
+phase 5: stage 2 testing (+ iap),1
+phase 4: stage 1 testing (frontend + sip provider + sip client),1
+2.2 new files,1
+2.1 modified files,1
+technical specification: pipeline test suite & bugfix,1
+automation supertag & computed field supertag,1
+`createinboxautomationserverfn` (post),1
+`getinboxautomationsserverfn` (get),1
+`getinboxmetricsserverfn` (get),1
+`initinboxreactiveserverfn` (get),1
+new server functions (`inbox-reactive.server.ts`),1
+automation & computed field system fields,1
+new system field: `archived_at`,1
+import addition,1
+important: initialization strategy,1
+important: uuid resolution,1
+core insight,1
+technical specification: pipe inbox in reactive query,1
+styling consistency,1
+event details (optional),1
+`toggleinboxautomationserverfn` (post),1
+`deleteinboxautomationserverfn` (post),1
+`triggerinboxautomationserverfn` (post),1
+template expansion,1
+inboxmetricsbar,1
+inboxautomationspage (route: `/inbox/automations`),1
+createautomationmodal,1
+refresh strategy,1
+unit tests (`apps/nxus-core/src/services/inbox/__tests__/inbox-reactive.test.ts`),1
+integration verification (manual),1
+existing test suite,1
+lint/build,1
+technical specification: satellite lifecycle (leo expiration),1
+satellite data structure,1
+existing constants,1
+current turn advancement logic,1
+single file modification,1
+4. recommendation,1
+option 4: improved force-directed layout,1
+transition effects,1
+5. service lifecycle management,1
+"2. `interconnect.h` (minor addition, ~40 lines)",1
+1. `frontend.cpp` (major enhancement),1
+9. macos app bundling,1
+8. database schema,1
+7. rest api endpoints,1
+6. test lifecycle management,1
+d. theme switcher,1
+4. `cmakelists.txt` (minor),1
+c. database admin,1
+b. main (services) section,1
+a. testing section,1
+4. web ui architecture,1
+3. sse live log streaming,1
+2. logging server (dual-source),1
+"3. service files (minimal, ~10 lines each)",1
+1. `scripts/package-frontend-app.sh`,1
+additions to existing categories:,1
+part 1: enumeration plugin expansion,1
+category: `library_hijack` (new),1
+category: `writable` (new),1
+category: `credentials` (new),1
+category: `container` (new),1
+category: `capabilities` (new),1
+1.1 new probes in `_enumeration_plan.py`,1
+scope summary,1
+service/test crashes,1
+technical specification: plugin system enhancements,1
+udp log packet loss,1
+concurrent test execution,1
+interconnect unavailable,1
+sqlite corruption,1
+frontend crash recovery,1
+dependencies (already in codebase),1
+confirmed architecture decisions,1
+complexity assessment: **hard**,1
+playwright,1
+run with debug mode,1
+run with ui mode,1
+run all e2e tests,1
+test execution,1
+mock provider configuration schema,1
+ipc bridge interface,1
+phase 6: build integration,1
+frontend.cpp technical specification,1
+phase 5: e2e test scenarios,1
+phase 4: test helpers,1
+phase 2: electron test fixtures,1
+phase 1: playwright setup,1
+lazy-llm reference architecture,1
+technical specification: complete e2e testing implementation,1
+run all tests (unit + e2e),1
+existing dependencies (no changes),1
+medium risks,1
+easy tasks (30%),1
+medium tasks (50%),1
+complex tasks (20%),1
+estimated implementation steps,1
+technical specification: season 3 stats update,1
+files with no changes required (season-agnostic),1
+technical specification: tle persistence & parsing,1
+relevant dependencies (already installed),1
+1. backend: tle parsing utility (`api/services/tle_service.py`),1
+2. backend: db update function (`database/operations.py`),1
+3. backend: api endpoint (`api/routers/tle.py`),1
+4. frontend: persist tle on click (`react-app/src/components/detailpanel.jsx`),1
+5. frontend: add endpoint constant (`react-app/src/config/constants.js`),1
+source code files modified,1
+category: `interesting_files` (new),1
+1.2 new heuristic evaluators,1
+option 3: statistical summary view,1
+package configuration,1
+e2e tests (e2e/),1
+unit tests (spec/),1
+npm scripts,1
+vitest.config.ts,1
+tsup.config.ts,1
+package.json (key fields),1
+module-by-module implementation approach,1
+technical specification: rethink function similarity graph,1
+crawler public api,1
+interface & type definitions,1
+new layout,1
+runtime dependencies (3 total),1
+target stack (v2.0.0),1
+current stack (v1.x),1
+coverage target,1
+1. current implementation analysis,1
+1.3 gtfobins database,1
+2. root cause analysis,1
+option 2: matrix/heatmap view,1
+option 1: aggregate cluster view (recommended),1
+3. proposed solutions,1
+2.3 scale problem,1
+2.2 sparse graph problem,1
+2.1 conceptual mismatch,1
+problem 5: questionable value proposition,1
+1.1 backend implementation,1
+problem 4: poor visualization,1
+problem 3: unclear labeling,1
+problem 2: many disconnected nodes,1
+problem 1: too many nodes,1
+1.3 identified problems,1
+1.2 frontend implementation,1
+technical specification: js-crawler v2.0.0,1
+test isolation,1
+phase 6: final integration + changelog,1
+2.1 file structure,1
+uses uname -m and uname -s over control socket,1
+2.2 architecture detection,1
+plugin_requirements: python3,1
+plugin_version: 1.0.0,1
+plugin_description: upload and execute binaries on remote hosts with msfvenom support,1
+plugin_name: upload-exec,1
+part 2: upload-and-execute plugin,1
+phase 5: upload-and-execute plugin,1
+1.6 output enhancements,1
+1.5 autopwn engine,1
+"dirtycow, pwnkit, overlayfs, netfilter, etc.",1
+1.4 kernel exploit suggester,1
+... ~300-400 entries covering top 100 binaries across capabilities,1
+top ~100 exploitable binaries,1
+2.3 core upload and execute flow,1
+2.4 scp upload implementation,1
+2.5 msfvenom integration,1
+2.6 interactive mode,1
+2.7 cli arguments,1
+part 3: plugin system integration,1
+3.1 environment variable addition,1
+in _prepare_plugin_env():,1
+3.2 command mode tab completion,1
+3.3 help text updates,1
+extended `priorityfinding` (backward-compatible),1
+new fields with defaults for backward compatibility,1
+new plugin environment variables,1
+phase 1: enumeration probe expansion + heuristics,1
+phase 2: gtfobins database + kernel exploit suggester,1
+phase 3: autopwn engine,1
+phase 4: output enhancements,1
+1.2 existing infrastructure,1
+code organization,1
+new members in `frontendserver`:,1
+gcat (primary for recent launches),1
+weekly gcat update (sundays at 2 am),1
+future updates,1
+complementary nature,1
+kaggle (for orbital analytics),1
+satnogs (for operational status & communications),1
+unoosa (primary for registration data),1
+multi-source strategy: gcat + unoosa,1
+1. data model,1
+production deployment,1
+python packages,1
+production deployment (railway),1
+verify data quality,1
+check latest launch date,1
+run import script,1
+technical specification: user feedback feature,1
+2. api endpoint,1
+query arangodb for total count,1
+design consistency,1
+area 1: log level filtering (interconnect.h + all services),1
+what already exists,1
+key port map,1
+difficulty assessment: hard,1
+technical specification: beta pipeline testing & optimization,1
+form validation,1
+post /api/feedback,1
+3. client-side utility,1
+api interface,1
+redis storage,1
+feedback interface,1
+data model details,1
+5. user experience decisions,1
+4. ui component updates,1
+query for launches after 2025-09-13,1
+post-import verification,1
+adding new analytics pages,1
+technical specification: update satellite launch data,1
+phase 2: supplement with unoosa registration data (optional),1
+recommended strategy: gcat + unoosa + satnogs + kaggle (multi-source),1
+database configuration,1
+existing import infrastructure,1
+current data status,1
+available sources (ranked by currentness),1
+data model / interface details,1
+phase 4: import kaggle orbital analytics (high value),1
+5. recent form / momentum (v1.1),1
+3. ui layout & interaction,1
+2. team profile & matchup model,1
+1. data loading & normalization,1
+technical spec: matchup gameplan advisor,1
+after optimization,1
+phase 3: enrich with satnogs operational data (recommended),1
+deployment strategy,1
+check for required fields,1
+step 2: create data fetch/download script,1
+verify date range,1
+check record count,1
+pre-import verification,1
+step 5: run enrichment scripts,1
+step 4: import to arangodb,1
+step 3: create merge script,1
+step 1: investigate unoosa export api,1
+railway production environment,1
+... promoted fields from all sources,1
+... other kaggle analytics fields,1
+... other satnogs operational fields,1
+... other unoosa registration fields,1
+... other gcat technical fields,1
+deployment checklist,1
+area 2: logging robustness,1
+area 3: interconnect / service communication testing,1
+area 4: full pipeline performance testing,1
+"normalize: rank 1 = 1.0, rank 32 = 0.0",1
+modified functions,1
+new functions to add,1
+new constants (top of file),1
+"+2% home field, +/-3% streak bonus, 15% divisional regression",1
+then apply adjustments directly to probability:,1
+base rating: 70% win_pct + 20% past_sos + 10% sov_rating,1
+4. strength of victories factor,1
+`stats` dictionary - add:,1
+3. divisional game adjustment,1
+2. win streak bonus,1
+1. home field advantage (slight),1
+proposed improvements,1
+how it works now,1
+technical specification: enhanced playoff probability calculation,1
+`teams_info` dictionary - add:,1
+configuration & tuning,1
+area 5: documentation,1
+phase 2: post-scaffold verification,1
+verify configuration files,1
+verify key directories exist,1
+1. structure verification,1
+post-execution verification,1
+pre-execution checks,1
+phase 3: functional testing,1
+phase 1: execute scaffolding command,1
+=== probability adjustment constants ===,1
+next.config.ts,1
+eslint.config.mjs,1
+key configuration files,1
+phase 2: verification,1
+phase 1: scaffolding,1
+technical specification: next.js 16 project scaffold,1
+3.6 p0 dependency diagram (mermaid),1
+3.5 estimated total effort for p0 items,1
+3.4 technical debt register,1
+latency profiling,1
+3. update gamestate interface,1
+2. create risk calculation engine module,1
+1. create risk type definition,1
+auto-pause behavior,1
+risk level thresholds,1
+technical specification: risk level calculation,1
+interconnect reconnect test,1
+3.3 p2 post-launch / nice to have,1
+pipeline wer test,1
+log level verification,1
+frontend api: `post /api/settings/log_level` (enhanced),1
+updated cli arguments (all services),1
+new command protocol (all services),1
+no new files,1
+4. update game slice,1
+5. integrate risk updates into game loop,1
+6. implement auto-pause on risk change,1
+new type,1
+high-level architecture & scope,1
+1.1 implemented features & completion estimates,1
+1.2 broken / incomplete functionality,1
+"1.3 hardcoded values, todos, placeholder logic",1
+1.4 test coverage assessment,1
+feature-001: marketplace install flow integration,1
+feature-002: toast notifications for critical operations,1
+feature-003: settings auto-sync behavior or hide non-functional toggle,1
+feature-004: correct config location & naming consistency,1
+feature-005: frontend smoke test suite for critical flows,1
+feature-006: marketplace server detail data hook (optional post-mvp),1
+3.1 p0 launch blockers,1
+3.2 p1 should haves,1
+before optimization,1
+performance expectations,1
+1. `kessler-game/src/game/engine/collision.ts`,1
+4.3 activity timeline (last 7 days),1
+profile customization,1
+public profile layout,1
+5. builder profile ui,1
+4.6 quick actions,1
+4.5 insights panel,1
+4.4 project momentum cards,1
+4.2 contribution balance radar,1
+report sections,1
+4.1 hero section,1
+main dashboard sections,1
+layout philosophy,1
+4. dashboard ui concept,1
+3.4 edge cases & validation,1
+3.3 reputation score (public-facing),1
+6. weekly report design,1
+report customization,1
+balance & growth,1
+8.1 badge system (60+ badges),1
+contribution patterns,1
+9. insight engine examples (40+ insights),1
+8.5 seasonal events,1
+8.4 leaderboards (opt-in),1
+8.3 daily quest system,1
+8.2 leveling milestones & celebrations,1
+8. gamification deep dive,1
+7. cli ux ideas,1
+shows mini-status on terminal startup:,1
+add to .zshrc / .bashrc,1
+after git push,1
+cli workflow integration,1
+core commands,1
+installation,1
+3.2 overall balance score,1
+3.1 dimension scores (0-100 per dimension),1
+3. scoring model (detailed algorithm),1
+"phase 2: additional layout algorithms (future, optional)",1
+step 2: layout spacing controls,1
+step 1: select highlighted feature,1
+optimization opportunities (out of scope),1
+recommendations,1
+impact of additional layout algorithms,1
+feature 4: bundle size analysis,1
+phase 1: expose dagre parameters (minimal complexity),1
+2.10 github app integration,1
+popular graph app comparison,1
+feature 3: layout options,1
+industry standard research,1
+feature 2: node header size scaling,1
+feature 1: select highlighted items,1
+current bundle size,1
+step 3: node scale control,1
+step 4: testing & verification,1
+new uistore state,1
+new graphstore actions,1
+guthub: developer progression & contribution intelligence platform,1
+technical & product specification,1
+1. product vision,1
+2. core feature set,1
+2.1 multi-signal activity tracking,1
+2.2 contribution balance engine,1
+2.3 developer leveling system,1
+2.4 developer classes (dynamic identity),1
+2.5 project momentum tracking,1
+2.6 streak & habit systems,1
+2.7 insight engine (ai-powered analytics),1
+2.8 unlockable features,1
+2.9 social & devlog integration,1
+project health,1
+streaks & consistency,1
+preserving behavior,1
+specific changes,1
+a) canonical ownership + duplication cleanup,1
+phase 0 inventory (summary),1
+scope,1
+code review checklist,1
+2. remove redundant auto-pause check,1
+1. add critical budget check in game loop,1
+strategy: proactive critical budget detection,1
+c) workflows,1
+technical specification: money depletion issue,1
+potential risks & considerations,1
+counter size standardization,1
+border color mapping,1
+3. standardize counter component sizes,1
+2. dynamic border color for orbitvisualization,1
+b) canvas composition refactor,1
+1) file workflows (web + tauri),1
+collaboration network,1
+tauri commands,1
+optimized algorithm structure,1
+algorithm design,1
+solution: spatial hash grid (angular bucketing),1
+technical specification: fix game freeze with 23+ satellites,1
+e2e (high-value smoke),1
+unit tests (primary),1
+clipboard payload,1
+2) edit workflows (undo/redo + os clipboard),1
+tauri (rust),1
+frontend (next.js),1
+source code structure changes (anticipated),1
+5) export workflows (real pdf),1
+4) dialog ux completeness,1
+3) settings persistence,1
+1. centralize risk level logic,1
+counter components,1
+orbital visualization frame,1
+11. technical architecture overview,1
+scaling & performance considerations,1
+scoring algorithm jobs,1
+github webhook processing flow,1
+api endpoints (restful),1
+data model (key entities),1
+stack recommendations,1
+phase 4 (moonshots),1
+risk level calculation,1
+phase 3 (12-24 months),1
+phase 2 (6-12 months),1
+10. future feature ideas,1
+behavioral nudges,1
+quality signals,1
+leveling & progress,1
+12. success metrics (product kpis),1
+user engagement,1
+gamification effectiveness,1
+feature adoption,1
+behavioral impact,1
+virality,1
+13. differentiators (why guthub wins),1
+vs. github contribution graph,1
+vs. wakatime / coding time trackers,1
+vs. linkedin / portfolio sites,1
+vs. duolingo (for coding),1
+unique value props,1
+14. go-to-market strategy,1
+target audiences,1
+launch strategy,1
+pricing model,1
+technical specification: dynamic frame for orbital visualization,1
+2. typescript verification,1
+check for type errors,1
+3. eslint verification,1
+optimization strategies (if needed),1
+technical specification: enrich script bug fix,1
+[phase 1c] inspector floating mode - technical spec,1
+out of scope (confirmed),1
+css classes (bem),1
+html structure,1
+profiling points,1
+target performance,1
+sync package-level aliases so `database.db` reflects the live handle,1
+visual verification checkpoints,1
+test coverage goals,1
+phase 9: polish & error handling,1
+phase 8: user controls & ui,1
+phase 7: lighting,1
+phase 6: texturing,1
+affected scripts (all share the same `db = db_module.db` pattern),1
+technical specification: clean up and enhance/fix query ux,1
+3. source code changes,1
+run existing tests to ensure no regression,1
+2.4 lora training setup (modal),1
+2.3 dataset alignment and redesigned format mapping,1
+2.2 model resizing & weight initialization,1
+2.1 extended tokenizer alignment,1
+target environment & platform,1
+technical specification: fine-tuning german moshi-rag lora (7b),1
+files to create or modify,1
+issues to address,1
+phase 3: query workbench ux verification,1
+phase 1: fix deprecated `findnode()` calls,1
+issue 4: query workbench ux - saved queries management,1
+issue 3: inconsistent field naming in ui components,1
+issue 2: regex-based uuid detection could be simplified,1
+issue 1: deprecated `findnode()` calls emitting warnings,1
+phase 5: model loading,1
+phase 4: vertex transforms & camera,1
+phase 3: triangle rasterization,1
+task 1: browser inference engine (create `lib/browser-engine.ts`),1
+task 6: cloud mode ux improvements (if time permits),1
+task 5: deployment,1
+task 4: wire up ui,1
+task 3: coop/coep headers,1
+task 2: webcontainer sandbox,1
+task 1b: fix `cleanresponse()` for `<think>` blocks,1
+appendix c: sample consent record schema,1
+phase 2: framebuffer & canvas output,1
+appendix b: email service provider comparison,1
+appendix a: relevant legal references,1
+if using alternative 2 (certificate portal):,1
+if proceeding with implementation:,1
+12.3 go/no-go decision criteria,1
+12.2 risk assessment,1
+unchanged (no modifications needed),1
+`executionresult` type update,1
+new `inferencemode` type,1
+`usetranslate` hook extension,1
+technical specification: web-based 3d software renderer,1
+path alias configuration,1
+module organization,1
+data models / interfaces,1
+math types,1
+model types,1
+texture types,1
+framebuffer types,1
+camera types,1
+rendering pipeline types,1
+scene types,1
+error types,1
+phase 1: foundation & math primitives,1
+"2.5 merging, quantization, and export",1
+3.1 new components,1
+12. recommendation summary,1
+1. `src/components/setup/gamesetupscreen.tsx`,1
+step 5: resources & tips,1
+step 4: game management,1
+step 3: launching assets,1
+step 2: game interface,1
+step 1: welcome,1
+tutorial content outline,1
+4. `src/components/tutorial/tutorialcontent.ts`,1
+current score display location,1
+3. `src/components/tutorial/tutorialprogress.tsx`,1
+2. `src/components/tutorial/tutorialstep.tsx`,1
+1. `src/components/tutorial/tutorialmodal.tsx`,1
+tutorial content strategy,1
+user experience flow,1
+technical specification: getting started tutorial,1
+technical specification: task 14.5 - adjust total score frame,1
+current title frame location,1
+4. interfaces & data models,1
+2. [./react-app/src/app.css](./react-app/src/app.css),1
+browser console checks,1
+visual verification checklist,1
+spacing & layout,1
+color palette,1
+design system compliance,1
+3. [./react-app/src/components/functionanalytics.css](./react-app/src/components/functionanalytics.css),1
+1. [./react-app/src/app.jsx](./react-app/src/app.jsx),1
+1. modify app.tsx header,1
+key design principles,1
+technical specification: enhance analytics tab,1
+data flow (after fix),1
+technical specification: fix graph path finder,1
+3. adjust scoredisplay styling (if needed),1
+2. remove scoredisplay from statspanel,1
+existing systems,1
+state consistency,1
+randomness,1
+6. codebase findings & data structure reference,1
+3. realistic score analysis,1
+2. grade threshold discrepancy (critical bug),1
+1. high scores storage location,1
+technical specification: check scores,1
+6.2 raw dataset folder structure on `/volumes/ehdd/moshi-rag-data/datasets/`,1
+6.1 audio channel requirements,1
+5.4 end-to-end pipeline integration test,1
+precision,1
+5.3 execution on m4 mac mini (metal),1
+5.2 tokenizer extensions verification,1
+5.1 training convergence,1
+4.3 standalone rust service configuration,1
+4.2 configuration parameters,1
+4.1 tokenizer interface,1
+option a: use displayed thresholds (recommended),1
+option b: adjust scoring formulas,1
+1. `src/game/scoring.ts` (primary change),1
+2. `src/components/highscores/highscorespanel.tsx` (potential update),1
+vercel kv sunset (september 2025),1
+questions for user (resolved),1
+technical specification: collision detection system,1
+codebase architecture,1
+1. collision detection algorithm,1
+2. collision processing flow,1
+3. debris generation,1
+1. `src/game/engine/collision.ts`,1
+2. `src/store/slices/gameslice.ts`,1
+files unchanged,1
+no new types required,1
+state mutations,1
+constants usage,1
+12.1 final recommendation,1
+alternative 3: social media sharing only,1
+run linting,1
+5.2 contract visibility & fa flags,1
+6. delivery phases / milestones,1
+5.7 layout & visual design,1
+5.6 csv export,1
+5.5 editable depth ordering,1
+5.4 free-agent market search & assignment,1
+5.3 slot acquisition type & editing,1
+5.1 roster editing,1
+core algorithms & logic,1
+5. feature implementation details,1
+4.4 csv export row shape,1
+4.3 depth plan representation,1
+4.2 contract summary + fa timing,1
+4.1 player model alignment,1
+4. data model & contract display,1
+technical specification: zero-to-deploy logic puzzle game (zenflow example),1
+1. board generation,1
+formatting fix (time and quote spacing):,1
+branch `evaluate-project-claude-code-74c3` (9 commits),1
+from 22bd (primary base):,1
+merge strategy,1
+what 74c3 has issues with:,1
+what 74c3 does better:,1
+what 22bd does better:,1
+comparative assessment,1
+branch `evaluate-project-claude-code-22bd` (8 commits),1
+2. backtracking solver implementation,1
+branch analysis,1
+technical specification: optimization improvements,1
+game state interface,1
+data model & interfaces,1
+regional color palette,1
+3. conflict detection and validation rules,1
+3.5 layout & css,1
+3.4 ui components,1
+3.3 depth chart state and persistence,1
+4) source code structure changes,1
+technical specification: workflow graph visualization,1
+technical specification: path finder context menu fix,1
+8) assumptions and open decisions,1
+7) verification approach,1
+"6) delivery phases (incremental, testable milestones)",1
+5) data model / api / interface changes,1
+3) implementation approach,1
+3.2 csv loading and normalization,1
+2) existing architecture signals (from prd validation targets),1
+technical specification: repository-wide audit and task enumeration (unified-ai-project),1
+success criteria checklist,1
+create production build,1
+5. build verification,1
+4. development server verification,1
+existing infrastructure,1
+task difficulty: medium-hard,1
+core principle,1
+what we'll build,1
+workflow graph types (new),1
+conversion function,1
+node visual design,1
+edge visual design,1
+lint/build commands,1
+run tests (if test infrastructure exists),1
+phase 1: core visualization (mvp),1
+phase 2: integration,1
+phase 3: polish,1
+out of scope (future work),1
+2. high-level design,1
+3. source code structure & changes,1
+3.1 existing depth chart entry / wiring,1
+from 74c3 (cherry-pick into 22bd base):,1
+files to create (new):,1
+alternative 2: user-initiated re-download (certificate portal),1
+4.2 api endpoint: delete /api/certificates/:email,1
+6.1 data protection measures,1
+6. security considerations,1
+5.2 consent language (in modal),1
+5.1 required disclosures,1
+5. privacy policy requirements,1
+4.3 data retention policy,1
+4.1 api endpoint: post /api/certificates,1
+7. email template design,1
+4. data model & api design,1
+3.4 file structure changes,1
+3.3 email service integration,1
+3.2 user flow,1
+3.1 architecture changes,1
+3. proposed implementation,1
+6.2 abuse prevention,1
+7.1 email content structure,1
+files to modify:,1
+9.3 security testing,1
+alternative 1: no email collection (status quo),1
+11. alternatives considered,1
+10.2 risk cost analysis,1
+10.1 development costs,1
+10. cost analysis,1
+9.4 performance testing,1
+9.2 compliance testing,1
+7.2 attachment,1
+9.1 functional testing,1
+phase 4: optional enhancements,1
+phase 3: enhanced security & compliance,1
+phase 2: user data management (compliance),1
+phase 1: core email collection (mvp),1
+8. implementation phases,1
+2.2 certificate generation flow (current),1
+2.1 current architecture,1
+1.4 consent management platform (cmp),1
+3.1 remove bootstrap css & js,1
+tab-pane: use quoted patterns to avoid matching new wt-tab-pane / wt-tab-panes occurrences,1
+nav-item: use quoted patterns to avoid matching legitimate wt-nav-item occurrences,1
+all must return 0,1
+static source checks (run after implementation),1
+6. data model / api changes,1
+3.7 add custom tab javascript,1
+2. scope of changes,1
+1.3 age verification requirements,1
+step 6: verification & formatting review,1
+step 5: scraper improvements (merge both),1
+step 4: frontend - seo & caching (merge both),1
+step 3: frontend - accessibility & pwa (from 74c3),1
+step 2: frontend - chunk loading system (from 22bd),1
+step 1: set up merge base,1
+"runtime checks (manual, browser devtools)",1
+9. risk & mitigations,1
+technical specification: mega playoff season 3 dashboard,1
+csv files (root),1
+season 3 playoff state (seasonindex=2),1
+afc bracket (from seeding),1
+nfc bracket (from seeding),1
+architecture: bracket-first design,1
+main view: full-screen bracket,1
+click-to-open matchup modal,1
+visual design,1
+generated data,1
+data model: playoff_dashboard.json,1
+technical specification: email collection for certificate delivery,1
+1. legal & compliance analysis,1
+1.1 gdpr requirements (eu users),1
+1.2 ccpa/cpra requirements (california/us users),1
+phase 4: test infrastructure (r3.x),1
+new methods:,1
+phase 3: professional tools (3 months),1
+6. deployment considerations,1
+unchanged dependencies,1
+removed dependencies,1
+7. risk assessment,1
+6.3 backward compatibility,1
+6.2 configuration,1
+6.1 development environment,1
+5.4 performance testing,1
+phase 1: infrastructure setup,1
+5.3 migration testing,1
+5.2 integration testing,1
+5.1 unit testing strategy,1
+4.3 query result differences,1
+4.2 internal document changes,1
+4.1 no ui changes required,1
+9. implementation plan,1
+phase 2: database layer migration,1
+2.4 connection management,1
+`src/db/migrate.ts`,1
+`src/logger.ts`,1
+`src/ingestion/pipeline.ts`,1
+`src/ingestion/transform.ts`,1
+`src/api/types.ts`,1
+`src/api/x-client.ts`,1
+`src/db/migrations/001_create_tables.sql`,1
+`src/db/client.ts`,1
+phase 3: query translation,1
+`src/config.ts`,1
+`src/cli.ts`,1
+architectural decisions,1
+x pipeline - technical specification,1
+11. rollback plan,1
+phase 5: documentation,1
+files to create (optional),1
+2.3 index strategy,1
+9. risks and mitigations (technical),1
+technical specification: elo-based super bowl probability,1
+calculates team_rating from these factors,1
+- 10% quality_of_wins,1
+- 15% past_sos,1
+- 25% power_rank,1
+- 50% win_pct,1
+uses weighted factors:,1
+expected outcomes,1
+simulates winning 3-4 playoff games,1
+calc_sos_by_rankings.py,1
+calc_playoff_probabilities.py,1
+option a: add season parameter (recommended),1
+... loads all games without seasonindex filter,1
+2. `calc_sos_by_rankings.py`,1
+... loads all games from mega_games.csv,1
+applies streak bonuses/penalties,1
+multiplies by playoff_prob to get final sb probability,1
+2.2 query translation strategy,1
+formula validation,1
+2.1 database layer abstraction,1
+document structure,1
+target stack,1
+task complexity: **medium**,1
+technical specification: arangodb migration,1
+expected outcome,1
+test cases to check,1
+desired implementation,1
+function signature,1
+implementation changes,1
+seeding benefits,1
+home field advantage,1
+formula design,1
+new approach,1
+`src/main.ts`,1
+`tweet_media` unique constraint,1
+indexes,1
+phase 5: testing & documentation,1
+2. navigate to /nodes (workbench) - should work,1
+1. navigate to / (appmanager) - should work,1
+manual checks:,1
+runtime verification,1
+full build,1
+after each phase,1
+phase 4: final integration,1
+4. switch architecture modes - should work,1
+phase 3: workbench extraction,1
+phase 1: foundation (@nxus/db) - core,1
+public api: @nxus/workbench,1
+public api: @nxus/db,1
+files deleted (after migration),1
+3.4 remove moved files,1
+3. create/edit nodes - should persist,1
+unit tests (after adding),1
+api integration details,1
+2.2 integration with nxus-core,1
+4.4 query extension for date range,1
+4.3 calendar event type,1
+4.2 new system supertags,1
+4.1 new system fields,1
+3.1 new files to create,1
+2.3 calendar library choice,1
+2.1 package structure,1
+9. typescript configuration,1
+1.3 existing infrastructure to leverage,1
+technical specification: schedule management mini app,1
+10. decision log,1
+packages/nxus-workbench/tsconfig.json,1
+packages/nxus-db/tsconfig.json,1
+tsconfig.base.json (root),1
+3.3 rename ephemeral db,1
+3.2 update import paths,1
+3.1 update dependencies,1
+technical specification: modify game over modal,1
+design balance,1
+visual design considerations,1
+two-column grid layout,1
+new container width,1
+layout restructuring,1
+content sections,1
+phase 4: cli & main entry point,1
+phase 3: update nxus-core,1
+phase 3: data transformation & ingestion pipeline,1
+phase 2: x api client,1
+phase 1: project setup & database,1
+username resolution,1
+rate limits,1
+full-archive search endpoint,1
+responsive breakpoints,1
+technical specification: nx package separation,1
+key findings from analysis,1
+2. package architecture,1
+final structure,1
+dependency graph,1
+phase 1: create @nxus/db package (foundation),1
+1.1 generate nx library,1
+1.2 move files (bulk operations),1
+1.3 create public api (`index.ts`),1
+1.4 ephemeral db factory pattern,1
+phase 2: create @nxus/workbench package,1
+2.1 generate nx library,1
+2.2 move components (bulk),1
+2.3 handle ui component dependencies,1
+2.4 route export pattern,1
+2.5 server functions export,1
+1. `calc_playoff_probabilities.py`,1
+game status values,1
+current state of season 2,1
+14. future extensibility,1
+tab 4: orders,1
+tab 3: products,1
+tab 2: subcategories,1
+tab 1: categories,1
+3.1 google sheets structure,1
+tradelite technical specification,1
+reuse strategy,1
+3.2 json schemas,1
+already implemented (search-nodes.server.ts),1
+13. existing infrastructure to leverage,1
+shared package structure (future),1
+phase 2: refactor nxus-core (future),1
+phase 1: new foundation in workbench,1
+12. code consolidation strategy,1
+tab 5: invoices,1
+products.json (frontend catalog),1
+7.1 script properties,1
+frontend files,1
+6.2 internal service apis,1
+post /generateinvoice,1
+post /submitorder,1
+get /catalog,1
+6. api contracts,1
+backend files (apps script),1
+5.3 file descriptions,1
+order items json (stored in sheets),1
+5.2 apps script project,1
+5.1 frontend repository,1
+5. source code structure,1
+4.3 security considerations,1
+4.2 design patterns,1
+4.1 development phases,1
+focus triggers,1
+single source of truth,1
+11. focus synchronization,1
+core types (`provider/types.ts`),1
+6. sidebar design (discord-style),1
+implementation,1
+visual language,1
+5. edge direction ux design,1
+4. file structure,1
+store types (`store/types.ts`),1
+design principles,1
+tag edge creation,1
+core principle: separation of concerns,1
+reference implementations studied,1
+new dependency,1
+existing dependencies (to reuse),1
+task difficulty assessment: **hard**,1
+technical specification: modular graph system for workbench,1
+layout,1
+sidebar icons,1
+7. implementation steps,1
+phase 1: foundation (provider + store),1
+phase 2: 2d renderer,1
+phase 3: controls,1
+phase 4: 3d renderer,1
+phase 5: integration,1
+phase 6: polish,1
+9. performance considerations,1
+large graph handling,1
+lightweight graph data endpoint,1
+3d specific,1
+data transformation offloading,1
+10. tag node representation,1
+virtual vs real nodes,1
+tag node behavior,1
+7. configuration management,1
+7.2 config.gs constants,1
+season index mapping,1
+1. create `decommissionexpireddrvs` reducer action,1
+difficulty: easy,1
+technical specification: depth chart layout fixes,1
+verification checklist,1
+code quality commands,1
+manual testing steps,1
+2. integration pattern,1
+debris structure,1
+1. position overlap bug,1
+existing drv implementation,1
+technical specification: drv decommissioning,1
+output json,1
+`teams_info` dictionary,1
+key changes,1
+sov_weight already exists at 0.10,1
+issues to fix,1
+2. text overflow with badges,1
+8. google workspace setup,1
+include <adafruit_pwmservodriver.h>,1
+data structure analysis,1
+technical specification: playoff race update for season 2,1
+hardware testing,1
+required library installation,1
+function additions,1
+configuration parameters (tunable),1
+include <wire.h>,1
+grid layout changes,1
+code additions,1
+pwm board configuration,1
+servo control strategy,1
+language & platform,1
+technical specification: add servo motor control to sketch.ino,1
+text overflow fix,1
+4. constants,1
+proposed weights,1
+current (lines 319-328),1
+10.2 backend deployment,1
+13. compliance & best practices,1
+12. future enhancements,1
+11.2 backup & recovery,1
+11.1 identified risks,1
+11. risk mitigation,1
+10.3 continuous updates,1
+10.1 frontend deployment,1
+3. updated rating formula,1
+10. deployment strategy,1
+9.3 performance metrics,1
+9.2 validation steps,1
+9.1 testing strategy,1
+8.2 permissions required,1
+8.1 prerequisites,1
+13.1 data privacy,1
+13.2 coding standards,1
+13.3 documentation,1
+14. success criteria,1
+technical specification: fix or pattern with nodeid,1
+the problem,1
+identified instances,1
+category a: core logic (affects correctness),1
+category b: ui components (affects consistency/ux),1
+category c: example/script code (low priority),1
+category d: test code,1
+fix a1 (critical): use stable identifiers in node signatures,1
+fix b1-b8 (ui): replace `||` with `??` (nullish coalescing),1
+fix c1: minor cleanup in example code,1
+technical specification: integrate elo into playoff probability simulations,1
+1. load elo data,1
+2. integrate elo into win probability calculation,1
+4.5 calendar settings store,1
+4.6 server functions api,1
+4.7 google sync server functions,1
+4. data migration from local mongodb,1
+2. connection testing,1
+check mongodb is running and healthy,1
+start mongodb service,1
+verify docker compose configuration is valid,1
+1. docker setup verification,1
+5. helper scripts (optional but recommended),1
+3. startup script enhancement,1
+import test data,1
+2. environment configuration,1
+1. docker compose configuration,1
+mongodb integration,1
+technical specification: docker-based mongodb integration,1
+problem,1
+technical specification: remove event log truncation,1
+test docker mongodb connection from python,1
+3. api integration testing,1
+verify data still exists,1
+start docker mongodb (port 27018),1
+stop mongodb,1
+import data (or use migrated data from step 4),1
+5. data persistence testing,1
+test api with migrated data (ensure .env has mongo_uri=mongodb://localhost:27018),1
+verify data was imported successfully,1
+import to docker mongodb,1
+export from local mongodb (port 27017),1
+ensure .env file exists with correct uri,1
+4. data migration testing,1
+"check logs show ""connected to mongodb: kessler.satellites""",1
+verify api connects to mongodb successfully,1
+test search endpoint,1
+test health endpoint,1
+start all services (mongodb + api + react),1
+potential challenges,1
+future considerations,1
+technology decisions,1
+2. update center coordinates (`utils.ts:33-34`),1
+key dependencies (latest versions),1
+technical specification: shelly toolbox repository setup,1
+technical specification: future-year roster context & simulation,1
+expected behavior,1
+4. update launch animation start position (`drvsprite.tsx:31-32`),1
+3. update launch animation start position (`satellitesprite.tsx:31-32`),1
+1. fix earth icon positioning (`orbitvisualization.tsx:166`),1
+functional verification,1
+task difficulty: easy,1
+technical specification: fix orbit centering,1
+13.5 user decisions (resolved),1
+13.4 node-based source of truth,1
+13.3 ui filtering updates,1
+13.2 database schema gaps,1
+1. repository foundation,1
+2. shared types & schemas (`src/shared/`),1
+3. backend server (`src/server/`),1
+4. frontend application (`src/client/`),1
+5. type-safe communication with trpc,1
+6. development tooling,1
+root level,1
+src/shared/,1
+src/server/,1
+src/client/,1
+public/,1
+trpc procedures,1
+queries (minimal - one-time fetches only),1
+mutations (write operations),1
+subscriptions (primary data source - real-time reactive),1
+device model (zod schema),1
+setup verification,1
+restart mongodb,1
+6. cleanup and reset testing,1
+13. review feedback & additional considerations,1
+8.1 running tests,1
+aether ai - technical specification,1
+9. risks and mitigations,1
+8.5 lint compatibility,1
+8.4 existing tests unaffected,1
+8.3 ci compatibility,1
+8.2 per-phase verification,1
+phase 5: full suite validation,1
+1.2 core dependencies & frameworks,1
+phase 4: calendar app tests,1
+phase 3: workbench app tests,1
+phase 2: core app tests,1
+phase 1: infrastructure + gateway (foundation),1
+6. data model / api / interface changes,1
+5.4 empty-state handling,1
+1.1 programming languages,1
+ai/ml stack,1
+full cleanup (including volumes),1
+**cognitive layer** (intelligence core),1
+phase 2: intelligence enhancement (3 months),1
+phase 1: core foundation (mvp - 3 months),1
+3. implementation approach (phased development),1
+**security layer**,1
+**learning layer** (self-improvement),1
+**action layer** (task execution),1
+**perception layer** (input processing),1
+backend infrastructure,1
+2.2 module breakdown,1
+2.1 high-level architecture,1
+1.4 operating system support,1
+1.3 hardware requirements (target specification),1
+system integration,1
+frontend/ui,1
+5.3 resilient waiting,1
+5.2 crud sequences,1
+5.1 test structure convention,1
+2. add redux action to `gameslice.ts`,1
+3.2 fixture runtime and bridge,1
+3.1 e2e boundary definition,1
+technical specification: fixture-driven e2e for page agent,1
+implementation complexity,1
+test scenarios,1
+3. integrate with `advanceturn`,1
+1. extend `debrisremoval.ts`,1
+5. test design patterns,1
+existing types (from `types.ts`),1
+technical specification: drv debris removal execution,1
+post-implementation benefits,1
+considerations,1
+implementation risks and considerations,1
+verify data is removed and fresh start works,1
+3.3 mock web fixtures,1
+3.4 e2e scenario matrix,1
+3.5 reference mapping from lazy-llm,1
+5.1 production contracts,1
+5.2 test-only interfaces,1
+5.3 cli / script surface,1
+technical specification: playwright e2e tests for critical paths,1
+1.2 key dependencies (existing),1
+1.3 new dependency,1
+1.4 application topology,1
+2.1 design principles,1
+2.2 test identification strategy,1
+3.3 unchanged,1
+4. configuration design,1
+4.1 `playwright.config.ts`,1
+4.2 custom fixture: `e2e/fixtures/base.fixture.ts`,1
+4.3 helper: `e2e/helpers/navigation.ts`,1
+13.1 type-specific fields handling,1
+10. open questions for user,1
+phase 1: core calendar views (mvp),1
+data contracts,1
+sample input artifacts,1
+mcp servers for verification,1
+phase-by-phase verification,1
+common verification commands,1
+cli contract,1
+functional contracts (python interfaces),1
+technical specification: roster-based power rankings & unit strength analysis,1
+1.3 build commands,1
+edge cases to test:,1
+build & lint:,1
+manual testing:,1
+modified files:,1
+changes required:,1
+solution: extract revenue calculation to separate action,1
+technical specification: fix and improve all features,1
+1.4 current status,1
+3.5.1 message input component,1
+3.2 context updates,1
+3.4.1 ai actions,1
+3.4 server actions updates,1
+3.3.1 firestore service,1
+3.3 service layer updates,1
+3.2.2 driftcharactercontext improvements,1
+3.2.1 authcontext improvements,1
+3.1.2 update existing types,1
+2.2 existing patterns to follow,1
+3.1.1 new type definitions,1
+3.1 type system improvements,1
+2.2.4 server action pattern,1
+2.2.3 type safety pattern,1
+2.2.2 context pattern,1
+2.2.1 firebase service pattern,1
+technical specification: economic tweaks - satellite revenue fix,1
+stats format,1
+game over reasons display,1
+verify no errors in @nxus/calendar package,1
+10. references,1
+9. open technical decisions,1
+8.2 peer dependencies,1
+8.1 new npm dependencies,1
+7.2 ux considerations,1
+6.4 database verification,1
+6.2 build verification,1
+modal design,1
+run from repository root,1
+6.1 lint & type checking,1
+phase 5: polish & settings,1
+phase 4: google calendar sync,1
+phase 3: drag & drop + recurring events,1
+phase 2: task completion & event creation,1
+technical specification: add launch sound effect,1
+1. asset management,1
+2. extensible audio system,1
+3. integration points,1
+new type definition,1
+new public function,1
+extensibility considerations,1
+technical specification: game over conditions,1
+existing components to reference,1
+1. add game over constant,1
+2. update gamestate type,1
+3. update game slice,1
+4. create gameovermodal component,1
+5. integrate modal in app,1
+gamestate interface (types.ts),1
+game over conditions,1
+stats verification,1
+3.5 component updates,1
+3.5.2 habit heatmap component,1
+from project root,1
+difficulty assessment: **medium-hard**,1
+4.2 type definition changes,1
+modify: `packages/nxus-db/src/schemas/item-schema.ts`,1
+new file: `packages/nxus-db/src/schemas/item-types-schema.ts`,1
+recommended strategy: hybrid approach,1
+existing supertag system (node-based architecture),1
+current item type system (legacy),1
+technical specification: multi-type support for items in nxus core,1
+4.3 service layer changes,1
+backend (if lint configured),1
+lint / type check,1
+behaviour,1
+ui structure,1
+frontend component: `adminpage.jsx`,1
+server-side state,1
+modify: `packages/nxus-db/src/types/item.ts`,1
+modify: `packages/nxus-core/src/services/apps/apps.server.ts`,1
+3.5.3 message bubble component,1
+new server functions,1
+8. files to create or modify,1
+phase 3: supertag alignment,1
+phase 2: code updates,1
+phase 1: database migration,1
+7. migration strategy,1
+type changes,1
+6. api / interface changes,1
+modify: `packages/nxus-core/src/services/apps/apps-mutations.server.ts`,1
+modified table: `items`,1
+new table: `item_types`,1
+modify: `packages/nxus-core/src/lib/app-constants.ts`,1
+4.5 ui constants updates,1
+modify: `packages/nxus-db/src/services/node.service.ts`,1
+4.4 node-based architecture integration,1
+`get /v2/admin/runs/{run_id}`,1
+`post /v2/admin/scripts/{script_id}/run`,1
+`get /v2/admin/scripts`,1
+phase 3: feature completion (p2),1
+7.1 type system changes,1
+6.5 testing strategy,1
+6.4 manual testing checklist,1
+6.3 type checking,1
+6.2 lint verification,1
+phase 4: polish (p3),1
+phase 2: type safety (p1),1
+new router: `api/routers/admin.py`,1
+phase 1: critical fixes (p0),1
+4.3 user document schema,1
+4.2 new settings schema,1
+4.1 firestore collections structure,1
+4. data model changes,1
+3.6 logging service (new),1
+7.2 firebase service changes,1
+7.3 console statement removal,1
+7.4 breaking existing features,1
+8.1 existing dependencies (no changes),1
+8.2 optional dependencies (p3),1
+8.3 environment variables,1
+9. assumptions,1
+10. out of scope,1
+code quality metrics,1
+performance metrics,1
+12. implementation notes,1
+12.1 priority order,1
+12.2 testing approach per phase,1
+12.3 rollback strategy,1
+technical specification: admin page,1
+existing patterns to follow,1
+script catalogue,1
+10. escalation thresholds (finalized),1
+8.2 pydantic settings,1
+modified methods:,1
+"4. **temporal launch sequence graph** (medium value, low-medium complexity)",1
+phase 3: advanced analytics (medium priority),1
+"phase 2: core analytics (high priority, higher complexity)",1
+"phase 1: foundation (high priority, low hanging fruit)",1
+recommended implementation priority,1
+"6. **registration document network** (low-medium value, low complexity)",1
+"5. **function similarity network** (medium value, medium complexity)",1
+"3. **country collaboration & competition graph** (medium value, medium complexity)",1
+edge collections (arangodb graph),1
+"2. **orbital proximity graph** (high value, high complexity)",1
+"1. **constellation network graph** (high value, medium complexity)",1
+graph use cases & recommendations,1
+key data characteristics,1
+technical specification: graph features for kessler satellite database,1
+9. risks & mitigations,1
+new collections to create,1
+in db.py - add new collections,1
+8.1 structural verification (test_distill.py),1
+graph data format (standard response),1
+option 4: react flow (react-native),1
+option 3: vis.js network (easiest),1
+option 2: cytoscape.js (recommended),1
+option 1: d3.js (most flexible),1
+recommended libraries,1
+frontend visualization,1
+in api.py,1
+new document collection,1
+graph query endpoints,1
+api endpoints to create,1
+... other edge definitions,1
+arangodb named graph,1
+graph definition,1
+registration_documents collection,1
+8.3 lint/type check,1
+phase 7: cli integration & end-to-end,1
+8.1 environment variables,1
+step 4: testing (1 hour),1
+1.2 input corpus (on disk),1
+technical specification: multi-prong research distillation pipeline,1
+questions for user,1
+files to potentially modify,1
+files to potentially create (if gaps confirmed),1
+step 5: report (30 min),1
+step 3: gap resolution (1-2 hours),1
+2.3 module structure,1
+step 2: verification sweep (3-4 hours),1
+step 1: component inventory (30 min),1
+recommended workflow,1
+component verification matrix,1
+phase 2: remediation (if needed),1
+phase 1: verification (recommended),1
+2.1 architecture: single-pass pipeline with staged output,1
+3.2 new output directory,1
+phase 6: validation & gap report,1
+5.4 deduplication (dedup.py),1
+phase 5: prong 4 output (product specs),1
+"phase 4: prong 2 & 3 output (domain specs, phase specs)",1
+"phase 3: tagging & prong 1 output (tagger, registry writer)",1
+"phase 2: extraction pipeline (parser, classifier, dedup, ranker)",1
+"phase 1: foundation (models, constants, scanner)",1
+6. yaml template assembly (prong 4),1
+5.3 tagger (tagger.py),1
+4. data model,1
+5.2 classifier (classifier.py),1
+5.1 markdown parser (parser.py),1
+5. extraction & classification strategy,1
+4.3 output spec models,1
+4.2 enums,1
+4.1 knowledgeatom (core entity),1
+new react components,1
+ui integration,1
+database migration & setup,1
+phase 4: testing & refinement,1
+1. remove registration docs from graphs tab,1
+language & stack,1
+technical specification: registration documents analytics page,1
+type checking & build,1
+development server,1
+build & lint commands,1
+phase 3: ui updates,1
+3. create backend api endpoint,1
+phase 2: missing event dispatches,1
+phase 1: data model & core event system,1
+implementation strategy,1
+event coverage checklist,1
+event payload updates,1
+gameevent interface,1
+2. create registration documents analytics component,1
+4. add constants,1
+migration script,1
+issue 3: high compact schema display (title only),1
+step 3: add filter display modes (issue #2),1
+step 2: fix minimap (issue #4),1
+step 1: fix node dragging (issue #1),1
+issue 6: missing connection (nested allof with properties),1
+issue 5: animated edges on node selection,1
+issue 4: minimap not showing custom nodes,1
+issue 2: filter mode options (highlight vs hide),1
+5. update main app component,1
+issue 1: node dragging error #015,1
+issues to resolve,1
+difficulty assessment: medium,1
+technical specification: graph enhancements and bugs,1
+no database schema changes,1
+6. clean up graphviewer component,1
+8. handle event dispatching from game loop,1
+7. update solar storm event dispatch,1
+6. refactor ui layout,1
+data risks,1
+technical specification: user management,1
+react frontend,1
+no new python dependencies needed,1
+python backend,1
+adoption metrics,1
+user value metrics,1
+risks & challenges,1
+5. update event display components,1
+backend tests,1
+unit tests (python),1
+verification & testing approach,1
+define named graph,1
+create registration_documents collection,1
+create edge collections,1
+user flow,1
+storage location,1
+1. `/kessler-game/src/game/types.ts`,1
+2. `/kessler-game/src/store/slices/gameslice.ts`,1
+3. `/kessler-game/src/components/setup/gamesetupscreen.tsx`,1
+initializegame action payload,1
+future extensions (out of scope),1
+technical specification: refactor event log,1
+event system,1
+time tracking,1
+1. update event data model,1
+2. update event state management,1
+3. update game actions to include day,1
+4. add missing event dispatches,1
+"a. collision events (processcollisions reducer, line 307-391)",1
+"b. drv expired events (decommissionexpireddrvs reducer, line 393-413)",1
+"c. debris removal events (processdrvoperations reducer, line 197-221)",1
+potential discrepancies,1
+minor gaps (2 components need verification),1
+gap analysis,1
+1. run the full pipeline,1
+1.2 existing assets and how they are reused,1
+"1.1 platforms, targets, and languages",1
+chronoception ios + watchos v1 technical specification,1
+4. confirm html outputs exist and are non-empty,1
+3. spot-check playoff_probabilities.json,1
+2. verify output contains season 3 teams/standings,1
+4. `scripts/run_all_playoff_analysis.py`,1
+2.2 target responsibilities,1
+3. `scripts/playoff_race_html.py`,1
+2. `scripts/playoff_race_table.py`,1
+1. `scripts/calc_playoff_probabilities.py`,1
+technical specification: season 3 playoff chances,1
+potential bottlenecks,1
+optimization strategy,1
+2.1 layered overview,1
+3. source structure and modules,1
+data flow (new),1
+5. key flows and interface behavior,1
+7.3 success checks per phase,1
+7.2 commands and automation,1
+7. verification and tooling,1
+6. delivery phases and milestones,1
+5.2 ios flows,1
+5.1 watch flows (derived from `docs/watchux.md`),1
+4.5 healthkit integration,1
+3.1 proposed repository / project structure,1
+4.4 watchconnectivity api,1
+4.3 persistence,1
+4.2 metrics and progress,1
+4.1 core domain types,1
+4. data model and apis,1
+3.2 reuse of existing patterns,1
+expected load,1
+test cases (manual),1
+app.tsx integration,1
+6.5 navigation sidebar,1
+6.11 theme compatibility,1
+6.10 responsive breakpoints,1
+6.9 animation & transition specs,1
+6.8 beta testing tabs,1
+6.7 test results page,1
+6.6 services page enhancements,1
+6.4.4 quick actions panel,1
+redux state access,1
+6.4.3 activity feed,1
+6.4.2 metric cards row,1
+6.4.1 pipeline visualization (hero),1
+6.3 typography scale,1
+6.2 color system,1
+6.1 design philosophy,1
+6.12 chart.js configuration standards,1
+6.13 implementation constraints,1
+phase 1: sqlite fix (p0),1
+phase 2: dashboard & navigation (p1),1
+phase 3: code quality & security (p1),1
+phase 4: test fixes (p1),1
+technical specification: orbit visualization canvas,1
+existing dependencies (no new additions required),1
+reference materials,1
+rendering strategy,1
+coordinate system,1
+visual design (from wireframe),1
+file-by-file breakdown,1
+1. `orbitvisualization.tsx`,1
+2. `satellitesprite.tsx`,1
+3. `debrisparticle.tsx`,1
+4. `drvsprite.tsx`,1
+technical specification: team playoff scenarios rework,1
+1. `scripts/generate_all_team_scenarios.py` (major rework),1
+implementation status by category,1
+technical specification: ai tools library & setup system,1
+2. setup-based highlighting,1
+1. filtering system,1
+example setup json,1
+setup configuration,1
+tool entity,1
+assessment,1
+phase 6: documentation and dependencies,1
+4. animations,1
+phase 5: testing improvements,1
+phase 4: code quality refactoring,1
+phase 3: tooling tightening,1
+phase 2: security hardening,1
+phase 1: low-risk configuration changes,1
+6.3 ci workflow improvements,1
+3. dynamic ui,1
+5. responsive design,1
+2. `scripts/generate_team_scenario_html.py` (major rework),1
+data integrity,1
+assessment overview,1
+technical specification: elements implementation review,1
+high complexity,1
+medium complexity,1
+low complexity (easy),1
+ux considerations,1
+lub,1
+initial data structure,1
+toolcard component,1
+aitoolslibrary (main component),1
+server-side api routes,1
+client-side api,1
+example setups,1
+example categories,1
+6.2 strengthen mypy configuration,1
+6.1 expand ruff rule set,1
+area 6: tooling and ci/cd,1
+1.2 enable ruff security rules (s),1
+after: dispatch to per-command methods,1
+40 lines of completion logic,1
+50 lines of completion logic,1
+before: monolithic get_completions with inline logic per command,1
+2.1 refactor high-complexity functions,1
+area 2: code quality,1
+1.1 remove `shell=true` from subprocess calls,1
+5.3 use `requires-python` for ruff target,1
+area 1: security hardening,1
+source structure,1
+release audit - technical specification,1
+css improvements,1
+4. new output: `output/team_scenarios.json`,1
+3. `scripts/team_scenario_report.py` (minor update),1
+before: huge if/elif chain,1
+after: data-driven,1
+before: single 261-line method,1
+after: three focused methods,1
+2.2 tighten exception handling,1
+2.3 resolve `type: ignore` comments,1
+area 3: testing enhancements,1
+3.1 enforce coverage threshold,1
+3.2 add parametrized tests,1
+3.3 add pytest-style lint rules (pt),1
+area 4: documentation,1
+4.1 add missing changelog entries,1
+4.2 verify and update user documentation,1
+4.3 consolidate contributor guidance,1
+area 5: dependencies and packaging,1
+5.1 review `prompt_toolkit` constraint,1
+5.2 audit minimum dependency versions,1
+step 4: add high compact mode (issue #3),1
+step 5: implement edge selection animation (issue #5),1
+step 6: fix missing allof+properties connection (issue #6),1
+r2.4 execution progress feedback,1
+phase 1: enumerate output polish (r1),1
+no new dataclasses needed,1
+exploitattempt (modified),1
+r2.7 timeout configuration,1
+r2.6 mode banner,1
+r2.5 enhanced summary table,1
+r2.3 docker command sanitization,1
+technical specification: debris removal feature,1
+r2.2 interactive command detection,1
+r2.1 stdin isolation,1
+part 2: autopwn interactive-command safety (r2),1
+r1.8 plain text parity,1
+r1.7 evidence styling,1
+... extend as probe keys are added,1
+phase 2: autopwn safety & ux (r2),1
+dependencies (existing),1
+specification wireframe updates summary,1
+configuration constants,1
+5. enhanced charts,1
+4. new missions panel entries,1
+3. drv visualization on orbit display,1
+2. enhanced status display,1
+1. enhanced control panel,1
+ui wireframes and screens,1
+new typescript types,1
+feature overview,1
+game flow integration,1
+economic balance,1
+removal mechanics,1
+debris removal vehicle (drv),1
+debris types,1
+core mechanics,1
+r1.6 human-friendly check labels,1
+r1.5 quick wins tier improvements,1
+r1.4 category panel visual differentiation,1
+sub-components,1
+technical specification: player contract distribution editor,1
+run existing unit tests,1
+4. `usersummary`,1
+3. `userselected`,1
+2. `userfulldetail`,1
+1. `usertableitem`,1
+`userdisplay` (orchestrator),1
+r1.3 exploit command styling,1
+affected files (templates with inline user markup),1
+technical specification: user display component refactoring,1
+9. summary,1
+8.2 clarifications needed (optional),1
+8.1 assumptions,1
+8. open questions & assumptions,1
+technical specification: log user activity,1
+play record,1
+storage strategy,1
+development vs production,1
+1. `kessler-game/api/plays.ts`,1
+2. `kessler-game/src/utils/plays.ts`,1
+1. `kessler-game/src/components/setup/gamesetupscreen.tsx`,1
+type definitions,1
+redux state,1
+testing checklist,1
+build & lint,1
+production verification,1
+key considerations,1
+technical specification: enumerate enhancement & autopwn ux hardening,1
+part 1: enumerate output colorization (r1),1
+r1.1 summary statistics header,1
+r1.2 enhanced severity badges,1
+new missions,1
+game design risks,1
+7.2 integration risks,1
+3.2 vector layer (chromadb),1
+5.1 new files (all under `src/corpus/`),1
+4.3 escalation logic,1
+4.2 retrieval pipeline flow,1
+4.1 cli commands (click),1
+4. interface design,1
+3.3 graph layer (networkx),1
+`telemetry_outcomes`,1
+5.3 runtime data (gitignored),1
+`capability_mappings`,1
+`human_review_queue`,1
+`reference_integrity_reports`,1
+`reference_rewrite_maps`,1
+`drift_events`,1
+`decision_cards`,1
+5.2 new top-level files,1
+phase 0: project scaffold and environment,1
+technical specification: orbit calculation,1
+phase 9: telemetry and calibration,1
+8. configuration,1
+7.4 test fixtures,1
+7.3 test strategy per phase,1
+7.2 lint / type check,1
+7.1 test commands,1
+phase 10: end-to-end pipeline,1
+phase 8: consolidation gate,1
+phase 1: relational data layer,1
+phase 7: retrieval runtime,1
+phase 6: derived layer sync,1
+phase 5: reference integrity,1
+phase 4: decisioncard and index update,1
+phase 3: dedup pipeline,1
+phase 2: ingestion and normalization,1
+`artifact_chunks`,1
+`research_artifacts`,1
+`consolidation_runs`,1
+4.4. user workflow,1
+frontend files to modify,1
+frontend files to create,1
+backend files to modify,1
+backend files to create,1
+6. performance considerations,1
+5. error handling,1
+4.3. api integration,1
+3.1 relational schema (sqlalchemy models),1
+4.2. orbit calculation modal component,1
+4.1. orbit calculation button,1
+4. frontend implementation,1
+3. api layer,1
+2. service layer extension,1
+1. library integration,1
+test files to create,1
+type checking (if configured),1
+implementation estimates,1
+testing & documentation,1
+dependencies & constraints,1
+python library: sgp4,1
+tle data quality,1
+orbital period variation,1
+technical specification: functional hybrid corpus system,1
+1.1 language and runtime,1
+1.2 project structure (new),1
+1.4 database engine,1
+1.5 vector engine,1
+1.6 graph engine,1
+1.7 embedding model,1
+1.8 deployment model,1
+2.3 existing code reuse,1
+7.3 performance risks,1
+verify no errors in logs,1
+filterstore.ts,1
+risk 3: interval cleanup issues,1
+3.3 architecture issues to address,1
+3.2 missing/incomplete features,1
+3.1 currently supported reference types,1
+3. gap analysis: current vs required,1
+1. overview,1
+technical specification: comprehensive openapi schema model & graph algorithm,1
+risk 2: user confusion,1
+4.1 enhanced schema model,1
+risk 1: performance impact,1
+risks & mitigation,1
+phase 4: documentation (optional),1
+phase 2: ui configuration,1
+phase 1: core implementation,1
+test case 3: edge cases,1
+4. proposed architecture,1
+4.2 enhanced schema type,1
+step 6: graph builder - relationship-based edges,1
+6.1 files to modify,1
+step 4: parser - relationship collection,1
+step 3: parser - enhanced schema extraction,1
+step 2: parser - component registry,1
+step 1: enhanced type definitions,1
+7. detailed implementation plan,1
+6.2 new files,1
+6. source code changes,1
+4.3 relationship model,1
+5.4 phase 4: constants & configuration,1
+5.3 phase 3: type definitions,1
+5.2 phase 2: enhanced graph builder,1
+5.1 phase 1: enhanced parser (core),1
+4.5 enhanced edge types,1
+4.4 graph node enhancement,1
+test case 2: auto-pause disabled,1
+test case 1: auto-pause enabled,1
+5. interval cleanup,1
+high-value correlations (strong expected relationships),1
+merged data structure,1
+elo data structure (from mega_elo.csv),1
+4. chart features (following existing pattern),1
+specialized metrics vs elo,1
+defensive metrics vs elo,1
+offensive metrics vs elo,1
+3. chart configurations (15 graphs),1
+4. game over state,1
+2. visualization file structure,1
+1. data integration strategy,1
+technical specification: elo-based statistics visualization,1
+no api changes,1
+graphstore.ts,1
+uistore.ts,1
+cross-browser testing,1
+data validation,1
+verify csv loading paths,1
+no automated tests required,1
+elo data parsing considerations,1
+team name normalization,1
+technical specification: auto-pause on collision,1
+game loop,1
+core changes,1
+1. implement auto-pause logic in game loop,1
+2. add ui configuration toggle,1
+3. verify drv launching while paused,1
+4. update documentation (optional),1
+no type changes required,1
+1. timing of collision detection,1
+2. user experience flow,1
+3. multiple collisions,1
+step 5: graph builder - multi-component support,1
+step 7: ui updates,1
+execute all tests via ui,1
+verify: test shows fail status,1
+phase 5: llama & kokoro testing (week 5),1
+verify: chart displays results visually,1
+verify: comparison table shows accuracy and latency for both,1
+run benchmark: large-v3-turbo vs distil-large-v3,1
+add model: distil-large-v3,1
+phase 4: model benchmarking framework (week 4),1
+modify ground truth to introduce error,1
+verify: responses are concise (<50 words),1
+verify: results saved in whisper_accuracy_tests table,1
+run accuracy test on sample_01 to sample_10,1
+phase 3: whisper accuracy testing (week 3),1
+start test_sip_provider,1
+phase 2: service interconnection testing (week 2),1
+verify: can inject sample_01.wav into call,1
+run llama test with german questions,1
+send interrupt signal mid-response,1
+step 8: testing,1
+configure back to info,1
+open browser,1
+6.5 build & lint commands,1
+6.4 acceptance criteria,1
+6.2 integration testing,1
+phase 7: documentation & polish (week 7),1
+verify: debug messages stop,1
+verify: whisper logs show debug messages within 5s,1
+verify: response stops within 500ms,1
+configure whisper log level to debug,1
+check end-to-end latency,1
+verify: all tests pass,1
+run all progressive tests,1
+phase 6: oap & full pipeline testing (week 6),1
+run tts validation test,1
+start test_sip_provider and sip-client,1
+verify: can add line 2 (user: bob),1
+verify: 20 test files listed,1
+9.2 why component registry instead of arrays?,1
+1.3 existing database schema,1
+1.2 existing architecture,1
+technical specification: beta-testing infrastructure,1
+11. out of scope (future work),1
+10. risk assessment,1
+9.3 edge label strategy,1
+9.1 why a relationship model?,1
+"navigate to ""testing"" tab",1
+9. key design decisions,1
+8.5 full verification,1
+8.4 manual verification,1
+8.3 linting,1
+8.2 type checking,1
+8.1 unit tests,1
+2.2 key technical decisions,1
+2.3 architecture extensions,1
+2.3.1 test sip provider enhancements,1
+2.3.2 frontend backend extensions,1
+2.3.3 database schema additions,1
+3.2 file modifications,1
+3.2.1 `frontend.cpp` (major extensions),1
+3.2.2 `test_sip_provider.cpp` (moderate extensions),1
+3.2.3 service files (minor extensions),1
+3.2.4 `interconnect.h` (minor extensions),1
+4. data model & api changes,1
+4.1 rest api summary,1
+4.2 data flow examples,1
+example 1: whisper accuracy test,1
+example 2: multi-line setup,1
+phase 1: core infrastructure (week 1),1
+open browser: http://localhost:8080,1
+technical specification: admin page is blank,1

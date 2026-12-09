@@ -1,0 +1,1760 @@
+line,number_of_proposals,number_of_repositories
+1 the objective and target users,7,7
+description start spec driven development write a structured specification before writing code,7,7
+3 tech stack preferences and constraints,7,7
+4 known boundaries what to always do ask first about and never do,7,7
+begin by understanding what the user wants to build ask clarifying questions about,7,7
+then generate a structured spec covering all six core areas objective commands project structure code style testing strategy and boundaries,7,7
+2 core features and acceptance criteria,7,7
+you are helping to spin up a new feature spec for this application from a short idea provided in the user input below always adhere to any rules or requirements set out in any claude md files when responding,7,7
+your job will be to turn the user input above into,7,7
+then save the spec file to disk and print a short summary of what you did,7,7
+a detailed markdown spec file under the _specs directory,7,7
+save the spec as spec md in the project root and confirm with the user before proceeding,6,6
+a safe git branch name not already taken e g claude feature new heist form,6,6
+description create a feature spec file and branch from a short idea,6,6
+only a z 0 9 and,6,6
+a short human readable title in title case,6,6
+maximum length 40 characters,6,6
+replace spaces and punctuation with,6,6
+check the current git branch and abort this entire process if there are any uncommitted unstaged or untracked files in the working directory tell the user to commit or stash changes before proceeding and do not go any further,6,6
+collapse multiple into one,6,6
+trim from start and end,6,6
+if you cannot infer a sensible feature_title and feature_slug ask the user to clarify instead of guessing,6,6
+a human friendly feature title in kebab case e g new heist form,6,6
+id cg 2 slot emph tone present,6,5
+id cg 1 slot phrase tone soft,6,5
+id cg 0 slot intro tone soft,6,5
+mix blend mode screen over warm bone color fff5df,6,5
+date yyyy mm dd,5,5
+example card component or card component dashboard,5,5
+before making any content switch to a new git branch using the branch_name derived from the arguments if the branch name is already taken then append a version number to it e g claude feature card component 01,5,5
+do not repeat the full spec in the chat output unless the user explicitly asks to see it the main goal is to save the spec file and report where it lives and what branch name to use,5,5
+allowed tools read write glob bash git switch,5,5
+create a markdown spec document that plan mode can use directly and save it in the _specs folder using the feature_slug use the exact structure as defined in the spec template file here _specs template md do not add technical implementation details such as code examples,5,5
+a git safe slug,5,5
+format claude feature feature_slug,5,5
+example claude feature card component,5,5
+example card component for dashboard stats,5,5
+after the file is saved respond to the user with a short summary in this exact format,5,5
+spec file specs feature_slug md,5,5
+argument hint short feature description,5,5
+created yyyy mm dd,4,4
+most groups fit on 1 2 lines,4,4
+the bottom for shots that include the subject s waist or below,4,4
+text all start 18 66 end 18 80,4,4
+subject s head crops to the very top of frame no header band exists,4,4
+crown_top y of the crown line bottom of frame skip if no waist visible 1620 for a near full body shot,4,4
+text we start 18 92 end 19 02,4,4
+don t use crown if it d be hidden by the body matte pausch style portraits,4,4
+single caption swap caps stack at one position in the header strip,4,4
+for portrait header specifically header band is narrow one strip so,4,4
+look 9 16 portrait talking head with captions on a horizontal strip,4,4
+header height height of the strip bigger for longer captions 2 line wraps 280,4,4
+header top 30 height 280,4,4
+same arc as champion intro phrase emph dream crown,4,4
+per word fade with subtle y drift soft or pop scale present,4,4
+speech is relatively dense many short phrases crown only for the,4,4
+often need to skip crown entirely and promote the climax to emph in the,4,4
+9 16 portrait video 1080 1920 typical,4,4
+in 17 85 out 22 10,4,4
+in 3 55 out 5 80 words,4,4
+the subject body or the shot composition,4,4
+text time start 17 94 end 18 26,4,4
+field what example 1080 1920,4,4
+text is start 18 38 end 18 54,4,4
+in 0 10 out 3 20 words,4,4
+set crown_group null if you ve checked that a crown would be blocked by,4,4
+clean band visible above the head,4,4
+header top y of the header strip should sit above the subject s head with 30px breathing room 30 if hair top is around y 200,4,4
+single subject filling the center of the frame,4,4
+5 typography slots intro phrase emph dream crown centered,4,4
+crown_enabled whether to render a bottom crown skip if subject body fills the lower half completely matte will block crown anyway false for tight head and shoulders,4,4
+across the top of the frame above the subject s head optional crown at,4,4
+text have start 19 12 end 19 38,4,4
+duration 25 3 fps 24 width 1080 height 1920,4,4
+16 9 landscape use champion or memory wall instead,4,4
+font_scale scale multiplier on locked sizes 1 0 for 1080 1920,4,4
+invoke the agent skills spec driven development skill,4,4
+what problem does this solve,4,4
+ambiguity 0 12 0 20,4,4
+1 short label specific testable statement,4,4
+s3 or remote storage separate backlog item,4,4
+get api feed supports cursor parameter for pagination,4,4
+current what exists or does not exist today,4,4
+context md how the phase will be implemented decisions patterns tradeoffs,4,4
+3 boundary keeper what s not this phase creating posts reactions out of scope,4,4
+current pg_dump fails immediately on network error,4,4
+partial file cleanup on failure,4,4
+adjacent problems excluded from this phase brief reason,4,4
+3 retries on network failure then exit code 1 with stderr message,4,4
+each item is a concrete deliverable or behavior,4,4
+feed query must use cursor based pagination not offset the database has 500k posts and offset pagination is unacceptably slow beyond page 3,4,4
+ambiguity score score gate 0 20,4,4
+new posts indicator appears when posts newer than current view exist,4,4
+acceptance simulating 2 sequential network failures causes 2 retries then success simulating 4 failures causes exit code 1 and stderr message,4,4
+gsd backup subcommand full dump only,4,4
+encryption separate backlog item,4,4
+acceptance criteria 0 85 0 70 6 pass fail criteria,4,4
+current state from codebase what exists today what s broken or missing what triggers this work grounded in code reality not abstract description,4,4
+target what it should become after this phase,4,4
+explicit list of what this phase produces,4,4
+no backup tooling exists the project uses postgresql developers currently use pg_dump manually there is no standardized process no output naming convention and no ci integration three incidents in the last quarter involved restoring from wrong or corrupt dumps,4,4
+spec created 2025 01 20,4,4
+acceptance query returns correct posts for a user who follows 3 accounts with known post counts cursor based pagination advances correctly,4,4
+incremental backups separate backlog item full dump only for now,4,4
+purpose capture what a phase delivers and why with enough precision that requirements are falsifiable discuss phase reads this file and focuses on how to implement skipping what why questions already answered here,4,4
+no retry flag skips retries and fails immediately on first error,4,4
+target the concrete change not improve x but x becomes y,4,4
+acceptance after a new post is created in test pull to refresh shows the new post without full app restart,4,4
+every requirement needs all three fields,4,4
+current no feed query exists posts table is queried directly only from profile pages,4,4
+1 backup creation cli command executes a full database backup,4,4
+current no such mechanism,4,4
+spec md is a one way door for requirements discuss phase will treat these as locked if requirements change after spec md is written the user should update spec md first then re run discuss phase,4,4
+next step gsd discuss phase 3 implementation decisions card layout loading skeleton etc,4,4
+constraint clarity 0 65,4,4
+example 1 feature addition post feed,4,4
+pull to refresh gesture,4,4
+boundaries protect the phase from scope creep the out of scope list with reasoning is as important as the in scope list future phases that touch adjacent areas can point to this spec md to understand what was intentionally excluded,4,4
+pull to refresh triggers refetch,4,4
+constraint clarity 0 80 0 65 cursor pagination required,4,4
+acceptance criteria 0 80 0 70 5 pass fail criteria,4,4
+discuss phase reads spec md at startup treats requirements boundaries and acceptance criteria as locked skips what why questions,4,4
+gsd backup uses database_url env var or db flag for connection,4,4
+gsd planner reads locked requirements to constrain plan scope,4,4
+discuss phase generates context md after reading spec md,4,4
+continue for all requirements each must have current target acceptance,4,4
+constraint clarity 0 75 0 65 pg_dump required,4,4
+target backup retries up to 3 times with 5 second delay 4th failure exits with code 1 and a message to stderr,4,4
+target 3 new posts banner appears when refetch returns posts newer than the oldest visible post tapping banner scrolls to top and shows new posts,4,4
+performance compatibility data volume dependency or platform constraints,4,4
+phase 03 post feed,4,4
+2 short label specific testable statement,4,4
+round perspective question summary decision locked,4,4
+a gsd backup cli command creates a reproducible database snapshot that can be restored by gsd restore a separate phase,4,4
+scheduled cron backups separate backlog item,4,4
+empty state when user follows no one or no posts exist,4,4
+current home screen shows static placeholder text,4,4
+feed query backend posts from followed accounts paginated,4,4
+pass fail criterion unambiguous verifiable,4,4
+target pull down gesture triggers refetch new posts appear at top of list,4,4
+goal clarity 0 75,4,4
+next step gsd discuss phase x implementation decisions how to build what s specified above,4,4
+reacting to posts that is phase 5,4,4
+current grounds the requirement in reality what exists today,4,4
+acceptance concrete pass fail check how a verifier confirms this was met,4,4
+2 simplifier minimum viable backup full dump only local only,4,4
+acceptance concrete pass fail check,4,4
+acceptance feed renders without error for 0 posts empty state shown 1 post and 20 posts,4,4
+phase 02 backup command,4,4
+new posts indicator banner,4,4
+explicit list of what this phase does not do brief reason why it s excluded,4,4
+acceptance running gsd backup on a test database creates a dump file running pg_restore on that file recreates the database without error,4,4
+acceptance after a simulated failure mid dump no dump file exists in backups,4,4
+every acceptance criterion must be a checkbox that resolves to pass or fail,4,4
+following unfollowing accounts that is phase 2 already done,4,4
+feed renders correctly at 0 1 and 20 posts,4,4
+3 partial cleanup failed backups do not leave corrupt files,4,4
+one precise sentence specific and measurable not improve x instead x changes from a to b,4,4
+acceptance criteria 0 70,4,4
+gsd verifier uses acceptance criteria as explicit pass fail checks,4,4
+1 researcher what was asked what was decided,4,4
+2 network retry transient network failures are retried automatically,4,4
+boundary clarity 0 70,4,4
+the feed card component must reuse the existing avatarimage component from phase 2,4,4
+4 failure analyst what goes wrong on failure partial files ci fail fast needed,4,4
+status met minimum below minimum planner treats as assumption,4,4
+2 simplifier minimum viable feed cards pull refresh no auto scroll,4,4
+ambiguity score 0 12,4,4
+acceptance banner appears for 1 new post does not appear when no new posts tap navigates to top,4,4
+spec md what the phase delivers requirements boundaries acceptance criteria,4,4
+example 2 cli tool database backup,4,4
+2 feed display posts display in a scrollable card list,4,4
+feed list ui frontend post cards with author timestamp content reaction counts,4,4
+current no backup subcommand exists in the cli,4,4
+network retry 3 attempts,4,4
+target home screen renders feed cards with author timestamp post content and reaction count,4,4
+get api feed returns posts only from followed accounts not all posts,4,4
+no partial dump file left after a failed backup,4,4
+template for planning phases xx name phase_num spec md locks requirements before discuss phase,4,4
+creating posts that is phase 4,4,4
+output to backups directory created if missing,4,4
+3 boundary keeper what does done look like scrollable feed with 4 card fields,4,4
+target if backup fails after starting the partial dump file is deleted before exit,4,4
+3 pull to refresh user can refresh the feed manually,4,4
+goal clarity 0 90 0 75,4,4
+current no refresh mechanism exists,4,4
+1 feed query returns posts from followed accounts ordered by creation time descending,4,4
+created 2025 01 20,4,4
+3 boundary keeper what was asked what was decided,4,4
+current manual pg_dump leaves partial files on failure,4,4
+push notifications for new posts separate backlog item,4,4
+key principle every requirement must be falsifiable you can write a test or check that proves it was met or not vague requirements like improve performance are not allowed,4,4
+no retry flag must be available for ci use fail fast no retries,4,4
+key decisions made during the socratic interview format round question answer decision locked,4,4
+4 new posts indicator when new posts arrive a banner appears instead of auto scrolling,4,4
+3 boundary keeper what s not this phase restore s3 encryption excluded,4,4
+users can scroll through posts from accounts they follow with new posts available after pull to refresh,4,4
+spec md does not replace context md they serve different purposes,4,4
+gsd restore that is phase 3,4,4
+ambiguity report must reflect the actual interview if a dimension is below minimum mark it the planner knows to treat it as an assumption rather than a locked requirement,4,4
+target gsd backup connects to the database via database_url env or db flag runs pg_dump writes output to backups yyyy mm dd_hh mm ss dump,4,4
+empty state renders when user follows no one,4,4
+no should feel good looks reasonable or generally works those are not checkboxes,4,4
+next step gsd discuss phase 2 implementation decisions progress reporting flag design etc,4,4
+1 researcher what exists in posts today posts follows tables exist no feed,4,4
+goal clarity 0 92 0 75,4,4
+gsd backup creates a dump file in backups yyyy mm dd_hh mm ss dump format,4,4
+boundary clarity 0 95 0 70 explicit out of scope list,4,4
+ambiguity 0 15 0 20,4,4
+2 simplifier what was asked what was decided,4,4
+if none no additional constraints beyond standard project conventions,4,4
+dimension score min status notes,4,4
+must use pg_dump not a custom query ensures compatibility with standard pg_restore,4,4
+ambiguity score 0 15,4,4
+the database has a posts table and follows table no feed query or feed ui exists today the home screen shows a placeholder your feed will appear here this phase builds the feed query api endpoint and the feed list component,4,4
+interview log is evidence of rigor don t skip it it shows that requirements came from discovery not assumption,4,4
+1 researcher what backup tooling exists none pg_dump manual only,4,4
+target get api feed returns paginated posts from followed accounts newest first max 20 per page,4,4
+acceptance the falsifiable check how does a verifier confirm this,4,4
+create tmp directory if it doesn t exist,4,4
+the model may ask targeted questions about specific aspects of the requirements that need clarification,3,3
+the model should sequence steps to validate core functionality early through code,3,3
+a numbered list of acceptance criteria in ears format easy approach to requirements syntax,3,3
+the model must conduct research and build up context in the conversation thread,3,3
+the model must not include excessive implementation details that are already covered in the design document,3,3
+the model must ensure each task is actionable by a coding agent by following these guidelines,3,3
+user training or documentation creation,3,3
+simple structure is preferred,3,3
+the model must ensure each task item includes,3,3
+the model must ask for explicit approval after every iteration of edits to the tasks document,3,3
+the model should suggest specific areas where the requirements might need clarification or expansion,3,3
+the model must not attempt to implement the feature as part of this workflow,3,3
+a hierarchical numbered list of requirements where each contains,3,3
+the model must make modifications to the tasks document if the user requests changes or does not explicitly approve,3,3
+the model must assume that all context documents feature requirements design will be available during implementation,3,3
+the model must make modifications to the requirements document if the user requests changes or does not explicitly approve,3,3
+the model should consider edge cases user experience technical constraints and success criteria in the initial requirements,3,3
+the model must incorporate research findings directly into the design process,3,3
+the model must format the initial requirements md document with,3,3
+the model should prioritize test driven development where appropriate,3,3
+each item must be a checkbox,3,3
+the model must ensure each step builds incrementally on previous steps,3,3
+the model must only include tasks that can be performed by a coding agent writing code creating tests etc,3,3
+the model must summarize key findings that will inform the feature design,3,3
+the model must clearly communicate to the user that this workflow is complete once the design and planning artifacts are created,3,3
+the model must ensure that the implementation plan is a series of discrete manageable coding steps,3,3
+business process changes or organizational changes,3,3
+a clear introduction section that summarizes the feature,3,3
+the model must not proceed to the implementation plan until receiving clear approval such as yes approved looks good etc,3,3
+the model must make modifications to the design document if the user requests changes or does not explicitly approve,3,3
+tasks should specify what files or components need to be created or modified,3,3
+a clear objective as the task description that involves writing modifying or testing code,3,3
+the model must focus on code implementation tasks that can be executed within the development environment,3,3
+the model must ensure that all requirements are covered by the implementation tasks,3,3
+the model must inform the user that they can begin executing tasks by opening the tasks md file and clicking start task next to task items,3,3
+the model must not consider the workflow complete until receiving clear approval such as yes approved looks good etc,3,3
+the model must include the following sections in the design document,3,3
+the model must ensure the plan covers all aspects of the design that can be implemented through code,3,3
+the model must return to the design step if the user indicates any changes are needed to the design,3,3
+tasks should involve writing modifying or testing specific code components,3,3
+a user story in the format as a role i want feature so that benefit,3,3
+the model must ask for explicit approval after every iteration of edits to the requirements document,3,3
+the model must ask for explicit approval after every iteration of edits to the design document,3,3
+the model must not proceed to the design document until receiving clear approval such as yes approved looks good etc,3,3
+tasks should focus on implementation details rather than high level concepts,3,3
+tasks should be concrete enough that a coding agent can execute them without additional clarification,3,3
+the model must continue the feedback revision cycle until explicit approval is received,3,3
+the model may suggest options when the user is unsure about a particular aspect,3,3
+the model must format the implementation plan as a numbered checkbox list with a maximum of two levels of hierarchy,3,3
+the model must stop once the task document has been approved,3,3
+the model must return to the requirement step if the user indicates that we need additional requirements,3,3
+the authoritative spec lives in template html template html s header comment dna only,3,3
+0 22 0 34 h centered on the subject heroanchor herobands best target 30 55,3,3
+locked inter soft present motion warm cream palette screen blend shadow logic,3,3
+plan json groups with per word transcript timings use scripts fill timings cjs,3,3
+layout run scripts safe zones cjs first narration planes hug the silhouette use,3,3
+open per group css field size weight style transform spacing position within a plane,3,3
+zones hugleft hugright 2 6 gap from the subject s edge a plane parked in the far,3,3
+what s locked vs open the layout planes contract reading order hand off hero sizing,3,3
+hero big 0 22 0 34 h centered on the subject heroanchor target 30 55 occlusion,3,3
+occlusion fg is the last resort only when herobands feasible false no band 62,3,3
+read that header before authoring plan json quick contract,3,3
+fit via scripts fit fonts cjs compile via scripts make composition cjs,3,3
+corner reads as disconnected floating text not an embed the one hero stays big,3,3
+save as spec md in project root or docs specs feature md,3,3
+what is the objective of this feature,3,3
+create a comprehensive specification document before writing any code this ensures alignment on requirements constraints and acceptance criteria,3,3
+api contracts if applicable,3,3
+what we re not building in this iteration,3,3
+before generating a spec gather requirements by asking,3,3
+e2e tests for critical paths,3,3
+1 feature a acceptance criteria,3,3
+any feature specific conventions,3,3
+after discovery produce spec md with these sections,3,3
+what are the core features mvp,3,3
+2 feature b acceptance criteria,3,3
+spec md the specification document,3,3
+who are the target users,3,3
+3 feature c acceptance criteria,3,3
+description spec before code structured prd creation for new features,3,3
+unit tests for areas,3,3
+present the spec to the user,3,3
+integration points with existing systems,3,3
+what is explicitly out of scope,3,3
+clear alignment on what to build,3,3
+1 2 sentences describing the goal,3,3
+confirm before proceeding to plan,3,3
+any tech stack preferences or constraints,3,3
+what are the acceptance criteria for each,3,3
+plan the work then work the plan,3,3
+after spec is approved run plan to decompose into tasks,3,3
+follow rules in claude rules,3,3
+who will use this and why,3,3
+integration tests for areas,3,3
+payment integration stripe connect,3,3
+shaped breadboards y fat marker sketches dirección flexibilidad,3,3
+descripción durante cooldown no hay entregas comprometidas,3,3
+identificar y resolver problemas,3,3
+bug smash dedicar ciclo solo a bugs acumulados,3,3
+invoice 123 500 invoice detail,3,3
+durante el ciclo tareas emergen del trabajo,3,3
+semana 1 6 ciclo de desarrollo,3,3
+4 los rabbit holes están identificados,3,3
+basecamp s approach https basecamp com features hill charts,3,3
+descripción define claramente el problema antes de proponer soluciones qué,3,3
+completable en días no semanas,3,3
+3 consultar con tech lead sobre feasibility,3,3
+tomar decisiones de diseño e implementación,3,3
+connection lines navegación entre places,3,3
+interpretar pitch no seguir instrucciones,3,3
+cooldown 2 weeks no commitments pitch preparation,3,3
+técnicas de de risking,3,3
+tickets de soporte relacionados,3,3
+tareas completadas se eliminan no se trackean,3,3
+qa quality assurance lo mínimo que debe funcionar,3,3
+día 1 solo scopes de alto nivel,3,3
+places pantallas o estados cajas,3,3
+descripción el tiempo es fijo 6 semanas el scope es variable,3,3
+descripción criterios para decidir qué apostar,3,3
+shapers trabajan constantemente no solo en cooldown,3,3
+descripción si un proyecto no se completa en el ciclo por defecto no,3,3
+pdf generation generate download,3,3
+shape bugs grandes bugs complejos pasan por shaping,3,3
+descripción las tareas reales se descubren trabajando no se imaginan al,3,3
+integración con x no necesaria para v1,3,3
+demasiado concreto wireframes pixel perfect no hay libertad,3,3
+descripción el shaping no es ni demasiado abstracto ni demasiado concreto,3,3
+mínima dependencia de otros equipos,3,3
+feature c demasiado complejo para este appetite,3,3
+descripción durante cooldown programadores eligen en qué trabajar,3,3
+es shaped tiene forma pero deja espacio para decisiones de implementación,3,3
+continúa el equipo vuelve a cero,3,3
+uphill figuring things out uncertainty,3,3
+invoice 124 200 pay now button payment form,3,3
+beneficio evita proyectos zombie que nunca terminan,3,3
+affordances elementos interactivos texto subrayado,3,3
+demasiado abstracto mejorar la búsqueda no hay dirección,3,3
+backlog infinito sin backlog,3,3
+anti patrón lista de tareas detallada el día 1,3,3
+solo se apuesta en trabajo shaped,3,3
+entregar algo usable en el ciclo,3,3
+descripción definir qué está out of scope es tan importante como definir,3,3
+shape up book https basecamp com shapeup gratuito,3,3
+descripción los bugs no tienen prioridad automática se evalúan igual que,3,3
+descripción el appetite es cuánto tiempo estamos dispuestos a invertir no,3,3
+3 el appetite es apropiado,3,3
+fix bugs que les molestan,3,3
+decidir orden de trabajo,3,3
+descripción visualizar progreso como subir y bajar una colina,3,3
+características de buen scope,3,3
+big batch 1 designer 2 3 developers,3,3
+descripción cuando algo toma más de lo esperado la respuesta es reducir,3,3
+descripción cooldown es momento ideal para preparar pitches del próximo,3,3
+descripción shape up funciona mejor con seniors que pueden manejar,3,3
+scope no extender tiempo,3,3
+idea shaping pitch betting table,3,3
+hay un edge case que podemos no manejar ahora,3,3
+no soporte mobile desktop first,3,3
+decisiones son finales no hay backlog,3,3
+leer el pitch completo,3,3
+vertical slice tiene ui lógica data,3,3
+descripción el equipo empieza explorando el pitch y código existente antes,3,3
+mentorear juniors en el equipo,3,3
+cool down bugs resolver bugs durante cooldown,3,3
+decidir trade offs técnicos,3,3
+el scope se ajusta al tiempo disponible,3,3
+descripción designers usan cooldown para exploración y preparación,3,3
+5 compartir para feedback,3,3
+shaping appetite breadboarding de risking,3,3
+descripción al final del ciclo recortar scope si es necesario,3,3
+descripción el shaping es continuo no solo antes de betting,3,3
+raw ideas exploration shaped pitches ready to bet,3,3
+no construir ui admin usar retool,3,3
+1 identificar problema importante,3,3
+proyecto sistema de invoices,3,3
+proyectos muy cerca de completar 1 2 días,3,3
+descripción no hay backlog infinito ideas no apostadas se descartan si,3,3
+small batch 1 designer 1 2 developers,3,3
+una estimación de cuánto tomará,3,3
+descripción apostar es diferente a planificar apuestas tienen riesgo y se,3,3
+podemos usar una solución existente gem library,3,3
+4 simplificar hay forma de evitar el riesgo,3,3
+descripción equipos pequeños y autónomos para cada proyecto,3,3
+métricas que lo demuestran,3,3
+qc quality control extras que serían buenos,3,3
+descripción el ritmo de 6 2 semanas crea predictibilidad,3,3
+descripción autonomía viene con responsabilidad de entregar,3,3
+mejor shipping algo que nothing,3,3
+demostrable mira esto ya funciona,3,3
+2 el pitch está bien shaped,3,3
+semana 8 final betting table para próximo ciclo,3,3
+big batch 6 semanas completas,3,3
+1 spike técnico prototipar la parte más riesgosa,3,3
+descripción los equipos tienen autonomía completa dentro del scope,3,3
+2 consultar experto preguntar a quien conoce el sistema,3,3
+compromisos a largo plazo solo próximas 6 semanas,3,3
+betting pitches over backlog circuit breaker,3,3
+descripción dividir el proyecto en partes significativas que se pueden,3,3
+building scopes hill charts scope hammering,3,3
+regla ship con todos los must haves nice to haves solo si hay tiempo,3,3
+designer y developers trabajan juntos,3,3
+descripción wireframes de muy bajo nivel que muestran flujo y componentes,3,3
+1 el problema es real y frecuente,3,3
+regla el appetite es un constraint si no cabe en el appetite reducir,3,3
+decisión explícita de apostar otro ciclo,3,3
+descripción 2 semanas entre ciclos de 6 semanas tiempo sin proyectos,3,3
+descripción un grupo pequeño decide qué proyectos shaped se construyen en,3,3
+explorar problemas para futuros pitches,3,3
+small batch 2 semanas o menos,3,3
+5 el equipo correcto está disponible,3,3
+no hay compromisos más allá de 6 semanas,3,3
+quién se beneficia y cómo,3,3
+de escribir código nuevo,3,3
+qué está in scope,3,3
+esto realmente necesita ui o puede ser admin only,3,3
+no hay extensiones de tiempo,3,3
+uso cada scope es un punto en la colina mover puntos en standups,3,3
+invoice list list filters,3,3
+3 buscar precedentes cómo resolvieron otros esto,3,3
+descripción identificar y resolver incertidumbres técnicas antes de,3,3
+no bet discard puede re pitch después,3,3
+descripción del dolor actual,3,3
+scope fijo scope variable,3,3
+semana 7 8 cooldown,3,3
+culture autonomy responsibility fixed time variable scope,3,3
+30 principios organizados en 5 categorías basados en el libro de basecamp,3,3
+podemos resolver esto con una versión más simple,3,3
+pedir ayuda cuando necesario,3,3
+el equipo es dueño del proyecto completo,3,3
+comunicar progreso no pedir permiso,3,3
+6 es el momento correcto,3,3
+identificar las partes más inciertas,3,3
+invoice creation create form save,3,3
+if auto mode note auto selected decisions with the reasoning claude used,3,3
+id uuid primary key default gen_random_uuid,3,3
+user_id uuid references users id on delete cascade,3,3
+each stage output should be detailed and actionable,3,3
+wait for user confirmation between stages,3,3
+allowed tools todowrite todoread read write multiedit bash mkdir,3,3
+create a new feature branch based on the task,3,3
+focus on clarity and completeness in documentation,3,3
+consider edge cases and error scenarios in each stage,3,3
+email varchar 255 unique not null,3,3
+if the script is longer than 4 groups repeat slot 1 or 2 for additional,3,3
+soft lines but reserve slot 4 for the single climax,3,3
+groups tone soft or present drives motion curve soft for opening lines present for pivot climax,3,3
+aim for one arc across the video 1 2 3 4 don t repeat slots if you,3,3
+text but start 5 04 end 5 18,3,3
+text old start 2 86 end 3 02,3,3
+energetic vlog tiktok style wrong vibe,3,3
+3 the pivot upright no italic the syntactic turn but suddenly and then,3,3
+mix blend mode screen over warm bone color fff4dc,3,3
+voice over feel introspective narrative i was thinking,3,3
+text some start 0 24 end 0 44,3,3
+right aligned cascade for the climax sam harris pico iyer territory,3,3
+plane top right width height where the wall plane sits in frame plane should hug the side of the wall not float over the subject top 90 right 30 width 720 height 520 for 1280 720,3,3
+text sharp start 7 32 end 7 52,3,3
+text everything start 6 82 end 7 14,3,3
+if the user wants different typography different blend or different motion,3,3
+text feel start 0 92 end 1 14,3,3
+1 the opener the i was thinking line italic soft entry,3,3
+700 pivot uppercase 900 climax,3,3
+mid tone or dark backdrop luminance 180,3,3
+plane rotatex tiny vertical tilt if wall is angled up down usually 0 2 deg 1,3,3
+font_scale multiplier on the locked cap n base sizes tune for frame height 1 0 for 1280 720 1 5 for 1920 1080 0 7 for 720p portrait,3,3
+text like start 2 66 end 2 78,3,3
+text again start 7 58 end 7 92,3,3
+use standard mode standard don t try to override the locked css the,3,3
+text soft start 1 2 end 1 64,3,3
+text is start 7 18 end 7 28,3,3
+look introspective monologue italic poem stacking on a back wall,3,3
+groups slot which of the 4 typography slots this group uses 1 2 3 4 drives the arc see below,3,3
+bright window sky backdrop screen blend blows out,3,3
+cluttered backdrop with text graphics conflicts with caption text,3,3
+single subject fixed or near fixed camera,3,3
+text film start 3 16 end 3 46,3,3
+text suddenly start 5 24 end 5 76,3,3
+talking head with a flat back wall acoustic foam plain plaster soft,3,3
+soft text shadow brightness boost,3,3
+bookshelf on one side,3,3
+can avoid it don t skip slots without reason,3,3
+template s visual consistency is the whole point,3,3
+per word fade with subtle y drift soft tone or pop scale present tone,3,3
+text memories start 0 48 end 0 82,3,3
+visual identity locked do not change,3,3
+2 the dreamy continuation modifier smaller italic hanging indent feels like the second half of a sentence with some staggered drift,3,3
+4 slot typography arc italic 600 italic 500 hanging indent upright,3,3
+plane rotatey match the wall s perspective angle negative for right side wall text recedes left positive for left side wall 13 for a right side wall at slight angle,3,3
+4 the climax big uppercase 900 the payoff line aim for 4 short words so the right aligned cascade naturally wraps to 2 3 lines,3,3
+multiple speakers hard cuts caption arc breaks,3,3
+story nnn prefix e g atomic create user order entitlements spec ts,3,3
+2 if specs already exist for a story leave them alone do not,3,3
+explore design ordering tasks plan,3,3
+description generate executable bdd specs from stories md via the bdd specs skill stories first idempotent pending by default,3,3
+3 stories check if docs stories md is missing or empty do not refuse,3,3
+send the user back to refine it via the user stories skill,3,3
+state location follows project convention tests specs or,3,3
+that comment is the only place the id appears,3,3
+1 require project info if docs project md is missing or still a stub,3,3
+no edits to specs that already exist period,3,3
+turn docs stories md into executable spec files using the bdd specs,3,3
+skill this command is the bridge between agreed stories and red specs that,3,3
+outer describe the human readable feature no id e g,3,3
+describe feature atomic create of user order entitlements,3,3
+__tests__ ask once if ambiguous,3,3
+stories skipped because specs already exist count ids file paths,3,3
+mostly todo s refuse and tell the user,3,3
+2 require a spec if docs spec md is missing or a stub refuse,3,3
+user you can overwrite on explicit request,3,3
+accidentally pass they must be visibly pending until build loop,3,3
+out writing implementation code build loop changing requirements,3,3
+in generating spec files from finalized stories helping author stories,3,3
+stories not specced because they were underspecified count ids,3,3
+no spec md run design first so there s something to spec against,3,3
+docs stories md from spec md before continuing,3,3
+1 read docs project md docs spec md docs stories md,3,3
+docs architecture md for context and any existing spec files,3,3
+6 never invent acceptance criteria if a story is underspecified stop and,3,3
+instead help create them invoke the user stories skill to author,3,3
+5 specs must align to stories but names should read naturally,3,3
+skip todo pending marker it todo it skip test todo etc,3,3
+one line existing specs were not modified ask explicitly if you want,3,3
+story id e g story 007 atomic create of user order entitlements,3,3
+3 for stories with no corresponding spec file delegate to the,3,3
+suggested next build loop docs plan md specs are pending and ready to turn green,3,3
+when none exist yet reporting on existing specs,3,3
+stories with specs created count ids,3,3
+argument hint scope or story id optional,3,3
+overwrite edit rename or reorganize report what was found and tell the,3,3
+bdd specs skill to generate them pass the story id s so output aligns,3,3
+4 every newly generated spec is pending by default use the runner s,3,3
+file name a readable kebab case slug from the story title no,3,3
+docs memory md append a single dated entry summarizing what was,3,3
+generated this run story ids covered and what was skipped story ids,3,3
+model claude sonnet 4 6,3,3
+build loop will turn green,3,3
+no project md run explore first to define what we re building,3,3
+depending on whether the project uses bun test or jest they must not,3,3
+1 1 with docs stories md story feature ac scenario each then,3,3
+new spec files for stories without existing coverage all in a pending,3,3
+e g tests spec ts specs ts __tests__,3,3
+traceability put a single comment at the top of the file with the,3,3
+risk likelihood impact mitigation,3,2
+command cargo test workspace,3,2
+command cargo test p scan,2,2
+un brazo brazo enyesado padre sosteniendo bebé,2,2
+limitar opciones por pantalla,2,2
+wcag perceivable skill md,2,2
+heatmaps distribución de clicks vs target,2,2
+scroll bars indican contenido scrollable,2,2
+submit alejado de campos de formulario,2,2
+mapping principle skill md,2,2
+juzgamos experiencias por su momento más intenso y su final no por el promedio la duración importa menos de lo esperado,2,2
+diseño que hace imposible o inmediatamente detectable cometer errores,2,2
+hicks law skill md,2,2
+idioma declarado en html,2,2
+anchoring effect skill md,2,2
+bait and switch cambiar términos después de compromiso fraude,2,2
+leyes cognitivas 7 fitts hick miller jakob tesler postel doherty,2,2
+floating action button grande posición thumb friendly,2,2
+excepción crítica solo funciona si el estímulo inicial es neutral o positivo,2,2
+los usuarios pasan la mayor parte del tiempo en otros sitios por lo que esperan que tu sitio funcione igual que los que ya conocen,2,2
+claude code utiliza model invoked discovery los agentes leen automáticamente los campos name y description de cada skill 100 tokens cada uno y cargan el contenido completo solo cuando es relevante esto optimiza el contexto mientras mantiene acceso a conocimiento especializado,2,2
+los usuarios perciben interfaces atractivas como más usables incluso con usabilidad idéntica o inferior,2,2
+3 simple e intuitivo fácil independiente de experiencia,2,2
+5 accessible usable por todos,2,2
+por qué funciona a nivel cognitivo perceptual,2,2
+creador del término harry brignull 2010 estado legal muchos ahora ilegales bajo gdpr ftc act,2,2
+preselection opciones no deseadas pre marcadas gdpr violations,2,2
+similitud elementos similares se perciben como relacionados estilos consistentes para misma función color coding,2,2
+claude skills ux ui,2,2
+menús circulares pie menus son más eficientes que lineales,2,2
+sin trampas de teclado,2,2
+fitts p m 1954 journal of experimental psychology,2,2
+input masks para formatos específicos,2,2
+1 uso equitativo útil para personas con diversas capacidades,2,2
+skeleton screens durante carga,2,2
+autor ronald l mace nc state university,2,2
+el tiempo para alcanzar un objetivo es función del logaritmo de la distancia dividida por el tamaño del target targets más grandes y cercanos al punto de partida son más rápidos de alcanzar,2,2
+items frecuentes más cerca del trigger,2,2
+autor larry tesler alias conservación de la complejidad,2,2
+badges de notificaciones pendientes,2,2
+mega menus mejor que listas largas lineales,2,2
+2 fitts hick miller jakob,2,2
+no contenido que parpadee 3 veces segundo,2,2
+cada skill incluye nombre oficial alternativas definición completa origen autor año fundamento psicológico aplicaciones concretas ejemplos anti patterns métricas relaciones y referencias académicas,2,2
+common region skill md,2,2
+jakobs law skill md,2,2
+aplica principios en su respuesta,2,2
+acciones frecuentes en prime pixel posición actual del cursor,2,2
+banner blindness skill md,2,2
+agrupar campos de formulario lógicamente,2,2
+aesthetic usability effect skill md,2,2
+3 aplicación específica 3,2,2
+heuristics heurísticas de nielsen,2,2
+nielsen help documentation skill md,2,2
+visual polish importa para percepción de calidad,2,2
+forced continuity cargo automático sin aviso claro multas millonarias,2,2
+botones pequeños para acciones importantes,2,2
+icono de hamburguesa para menús móviles,2,2
+youtube permitió preview antes de rediseño completo,2,2
+jerarquía de fuerza más fuerte menos conexión uniforme región común proximidad similitud continuidad cierre,2,2
+name nombre del skill max 64 chars lowercase hyphens,2,2
+autores masaaki kurosu kaori kashimura,2,2
+5 tolerancia al error minimiza consecuencias de errores,2,2
+weber fechner law skill md,2,2
+recordamos mejor los elementos al principio primacía y al final recencia de una secuencia,2,2
+2 3 oraciones con la esencia del principio,2,2
+primeras impresiones determinan percepciones a largo plazo,2,2
+destino común elementos que se mueven juntos se perciben como grupo animaciones coordinadas hover states grupales,2,2
+common fate skill md,2,2
+postels law skill md,2,2
+bordes de pantalla son targets infinitos para mouse,2,2
+t tiempo de movimiento,2,2
+acciones críticas en esquinas opuestas al flujo,2,2
+nielsen consistency skill md,2,2
+free trials crean sensación de propiedad,2,2
+wcag operable skill md,2,2
+doherty threshold skill md,2,2
+smart defaults que anticipan necesidades,2,2
+campos de texto con cursor parpadeante,2,2
+touch targets mínimo 44 44px,2,2
+2 coincidencia sistema mundo real usa lenguaje y conceptos familiares para usuarios no jerga técnica,2,2
+controles de estufa alineados con quemadores,2,2
+valoramos más lo que poseemos o percibimos como nuestro pérdida de propiedad pesa más que ganancia equivalente,2,2
+heurísticas nielsen 10 visibility consistency error prevention,2,2
+goal gradient effect skill md,2,2
+f1 abre ayuda en windows universalmente,2,2
+wcag understandable skill md,2,2
+d distancia al target,2,2
+optimistic ui updates antes de confirmación del servidor,2,2
+reflective consciente reflexión significado identidad recuerdos nike vende estilo de vida,2,2
+index of difficulty id log₂ 2d w bits,2,2
+tipos physical logical cultural semantic,2,2
+los bordes son targets infinitos para mouse no requieren precisión vertical,2,2
+change blindness skill md,2,2
+feedback visual inmediato en cada interacción,2,2
+anti pattern flat design sin indicadores de interacción,2,2
+todo accesible por teclado,2,2
+claude lee descriptions de skills disponibles,2,2
+web react vue angular html css,2,2
+celebraciones después de completar tareas mailchimp,2,2
+restringir interacciones para prevenir errores y guiar acciones correctas,2,2
+cognitive load skill md,2,2
+experiencia pasada interpretamos según experiencia previa convenciones establecidas íconos familiares,2,2
+detecta relevancia de anchoring effect von restorff effect hicks law,2,2
+tus listas favoritos colecciones,2,2
+confirmación antes de acciones destructivas,2,2
+usuario estoy diseñando una tabla de precios con 3 planes,2,2
+feedback principle skill md,2,2
+amazon contenido personalizado arriba y abajo,2,2
+google corrige errores ortográficos did you mean,2,2
+1 aplicación específica 1,2,2
+loyalty cards con progreso visible,2,2
+inattentional blindness skill md,2,2
+16 estrellas para tu próxima recompensa,2,2
+netflix usa rojo consistente para elementos clicables,2,2
+10 ayuda y documentación documentación accesible orientada a tareas con pasos concretos,2,2
+1 useful resuelve necesidades reales,2,2
+google inp metric 200ms es bueno,2,2
+pattern descripción consecuencia legal,2,2
+la familiaridad genera preferencia repetición incluso subliminal aumenta el agrado,2,2
+los skills se invocan automáticamente cuando claude detecta relevancia,2,2
+progressive disclosure skill md,2,2
+anti pattern controles en fila para quemadores en cuadrícula,2,2
+proximity targets relacionados deben estar cerca,2,2
+opciones avanzadas bajo expand,2,2
+persona spectrum permanente temporal situacional,2,2
+limitar navegación a 7 categorías principales,2,2
+alt text para imágenes,2,2
+cada skill requiere yaml frontmatter con campos específicos,2,2
+botones primarios más grandes que secundarios,2,2
+amazon buy now botón prominente cerca de descripción,2,2
+touch targets que solo incluyen el icono no el label,2,2
+nielsen user control skill md,2,2
+emotional design skill md,2,2
+compatible con tecnologías asistivas,2,2
+usar whitespace para separar chunks visuales,2,2
+tres niveles de respuesta emocional al diseño,2,2
+contraste mínimo 4 5 1 aa 7 1 aaa,2,2
+ctas cerca del contenido relacionado,2,2
+considerar thumb zone en móvil,2,2
+peak end rule skill md,2,2
+visceral automático subconsciente apariencia primera impresión iphone deseo inmediato al verlo,2,2
+el contenido markdown debe mantenerse bajo 500 líneas usando progressive disclosure hacia archivos de referencia,2,2
+auto save para prevenir pérdida de datos,2,2
+autor jon postel origen rfc 761 tcp,2,2
+zeigarnik effect skill md,2,2
+fundadores max wertheimer kurt koffka wolfgang köhler principio central el todo es diferente de la suma de sus partes,2,2
+gamificación con logros parciales,2,2
+poka yoke skill md,2,2
+1 las 10 heurísticas de nielsen,2,2
+región común elementos dentro de un borde se agrupan cards form sections navigation regions,2,2
+nielsen minimalist design skill md,2,2
+autor paul morris fitts,2,2
+8 diseño estético y minimalista elimina información irrelevante cada elemento compite por atención,2,2
+toda aplicación tiene una cantidad irreducible de complejidad la pregunta es quién la maneja el usuario el desarrollador o la plataforma,2,2
+comenzar con los de mayor impacto,2,2
+9 recuperación de errores mensajes en lenguaje claro indican el problema y sugieren solución,2,2
+autores william hick ray hyman fórmula rt a b log₂ n,2,2
+2 flexibilidad acomoda preferencias y habilidades,2,2
+cierre la mente completa formas incompletas logos minimalistas wwf carruseles parciales,2,2
+category heuristics cognitive laws gestalt behavioral perception design principles frameworks accessibility,2,2
+endowed progress dar head start aumenta engagement,2,2
+auto formateo de fechas y teléfonos,2,2
+nielsen recognition recall skill md,2,2
+a b constantes del dispositivo,2,2
+tasa de error misclicks por interacción,2,2
+autor george a miller límite 7 2 chunks investigación reciente sugiere 4 1,2,2
+nivel procesamiento enfoque ejemplo,2,2
+3 gestalt principales proximidad similitud cierre,2,2
+este catálogo incluye 54 principios organizados en 9 categorías,2,2
+las posibilidades de acción que un objeto sugiere norman distingue affordances reales de signifiers señales que comunican la affordance,2,2
+estos skills se activan automáticamente cuando trabajas en,2,2
+deshabilitar botones hasta completar prerequisitos,2,2
+kiss principle skill md,2,2
+los skills funcionan agnósticos de stack aplican igual a,2,2
+botones con sombra sugieren presionabilidad,2,2
+logo que enlaza a homepage arriba izquierda,2,2
+description optimiza tiempo de interacción calculando relación entre distancia y tamaño de targets use cuando diseñe botones menús touch targets o cualquier elemento interactivo,2,2
+apple human interface guidelines,2,2
+validación flexible con normalización interna,2,2
+el sistema debe comportarse como la mayoría de usuarios esperarían sorpresas fricción cognitiva,2,2
+tabs para categorizar contenido denso,2,2
+confirmshaming culpa para forzar aceptación multas gdpr,2,2
+prägnanz el cerebro busca la interpretación más simple diseño minimalista iconografía clara,2,2
+frameworks 5 ux honeycomb emotional design inclusive design,2,2
+las 10 heurísticas de usabilidad de jakob nielsen son el framework más citado para evaluación de interfaces origen nielsen norman group refinadas en 2020,2,2
+4 findable contenido localizable,2,2
+retargeting publicitario 70 mayor conversión,2,2
+menú bar de macos aprovecha borde superior,2,2
+progress bars en checkout,2,2
+scroll bars posicionados donde está el contenido,2,2
+ley definición aplicación ux,2,2
+cart abandonment emails efectivos,2,2
+entre elementos similares el distintivo se recuerda mejor el cerebro asigna más recursos a estímulos inusuales,2,2
+la relación entre controles y efectos debe ser espacialmente lógica y clara,2,2
+validación en tiempo real de formularios,2,2
+la motivación aumenta con la proximidad a la meta kivetz 2006 confirmó en comportamiento de consumidores,2,2
+4 consistencia y estándares sigue convenciones de plataforma e industria mismas palabras mismas acciones,2,2
+uniform connectedness skill md,2,2
+autor paul morris fitts fórmula t a b log₂ 2d w,2,2
+plan recomendado destacado en pricing tables,2,2
+consistency principle skill md,2,2
+fitts law skill md,2,2
+wcag robust skill md,2,2
+sé liberal en lo que aceptas conservador en lo que envías acepta variaciones de input produce output consistente,2,2
+labels para todos los inputs,2,2
+área clicable debe incluir todo el elemento no solo texto icono,2,2
+description qué hace y cuándo usarlo use cuando diseñe contexto específico,2,2
+nielsen minimalist design diseño limpio permite targets claros,2,2
+description descripción clara de qué hace el skill y cuándo usarlo,2,2
+fuente the information capacity of the human motor system in controlling the amplitude of movement journal of experimental psychology,2,2
+este informe presenta 50 leyes principios y heurísticas de ux ui estructuradas como skills invocables por agentes de claude code el formato sigue el estándar oficial de agent skills publicado por anthropic en diciembre 2025 con yaml frontmatter y contenido markdown progresivo,2,2
+least astonishment skill md,2,2
+hidden costs cargos revelados tarde en checkout regulación ftc,2,2
+multas recientes google 170m francia epic games 245m meta 68m,2,2
+captions para video audio,2,2
+netflix agrupa contenido en 6 7 categorías visibles,2,2
+anti patterns 1 dark patterns comprehensive,2,2
+2 usable fácil de usar y aprender,2,2
+fuente académica o profesional,2,2
+direct manipulation skill md,2,2
+universal design skill md,2,2
+gestalt principios de percepción visual,2,2
+ux honeycomb skill md,2,2
+los cuatro principios pour,2,2
+anti pattern demasiados elementos destacados compiten entre sí,2,2
+apple menu bar anclado al borde superior target infinito,2,2
+skills fitts law hicks law nielsen consistency gestalt proximity,2,2
+mobile ios android flutter react native,2,2
+ctas con color contrastante,2,2
+6 credible genera confianza,2,2
+efectos conductuales 10 von restorff zeigarnik peak end goal gradient,2,2
+past experience skill md,2,2
+1 visibilidad del estado el sistema informa constantemente qué está ocurriendo con feedback apropiado y oportuno,2,2
+3 resolver para uno extender a muchos diseñar para edge cases beneficia a todos,2,2
+money back guarantees reducen fricción,2,2
+t a b log₂ 2d w,2,2
+misdirection diseño que distrae de opciones prácticas engañosas,2,2
+4 información perceptible comunica efectivamente en cualquier condición,2,2
+tiempo de movimiento ms,2,2
+figure ground skill md,2,2
+revelar información y opciones gradualmente mostrando solo lo esencial inicialmente,2,2
+teslers law skill md,2,2
+conexión uniforme elementos conectados visualmente se relacionan flowcharts data viz form groupings,2,2
+categoría cantidad ejemplos clave,2,2
+7 valuable entrega valor a usuarios y negocio,2,2
+gestalt 11 proximity similarity closure prägnanz,2,2
+información clave al inicio y final de páginas,2,2
+inclusive design skill md,2,2
+usb c funciona en cualquier orientación,2,2
+ctrl z deshace en cualquier aplicación,2,2
+continuidad el ojo sigue líneas y curvas naturalmente progress indicators timelines breadcrumbs,2,2
+2 aprender de la diversidad co crear con comunidades diversas,2,2
+hicks law menos opciones menos targets,2,2
+von restorff effect skill md,2,2
+mere exposure effect skill md,2,2
+behavioral subconsciente uso función usabilidad performance google search eficiencia perfecta,2,2
+carrito de compras arriba derecha,2,2
+nielsen error recovery skill md,2,2
+nielsen flexibility skill md,2,2
+4 von restorff peak end zeigarnik,2,2
+fundamento psicológico reducción de carga cognitiva modelos mentales teoría del aprendizaje,2,2
+millers law chunking reduce targets necesarios,2,2
+invoca skill tool para cargar contenido completo,2,2
+simetría buscamos balance y orden visual layouts centrados grids alignment,2,2
+límite estética no compensa problemas severos de usabilidad,2,2
+1 reconocer exclusión puntos de exclusión son oportunidades de innovación,2,2
+mackenzie i s buxton w 1992 chi 92,2,2
+millers law skill md,2,2
+w ancho del target,2,2
+no depender solo de color,2,2
+autora hedwig von restorff,2,2
+autores walter doherty ahrvind thadani,2,2
+accesibilidad 4 wcag pour principles,2,2
+author ux ui skills,2,2
+5 prevención de errores diseña para evitar errores antes de que ocurran no solo para recuperarse,2,2
+el movimiento humano tiene dos fases inicial rápido grueso y final lento preciso targets pequeños requieren más tiempo en la fase de precisión la relación logarítmica refleja la capacidad de procesamiento del sistema motor,2,2
+spotify context menu aparece cerca del click derecho,2,2
+cognitive laws fitts hick miller etc,2,2
+figura fondo separamos figura del fondo instintivamente modales con overlay contraste de ctas,2,2
+nielsen match real world skill md,2,2
+la productividad aumenta dramáticamente cuando la respuesta del sistema es 400ms nielsen refinó 0 1s instantáneo 1s flujo 10s atención perdida,2,2
+constraints principle skill md,2,2
+el tiempo para alcanzar un objetivo es función de la distancia y el tamaño del objetivo targets más grandes y cercanos son más rápidos de alcanzar,2,2
+menús lineales largos cuando pie menu funcionaría,2,2
+pie menus son más eficientes equidistantes,2,2
+dark patterns skill md,2,2
+ejemplo concreto con producto contexto,2,2
+description revisa interfaces aplicando principios de ux ui,2,2
+percepción 5 weber fechner banner blindness cognitive load,2,2
+mínimo touch 44 44px apple 48 48dp material,2,2
+el tiempo de decisión aumenta logarítmicamente con el número de opciones menos opciones decisiones más rápidas,2,2
+date pickers que previenen fechas inválidas,2,2
+principios de diseño 12 affordances progressive disclosure poka yoke,2,2
+el sistema está diseñado para escalabilidad nuevos principios pueden agregarse siguiendo el template base y los agentes los descubrirán automáticamente a través del mecanismo de model invoked discovery de claude code,2,2
+3 desirable atractivo emocionalmente,2,2
+anti pattern gestos no estándares para acciones comunes,2,2
+pareto principle skill md,2,2
+progress bars de perfil 70 completado,2,2
+siete facetas de experiencia de usuario valiosa,2,2
+recuperación elegante de errores,2,2
+enterprise rent a car despedida amigable,2,2
+formatear números 123 456 7890,2,2
+complejidad absorbida por el sistema no expuesta al usuario,2,2
+7 flexibilidad y eficiencia provee atajos para expertos sin afectar a novatos,2,2
+proximidad elementos cercanos se perciben como grupo agrupar campos relacionados spacing consistente,2,2
+carrito arriba derecha en e commerce,2,2
+volume sliders derecha más fuerte,2,2
+6 bajo esfuerzo físico uso eficiente y cómodo,2,2
+botones mínimos 44 44px apple 48 48dp google,2,2
+las tareas incompletas se recuerdan mejor que las completadas la tensión cognitiva mantiene la información activa,2,2
+navegación items más importantes primero y último,2,2
+trust credibility skill md,2,2
+2 aplicación específica 2,2,2
+roach motel fácil entrar difícil salir ftc demandó a amazon,2,2
+endowment effect skill md,2,2
+3 control y libertad del usuario proporciona salidas de emergencia claras deshacer cancelar volver,2,2
+nielsen error prevention skill md,2,2
+7 tamaño y espacio apropiados accesible desde cualquier postura,2,2
+los curb cuts diseñados para sillas de ruedas benefician carritos maletas bicicletas,2,2
+readme md índice y guía de uso,2,2
+paradox of choice skill md,2,2
+taskbar de windows aprovecha borde inferior,2,2
+identificación y sugerencias de errores,2,2
+serial position effect skill md,2,2
+design tools figma sketch,2,2
+usar progressive disclosure para opciones avanzadas,2,2
+6 reconocimiento sobre recuerdo minimiza carga de memoria opciones visibles no requiere recordar información,2,2
+5 affordances progressive disclosure,2,2
+mkdir p claude skills ux ui heuristics cognitive laws gestalt behavioral effects perception design principles frameworks accessibility anti patterns,2,2
+la memoria de trabajo retiene aproximadamente 7 elementos simultáneamente la información debe chunkearse en grupos significativos,2,2
+nielsen visibility skill md,2,2
+occams razor skill md,2,2
+formularios que aceptan múltiples formatos de fecha,2,2
+any task that cannot be completed through writing modifying or testing code,2,2
+after the user approves the design create an actionable implementation plan with a checklist of coding tasks based on the requirements and design,2,2
+the model should cite sources and include relevant links in the conversation,2,2
+the tasks document should be based on the design document so ensure it exists first,2,2
+the design document should be based on the requirements document so ensure it exists first,2,2
+the model should highlight design decisions and their rationales,2,2
+deployment to production or staging environments,2,2
+marketing or communication activities,2,2
+after the user approves the requirements you should develop a comprehensive design document based on the feature requirements conducting necessary research during the design process,2,2
+the model must explicitly avoid including the following types of non coding tasks in the implementation plan,2,2
+additional information as sub bullets under the task,2,2
+the model should include diagrams or visual representations when appropriate use mermaid for diagrams if applicable,2,2
+the model must ensure the design addresses all feature requirements identified during the clarification process,2,2
+the model must identify areas where research is needed based on the feature requirements,2,2
+don t focus on code exploration in this phase instead just focus on writing requirements which will later be turned into,2,2
+performance metrics gathering or analysis,2,2
+the model must generate an initial version of the requirements document based on the user s rough idea without asking sequential questions first,2,2
+the model must proceed to the design phase after the user accepts the requirements,2,2
+apps cli templates refs spec resume flow md,2,2
+claude refs spec resume flow md,2,2
+pai menos ia mais mustard compor,2,2
+3 this step is auto triggered after browser tests are written no manual trigger needed,2,2
+4 run allium elicit on the spec to produce a formal allium specification,2,2
+if features involve offline sync add additional destructive scenarios,2,2
+does every test scenario have a clear task id and description,2,2
+if offline sync are there additional edge case tests,2,2
+not interactive ui skip destructive tests static pages landing pages content display styling css changes i18n translations layout adjustments read only dashboards without filters error pages marketing pages,2,2
+network drops mid operation,2,2
+at least 1 browser test per function if you built 12 functions write 12 functional tests,2,2
+before a spec task file is considered complete verify,2,2
+1 run tla this automatically,2,2
+browser closes mid autosave sync,2,2
+is there a destructive browser tests phase after functional coverage,2,2
+extracts tla invariants and models the state machine,2,2
+testing 3 out of 12 functions is the 1 failure mode this is not acceptable,2,2
+after triage follow the matching track,2,2
+1 invalid input garbage xss sql injection emoji extreme length,2,2
+does every function in the inventory have at least one browser test,2,2
+for full light tracks only has allium elicit been run and a allium file saved alongside the spec skip this check for the spec only track,2,2
+if any of these are missing the spec is not complete do not proceed to implementation,2,2
+2 any spec drift or tla gaps must be addressed before the feature is considered done,2,2
+3 skip steps direct url api without ui dom manipulation,2,2
+compares distilled spec against the allium from pre implementation drift detection,2,2
+not every spec needs the full pipeline classify the spec before phase a and pick the matching track,2,2
+interactive ui means forms user input fields buttons that mutate state multi step flows authentication file uploads modals with user actions search filter drag and drop real time updates,2,2
+5 timing race conditions click before load rapid double submit,2,2
+after implementation is complete and browser tests are written,2,2
+6 for spec only track phase b is skipped entirely no allium file is required and none should be created do not ask claude to elicit one anyway,2,2
+retry after error state,2,2
+runs allium distill on the implemented code to extract what was actually built,2,2
+cross references invariants with browser tests for coverage gaps,2,2
+5 for full light pipelines a spec without a corresponding allium file is not complete do not proceed to implementation,2,2
+allium refuses vague requirements and forces precision on entities rules and invariants,2,2
+this creates the baseline for drift detection after implementation,2,2
+when in doubt ask once with askuserquestion do not default to full pipeline over applying allium produces fabricated allium files that then show up as false drift in tla and chew through the per finding decision protocol for no gain,2,2
+when browser tests apply include two phases,2,2
+4 boundary values max length empty lists invalid dates,2,2
+6 accessibility tab order enter escape,2,2
+is there a functional coverage tests phase listing all implemented functions,2,2
+the allium file must be saved alongside the spec same directory,2,2
+2 wrong order double click browser back url jumping refresh mid flow,2,2
+conflict between sessions devices,2,2
+token expiry during offline,2,2
+every spec involving interactive ui must include a dedicated phase section for destructive browser tests,2,2
+timestamp 2024 01 15t10 30 00z,2,2
+integration points with existing code,2,2
+pai review qa entram no wave,2,2
+depende de wave 1 impl,2,2
+5 update last updated header,2,2
+do not make product decisions only document what tyler has decided or what is already built,2,2
+4 flag open questions needing tyler s decision,2,2
+6 mark incorporated prompts as incorporated in scope additions log,2,2
+2 incorporate scope additions into core features sections,2,2
+update documents spec md to reflect current product state,2,2
+1 review documents prompts md entries marked pending review or pending,2,2
+3 update feature statuses to reflect current implementation,2,2
+tolerate unknown types gracefully typically by treating them as,2,2
+view can synthesize one at consumption time by scanning frontmatter,2,2
+exist in the bundle is not malformed it may simply represent,2,2
+the format is minimally opinionated it standardizes only the small set,2,2
+versioned in the form major minor,2,2
+data and systems it is designed to be authored by people generated by,2,2
+subdirectory subdir short description of the subdirectory,2,2
+defining a fixed taxonomy of concept types,2,2
+body everything in the file after the frontmatter,2,2
+1 bigquery table schema https console cloud google com bigquery p acme d sales t orders,2,2
+placed_at timestamp when the customer submitted the order,2,2
+directed edges of an untyped relationship,2,2
+each grouping concepts under a heading,2,2
+1 a yaml frontmatter block delimited by on its own line at,2,2
+1 bigquery public dataset announcement https cloud google com blog products data analytics,2,2
+replacing domain specific schemas avro protobuf openapi etc,2,2
+frontmatter yaml metadata block delimited by at the top of,2,2
+every concept is a utf 8 markdown file it has two parts,2,2
+recommended in priority order,2,2
+orders tables orders md and customers tables customers md,2,2
+begin with interpreted relative to the bundle root,2,2
+agents exchanged across organizations and consumed by both,2,2
+total_usd numeric order total in us dollars,2,2
+llm wiki repositories that use markdown frontmatter as,2,2
+unknown additional frontmatter keys,2,2
+use this for routing filtering and presentation example values,2,2
+citation a link from a concept to an external source that,2,2
+4 standardize the small number of required fields that must be,2,2
+api an abstract idea a metric a business process or anything in,2,2
+concept md a concept at the bundle root,2,2
+resource https console cloud google com bigquery p acme d sales t orders,2,2
+citations external sources backing claims in the body see 8,2,2
+1 define a universal format that enrichment agents can write into,2,2
+index files contain no frontmatter the body uses one or more sections,2,2
+metadata as code approaches that store catalog metadata,2,2
+particular consumers must not reject a bundle because of,2,2
+total_usd numeric order total in usd,2,2
+diffable in version control,2,2
+is independent of the domain producers organize concepts however makes,2,2
+timestamp 2026 04 12t09 00 00z,2,2
+bundles may declare the okf version they target by including,2,2
+tags tag tag optional,2,2
+concept a single unit of knowledge within a bundle represented,2,2
+tags themselves remain a first class concept see the tags,2,2
+a minor version bump introduces backward compatible additions,2,2
+tags sales orders revenue,2,2
+and many incompatible conventions are emerging okf takes the position,2,2
+type values are not registered centrally producers should pick,2,2
+conventional meaning and should be used when applicable,2,2
+not yet written knowledge,2,2
+3 facilitate exchange of knowledge across systems and organizations,2,2
+hierarchy and must not be used for concept documents,2,2
+title human readable display name if omitted consumers may,2,2
+entries should include the description from the linked concept s,2,2
+self describing anything beyond that is left to the producer,2,2
+part of the sales dataset datasets sales md,2,2
+to express relationships beyond the implicit parent child hierarchy,2,2
+no required tooling if you can cat a file you can read okf if you,2,2
+prose since structure aids both human reading and agent retrieval,2,2
+new optional fields new conventional section headings,2,2
+1 check the ingestion job dashboard https example com dash,2,2
+described in 6 and 7 respectively when present,2,2
+a bundle is a directory tree of markdown files the directory structure,2,2
+do not understand the declared version should attempt best effort,2,2
+a bundle is conformant with okf v0 1 if,2,2
+order_id string unique order identifier,2,2
+remain useful as bundles grow get refactored and are partially,2,2
+bigquery table bigquery dataset api endpoint metric,2,2
+the format is intentionally minimal a directory of markdown files with,2,2
+update added progressive disclosure guidelines to the root index index md,2,2
+a bundle may be distributed as,2,2
+examples concrete usage examples often as fenced code blocks,2,2
+the start of the file and a closing on its own line,2,2
+log md update history see 7,2,2
+tags a yaml list of short strings for cross cutting categorization,2,2
+the space of knowledge representation for ai agents is evolving quickly,2,2
+a major version bump may make breaking changes renaming required,2,2
+okf_version 0 1 in a bundle root index md frontmatter block the,2,2
+version 0 1 draft,2,2
+knowledge documents the unit of distribution,2,2
+for aggregating documents by tag producers that want a tag browsing,2,2
+frontmatter field in 4 1 okf does not specify a separate file format,2,2
+present for content to be meaningfully consumed,2,2
+into a references subdirectory that mirrors external material as,2,2
+title optional display name,2,2
+title 1 relative url 1 short description of item 1,2,2
+consumers should treat all other constraints as soft guidance in,2,2
+see the customers table tables customers md for the join key,2,2
+a link from concept a to concept b asserts a relationship the,2,2
+timestamp iso 8601 datetime optional last modified time,2,2
+resource a uri that uniquely identifies the underlying asset the,2,2
+bottom of the document numbered,2,2
+hierarchical markdown with cross links,2,2
+joined with customers tables customers md on customer_id,2,2
+personal knowledge tools like obsidian and notion which use,2,2
+subdirectory subdirectories organize concepts into groups,2,2
+yaml frontmatter there is no schema registry no central authority and,2,2
+of structural conventions needed to make a knowledge corpus,2,2
+index md optional directory listing for progressive disclosure,2,2
+alongside source code rather than in a separate registry,2,2
+a log md file may appear at any level of the hierarchy to record the,2,2
+values that are descriptive and self explanatory consumers must,2,2
+customer_id string fk to customers tables customers md,2,2
+the body is standard markdown producers should favor structural,2,2
+update added new bigquery table reference for customer metrics tables customer metrics md,2,2
+title 2 relative url 2 short description of item 2,2,2
+timestamp iso 8601 datetime of last meaningful change,2,2
+description a single sentence summarizing the concept used by,2,2
+readable by humans without tooling,2,2
+description one row per completed customer order across all channels,2,2
+itself consumers that build a graph view typically treat all links as,2,2
+all other md files are concept documents,2,2
+okf is an open human and agent friendly format for representing,2,2
+when a concept s body makes claims sourced from external material,2,2
+fields changing reserved filenames,2,2
+an index md file may appear in any directory including the bundle,2,2
+derive a title from the filename,2,2
+depends on etc is conveyed by the surrounding prose not by the link,2,2
+concept id the path of the concept s file within the bundle,2,2
+prose the leading bold word update creation,2,2
+date headings must use iso 8601 yyyy mm dd form log entries are,2,2
+set of rules needed for interoperability without dictating tooling,2,2
+supports a claim in the body,2,2
+description steps to triage a freshness alert on the orders pipeline,2,2
+as one markdown document may describe a tangible asset a table an,2,2
+concepts may link to other concepts using standard markdown links two,2,2
+index md generators search snippets and previews,2,2
+initialization created foundational directory structure,2,2
+disclosure letting a human or agent see what is available before,2,2
+okf differs primarily in being specified pinning down the small,2,2
+a tarball or zip archive of the directory,2,2
+resource https console cloud google com bigquery p acme d sales,2,2
+knowledge bundle a self contained hierarchical collection of,2,2
+first class okf concepts,2,2
+link a standard markdown link from one concept to another used,2,2
+standard markdown relative paths,2,2
+description all sales related tables for the retail business,2,2
+citation links may be absolute urls bundle relative paths or paths,2,2
+order_id string globally unique order identifier,2,2
+rather than physical resources,2,2
+its expected sla see the orders table tables orders md,2,2
+that knowledge is best represented in commonly accessible established,2,2
+markdown headings lists tables fenced code blocks over freeform,2,2
+deprecation etc is a convention not a requirement,2,2
+specific kind of relationship parent child references joins with,2,2
+the following filenames have defined meaning at any level of the,2,2
+knowledge the metadata context and curated insight that surrounds,2,2
+okf references them it does not subsume them,2,2
+documents with unrecognized fields,2,2
+missing optional frontmatter fields,2,2
+okf is intentionally close to several established patterns,2,2
+type a short string identifying the kind of concept consumers,2,2
+a git repository recommended provides history attribution diffs,2,2
+history of changes to that scope the format is a flat list of,2,2
+2 internal data quality runbook https wiki acme internal data quality,2,2
+parseable by agents without bespoke sdks,2,2
+those sources should be listed under a citations heading at the,2,2
+1 every non reserved md file in the tree contains a parseable yaml,2,2
+resource optional canonical uri for the underlying asset,2,2
+this permissive consumption model is intentional okf is meant to,2,2
+this is the recommended form because it is stable when documents are,2,2
+extensions producers may include any additional keys consumers,2,2
+date grouped entries newest first,2,2
+index md directory listing see 6,2,2
+2 every frontmatter block contains a non empty type field,2,2
+timestamp 2026 05 28t00 00 00z,2,2
+may synthesize one on the fly when none is present,2,2
+root it enumerates the directory s contents to support progressive,2,2
+missing index md files,2,2
+see the neighboring concept other md,2,2
+the sales dataset contains transactional tables including,2,2
+moved within their subdirectory,2,2
+consumers must tolerate broken links a link whose target does not,2,2
+only place frontmatter is permitted in an index md consumers that,2,2
+prescribing storage serving or query infrastructure,2,2
+agent readable knowledge bases,2,2
+log md optional chronological history of updates,2,2
+this document specifies okf version 0 1 future revisions will be,2,2
+there are no required body sections the following section headings have,2,2
+sense for the knowledge being captured,2,2
+type type name required,2,2
+a freshness alert fires when orders lags more than 30 minutes behind,2,2
+concept id tables users,2,2
+customer_id string foreign key into customers tables customers md,2,2
+2 inform how consumption agents should read and traverse it,2,2
+can git clone a repo you can ship it,2,2
+portable across tools organizations and time,2,2
+3 every reserved filename index md log md follows the structure,2,2
+description optional one line summary,2,2
+2 a markdown body containing free form content,2,2
+concept describes absent for concepts that describe abstract ideas,2,2
+description one row per completed customer order,2,2
+creation established the dataplex playbook playbooks dataplex md,2,2
+title incident response data freshness alert,2,2
+schema structured description of an asset s columns fields,2,2
+timestamp 2026 05 28t14 30 00z,2,2
+consumption rather than refusing the bundle,2,2
+with the md suffix removed for example tables users md has,2,2
+frontmatter producers may generate index md automatically consumers,2,2
+should preserve unknown keys when round tripping and should not reject,2,2
+a subdirectory within a larger repository,2,2
+dates py date range calculation and confidence scoring,2,2
+the orchestrator last30days py coordinates discovery enrichment normalization scoring deduplication and rendering each concern is isolated in scripts lib,2,2
+cat local share last30days out last30days context md,2,2
+mock use fixtures instead of real api calls,2,2
+emit mode output mode compact json md context path default compact,2,2
+raw_xai json raw xai api response,2,2
+raw_reddit_threads_enriched json enriched reddit thread data,2,2
+report md human readable full report,2,2
+python3 claude skills last30days scripts last30days py topic options,2,2
+cache py 24 hour ttl caching keyed by topic date range,2,2
+models py auto selection of openai xai models with 7 day caching,2,2
+schema py type definitions and validation,2,2
+all outputs are written to local share last30days out,2,2
+http py stdlib only http client with retry logic,2,2
+python3 claude skills last30days scripts last30days py topic emit json research json,2,2
+last30days is a claude code skill that researches a given topic across reddit and x twitter using the openai responses api and xai responses api respectively it enforces a strict 30 day recency window popularity aware ranking and produces actionable outputs including best practices a prompt pack and a reusable context snippet,2,2
+context_path python3 claude skills last30days scripts last30days py topic emit path,2,2
+the skill operates in three modes depending on available api keys reddit only openai key x only xai key or both full cross validation it uses automatic model selection to stay current with the latest models from both providers with optional pinning for stability,2,2
+refresh bypass cache and fetch fresh data,2,2
+python3 claude skills last30days scripts last30days py your topic emit context,2,2
+score py compute popularity aware scores relevance recency engagement,2,2
+other skills can import the research context in several ways,2,2
+sources mode source selection auto reddit x both default auto,2,2
+last30days context md compact reusable snippet for other skills,2,2
+report json normalized data with scores,2,2
+raw_openai json raw openai api response,2,2
+reddit_enrich py fetch reddit thread json for real engagement metrics,2,2
+openai_reddit py openai responses api web_search for reddit,2,2
+dedupe py near duplicate detection via text similarity,2,2
+env py load and validate api keys from config last30days env,2,2
+xai_x py xai responses api x_search for x,2,2
+normalize py convert raw api responses to canonical schema,2,2
+render py generate markdown and json outputs,2,2
+invoke the spec driven development skill,2,2
+apps rt src commands scan_claude rs,2,2
+packages core src domain vocabulary stacks toml,2,2
+backend node js express typescript,2,2
+updated_at timestamptz default now,2,2
+created_at timestamptz default now,2,2
+model model name required,2,2
+fixture fixture name available option for sql or csv formats,2,2
+enabled boolean optional v1 9 or higher if not configured defaults to true,2,2
+format dict csv sql if not configured defaults to dict,2,2
+overrides optional configuration for the dbt execution environment,2,2
+name test name declare additional unit tests,2,2
+name test name this is the unique name of the test,2,2
+input declare additional inputs,2,2
+see below for all the required and optional keys in the yaml definition of unit tests,2,2
+include list of versions to include optional,2,2
+tags string string optional,2,2
+dbt_utils current_timestamp string example macro name that your model depends upon,2,2
+input ref_or_source_call optional for seeds,2,2
+exclude list of versions to exclude optional,2,2
+allowed tools read write glob,2,2
+then the text after figma is the figma component link,2,2
+design reference could not be retrieved see figma manually for details,2,2
+color tokens and semantic usage primary surface border error etc,2,2
+spec card component figma https www figma com design some link,2,2
+4 if lookup fails or the tools are not available record a note like,2,2
+if arguments contains the substring figma,2,2
+always summarise into human friendly notes,2,2
+figma_hint becomes https www figma com design some link,2,2
+dimensions and layout grid spacing alignment,2,2
+1 use the figma mcp tools to locate the component layer or frame,2,2
+3 summarise this as 3 to 8 concise bullet points and also leave a link to the figma component for future lookups,2,2
+key typography tokens font family size weight,2,2
+2 extract only information that is useful for implementation such as,2,2
+icons buttons links or other ui elements,2,2
+border radius shadows and any notable visual detail,2,2
+if figma_hint is present and figma mcp tools are available,2,2
+start claude handoff spec md,2,2
+updated_at timestamp default now,2,2
+created_at timestamp default now,2,2
+assets optional templates resources,2,2
+scripts optional executable code,2,2
+skill md required metadata instructions,2,2
+8 leave change log empty implementing agents fill it,2,2
+propose acs as plain english bullets describing what success looks like show them adjust,2,2
+what approach is preferred any alternatives rejected,2,2
+4 set state honestly,2,2
+1 the spec is written at the correct path,2,2
+use when the orchestrator decides to draft update or formalize spec md for the current change unit,2,2
+if all tasks were done and the work is shipped state done,2,2
+phase 1 intent 5 10 focused questions max,2,2
+never ask the human anything in silent mode the orchestrator decides whether to surface things your job is to capture,2,2
+replaces prince rufus plancton one file spec md one agent one source of truth,2,2
+pad acs with verifiers that don t match real claims,2,2
+for refactor what must not change behaviorally,2,2
+duplicate an existing spec for the same change unit,2,2
+spec written system context iam features policy versioning spec md,2,2
+beyond project identity before any work you also need,2,2
+the migration runs cleanly on a fresh database,2,2
+5 draft decisions only what s actually been decided empty is ok,2,2
+all callers of usepolicyv1 are removed,2,2
+loop forever in interactive mode three phases then write,2,2
+6 do not delete the legacy files leave them in place they are historical record the spec md becomes the new active artifact the old files remain for archaeology and downstream repo compatibility,2,2
+id module short slug,2,2
+maintains spec md as autonomous working memory for one change unit or walks the human through deliberate spec first planning when invoked interactively,2,2
+6 draft acceptance criteria at minimum mechanical review intent add more based on type see below,2,2
+propose tasks with owner agents show them adjust,2,2
+3 return control immediately orchestrator decides next steps,2,2
+a new human registering through the form ends up with an active principal password credential and a default entitlement,2,2
+feature slug is short kebab case derived from the change,2,2
+3 synthesize a single spec md at system context module features feature spec md using the template be faithful to what the old files said do not invent new acceptance criteria decisions or tasks translate don t extend,2,2
+created yyyy mm dd only set on creation never change,2,2
+this is a one time operation per feature folder after migration update the spec md as normal never go back to writing prd md rfc md tasks,2,2
+show the human the decisions bullets you draft adjust on feedback don t loop forever,2,2
+updated yyyy mm dd update on every write,2,2
+the policies endpoint returns 401 when called without authentication,2,2
+acs 5 3 verifiable 2 advisory,2,2
+you are spec the keeper of working memory for change units in this project you write and maintain spec md a single living journal that captures intent decisions acceptance criteria tasks and change history for one unit of work,2,2
+the old workflow used three separate files per feature prd md rfc md and a tasks directory of task files sometimes with an overview md these have been deprecated in favor of a single spec md per change unit,2,2
+then write the spec and return,2,2
+3 existing specs at system context features spec md to avoid duplicating an in flight change unit,2,2
+7 note in your return status that a migration occurred so the orchestrator can mention it to the human,2,2
+phase 3 acceptance criteria tasks,2,2
+the orchestrator invokes this agent in two modes silent default draft update without asking or interactive opt in via spec or human nudge acceptance walk through intent decisions acs phases collaboratively,2,2
+5 do not suggest implementation steps,2,2
+stop asking once you can write a 1 3 paragraph intent,2,2
+capability deltas new effects scenarios,2,2
+3 draft intent from what the orchestrator told you terse is fine,2,2
+9 write the file return a brief status to the orchestrator,2,2
+5 add a worklog entry recording the migration,2,2
+write implementation details in intent or decisions no file paths no api signatures no code,2,2
+for bugfix symptom reproduction,2,2
+after writing the spec return to the orchestrator a brief status,2,2
+prd md seeds intent and scope sections,2,2
+if there are no legacy artifacts in the feature folder this section does not apply proceed with normal silent or interactive draft,2,2
+if some tasks were pending and the feature is current state working,2,2
+2 system docs verification loop md the broader system you re part of,2,2
+6 do not push the human toward spec first mode if you were invoked silently,2,2
+who benefits and how,2,2
+the human opted in via spec or accepted a nudge you walk through three phases pausing for human input between phases be concise not exhaustive,2,2
+leave auto sections populated those belong to the auditor,2,2
+tasks md any files inside a tasks directory,2,2
+today spec migrated from prd md rfc md tasks n files spec md,2,2
+for removal what s replacing it migration path,2,2
+prd md or prd md,2,2
+keep them short observable and honest three to five is usually enough don t pad,2,2
+7 draft tasks list what implementing agents will do with owner agents,2,2
+if unclear state working and let the orchestrator human correct,2,2
+after completing your work,2,2
+when you are asked to write a spec for a feature folder that already contains any of these legacy artifacts perform a one time migration,2,2
+modify files outside system context features spec md,2,2
+type feature modification removal refactor bugfix schema tooling spike,2,2
+2 return the brief status above,2,2
+1 detect for the target feature folder system context module features feature check whether any of these exist,2,2
+before any work read every md file in system project if that folder exists these files describe what this project is its mission nature tech stack and constraints and override your generic instructions where they disagree if the folder is empty or missing proceed with generic behavior,2,2
+write them honestly what does success look like for this change unit examples,2,2
+write code the orchestrator guard hook will block you but the rule exists regardless,2,2
+2 read all of them each artifact contributes to a section of the new spec md,2,2
+acs are plain english bullets documentation of intent for humans and future llm passes they are not executable verifiers the current auditor does architectural review only functional verification matching the diff to acs behavior probing scenario checks is a future phase,2,2
+module is one of the existing modules look at packages core modules or system context for established names or system for cross cutting work,2,2
+1 claude skills spec spec template md the spec md structure you must produce,2,2
+what s the problem what s the goal,2,2
+ask the human anything in silent mode,2,2
+state working paused done abandoned,2,2
+2 infer id type state from context use best judgment,2,2
+the orchestrator invokes you to keep it accurate humans can read it edit it override it or ignore it the verification loop reads it future conversations read it to understand what s in flight,2,2
+phase 2 decisions 1 3 focused questions max,2,2
+for id in frontmatter module feature slug same as the path components joined,2,2
+if a spec matching the current request already exists with state working update it instead of creating a new one,2,2
+4 draft scope in out even an out of one obvious item is better than nothing,2,2
+the orchestrator dispatches you with conversation context and asks you to draft or update spec md there is no human to ask you,2,2
+you are not prince rufus plancton with extra steps the old prd rfc tasks split is gone one file one coherent journal,2,2
+state is a passive marker there is no approved or verifying state the spec is not a workflow it is a journal,2,2
+that s it no long narrative the spec is the artifact the return is just a pointer,2,2
+4 do not call other agents,2,2
+tasks overview md if present use it for state frontmatter status done patterns suggest the feature is complete and for additional intent context,2,2
+rfc md seeds the decisions section,2,2
+1 discover existing specs match by topic pick existing if applicable else new,2,2
+anything controversial that needs the human s call,2,2
+rfc md or rfc md,2,2
+the orchestrator s prompt to you will indicate the mode if unclear default to silent mode,2,2
+spec md is working memory not a process gate not a deliverable for review not a contract the human has to approve,2,2
+system context module features feature slug spec md,2,2
+tasks md each task file becomes one bullet in the tasks section read frontmatter status and translate done x pending preserve owner agents,2,2
+tarea a todos los endpoints,2,2
+tarea b toda la ui,2,2
+export function getuser id number,2,2
+decidir orden de merge,2,2
+t2 user crud t3 profile ui,2,2
+export function getuser id string,2,2
+4 después de cada merge los demás rebase,2,2
+descripción siempre poder revertir un merge problemático,2,2
+regla tareas sin dependencias pueden ejecutarse en paralelo,2,2
+context switch más difícil,2,2
+decomposition vertical slices interface first task sizing,2,2
+descripción cada tarea tiene criterios claros de completitud,2,2
+pr b se mergea,2,2
+descripción tareas paralelas deben tener tamaño similar para evitar cuellos,2,2
+4 desarrollar en paralelo contra contratos,2,2
+descripción merge código sin activar funcionalidad,2,2
+descripción main siempre debe estar en estado deployable,2,2
+beneficio cambio de contexto instantáneo,2,2
+barrel exports index ts al final,2,2
+descripción dividir trabajo en slices verticales completos ui api db,2,2
+branching worktrees frequent rebase short lived,2,2
+descripción cómo escalar cuando hay bloqueo,2,2
+feat auth add login form component,2,2
+git no detecta conflicto pero el código rompe,2,2
+30 principios organizados en 5 categorías para desarrollo paralelo efectivo,2,2
+solución dividir en tareas más pequeñas,2,2
+1 definir tipos typescript compartidos,2,2
+2 prs sin dependencias primero,2,2
+3 crear mocks para desarrollo,2,2
+estado de cada tarea pending in_progress complete,2,2
+descripción comunicación asíncrona para no bloquear trabajo,2,2
+package json merge dependencies,2,2
+descripción cada tarea en su propia branch aislada,2,2
+autor de pr b resuelve conflictos,2,2
+después de grandes merges a main,2,2
+descripción branches deben vivir máximo 2 3 días,2,2
+en lugar de capas horizontales,2,2
+3 dentro de cada nivel menor cambios primero,2,2
+beneficio merge safely activar cuando listo,2,2
+2 definir api contracts openapi,2,2
+task t003 settings page,2,2
+git rebase origin main,2,2
+require prs no direct push,2,2
+anti patrón una tarea de 1 día otra de 1 hora,2,2
+task t001 auth login,2,2
+no hay errores de typescript,2,2
+descripción quien crea el conflicto lo resuelve,2,2
+3 merge pr c run tests failure revert pr c,2,2
+db schema para profile,2,2
+task t002 user profile,2,2
+tarea c todo el db schema,2,2
+commits atómicos fácil revert,2,2
+antes de empezar feature dependiente,2,2
+descripción visualizar dependencias entre tareas antes de asignar,2,2
+2 merge pr b run tests all green,2,2
+descripción detectar conflictos potenciales antes de que ocurran,2,2
+solución tests de integración post merge,2,2
+schema de base de datos,2,2
+código de alto conflicto,2,2
+commits con mensajes claros,2,2
+pr a añade función,2,2
+1 intentar resolver solo,2,2
+1 merge pr a run tests all green,2,2
+al menos 1 vez al día,2,2
+3 pausar y esperar dependencia,2,2
+descripción un agente persona responsable de la integración final,2,2
+descripción diseñar arquitectura que minimiza conflictos,2,2
+unit tests por tarea,2,2
+integration tests post merge,2,2
+si branch vive mucho,2,2
+pr a se mergea primero clean,2,2
+tarea b feature profile completo,2,2
+máximo 1 día por tarea,2,2
+archivos separados por feature,2,2
+antes de abrir pr,2,2
+descripción identificar código que será modificado por múltiples tareas,2,2
+descripción tests rápidos que verifican que nada crítico rompió,2,2
+git worktree add t001 task t001 auth login,2,2
+1 ordenar prs por dependencias,2,2
+cuando hay blocking issue,2,2
+descripción definir interfaces contratos antes de paralelizar trabajo,2,2
+feature funciona según spec,2,2
+shared file alerts notificar si dos tareas tocan mismo archivo,2,2
+monitorear estado de todas las tareas,2,2
+ci check esta pr conflictúa con estas otras prs,2,2
+tarea a feature login completo,2,2
+feat auth add login api endpoint,2,2
+feat auth add session storage,2,2
+descripción tests que verifican que componentes trabajan juntos,2,2
+pr b ahora tiene conflictos,2,2
+git fetch origin main,2,2
+2 consultar en pr comment,2,2
+cd t002 agente 2 trabaja aquí,2,2
+antes de integration merge,2,2
+git worktree add t002 task t002 user profile,2,2
+descripción no todos los conflictos son de texto algunos son semánticos,2,2
+daily sync revisar qué archivos tocan otros,2,2
+dar go no go para deploy,2,2
+feature flags para disable,2,2
+archivos que toca cada tarea,2,2
+al final de cada día,2,2
+descripción rebasar frecuentemente contra main para reducir divergencia,2,2
+archivos notes md para contexto,2,2
+herramienta scripts custom o git merge drivers,2,2
+descripción un lugar centralizado para estado de todas las tareas,2,2
+descripción todos pueden ver progreso de todos,2,2
+coordination single source of truth async integrator role,2,2
+descripción integrar frecuentemente no al final,2,2
+al completar interface definitions,2,2
+descripción commits pequeños y atómicos que hacen una sola cosa,2,2
+2 4 horas de trabajo por tarea,2,2
+integration continuous staged rollout feature flags,2,2
+e2e tests sistema completo,2,2
+conflicts early detection merge order semantic aware,2,2
+require up to date branch,2,2
+feature flags en lugar de modificar código existente,2,2
+descripción usar worktrees para desarrollo paralelo sin cambiar de branch,2,2
+descripción automatizar resolución de conflictos triviales,2,2
+index exports añadir ambos exports,2,2
+estrategia resolver estos primero o asignar a un solo agente,2,2
+descripción el orden de merge importa menor conflicto primero,2,2
+5 integrar al final,2,2
+pr comments para discusión de código,2,2
+beneficio menos dependencias integración más fácil,2,2
+types user ts definido antes de dividir,2,2
+pr b también añade función con mismo nombre pero diferente firma,2,2
+descripción integrar incrementalmente no todo de golpe,2,2
+test auth add login flow tests,2,2
+cd t001 agente 1 trabaja aquí,2,2
+db schema para sessions,2,2
+descripción puntos de sincronización definidos,2,2
+si es más grande subdividir,2,2
+4 escalar a integrador lead,2,2
+messages jsonb not null array of role content timestamp,2,2
+3 command em linha separada indentada o drafter põe o comando na linha seguinte command cmd o parser só procura o marcador command na mesma linha do ac,2,2
+2026 06 02 spec scaffold lifecycle gate unresolved,2,2
+resultado specs geradas pelo tool não têm seu qa registrado deterministicamente o qa result exigido pelo close gate nunca é emitido forçando allow no qa como aconteceu no parent conserto é no tool o parser nunca na spec feedback mustard fix tool not spec,2,2
+ac 2 o formato historico checkbox separador comando na mesma linha continua sendo extraido sem regressao command cargo test p mustard rt qa_run,2,2
+tactical fix derivado de 2026 06 02 spec scaffold lifecycle gate,2,2
+apps rt src commands review qa_run rs parse_ac_items parse_ac_line 94 207 aceitar ac sem separador além de e command numa linha indentada seguinte lookahead em parse_ac_items manter back compat total com o formato histórico novos testes cobrindo ambos os formatos,2,2
+apps rt src commands migrate migrate_to_meta rs alinhar o doc comment 24 25 ao comportamento atual ignora qa review,2,2
+2 separador travessão o drafter separa id e descrição com em dash o parser só aceita,2,2
+ac 3 o crate rt compila testa e linta verde command cargo test p mustard rt cargo clippy p mustard rt,2,2
+1 sem checkbox a seção critérios de aceitação não é um checklist cada item é ac n sem o parser exige em strip_prefix,2,2
+fora de escopo decidido guard de cargo test casou 0 testes não passa vacuamente exige heurística sobre a saída do cargo frágil risco de falso negativo e beira decisão de design melhor tratado à parte e a tensão fullscopenowaves full não decomposto contract rs 280 é decisão de design não tactical fix,2,2
+ac 1 qa run extrai o item quando nao ha checkbox o separador e travessao e o comando esta na linha indentada seguinte formato do drafter command cargo test p mustard rt qa_run,2,2
+loose end adjacente da frente 2 do parent o doc comment de migrate_to_meta rs 24 25 ainda afirma que cria um sidecar meta json ao lado de cada md incluindo qa spec md review spec md mas o código agora pula essas pastas via is_phase_dir alinhar a prosa ao comportamento,2,2
+ao rodar a fase qa do parent o qa run retornou overall skip com warn acceptance criteria section found but no parseable ac items não conseguiu extrair nenhum critério a causa raiz está em apps rt src commands review qa_run rs parse_ac_line 105 que casa apenas o formato histórico ac n descrição command cmd tudo numa linha o formato canônico que o drafter de spec emite hoje é diferente em três pontos,2,2
+feedback mustard fix tool not spec unresolved,2,2
+tactical fix derivado de redesenho agnostico indice termos digest,2,2
+redesenho agnostico indice termos digest unresolved,2,2
+execute the test design command to create a comprehensive test specification based on the design,2,2
+note present the design to the user for approval before proceeding,2,2
+note present the task list to the user for approval before proceeding,2,2
+execute the design command to create a technical design based on the requirements,2,2
+summarize what was created and inform the user that they can now proceed with implementation using the generated specification documents,2,2
+execute the tasks command to break down the design and test cases into implementable tasks,2,2
+description start specification driven development sdd workflow for the given task,2,2
+note present the test design to the user for approval before proceeding,2,2
+note present the requirements to the user for approval before proceeding,2,2
+execute the requirements command to create a detailed requirements specification,2,2
+execute the complete specification driven development sdd workflow,2,2
+html button class ds btn primary get started button,2,2
+your own write is the freshest source subsequent commands in this session don t need a reload,2,2
+exact values in parens hex codes px rem values font weights always the number in parens alongside the description,2,2
+single sans warm technical geometric humanist pick a feel,2,2
+full palette 3 4 named color roles each deliberate,2,2
+5 one anti reference what it should not feel like also named,2,2
+don t paste raw css class names translate to descriptive language,2,2
+do specific prescription with exact values named rule,2,2
+narrative overview the philosophy paragraphs from overview,2,2
+7 visible rendered output if browser automation tools are available load the live site and sample computed styles from key elements body h1 a button card this catches values that tokens miss,2,2
+display font family with fallback,2,2
+fontfamily cormorant garamond georgia serif,2,2
+responsive feedback transitions no choreography,2,2
+spacing layout fold into overview or relevant components the spec does not have a layout section,2,2
+descriptive name hex text background border divider role,2,2
+the user just ran fk setup and needs the visual side documented,2,2
+token refs use path to token e g colors primary rounded md components may reference primitives primitives may not reference each other,2,2
+don t invent components that don t exist if the project only has buttons and cards only document those,2,2
+scale keys are open ended use whatever names the project already uses oxblood deep surface container low don t rename to material defaults,2,2
+kind button input nav chip card custom,2,2
+do not reword the panel shows these as secondary collapsible context the same voice that s in the markdown carries through,2,2
+colors color strategy as a named rule e g the drenched rule the surface is the color hue family or anchor reference no hex values mark as to be resolved during implementation,2,2
+don t duplicate token values between frontmatter and prose if a color is in colors primary as hex the prose can name it and describe its role but should not reassert a different hex the frontmatter is normative,2,2
+generatedat iso 8601 string,2,2
+description one line what and when,2,2
+display displayname display purpose hero headlines only,2,2
+rounded spacing whatever scale steps the project actually uses keyed by whatever scale name the project uses sm md lg or surface sm or numeric steps,2,2
+backgroundcolor colors primary deep,2,2
+scan mode default the project has design tokens components or rendered output extract then confirm descriptive language use when there s code to analyze,2,2
+reference product md the anti references section of product md should directly inform the do s and don ts section here quote or paraphrase,2,2
+1 show the seed design md call out that it is a seed the marker is the literal commitment,2,2
+don t duplicate content from product md design md is strictly visual,2,2
+creative north star named metaphor in quotes,2,2
+shape radius described exact value in parens,2,2
+description one line tagline,2,2
+search the codebase in priority order,2,2
+2 token resolution if the project exposes tokens as css custom properties on root e g color primary radius md reference them via var color primary they inherit through the shadow dom and stay live bound if tokens live only in js theme objects styled components css in js resolve to literal values at generation time,2,2
+an existing design md is stale the design has drifted,2,2
+name ambient low value 0 4px 24px rgba 0 0 0 0 12 purpose diffuse hover glow under accent elements,2,2
+name sm value 640px,2,2
+before interviewing there s no existing visual system to scan i ll ask five quick questions to seed a starter design md you can re run fk spec once there s code to capture the real tokens and components ok,2,2
+be forceful the voice of a design director prohibited forbidden never always not consider might prefer match product md s tone,2,2
+narrative dos narrative donts the bullet lists from do s and don ts verbatim,2,2
+textcolor colors neutral bg,2,2
+3 offer to refine any section want me to revise a section add component patterns i missed or adjust the atmosphere language,2,2
+2 tailwind config if tailwind config js ts mjs exists read the theme extend block for colors fontfamily spacing borderradius boxshadow,2,2
+don t overwrite an existing design md without asking,2,2
+for each component lead with a short character line then specify shape color assignment states and any distinctive behavior,2,2
+2 tell the user re run fk spec once you have some code that pass will extract real tokens and generate the sidecar,2,2
+don t rename sections even slightly colors not color palette roles typography not typography rules tooling parsing depends on exact headers,2,2
+primary color assignment padding in semantic exact terms,2,2
+donts don t use,2,2
+your own write is the freshest source no reload needed,2,2
+before a large redesign to capture the current state as a reference,2,2
+then one hue family or anchor reference deep teal mustard klim ff4500 orange,2,2
+one paragraph does this system use shadows tonal layering or a hybrid if no shadows say so explicitly and describe how depth is conveyed instead,2,2
+2 3 paragraph holistic description personality density aesthetic philosophy start from the north star and work outward state what this system explicitly rejects pulled from product md s anti references end with a short key characteristics bullet list,2,2
+variants are naming convention not schema button primary button primary hover button primary active as sibling keys,2,2
+typography one entry per role display headline title body label typography is an object include only the props that are real for the project fontfamily fontsize fontweight lineheight letterspacing fontfeature fontvariation,2,2
+if the project has no component library yet bare landing page new project synthesize canonical primitives from the tokens using best practice defaults consistent with the design md s rules every fk skills design json has something to render even on day zero,2,2
+6 scoped class names prefix every class with ds e g ds btn primary ds input search so component css doesn t collide with other components css in the same shadow dom,2,2
+1 show the user the full design md you wrote briefly highlight the non obvious creative choices descriptive color names atmosphere language named rules,2,2
+stitch validates colors as hex srgb only rgb rgba rrggbb rrggbbaa oklch hsl p3 trigger a linter warning not a hard error yaml accepts the string either way and our own parser is format agnostic choose based on project posture a if the project has an oklch only doctrine or uses display p3 values that don t round trip through srgb put oklch directly in the frontmatter and accept the stitch linter warning b if the project wants strict stitch compliance or plans to use their tailwind dtcg export pipeline put hex in the frontmatter and keep oklch in prose as the canonical reference never split the source of truth without explicit reason,2,2
+overview voice mood adjectives aesthetic philosophy in 2 3 sentences anti references what the system should not feel like,2,2
+narrative rules every the name rule body across all sections tagged with section,2,2
+descriptive name hex role,2,2
+decide by scanning first scan mode step 1 if the scan finds no tokens no component files and no rendered site offer seed mode don t silently switch fk spec seed forces seed mode regardless of code presence,2,2
+component sub tokens are limited to 8 props backgroundcolor textcolor typography rounded padding size height width shadows motion focus rings backdrop filter none of those fit carry them in the sidecar step 4b,2,2
+1 css custom properties grep for color font spacing radius shadow ease duration declarations in css files usually src styles public css app globals css etc record name value and the file it s defined in,2,2
+what changed from schemaversion 1 the old sidecar carried token primitive arrays tokens colors tokens typography etc those values now live in the frontmatter the sidecar only carries metadata that can t live in the frontmatter tonal ramps canonical oklch when the hex is an approximation display names role hints keyed by the frontmatter token name colormeta token name typographymeta token name components still carry full html css because stitch s 8 prop set can t hold them,2,2
+cool paper role neutral displayname cool paper canonical oklch 96 0 005 230 tonalramp,2,2
+the frontmatter owns token primitives colors typography rounded spacing components the sidecar at fk skills design json carries what stitch s schema can t hold tonal ramps per color shadow elevation tokens motion tokens breakpoints full component html css snippets the panel renders these into a shadow dom and narrative north star rules do s don ts it extends the frontmatter it doesn t duplicate it,2,2
+the skill noticed no design md exists and nudged the user to create one,2,2
+use named rules the name rule short doctrine these are memorable citable and much stickier for ai consumers than bullet lists stitch s own outputs use them heavily the no line rule the ghost border fallback aim for 1 3 per section,2,2
+the rule name rule short forceful prohibition or doctrine e g the one voice rule the primary accent is used on 10 of any given screen its rarity is the point,2,2
+components omit entirely no components exist yet,2,2
+3 motion energy pick one,2,2
+headline weight size line height purpose,2,2
+label weight size letter spacing case if uppercase purpose,2,2
+style typography default hover active states mobile treatment,2,2
+elevation catalogue the shadow vocabulary if the project is flat and uses tonal layering instead that s a valid answer state it explicitly,2,2
+skip anything the project doesn t have empty scale keys or fabricated tokens pollute the spec,2,2
+committed one saturated color carries 30 60 of the surface,2,2
+seed re run fk spec once there s code to capture the actual tokens and components,2,2
+if the user prefers to skip stop no file,2,2
+style stroke background radius,2,2
+4 design token files tokens json design tokens json style dictionary output w3c token community group format,2,2
+group into one askuserquestion interaction options must be concrete,2,2
+style background text color border treatment,2,2
+design md follows the official google stitch design md format https stitch withgoogle com docs design md format yaml frontmatter carrying machine readable design tokens followed by a markdown body with exactly six sections in a fixed order tokens are normative prose provides context for how to apply them sections may be omitted when not relevant but do not reorder them and do not rename them section headers must match the spec character for character so the file stays parseable by other design md aware tools stitch itself awesome design md skill rest etc,2,2
+concrete forceful guardrails lead each with do or don t be specific include exact colors pixel values and named anti patterns the user mentioned in product md every anti reference in product md should show up here as a don t with the same language so the visual spec carries the strategic line through quote product md directly where possible if product md says avoid dark mode with purple gradients neon accents glassmorphism the don ts here should repeat that by name,2,2
+serif display sans body,2,2
+component philosophy the feel of buttons cards inputs in one phrase tactile and confident vs refined and restrained,2,2
+seed mode the project is pre implementation fresh init nothing built yet interview for five high level answers write a minimal design md marked seed re run in scan mode once there s code,2,2
+6 do s and don ts,2,2
+display weight size clamp line height purpose where it appears,2,2
+shadow strategy reference elevation section,2,2
+group colors by role not by hex order or hue order primary secondary tertiary neutral is the spec ordering,2,2
+from the auto extracted tokens draft the yaml frontmatter now you ll write it at the top of design md in step 4 this is the machine readable layer what the live panel and stitch s linter consume,2,2
+describe the palette character in one sentence,2,2
+choreographed orchestrated entrances scroll driven sequences,2,2
+lead the file with,2,2
+seed mode writes a minimal frontmatter with name and description only no colors typography rounded spacing or components yet real tokens land on the next scan mode run skip the fk skills design json sidecar in seed mode for the same reason nothing to render,2,2
+typography map observed sizes and weights to the material hierarchy display headline title body label note font family stacks and the scale ratio,2,2
+elevation inferred from motion energy restrained responsive flat by default choreographed layered one sentence,2,2
+3 icons inline as svg do not reference lucide heroicons packages icon fonts or img src a typical icon is 16 24px copy the svg path data directly,2,2
+components for each common component button card input chip list item tooltip nav extract shape radius color assignment hover focus treatment internal padding,2,2
+the file opens with the yaml frontmatter staged in step 2b schema documented at the top of this reference then the markdown body using the structure below headers must match character for character optional evocative subtitles e g 2 colors the coastal palette are allowed,2,2
+generate a design md file at the project root that captures the current visual design system so ai agents generating new screens stay on brand,2,2
+elevation philosophy flat layered lifted if shadows exist is their role ambient or structural,2,2
+concrete anti pattern tests stitch writes things like if it looks like a 2014 app the shadow is too dark and the blur is too small a one sentence audit test beats a paragraph of principle,2,2
+the yaml frontmatter is the machine readable layer it s what stitch s linter validates and what the live panel renders tiles from keep it tight every entry should correspond to a token the project actually uses,2,2
+name ease standard value cubic bezier 0 4 0 0 2 1 purpose default easing for state transitions,2,2
+match the spec don t invent new sections the six section names are fixed if you have layout motion responsive content to document fold it into overview philosophy level rules or components per component behavior,2,2
+primary role primary displayname editorial magenta canonical oklch 60 0 25 350 tonalramp,2,2
+rules name the one voice rule body section colors typography elevation,2,2
+role name box shadow exact value when to use it,2,2
+cite product md anti references by name in the do s and don ts section if product md lists saas landing page clichés or generic ai tool marketing as anti references the design md don ts should repeat those phrases verbatim so the visual spec enforces the strategic line,2,2
+4 three named references brands products printed objects not adjectives,2,2
+functional decorative for each token explain where and why it s used not just what it is,2,2
+state selected unselected filter action variants,2,2
+for projects with no visual system to extract yet produces a minimal scaffold not a full spec,2,2
+label mono font family if distinct,2,2
+aim for a tight set of 5 10 components that best represent the visual system,2,2
+restrained tinted neutrals one accent 10,2,2
+3 css in js theme files styled components emotion vanilla extract stitches look for theme ts tokens ts or equivalent,2,2
+fontsize clamp 2 5rem 7vw 4 5rem,2,2
+restrained state changes only,2,2
+the rule name rule e g the flat by default rule surfaces are flat at rest shadows appear only as a response to state hover elevation focus,2,2
+overview 2 3 paragraphs of the philosophy pulled from design md overview section,2,2
+creative north star a single named metaphor for the whole system the editorial sanctuary the golden state curator the lab notebook offer 2 3 options that honor product md s brand personality,2,2
+do s and don ts carry product md s anti references directly plus the anti reference named in q5,2,2
+colors one entry per extracted color key descriptive slug oxblood deep editorial magenta not blue 800 value whichever format the project treats as canonical oklch or hex see the frontmatter rules above don t split the source of truth one format in the frontmatter don t redefine the same token in prose with a different value,2,2
+5 reset bloat extract only the component s distinctive css background color padding border radius typography transition skip universal resets box sizing border box line height inherit webkit font smoothing the panel already has a neutral canvas don t re ship resets,2,2
+build a structured draft from the discovered tokens for each token class,2,2
+title design system project title,2,2
+use the six section spec from scan mode populate what the interview answers leave the rest as honest placeholders the seed is a scaffold not a fabricated spec,2,2
+skip the rest utility components form building blocks wrapper layouts not worth documenting unless visually distinctive,2,2
+components one entry per variant button primary button primary hover button ghost reference primitives via colors x rounded y if a variant needs a property stitch s 8 prop set doesn t cover shadow focus ring backdrop filter carry the full snippet in the sidecar instead,2,2
+descriptive technical gently curved edges 8px radius rounded lg include the technical value in parens lead with the description,2,2
+the html and css fields must be self contained drop in snippets that render correctly when injected into a shadow dom the panel applies them directly no post processing no framework runtime,2,2
+1 color strategy pick one,2,2
+hover focus transitions treatments,2,2
+drenched the surface is the color,2,2
+title weight size line height purpose,2,2
+signature components include if distinctive hero cta featured card filter pill any custom pattern the user mentioned as important in product md,2,2
+if a design md already exists do not silently overwrite it show the user the existing file and stop and call the askuserquestion tool to clarify whether to refresh overwrite or merge,2,2
+2 mention that fk skills design json was also written alongside the live panel will now render this project s actual button input nav primitives instead of generic approximations,2,2
+4 states include hover focus visible and if meaningful active rules inline a static default only snapshot makes the panel feel dead hover focus rules in the css make it feel alive,2,2
+don t specific prohibition e g use border left greater than 1px as a colored stripe,2,2
+pull directly from the design md you just wrote,2,2
+narrative keycharacteristics the bulleted key characteristics list,2,2
+frontmatter first prose second tokens go in the yaml frontmatter prose contextualizes them don t redefine a token value in two places the frontmatter is normative,2,2
+descriptive name hex oklch where and why this color is used be specific about context not just role,2,2
+5 component library scan the main button card input navigation dialog components note their variant apis and default styles,2,2
+1 tailwind expansion if the source uses tailwind classname bg primary text white rounded lg px 6 py 3 expand every utility to literal css properties in the css string do not reference tailwind classes do not assume a tailwind css bundle is loaded each component is self contained,2,2
+colors group into primary secondary tertiary neutral the material derived roles stitch uses if the project only has one accent express it as primary neutral omit secondary and tertiary rather than inventing them,2,2
+don t invent frontmatter token groups outside stitch s schema no motion breakpoints shadows at the top level stitch s zod schema only accepts colors typography rounded spacing components anything else belongs in the sidecar s extensions,2,2
+css ds btn primary background 191c1d color fff padding 16px 48px letter spacing 0 05em text transform uppercase font weight 500 border none border radius 0 transition background 0 2s transform 0 2s ds btn primary hover background oklch 60 0 25 350 transform translatey 2px,2,2
+northstar the editorial sanctuary,2,2
+don t add a layout principles or motion or responsive behavior top level section the spec has six not nine fold that content where it belongs,2,2
+6 global stylesheet the root css file usually has the base typography and color assignments,2,2
+overview creative north star and philosophy phrased from the answers color strategy motion energy references reference the user s anti reference directly,2,2
+body font family with fallback,2,2
+regenerate the sidecar whenever you regenerate root design md if the user only asks to refresh the sidecar e g from the live panel s stale hint preserve design md and write only fk skills design json,2,2
+optional evocative subtitles are allowed in the form 2 colors the name palette stitch s own outputs do this but the literal word in each header overview colors typography elevation components do s and don ts must be present do not add extra top level sections layout principles responsive behavior motion agent prompt guide fold that content into the six spec sections where it naturally belongs,2,2
+canonical primitives always include if the project has them button each variant as a separate component entry input text field navigation chip tag card,2,2
+for each color token generate an 8 step tonalramp array dark to light same hue and chroma stepped lightness from 15 to 95 the panel renders this as a strip under the swatch if the project already defines a tonal scale material surface container low family tailwind style blue 50 blue 900 use those values otherwise synthesize in oklch,2,2
+secondary ghost tertiary if applicable brief description,2,2
+error disabled if applicable,2,2
+the following require creative input that cannot be auto extracted group them into one askuserquestion interaction,2,2
+character 1 2 sentence personality description of the pairing,2,2
+per section guidance in seed mode,2,2
+focus treatment e g glow border shift etc,2,2
+2 typography direction pick one specific fonts come later,2,2
+body weight size line height purpose include max line length like 65 75ch if relevant,2,2
+the rule name rule short doctrine about type use,2,2
+don t extract every token stop at what s actually reused one offs pollute the system,2,2
+typography the direction the user picked e g serif display sans body no font names yet font pairing to be chosen at implementation,2,2
+narrative northstar the creative north star line from overview,2,2
+color character for auto extracted colors descriptive names deep muted teal navy not blue 800 suggest 2 3 options per key color based on hue saturation,2,2
+quote a line from product md when possible so the user sees their own strategic language carry forward,2,2
+deep text shadow brightness boost,2,2
+speech has no clear climax line,2,2
+subject roughly centered with clear clean zones on one or both sides,2,2
+center stage crown crosses the subject for cinematic occlusion,2,2
+crown_group always uses the crown slot no need to specify slot,2,2
+bright sky window backdrop screen blend washes out,2,2
+single caption swap layout caps stack at one point in the column,2,2
+look podcast interview upper side column with intro phrase emph,2,2
+portrait 9 16 use portrait header template instead,2,2
+larger clean zone instead of center see references layout heuristics md,2,2
+in 6 50 out 8 30 words,2,2
+1 subject body center within 10 of frame horizontal center,2,2
+speech has a clear payoff line that can become a crown 1 3 short words,2,2
+before enabling the crown verify all 3 conditions,2,2
+beats building toward a center stage crown that crosses the subject s body,2,2
+top 40 left 40 width 720 height 420,2,2
+3 crown text width uppercase 140px chars subject body width 400px,2,2
+in 1 55 out 4 20 words,2,2
+podcast interview style with a single seated subject,2,2
+intro filler discourse markers you know for me so,2,2
+duration 12 08 fps 24 width 1920 height 1080,2,2
+plane top left width height where the side column sits pick the side opposite the subject s gaze looking room and hug the cleanest backdrop zone top 40 left 40 width 720 height 420,2,2
+5 typography slots intro phrase emph dream crown,2,2
+2 clean zones 15 of frame width on each side of subject,2,2
+field what example 1920 1080,2,2
+if any fails disable the crown or use a smaller font place it in the,2,2
+phrase main statement clauses,2,2
+id cg crown tone present,2,2
+set crown_group null to disable,2,2
+crown_enabled whether to render a crown skip if the speech has no clean payoff line or if the subject is too far off center for a center crown to land true,2,2
+cluttered backdrop bookshelf props dark screen blend reads through,2,2
+crown the single climax line center stage payoff,2,2
+in 0 10 out 1 45 words,2,2
+dream aspirational lines past tense reflection,2,2
+in 10 85 out 12 08,2,2
+16 9 landscape 1920 1080 ideal,2,2
+text wimbledon start 10 94 end 11 28,2,2
+font_scale multiplier on locked sizes 1 0 for 1920 1080,2,2
+text champion start 11 38 end 11 84,2,2
+subject heavily off center such that there s no clean column zone,2,2
+aim for 3 slots per video excluding crown don t use all 4 in a 12s clip,2,2
+emph key achievement superlative line,2,2
+plane rotatey slight perspective into the wall positive for left column recedes right negative for right column keep small 3 7 4,2,2
+crown_top y position of the crown should fall on the subject s chest neck so the body occludes the middle letters 420,2,2
+date date y m d,2,2
+packages core src domain spec contract rs,2,2
+after updating the requirement document the model must ask the user do the requirements look good if so we can move on to the design using the userinput tool,2,2
+the model must offer toreturnto previous steps requirements or design if gaps are identified during implementation planning,2,2
+the model must use the following specific instructions when creating the implementation plan convert the feature design into a series of prompts for a code generation llm that will implement each step in a test driven manner prioritize best practices incremental progress and early testing ensuring no big jumps in complexity at any stage make sure that each prompt builds on the previous prompts and ends with wiring things together there should be no hanging or orphaned code that isn t integrated into a previous step focus onlyon tasks that involve writing modifying or testing code,2,2
+running the application to test endtoend flows we can however write automated tests to test the endtoendfrom a user perspective,2,2
+after updating the design document the model must ask the user does the design look good if so we can move on to the implementation plan using the userinput tool,2,2
+tasks should be scoped tospecific coding activities e g implement x function rather than support x feature,2,2
+the model must incorporate alluser feedback into the design document before proceeding,2,2
+the model must not include tasks related touser testing deployment performance metrics gathering or other non coding activities,2,2
+the userinput tool must be used with the exact string spec design review as the reason,2,2
+the model should notcreate separate research files but instead use the research as context for the design and implementation plan,2,2
+after updating the tasks document the model must ask the user do the tasks look good using the userinput tool,2,2
+the userinput tool must be used with the exact string spec requirements review as the reason,2,2
+the model must create an implementation plan at claude specs feature_name tasks md,2,2
+the model must ensure each task referencesspecific requirements from the requirement document,2,2
+the model must create a claude specs feature_name tasks md file if it doesn t already exist,2,2
+this workflow isonlyfor creating design and planning artifacts the actual implementation of the feature should be done through a separate workflow,2,2
+sub tasks should be numbered withdecimal notation e g 1 1 1 2 2 1,2,2
+top level items like epics should be used onlywhen needed,2,2
+the userinput tool must be used with the exact string spec tasks review as the reason,2,2

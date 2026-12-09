@@ -1,0 +1,355 @@
+heading,number_of_proposals
+requested changes (diff),157
+add,157
+modify,157
+remove,157
+current state,157
+implementation plan,156
+specification,127
+summary,127
+overview,15
+core features,13
+backend (motoko),13
+backend data storage,10
+frontend,10
+user interface,8
+backend operations,8
+ux notes,8
+technical requirements,6
+backend,6
+analytics system,4
+authentication,4
+frontend (react + typescript),4
+follow system,3
+application initialization & loading,3
+welcome screen,3
+user authentication & profiles,3
+theme system,3
+admin role system,3
+direct messages system,3
+comment system with username display,3
+app showcase system,3
+app update alert system,3
+social feed,3
+search system,3
+social interactions,3
+app roast feature,3
+notifications system,3
+demo content system,3
+canister cafe   social media platform for caffeine applications,3
+design system,2
+contact us page,2
+admin panel,2
+frontend (react),2
+backend requirements,2
+color scheme,1
+edit modes and interactions,1
+productsnap,1
+aurex studio,1
+trust portal,1
+list overview interface,1
+navigation structure,1
+responsive design interface,1
+quizmaster,1
+list sharing and collaboration,1
+landing page,1
+shopping list items,1
+item catalog system,1
+list management,1
+buyo - collaborative shopping list application,1
+soulful mood companion,1
+individual list interface,1
+school management & maintenance,1
+frontend implementation,1
+responsive adaptations,1
+modal dialogs,1
+url-based sharing,1
+real-time synchronization,1
+accessibility and usability,1
+technical architecture,1
+backend integration,1
+visual patterns,1
+performance optimizations,1
+data models and types,1
+core data structures,1
+state management,1
+future enhancement opportunities,1
+bevinamarada ayurvedic store,1
+collaboration features,1
+free yoga camp hmh,1
+ascona interiors landing,1
+module 3: partisan reversals & policy instability,1
+sibm noida result portal,1
+fancy looks salon attendance,1
+kartik furniture house,1
+backend analytics storage,1
+frontend tracking,1
+analytics dashboard,1
+module 4: why lawmaking is slow,1
+module 2: election cycles & short-term thinking,1
+campaign landing page,1
+module 1: money & influence,1
+module subpages,1
+10. footer,1
+9. email signup,1
+8. about section,1
+7. public civics education,1
+6. visual learning center,1
+jee prep master,1
+office trip tracker (miletrack),1
+balaji tools,1
+enhanced user-agent display,1
+pii detection rules,1
+ai privacy / pii detector,1
+generation logic,1
+footer,1
+user interface controls,1
+export functionality,1
+user agent details section,1
+dynamic user-agent generation with enhanced apkmirror integration,1
+hb9fdl radio gear,1
+search and filter,1
+recipe generation,1
+country selection,1
+expandable device and platform selection,1
+enhanced multi-source dynamic browser version data integration,1
+progressive web app capabilities,1
+user agent generator progressive web app,1
+home dashboard,1
+user authentication,1
+recipe card & actions,1
+rooh restaurant website,1
+display system,1
+input interface layout,1
+interactive numeric visualization app,1
+socialai studio,1
+passengeros,1
+she safe,1
+workersync pro,1
+palm beach shutters and shades,1
+visual design,1
+frontend (react/typescript),1
+logistics billing checker,1
+reelz - social media app,1
+dareman coin,1
+layout and responsiveness,1
+display elements,1
+features,1
+clear functionality,1
+data storage,1
+cart & checkout page,1
+auth foundation - part 9: admin advanced features,1
+family memories,1
+ai video generator,1
+zarvah,1
+resolt marketplace,1
+hug punch the monkey,1
+e gram panchayat gujarat,1
+cready finance app,1
+stories and reviews,1
+carehub,1
+ai assistant,1
+ravish arena,1
+nyay ai - indian law assistant,1
+third eye home,1
+aethel casino,1
+mht-cet mcq practice platform,1
+ai virtual dressing room,1
+hello world web app,1
+about us page,1
+recipe persistence,1
+aghori tattoo studio website,1
+youtube automation dashboard 2026,1
+contact section,1
+gallery section,1
+about section,1
+hero section,1
+sections,1
+design theme,1
+browserchat,1
+4. featured article,1
+frontend (react + tailwind + typescript),1
+decentralized messenger,1
+real estate business website,1
+fusion gear,1
+premium meal planner,1
+subscription & payments,1
+saved recipes page,1
+video platform specification,1
+video upload,1
+product detail page,1
+shuddh mitti pots - e-commerce specification,1
+shop page,1
+home page,1
+pages structure,1
+order management,1
+customer reviews,1
+shopping cart & checkout,1
+product management,1
+e-presensi gati,1
+video management,1
+vvspl mf agent,1
+streamplay ott platform,1
+academic torrents,1
+ana interior design portfolio website,1
+video sharing,1
+video download,1
+video viewing,1
+5. global models,1
+leaderboard features,1
+3. educational framework (8 modules),1
+har vision,1
+dharamshala local marketplace,1
+gbm pipeline monitor,1
+stories e-commerce,1
+brewbroz,1
+mediguide,1
+techtube,1
+vp network,1
+pushpendra@hub,1
+trendsnap,1
+jio club,1
+worship gems,1
+iso 9001 audit tool,1
+referral share,1
+ai disease prediction system,1
+psyquantum,1
+marwadi ui os,1
+saree indonesia shop,1
+praise the lord,1
+2. mission statement,1
+coep administration portal,1
+account management system,1
+review redirector,1
+ai career guidance platform,1
+mysignals bot,1
+seed data (all from scraped coep pages),1
+frontend pages,1
+data model (backend),1
+sociban digital solution - high-converting whatsapp landing page,1
+gabbar's restaurant,1
+travstory,1
+ak-paty,1
+daily brief global,1
+ai smart traffic management,1
+got your back,1
+tru end of lease cleaning sydney,1
+dtech solutions,1
+divine canvas,1
+sri sringeri sharada astrologer,1
+naam jap counter,1
+cybersafe awareness,1
+main interface,1
+valentine's day interactive web app,1
+chatwave,1
+vishal embroidery works,1
+gemora global,1
+shadeshift eyewear e-commerce,1
+renova,1
+hackathon judge dashboard,1
+happy birthday my love,1
+next topper mission,1
+cute romantic alien website,1
+pratibha sainik academy,1
+urbanpulse,1
+worldwalk,1
+kairos,1
+student day planner,1
+interactive behavior,1
+visual effects,1
+audio (optional),1
+success state,1
+image management,1
+shopping experience,1
+design requirements,1
+homepage sections,1
+user experience,1
+content management,1
+product catalog,1
+e-commerce integration,1
+knight cold drinks,1
+personal portfolio website,1
+vishnumaya temple,1
+blue bird marketing,1
+fittrack pro,1
+restopos - restaurant pos system,1
+footer requirements,1
+tru melbourne bond cleaners,1
+slimrx,1
+the biba unisex salon,1
+xyz dental clinic,1
+furget me not - memory game specification,1
+omkarmusic,1
+bansur gas delivery,1
+ai chat assistant,1
+backend changes,1
+frontend changes,1
+hrcollection fashion store,1
+manhattan racquet club,1
+data storage (backend),1
+infinexy solutions,1
+glowaura nepal,1
+cube tag,1
+claude cowork bot,1
+residenthub - residential society management app,1
+restaurant finance tracker,1
+keyword duplicate cleaner,1
+game mechanics,1
+focliy,1
+all subjects quiz,1
+intelliplacement ai,1
+1. editorial masthead,1
+homepage structure,1
+multi-page layout,1
+document-style layout system,1
+american competitiveness watch educational website,1
+annpurna gau aashram,1
+wall pop,1
+gcse revision,1
+visual assets (generated),1
+conversion features,1
+frontend sections,1
+healthcare ai imaging bootcamp landing page,1
+thaliwala restaurant assistant,1
+habit tracker dashboard,1
+sehatehsaas technologies,1
+key operations (backend),1
+branding implementation,1
+shubh school erp,1
+photo documentation and annotation,1
+freemium model,1
+pdf report generation,1
+voice and text features,1
+ai observation refinement,1
+voice-to-text support,1
+photo ai scanning,1
+ai-powered analysis,1
+address and property lookup,1
+service appointment scheduler,1
+home inspection app,1
+aditya diagnostics & hospital,1
+natriel,1
+carbon footprint tracker for students,1
+veriproduct,1
+navayuga vidya,1
+regenia tech website,1
+settings and customization,1
+mobile-optimized and accessible ui,1
+splash screen & auth,1
+navigation,1
+test ride booking,1
+online purchasing,1
+homepage & product catalog,1
+branding,1
+ezyride   electric scooty sales and services app,1
+square cafe website,1
+visual theme,1
+about company page,1
+reports,1
+vehicle management,1
+customer management,1
+invoice system,1
+duty slip system,1
+booking management,1
+dashboard,1
+global pride international school erp,1

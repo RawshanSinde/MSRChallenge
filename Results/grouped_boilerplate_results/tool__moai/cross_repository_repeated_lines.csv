@@ -1,0 +1,216 @@
+line,number_of_proposals,number_of_repositories
+version 1 0 0,62,20
+version 0 1 0,76,11
+_tbd describe any new pages or views that do not exist in the current product _,6,6
+feature page current status in scope,6,6
+_tbd list all features and pages in the current product that are in scope for redesign _,6,6
+_tbd rank frames by implementation priority high medium low _,6,6
+_populated by human specification or moai design flow_,6,6
+_tbd define the empty state experience for key views first run no results error _,6,6
+_tbd define what done looks like for this design specification _,6,6
+view empty state message cta,6,6
+_tbd define the top level navigation structure and page hierarchy _,6,6
+_tbd complete this file with ia and frame by frame specs before running moai design _,6,6
+_tbd for each page frame in scope describe the redesign goals and key interactions _,6,6
+version 0 2 0,43,5
+version 0 1 1,14,5
+version 0 3 0,9,5
+risk likelihood impact mitigation,13,4
+author moai manager spec,12,4
+created 2026 05 04,10,4
+created 2026 07 03,5,4
+버전 날짜 작성자 변경 내용,4,4
+version date author description,40,3
+version date author change,25,3
+created 2026 06 23,9,3
+version date author changes,8,3
+updated 2026 06 23,8,3
+created 2026 04 24,8,3
+updated 2026 07 01,6,3
+created 2026 04 21,6,3
+created 2026 07 01,5,3
+updated 2026 07 03,4,3
+version 1 1 0,4,3
+status ready for implementation,3,3
+createdat datetime default now,3,3
+id int id default autoincrement,3,3
+updated 2026 07 05,3,3
+created 2026 07 05,3,3
+updated 2026 05 16,27,2
+updated 2026 05 13,15,2
+updated 2026 07 06,8,2
+updated 2026 05 05,7,2
+created 2026 05 05,7,2
+created 2026 07 06,7,2
+risk probability impact mitigation,6,2
+created 2026 04 23,6,2
+updated 2026 05 04,5,2
+version 0 4 0,5,2
+created 2026 04 01,5,2
+created 2026 05 25,4,2
+created 2026 05 07,4,2
+updated 2026 05 07,4,2
+버전 날짜 변경 내용,4,2
+created_at timestamptz not null default now,4,2
+created_at 2026 04 25,4,2
+version 0 1 2,4,2
+created 2026 03 11,4,2
+updated 2026 07 02,4,2
+created 2026 06 17,3,2
+created 2026 06 25,3,2
+created 2026 02 17,3,2
+created 2026 07 02,3,2
+날짜 버전 변경 내용,3,2
+created 2026 06 22,3,2
+id spec auth 002,2,2
+id spec ui 001,2,2
+id spec refactor 001,2,2
+from pydantic import basemodel,2,2
+from pathlib import path,2,2
+assumption confidence risk if wrong,2,2
+created 2026 02 25,2,2
+app app router pages,2,2
+다른 ai 서비스 gpt gemini 등 통합,2,2
+x security headers csp hsts x frame options,2,2
+when a user runs moai adk rank register,2,2
+get api users username public user profile,2,2
+no code content collection,2,2
+api uptime 99 9 vercel analytics,2,2
+hmac signed request with timestamp prevents replay attacks,2,2
+rankings period based rankings,2,2
+rate limiting 100 sessions hour 30 leaderboard requests minute,2,2
+spec id spec rank 001,2,2
+failed submissions are queued for retry max 3 attempts,2,2
+the system shall display current rank total tokens and recent session summary,2,2
+user dashboard with charts,2,2
+privacy mode users shown as anonymous with score visible,2,2
+graceful degradation if database unavailable,2,2
+the system shall calculate composite scores using the following weighted formula,2,2
+shared shared types schemas,2,2
+backend vercel serverless functions edge runtime,2,2
+유료 기능 또는 구독 모델,2,2
+status and leaderboard cli views,2,2
+x api key regeneration mechanism,2,2
+approved by goos 2026 01 11,2,2
+moai token rank는 moai adk 사용자들의 claude code 토큰 사용량을 수집하고,2,2
+session submissions 1000 sessions week database count,2,2
+3 github oauth 인증을 통한 사용자 식별,2,2
+session submission 1 second,2,2
+security review report security review md 12 findings addressed,2,2
+current user highlighted if authenticated,2,2
+x request signing hmac with timestamp 5 minute window,2,2
+x security audit logging,2,2
+only moai projects moai folder exists trigger collection,2,2
+rankings recalculated after each score update,2,2
+shows rank position and percentile,2,2
+composite score calculation job,2,2
+코드 내용 또는 프롬프트 응답 수집 개인정보 보호,2,2
+domain configuration rank mo ai kr,2,2
+method endpoint auth description,2,2
+session submission endpoint with hmac validation,2,2
+2 복합 점수 기반 공정한 랭킹 시스템 토큰량 40 효율성 25 세션 수 20 일관성 15,2,2
+daily_aggregates pre computed daily stats,2,2
+post api me regenerate key session regenerate api key,2,2
+leaderboard query with period filters,2,2
+post api v1 sessions api key hmac submit session,2,2
+streak days consecutive usage 15,2,2
+x api key generation 256 bit entropy hmac sha256,2,2
+moai adk rank commands in moai adk repo,2,2
+2 badges achievements add gamification elements later,2,2
+3 team rankings support for organization team leaderboards,2,2
+x rate limiting with burst protection,2,2
+os secure storage keychain libsecret credential manager for local api key,2,2
+upstash redis for rate limiting,2,2
+x local storage os secure keychain integration,2,2
+shows last 5 sessions summary,2,2
+created 2026 01 11,2,2
+nextauth js github oauth,2,2
+design document design md full architecture details,2,2
+get api v1 rank api key current rank,2,2
+the system shall display a real time leaderboard with user rankings based on composite scores,2,2
+no prompt response collection,2,2
+복합 점수 기반 랭킹을 제공하는 서비스입니다,2,2
+when an authenticated user visits their dashboard,2,2
+api keys stored as sha 256 hash only never plaintext,2,2
+hmac signature required for all cli to api requests,2,2
+active users 100 in first month weekly active users,2,2
+sessions server calculated hash anonymous project id,2,2
+when a claude code session ends in a moai project containing moai folder,2,2
+auth nextauth js v5 github oauth,2,2
+page load time 2s lighthouse score,2,2
+score updates within 1 minute of session submission,2,2
+token efficiency output input ratio 25,2,2
+4 실시간 리더보드 및 개인 통계 대시보드,2,2
+shows this week s token usage,2,2
+user receives confirmation with rank mo ai kr profile link,2,2
+project paths hashed with user specific salt,2,2
+1 moai 프로젝트 moai 폴더 존재 에서의 토큰 사용량 자동 수집,2,2
+leaderboard page with real time updates,2,2
+total tokens 40 log10 scale,2,2
+hosting vercel rank mo ai kr,2,2
+the system shall open a browser for github oauth authentication and generate a unique api key,2,2
+1 leaderboard reset should rankings reset periodically monthly,2,2
+domain full stack frontend backend cli,2,2
+session end hook executes within 5 seconds,2,2
+see design document for full schema key tables,2,2
+current rank and percentile,2,2
+api response time 500ms p95,2,2
+get api leaderboard public get rankings,2,2
+cli python moai adk package,2,2
+claude code leaderboard https github com grp06 claude code leaderboard reference implementation,2,2
+rate limiting upstash redis,2,2
+token_usage input output cache token counts,2,2
+web next js 16 application,2,2
+user profile and dashboard apis,2,2
+title moai token rank leaderboard service,2,2
+session count 20 log10 scale,2,2
+api key is stored securely os keychain or encrypted file,2,2
+api key regeneration option,2,2
+leaderboard page load 2 seconds,2,2
+when a user visits rank mo ai kr,2,2
+daily aggregates computed at midnight utc,2,2
+period filters available daily weekly monthly all time,2,2
+token usage chart daily weekly monthly views,2,2
+frontend next js 16 react 19 tailwind css shadcn ui,2,2
+x input validation with zod schemas,2,2
+neon db setup schema migration,2,2
+99 9 uptime target,2,2
+get api me session user dashboard data,2,2
+the system shall automatically collect token usage data input output cache tokens and submit to the rank mo ai kr api,2,2
+moai rank moai moai rank,2,2
+x session timeout and re authentication,2,2
+x server side hash recalculation don t trust client,2,2
+leaderboard shows rank username avatar composite score total tokens session count,2,2
+when a user runs moai adk rank status,2,2
+offline first cli queue submissions for later,2,2
+next js 16 project initialization,2,2
+privacy mode hides username from leaderboard,2,2
+x row level security in postgresql,2,2
+users github info api key hash user salt,2,2
+the system shall display personal statistics including token usage trends ranking history and api key management,2,2
+github oauth flow completes in browser,2,2
+database neon postgresql serverless,2,2
+id spec search 001,2,2
+updated 2026 06 25,2,2
+id uuid primary key,2,2
+updated 2026 07 04,2,2
+updated 2026 04 25,2,2
+updated 2026 06 20,2,2
+created 2026 06 14,2,2
+메트릭 목표값 측정 방법,2,2
+created 2026 04 27,2,2
+updated_at 2026 04 26,2,2
+author moai orchestrator manager spec,2,2
+updated 2026 05 14,2,2
+created 2026 05 14,2,2
+created 2026 03 03,2,2
+updated 2026 04 24,2,2
+created 2026 04 16,2,2
+updated 2026 04 16,2,2
+created 2026 02 20,2,2
+created 2026 05 16,2,2
+then the system shall,2,2
+updated 2026 02 27,2,2
+created 2026 03 30,2,2
+id spec api 001,2,2
+created 2026 03 01,2,2

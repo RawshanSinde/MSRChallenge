@@ -1,0 +1,3216 @@
+heading,number_of_proposals
+added requirements,57
+acceptance criteria,52
+requirements,49
+functional requirements,47
+edge cases,34
+scope,33
+problem statement,30
+assumptions,29
+measurable outcomes,29
+purpose,26
+out of scope,25
+success criteria *(mandatory)*,23
+user scenarios & testing *(mandatory)*,23
+requirements *(mandatory)*,23
+key entities,23
+overview,22
+modified requirements,22
+conformance cases,19
+clarifications,16
+architecture,15
+dependencies,15
+success criteria,14
+non-goals,14
+goals,13
+# scenario: verify requirement,13
+scenarios,13
+summary,10
+user stories,10
+constraints,9
+definition of done,9
+technical requirements,9
+open questions,8
+context,8
+goal,8
+success metrics / observable signals,8
+references,7
+background,7
+notes,7
+user scenarios & testing,7
+in scope,7
+testing strategy,6
+completion notes,6
+key entities *(include if feature involves data)*,6
+verification,6
+form fields,5
+error handling,5
+contract,5
+objective,5
+success metrics,5
+what to build,4
+non-functional requirements,4
+acceptance,4
+what not to build yet,4
+page structure,4
+test mapping,4
+user flow,4
+technical approach,4
+data model,4
+implementation notes,4
+files to modify,4
+new files,4
+components,4
+destructive operations,4
+next steps,4
+blueprint,4
+approach,4
+problem,4
+why,4
+regression guardrails,4
+completion checklist,4
+13. out of scope,3
+anti-patterns,3
+unit tests,3
+capabilities,3
+modified files,3
+contexto,3
+# scenario: happy path,3
+api contract,3
+systems,3
+key design decisions,3
+mocking strategy,3
+test-driven requirements,3
+honest assessment,3
+compliance status,3
+implementation verification *(mandatory at completion)*,3
+core loop,3
+1. goal,3
+success metrics / signals,3
+assumptions & existing components *(mandatory)*,3
+risks,3
+current state,3
+7. out of scope,3
+user story,3
+files to create/modify,3
+feature overview,3
+existing codebase components (principle xiv),3
+tangible outcomes,3
+non-functional,3
+seeds,2
+requirement: markdown format features,2
+scenario: xml declaration handling,2
+scenario: xml cdata handling,2
+scenario: xml attribute handling,2
+scenario: xml case style transformation,2
+scenario: xml root element naming,2
+requirement: xml format features,2
+scenario: markdown key title case,2
+scenario: markdown pretty printing,2
+scenario: markdown parsing with frontmatter,2
+scenario: markdown frontmatter,2
+scenario: markdown header generation,2
+scenario: yaml document parsing,2
+scenario: xml mixed content,2
+scenario: yaml null handling,2
+scenario: yaml pretty printing,2
+scenario: yaml string output,2
+requirement: yaml format features,2
+scenario: json metadata inclusion,2
+scenario: json null handling,2
+scenario: json map output,2
+requirement: json format features,2
+never do,2
+15. open questions,2
+ask first,2
+scenario: xml pretty printing,2
+glossary,2
+boundaries,2
+problema,2
+test plan,2
+risks & mitigations,2
+5. key entities,2
+4. success criteria,2
+3. functional requirements,2
+1. overview,2
+forward reusability consideration,2
+changes,2
+fora de escopo,2
+spec scope,2
+expected deliverable,2
+tech stack,2
+scenario: lorem ipsum,2
+target location,2
+2. user stories,2
+tests to write first,2
+location,2
+coverage,2
+research,2
+technology stack,2
+implementation status,2
+input,2
+success criterion,2
+smoke,2
+data flow,2
+always do,2
+must,2
+6. assumptions & constraints,2
+should,2
+implementation details,2
+6. out of scope,2
+new files (0),2
+step by step tasks,2
+manual testing,2
+8. acceptance criteria,2
+6. business rules,2
+design principles,2
+validation,2
+type checking,2
+expected: no type errors,2
+build verification,2
+linting,2
+expected: no lint errors,2
+users,2
+executive summary,2
+validation rules,2
+response,2
+tests,2
+success criteria _(mandatory)_,2
+success signal,2
+scenario: closed modal renders nothing,2
+removed,2
+scenario: open modal renders dialog title and footer,2
+run these searches to identify existing implementations,2
+integration points,2
+file structure,2
+scenario: readiness path becomes preferred but not mandatory for compatibility,2
+test strategy,2
+testing,2
+quality checks,2
+visual evidence,2
+implementation,2
+1. summary,2
+3. goals,2
+outcome,2
+interface,2
+session 2026-05-31,2
+7. acceptance criteria,2
+9. definition of done,2
+complexity breakdown,2
+scenario: caller skips preflight readiness,2
+api endpoints,2
+requirement: docktap authorization readiness surface,2
+scenario: caller checks authorization before docker-backed work,2
+scenario: readiness remains authorization-scoped,2
+requirement: readiness flow is idempotent and reusable,2
+scenario: existing authorization satisfies readiness,2
+scenario: missing authorization is created through readiness flow,2
+requirement: readiness summary is stable for agent and non-agent callers,2
+scenario: agent skill consumes readiness summary,2
+scenario: non-agent wrapper consumes readiness summary,2
+requirement: runtime challenge remains available as fallback,2
+checklist,2
+1. purpose,2
+scenario: agent-scoped tool usage rule,2
+scenario: command pattern matching,2
+scenario: validation error messages,2
+integration tests,2
+scenario: agent field with wildcard matches all,2
+cli,2
+abstract,2
+implementation plan,2
+visual design,2
+scenario: default behavior,2
+scenario: missing agent field defaults to all agents,2
+impact map,2
+requirement: tool usage validation rules,2
+8. expected final state,2
+scenario: block tool on file pattern,2
+4. autonomy envelope,2
+security & privacy,2
+scenario: rule skipped for non-matching agent,2
+tables created,2
+10. dependencies / preconditions,2
+conformance,2
+functional,2
+session 2026-02-14,2
+scenario: agent pattern uses glob matching,2
+2. background,2
+scenario: allow tool on specific pattern,2
+3. success criteria (measurable),2
+what,2
+# scenario: alternate success,2
+# scenario: error handling,2
+scenario: multiple validation rules,2
+authentication,2
+metadata,2
+scenario: error message includes agent context,2
+scenario: agent context detection from session,2
+technical notes,2
+scenario: rule precedence with match modes,2
+9. commit plan,2
+payload,2
+scenario: critical revision withdraws published asset,1
+scenario: non-conventional name emits a warning,1
+feature: spec hierarchy,1
+scenario: save ai capability profile,1
+2. why it exists,1
+requirement: workspace shall support owner soft delete,1
+scenario: delete owned asset,1
+scenario: refresh after deletion,1
+12.5 usability,1
+12.3 performance,1
+12.2 transaction integrity,1
+12.1 security,1
+ux / user flow,1
+personas/<gate>/<new-persona>.md,1
+data & state,1
+`schemas/tag-enum.schema.json` (new),1
+12. non-functional requirements,1
+11. api / interface contract,1
+`schemas/spec-frontmatter.schema.json` (new or extension),1
+12.4 logging and audit,1
+roster changes,1
+scenario: save asset configuration,1
+scenario: filter by publication state,1
+1. objective,1
+scenario: discover all domains,1
+session 2026-06-21,1
+scenario: discover features in domain,1
+2. architecture adaptation,1
+3. in scope,1
+4. out of scope,1
+scenario: running alembic migrations,1
+5. user stories,1
+us1 - staff triage dashboard (p1),1
+us2 - submitter rewards (p2),1
+us3 - queue filtering at scale (p3),1
+6. functional requirements,1
+6.1 access and authorization,1
+scenario: valid spec path structure,1
+feature specification: suggestions admin and rewards (starter baseline),1
+requirement: workspace shall support owner asset revision and ai profile maintenance,1
+requirement: workspace shall expose publish and unpublish actions,1
+scenario: publish validation fails,1
+scenario: unpublish an owned asset,1
+10.1 entities involved,1
+backlog routing,1
+scenario: application startup and imports,1
+scenario: publish an owned asset,1
+14. dependencies,1
+17. review checklist,1
+requirement: cleanup of legacy scaffolding,1
+scenario: running the seeder script multiple times,1
+scenario: preserve non-asset enablement language,1
+requirement: idempotent database seeder,1
+16. traceability matrix,1
+scenario: render publication state labels,1
+10.2 data fields,1
+5. alternative flows,1
+requirement: workspace shall preserve current-user ownership language,1
+scenario: runtime dependencies are clean,1
+scenario: no staged coordination paths passes,1
+requirement: backend produces symmetry summaries through pymatgen,1
+scenario: backend code avoids direct low-level symmetry imports,1
+strong affinity,1
+mcp opaque session mapping,1
+mcp header privacy,1
+requirement: prototype-safe artifact section parsing,1
+requirement: backend dependency boundary is pymatgen-level,1
+scenario: missing entry triggers a warning per entry,1
+scenario: keep the frontend contract library-independent,1
+scenario: parse a cif into the backend model,1
+scenario: indexed artifact heading normalizes to constructor,1
+scenario: indexed artifact heading normalizes to another inherited key,1
+feature: boundaries and validation,1
+scenario: lossless conversion validation,1
+scenario: string length validation,1
+requirement: rule coordination/staged-symlinked-paths blocks staged commits under coordination dirs,1
+scenario: all canonical entries present passes,1
+10. data requirements,1
+requirement: scheduled plugin pin updates,1
+agent config features,1
+frontend ui,1
+import export,1
+verification commands,1
+risks and blockers,1
+consolidate jwt auth paths,1
+change overview,1
+scenario: latest rfhold release tag applied,1
+scenario: updater workflow uses pipeline credentials for rfhold lookups,1
+scenario: summarize symmetry for a periodic cif fixture,1
+scenario: no commit when pins are current,1
+scenario: branch-tracked external plugin preserved,1
+scenario: updater owns all dot plugin config layers,1
+scenario: updater workflow has ssh-capable git tooling,1
+scenario: updater workflow trusts forgejo ssh host,1
+requirement: rule coordination/gitignore-entries enforces canonical .gitignore lines,1
+scenario: timestamp timezone handling,1
+scenario: embedded storage skips the rule,1
+scenario: varchar type boundaries,1
+scenario: real directory fails the rule,1
+2. actors and permissions,1
+3. preconditions,1
+4. main flows,1
+mf-fe04-001: staff dashboard,1
+requirement: rule coordination/branch-name-set enforces a non-empty coordination branch name,1
+scenario: symlink to wrong target fails the rule,1
+mf-fe04-002: check-in / check-out,1
+scenario: all symlinks healthy passes,1
+scenario: char type boundaries,1
+requirement: rule coordination/symlinks-wired enforces worktree symlink layout,1
+scenario: another user's asset is unavailable,1
+mf-fe04-003: counter payment and confirmation,1
+scenario: empty branch name fails,1
+7. functional requirements,1
+scenario: render workspace description,1
+9. edge cases and error handling,1
+1.4 scope level,1
+1.3 goal / outcome,1
+1.2 business context,1
+1.1 feature name,1
+requirement: backend uses pymatgen structures,1
+sequencing note,1
+scenario: staged change under .ito/changes fails,1
+files touched,1
+integration,1
+"persona file diff (19 files, same shape)",1
+scenario: decimal type boundaries,1
+scenario: timestamp type boundaries,1
+scenario: rule is inactive without staged context,1
+scenario: integer type mappings for ddl generation,1
+scenario: floating point type mappings for ddl generation,1
+scenario: interval type boundaries,1
+spec.md - fe04 staff daily operation,1
+`schemas/persona-frontmatter.schema.json` (new),1
+1. feature overview,1
+6.2 triage operations,1
+11. dependencies,1
+6.3 reward evaluation and granting,1
+scenario: multi-phase tagging,1
+requirement: advance restrictions,1
+ac-1 shared mission primitives exist outside gateway,1
+spec: issue #3752 - define shared tau agent harness mission contract,1
+requirement: user authentication,1
+valid spec for integration testing,1
+scenario: advance exactly to event,1
+scenario: advance past event fails,1
+scenario: multiple events via loop,1
+requirement: advancenext for unknown timing,1
+scenario: unknown timer duration,1
+requirement: peek for conditional advance,1
+scenario: check next event timing,1
+scenario: no pending events,1
+requirement: duckdb compatibility tests,1
+data model / schema changes,1
+scenario: trap matching,1
+scenario: tag format,1
+requirement: trap-based synchronization,1
+requirement: tagging convention,1
+scenario: tagged traps,1
+requirement: clock propagation to operators,1
+scenario: operator receives clock,1
+scenario: nested operator clock access,1
+requirement: interval arithmetic via clock,1
+ac-2 mission lifecycle rejects invalid transitions,1
+scenario: interval addition,1
+scenario: age calculation,1
+requirement: file timestamp operations via clock,1
+scenario: file creation timestamp,1
+scenario: last modified timestamp,1
+scenario: successful login,1
+requirement: test helper functions,1
+scenario: withmockclock helper,1
+scenario: advanceandwait helper,1
+interfaces (cli/api),1
+scenario: current_timestamp in transaction,1
+spec: issue #4463,1
+scenario: timestamp precision,1
+user story 1 - visualize market closures (priority: p1),1
+backward compatibility,1
+spec: issue #6124 - task: [s-01] move 93 `*_docs.rs` test files to ci lint step,1
+risk level,1
+requirement: zodunion interface with distributive output,1
+scenario: two-member union,1
+scenario: three-member union,1
+4. contents / sections,1
+3. route / location,1
+feature specification: ohlc market gap visualization,1
+scenario: union with literal types,1
+scenario: prose present before stubs,1
+scenario: single-member union is valid,1
+requirement: union options accessor,1
+scenario: options has correct type,1
+user story 2 - equal-width candlesticks with gaps (priority: p1),1
+migration notes,1
+modified,1
+spec delta: npm distribution,1
+rollout,1
+plano de testes,1
+objetivos,1
+11. changelog,1
+scenario: timestamp zone handling,1
+constraints / non-goals,1
+10. flagged characteristics kept as-is,1
+5. components + features consumed,1
+9. decisions made,1
+8. states & edge cases,1
+user story 3 - continuous x-axis labels (priority: p2),1
+7. role-based view rules,1
+6. data / api,1
+added,1
+scenario: trap async clock call,1
+scenario: no polling loops,1
+6.4 notifications and operational integrity,1
+spec: maestro-catalogos-organizacion,1
+scenario: discover all features,1
+scenario: reserved directories excluded,1
+sc-002: query subcategories,1
+scenario: empty domain ignored,1
+1. what it is + who uses it,1
+scenario: list current-user assets,1
+requirement: workspace shall use current-user asset endpoints,1
+examples,1
+ac-17 accepted improvements update curator metadata,1
+"ac-16 tests, safety checks, and operator approval gate apply",1
+ac-15 dry-run proposal evidence is required,1
+ac-14 improvement proposals stay inside safe target kinds,1
+ac-13 failure recovery writes curator-queued learning,1
+ac-12 completion writes final learning through tau-memory,1
+ac-11 planning records memory recall proof,1
+sc-001: create functional area,1
+14. constitution alignment,1
+scenario: no runtime.gosched for sync,1
+scenario: load current-user asset detail,1
+7. data entities and state contracts,1
+7.1 suggestion admin view entity,1
+7.2 suggestion admin audit entity,1
+7.3 reward entitlement entity,1
+8. lifecycle and rules,1
+requirement: alembic configuration uses pydantic,1
+8.1 triage status lifecycle,1
+8.2 reward rule triggers,1
+9. acceptance criteria,1
+10. non-functional requirements,1
+requirement: koan prose explanation,1
+12. assumptions,1
+13. risks and edge cases,1
+requirement: workspace shall use publication lifecycle states,1
+scenario: create current-user asset draft,1
+ac-10 completion reports include tool trace evidence,1
+ac-9 tool budget exhaustion blocks autonomous tool execution,1
+ac-8 tool calls are attributable to mission and plan node,1
+"ac-7 completion requires plan, verification, and learning proof",1
+scenario: failed login,1
+requirement: transaction timestamps via clock,1
+scenario: transaction start time,1
+scenario: commit timestamp,1
+requirement: current_timestamp via clock,1
+scenario: deterministic current_timestamp,1
+scenario: multiple timestamps in transaction,1
+requirement: query timeout via clock,1
+scenario: timeout detection,1
+scenario: no timeout,1
+requirement: tickerfunc for periodic operations,1
+scenario: wal checkpoint interval,1
+scenario: connection pool cleanup,1
+requirement: zero flaky tests policy,1
+scenario: no time.sleep in tests,1
+scenario: default engine uses real clock,1
+scenario: engine accepts clock parameter,1
+requirement: clock interface injection,1
+sc-005: list physical areas,1
+ac-6 checkpoints preserve resumable mission work,1
+scenario: valid input,1
+ac-5 mission plan dag exposes executable readiness,1
+sc-003: filter clinical documents by signature requirement,1
+sc-004: protect insurer with history,1
+ac-4 gateway persistence and existing api fields are preserved,1
+feature specification: notify expiring contracts and work permits,1
+user story 5 - handle independent contract and permit notifications (priority: p2),1
+user story 1 - automated expiration notifications via cron (priority: p1),1
+requirement: data validation,1
+ac-3 gateway mission state projects into the shared contract,1
+user story 2 - multi-company notice periods (priority: p1),1
+user story 3 - activity assignment and notification routing (priority: p1),1
+user story 4 - prevent duplicate activities and handle permanent contracts (priority: p2),1
+scenario: mock clock in tests,1
+versioning strategy,1
+prompt features,1
+requirement: closure parsing,1
+scenario: enum type,1
+scenario: recursive enum,1
+requirement: control flow parsing,1
+scenario: if-then-else,1
+scenario: when expression,1
+scenario: loop variants,1
+requirement: pattern parsing,1
+scenario: literal patterns,1
+scenario: binding patterns,1
+scenario: guard patterns,1
+scenario: simple closure,1
+scenario: missing semicolon recovery,1
+scenario: multi-param closure,1
+scenario: block closure,1
+requirement: error propagation parsing,1
+scenario: question mark operator,1
+scenario: bang operator,1
+scenario: inline else fallback,1
+requirement: generic type parsing,1
+scenario: simple generics,1
+scenario: nested generics,1
+scenario: function type,1
+scenario: struct type,1
+requirement: type declaration parsing,1
+scenario: async function with caps,1
+scenario: generic function,1
+scenario: query execution,1
+scenario: parameterized queries,1
+scenario: session reuse across statements,1
+scenario: no connection-per-statement,1
+scenario: arrow recordbatch results,1
+scenario: empty result sets,1
+scenario: result set metadata,1
+scenario: statement inherits connection query timeout,1
+scenario: empty result schema surfaced via recordbatchreader,1
+feature specification: unified library item form,1
+issue #4966 spec,1
+parser specification,1
+requirement: ast generation,1
+scenario: simple program parsing,1
+scenario: complex program parsing,1
+requirement: expression precedence,1
+scenario: arithmetic precedence,1
+scenario: comparison chain,1
+scenario: power operator right associativity,1
+requirement: function declaration parsing,1
+scenario: simple function,1
+requirement: error recovery,1
+scenario: unmatched delimiter recovery,1
+scenario: registry returns error for unknown collation,1
+requirement: canonical content planning fixture exists,1
+requirement: source fetcher rejects weak sources,1
+scenario: weak source is encountered,1
+requirement: source fetcher records verification metadata,1
+scenario: versioned sources are returned,1
+requirement: content planner queues high-audio lessons without generating prompts,1
+scenario: high audio lesson is planned,1
+requirement: content planner produces digest for review,1
+scenario: planning completes,1
+requirement: content planner stops without writing files,1
+scenario: digest is presented,1
+scenario: fixture is reviewed,1
+scenario: invalid expression recovery,1
+requirement: verification covers content planning artifacts,1
+scenario: verification runs,1
+top 10 priorities,1
+by bucket,1
+polish (n articles),1
+upgrade (n articles),1
+discoverability (n articles),1
+requirement: collation registry,1
+scenario: registry returns built-in collations,1
+scenario: registry creates locale collator on demand,1
+scenario: sources are gathered,1
+requirement: source fetcher applies source hierarchy,1
+scenario: stable lesson is planned,1
+requirement: stable lessons avoid active fetching,1
+requirement: span tracking,1
+scenario: expression spans,1
+scenario: declaration spans,1
+requirement: slash command updates,1
+scenario: updating slash commands for claude code,1
+scenario: updating slash commands for cursor,1
+scenario: updating slash commands for opencode,1
+scenario: updating slash commands for kilo code,1
+scenario: missing slash command file,1
+requirement: peer content planner skill files exist,1
+scenario: content planner skill is located,1
+requirement: peer source fetcher skill files exist,1
+scenario: source fetcher skill is located,1
+requirement: content planner accepts approved syllabus,1
+scenario: approved syllabus is provided,1
+requirement: content planner emits per-lesson manifests,1
+scenario: lesson manifest is planned,1
+requirement: content planner drafts standard outline sections,1
+scenario: lesson outline is drafted,1
+requirement: content planner uses source fetcher for versioned and frontier lessons,1
+scenario: source-checked lesson is planned,1
+scenario: query preparation,1
+feature: statement and results,1
+role-specific specs,1
+scenario: decision field allow,1
+scenario: preventrootadditions disabled,1
+requirement: no automatic content-based protection,1
+scenario: no built-in text markers,1
+scenario: user configures explicit protection,1
+requirement: updated input with ask permission decision,1
+scenario: ask decision with updated input,1
+scenario: ask decision with reason and updated input,1
+scenario: ask decision without updated input (backward compatible),1
+scenario: updated input partial replacement,1
+requirement: permission decision field,1
+scenario: decision field deny,1
+delivery and operations,1
+scenario: decision field ask,1
+scenario: decision field takes precedence over blocked,1
+scenario: missing decision field uses blocked field,1
+requirement: hook result serialization,1
+scenario: serialization includes all fields,1
+scenario: null fields omitted or null,1
+scenario: updated input preserves value types,1
+spec-0014: syncthing-based device sync,1
+requirement: bundled syncthing runtime,1
+scenario: fresh mac with no syncthing installed still syncs,1
+scenario: no custom message configured (default behavior),1
+scenario: custom message configured without variables,1
+scenario: custom message configured with variables,1
+requirement: configurable root additions block message,1
+requirement: agent-aware file protection,1
+scenario: rule with agent wildcard applies to all agents,1
+scenario: rule with specific agent only blocks that agent,1
+scenario: rule with specific agent does not block other agents,1
+scenario: rule with glob pattern matches multiple agents,1
+"scenario: main session identified as ""main"" agent",1
+scenario: subagent identified from transcript,1
+requirement: agent field default behavior,1
+scenario: rule without agent field applies to all agents,1
+scenario: simple string format applies to all agents,1
+requirement: agent pattern matching semantics,1
+scenario: wildcard matches all agents,1
+scenario: exact match requires full agent name,1
+scenario: glob pattern with asterisk suffix,1
+scenario: case-sensitive matching,1
+requirement: agent context in error messages,1
+scenario: error message includes agent for specific rules,1
+scenario: error message omits agent for universal rules,1
+requirement: agent detection failure handling,1
+scenario: transcript parse failure defaults to main,1
+scenario: missing transcript defaults to main,1
+scenario: tampered bundled binary refuses to launch,1
+requirement: supervised daemon lifecycle,1
+scenario: device sync disabled means no syncthing process,1
+scenario: rest failure is attributable and surfaced,1
+scenario: graceful shutdown terminates the child,1
+scenario: overlapping folder events do not double-import,1
+security requirements,1
+trust model,1
+relay and discovery posture,1
+scenario: default posture stays on the lan,1
+transfer bounds,1
+csrf and redirect,1
+accessibility requirements,1
+wcag 2.1 aa compliance,1
+qr code and manual device-id fallback,1
+dynamic content regions,1
+icon-only controls and keyboard navigation,1
+spec s7.3 -- chat api,1
+fr-1: chat request/response models,1
+fr-2: chat endpoint (post /api/v1/chat),1
+fr-3: session management endpoints,1
+project specs template,1
+stack,1
+conventions,1
+performance and security baseline,1
+requirement: concurrency safety,1
+requirement: error handling standards,1
+scenario: app quit stops the daemon,1
+scenario: schema tables carry syncthing identifiers,1
+requirement: msgbrowse-owned config generation,1
+scenario: enabling a source's sync adds exactly that archive folder,1
+scenario: the database is never in a synced folder,1
+requirement: pairing via device id and qr,1
+scenario: scanning the qr on a second mac pairs the devices,1
+scenario: a device id alone does not grant sync,1
+requirement: archive sync not database replication,1
+scenario: replica db equals a fresh local ingest of the synced archives,1
+scenario: no database file enters a synced folder,1
+requirement: re-ingest trigger,1
+scenario: importer adds messages and the replica imports only the delta,1
+scenario: no re-ingest during an in-flight transfer,1
+requirement: importer and replica roles,1
+scenario: single importer per source is enforced,1
+requirement: unpair and revoke,1
+scenario: unpair stops sync to that device immediately,1
+requirement: status and doctor surfacing,1
+scenario: a paused or errored sync shows in msgbrowse's status,1
+requirement: migration from spec-0011,1
+"104/#105) must be removed, because syncthing owns identity, trust, transport,",1
+scenario: spec-0011 crypto and listener are removed,1
+scenario: registry resolves chained collation modifiers,1
+requirement: order by with collate clause,1
+database and migrations,1
+create eval and run it,1
+web ui workflow (qa/pm),1
+api workflow (developer),1
+1.4 web ui structure,1
+1.5 projects,1
+2. technical architecture,1
+3. package usage,1
+cli usage (most common),1
+initialize workspace,1
+configure llm provider,1
+create entities,1
+start api server + web ui,1
+spec,1
+api + web ui usage (team collaboration),1
+start api server with web ui (default),1
+start api server without web ui,1
+access web ui at http://localhost:3000,1
+4. npm packages,1
+package scope & names,1
+installation,1
+cli (recommended),1
+or,1
+postgresql backend (optional),1
+cli workflow (developer/ci),1
+1.3 user workflows,1
+1.2 glossary & user stories,1
+results & reporting,1
+requirement: replacement scan parameters,1
+scenario: multiple parameters,1
+scenario: no parameters,1
+spec: react-agent,1
+execution flow,1
+constants,1
+gate logic,1
+trace logging,1
+one insert per tool call in result.tool_calls,1
+uses batch insert for efficiency,1
+non-fatal: errors are logged but do not raise,1
+intentional differences from `fashion_agent.py`,1
+no-op on out-of-scope,1
+evalstudio - specification document,1
+1. product requirements,1
+1.1 core features,1
+eval management,1
+message format,1
+connectors,1
+evaluation execution,1
+evaluation methods,1
+requirement: backend tests use local cif fixtures,1
+skills,1
+scenario: sort with locale collation,1
+backend architecture,1
+success criteria (sc-),1
+requirement: preview validation results shall be persisted for convergence checks,1
+scenario: preview diagnostics persisted,1
+scenario: manifest includes preview references,1
+mimipaste web ui spec,1
+target state,1
+framework and directory contract,1
+scaffold contract,1
+mimigrep frontend reference contract,1
+frontend architecture,1
+forbidden structure,1
+relationships,1
+ux writing and interface copy,1
+required skills,1
+documentation and external research,1
+destructive refactor contract,1
+functional scope,1
+prompt library,1
+agent and config management,1
+settings,1
+project scaffolding,1
+backend foundation,1
+requirements (fr-),1
+session 2026-04-22,1
+feature specification: pricing & tax engine (v1),1
+opening spec files,1
+edge-cases,1
+open-questions,1
+feature spec: 20260602-pr17-local-merge-validation,1
+user stories & acceptance,1
+us1: validate the dependency pr locally before keeping it on main (priority: p1),1
+requirement: admin can create a section,1
+scenario: create section with valid data,1
+scenario: create section with blank name,1
+requirement: admin can list all sections,1
+scenario: list sections returns all sections,1
+requirement: admin can get a section by id,1
+scenario: get existing section,1
+scenario: get non-existent section,1
+requirement: admin can update a section,1
+scenario: update section with valid data,1
+scenario: update non-existent section,1
+requirement: admin can delete a section,1
+scenario: delete existing section,1
+scenario: delete section with upcoming reservations,1
+spec: fix grayish step names,1
+git-ignored spec files,1
+scenario: replaced function not found,1
+scenario: callback returns error,1
+requirement: replacement scan error handling,1
+scenario: delivered audit tab lists delivered orders,1
+feature specification: midsideprocessor,1
+user story 1 - basic mid/side encoding and decoding (priority: p1),1
+user story 2 - stereo width control (priority: p2),1
+user story 3 - independent mid and side gain (priority: p3),1
+user story 4 - solo modes for monitoring (priority: p4),1
+user story 5 - mono input handling (priority: p5),1
+user story 6 - real-time safe processing (priority: p6),1
+admin pedidos tabs specification,1
+requirement: pedidos tabs filter by estado_pedido,1
+scenario: pending confirmation tab lists received orders,1
+requirement: pending confirmation can approve payment and release to kitchen,1
+scenario: callback returns empty (no replacement),1
+scenario: transfer comprobante approved then sent to preparation,1
+scenario: payment confirmation failure does not advance state,1
+requirement: backward state movement remains transition-gated,1
+scenario: delivered order is read-only for state changes,1
+flight training scheduler - specification,1
+user scenarios,1
+scenario 1: student marks availability,1
+scenario 2: complete booking when all participants available,1
+scenario 3: cancel booking,1
+scenario 4: query participant slots,1
+scenario: collation works in constrained environments,1
+scenario: collation works without c toolchain,1
+requirement: pure go collation implementation,1
+scenario: list includes previously used locale collations,1
+scenario: sort with nocase collation,1
+scenario: sort with noaccent collation,1
+scenario: sort with chained collation,1
+scenario: collate does not affect non-string columns,1
+scenario: unknown collation in order by produces error,1
+requirement: collate in create table column definitions,1
+scenario: define column with collation,1
+scenario: explicit collate overrides column default,1
+scenario: column collation is visible in metadata,1
+requirement: case-insensitive collation (nocase),1
+scenario: nocase uses unicode case folding,1
+scenario: nocase as modifier on locale collation,1
+requirement: accent-insensitive collation (noaccent),1
+scenario: noaccent removes diacritical marks,1
+scenario: noaccent as modifier on locale collation,1
+requirement: locale-aware upper and lower functions,1
+scenario: upper respects column collation locale,1
+scenario: lower respects column collation locale,1
+scenario: upper/lower without collation uses default behavior,1
+requirement: pragma collations lists available collations,1
+scenario: list includes built-in collations,1
+fr1: availability management,1
+fr2: booking system,1
+fr3: participant schedule queries,1
+scenario: empty project summary,1
+scenario: active changes with progress bars,1
+scenario: no active changes,1
+requirement: completed changes display,1
+scenario: completed changes listing,1
+scenario: mixed completion states,1
+requirement: specifications display,1
+scenario: specs listing with counts,1
+scenario: specs with parsing errors,1
+requirement: visual formatting,1
+scenario: color coding,1
+scenario: progress bar rendering,1
+requirement: error handling,1
+scenario: file system errors,1
+scenario: invalid data structures,1
+replacement scan specification,1
+requirement: replacement scan registration,1
+scenario: register replacement scan,1
+scenario: re-register replacement scan,1
+requirement: replacement scan invocation,1
+scenario: table name triggers callback,1
+scenario: callback returns function replacement,1
+requirement: active changes display,1
+scenario: complete summary display,1
+fr4: flight conditions validation,1
+requirement: summary section,1
+fr5: event-driven participant slot tracking,1
+timeslot,1
+participant,1
+booking,1
+bookingslot,1
+participantslot,1
+business rules,1
+scheduling logic,1
+booking management,1
+availability management,1
+concurrency & consistency,1
+functional completeness,1
+behavioral correctness,1
+system properties,1
+non-functional goals,1
+open questions / clarifications needed,1
+document history,1
+cli view command - changes,1
+requirement: dashboard display,1
+scenario: basic dashboard display,1
+scenario: no openspec directory,1
+scenario: keep optional symmetry fields nullable,1
+requirement: synthesizer handles not-check-worthy bypass,1
+scenario: parse the cif fixture matrix,1
+re-registration flow,1
+user story 4 - analyze performance metrics by priority level (priority: p2),1
+user story 5 - monitor individual worker details and current tasks (priority: p3),1
+pipeline architecture,1
+worker capabilities and performance,1
+health monitoring,1
+intelligent scheduling and load balancing,1
+backpressure and flow control,1
+graceful shutdown,1
+worker recovery,1
+rest api,1
+blazor gui requirements,1
+pipeline visualization,1
+worker detail cards,1
+priority queue visualization,1
+real-time metrics dashboard,1
+recent events panel,1
+live performance chart,1
+signalr real-time updates,1
+data storage and dependencies,1
+service registration contract,1
+heartbeat parameters,1
+user story 3 - track worker recovery and load rebalancing (priority: p2),1
+user story 2 - observe intelligent task routing and priority handling (priority: p1),1
+user story 1 - monitor real-time pipeline health and throughput (priority: p1),1
+requirement: deterministic extraction before merge,1
+snapshot tests required,1
+isolation tests required,1
+concurrency tests required,1
+observability & monitoring,1
+metrics to emit,1
+logs to capture,1
+final constitutional compliance statement,1
+key entities _(include if feature involves data)_,1
+core:update-spec-metadata,1
+requirement: merging optimized fields,1
+feature specification: intelligent pipeline orchestrator,1
+requirement: persistence,1
+requirement: config-based factory delegates through resolveupdatespecmetadatadeps,1
+spec dependencies,1
+tests share the single production data folder,1
+broken image download,1
+profile picture badge on homepage,1
+hyperlinks in training markdown,1
+dog training plans show training id's instead of names,1
+dog training plan does not allow to click through to individual training details,1
+circuit breaker configuration,1
+observability & metrics,1
+affected files,1
+acid & data integrity,1
+scenario: non-existent change rejected,1
+scenario: archived change rejected,1
+requirement: structural summary output,1
+scenario: new capability summary,1
+scenario: modified capability summary,1
+scenario: multiple capabilities,1
+requirement: operation counts footer,1
+scenario: mixed operations footer,1
+scenario: added-only footer,1
+requirement: json output,1
+scenario: json output for mixed change,1
+scenario: json output for empty change,1
+requirement: no side effects,1
+scenario: canon unchanged after preview,1
+scenario: change directory unchanged after preview,1
+requirement: empty change handling,1
+scenario: change with no deltas,1
+requirement: merge failure reporting,1
+scenario: conflicting operations detected,1
+character_recovery_stamina_regen,1
+one-line,1
+scenario: empty change name rejected,1
+scenario: preview an active change,1
+requirement: preview command,1
+scenario: missing binding uses direct forwarding,1
+completed features,1
+key implementation highlights,1
+issue #5545 spec - service api scope-policy fixture scope overlap and exclusive coverage metrics exposure,1
+combat system implementation,1
+current solution,1
+main implementation areas,1
+unified-access-platform-proxy-routing specification,1
+requirement: unified access must apply bound platform proxy profiles,1
+scenario: bound profile routes outbound request through proxy,1
+requirement: unified access must keep proxy details internal,1
+preview,1
+scenario: consumer success response has no proxy metadata,1
+scenario: upstream request does not receive platform proxy metadata,1
+requirement: proxy execution failures must use existing execution outcomes,1
+scenario: proxy transport failure is upstream execution failure,1
+scenario: proxy timeout is upstream timeout,1
+scenario: failure detail redacts proxy secrets,1
+requirement: disabled bound profiles must prevent unsafe forwarding,1
+scenario: disabled bound profile blocks forwarding,1
+scenario: deleted bound profile blocks forwarding,1
+integration tests required,1
+unit tests required,1
+explicit non-goals,1
+failure modes & recovery,1
+1. business context,1
+story 1 (happy path),1
+story 2 (happy path),1
+story 3 (happy path),1
+story 4 (edge case),1
+story 5 (edge case),1
+3. acceptance criteria (ears),1
+4. api contract,1
+5. technical constraints,1
+feature specification: worker verification,1
+user story 1 - submit verification documents (priority: p1),1
+user story 2 - view verification status (priority: p1),1
+user story 3 - display verified badge (priority: p2),1
+risks & open questions,1
+swarm-001: atlas swarm integration into agent-mcp,1
+us-001: admin invokes swarm on root task,1
+us-002: worker agent uses swarm for subtask,1
+us-003: answer mode for research questions,1
+us-004: swarm with test verification,1
+us-005: tool caching across swarm agents,1
+us-006: budget enforcement stops runaway costs,1
+11. success criteria,1
+10. risks,1
+9. memory files affected at closure,1
+type check,1
+navbar,1
+hero section,1
+features section,1
+steps section,1
+why choose section,1
+cta section,1
+footer,1
+code style notes,1
+start dev server,1
+1. contexto,1
+8. dependencies (incluindo cross-release),1
+2. personas,1
+3. escopo,1
+3.1 projetos cobertos nesta release (3 fixos),1
+4. non-goals (consolidados),1
+5. per-kind content contract,1
+5.1 `projectbase` (compartilhado),1
+5.2 `casestudyproject` (`dadaia-workspace`),1
+5.3 `metaproject` (`portifolio`),1
+5.4 `gamesproject` (`tauan-games`),1
+us-007: swarm disabled maintains backward compatibility,1
+data entities,1
+swarmrun,1
+schema_version,1
+limits enforced transactionally,1
+data model changes,1
+global table rules (mandatory for all tables),1
+indexing requirements,1
+referential integrity rules,1
+critical tables detail,1
+attempts (runtime integrity),1
+attempt_answers (append-only),1
+attempt_events (immutable audit trail),1
+version bumping rules,1
+license validation (mandatory on every workspace request),1
+transaction boundaries,1
+schema initialization (provisioning endpoint),1
+idempotency strategy (hybrid redis + database fallback),1
+authoritative time usage,1
+server-authoritative time (mandatory),1
+client time must not be trusted,1
+observability requirements,1
+structured logging (all schema operations),1
+critical path metrics,1
+schema version validation & async migration (mandatory on first connection),1
+license & version enforcement,1
+swarmagent,1
+requirement: hide the create form when the owner's node is already in a family,1
+swarmoutput,1
+toolcache,1
+toolcall,1
+spec adapter-codex-cli,1
+exclusions,1
+spec: issue 6192 - mcp tool schemas must be discoverable,1
+ac-1 per-tool input schemas are concrete,1
+ac-2 output schema is structured,1
+ac-3 schema contract tests enforce discoverability,1
+scenario: membership panel shown instead of the create form,1
+new tables introduced,1
+scenario: create form shown when node is not a member,1
+scenario: create form shown while membership query is loading,1
+scenario: submission guard as defence-in-depth,1
+feature specification: tenant baseline schema,1
+constitutional compliance declaration,1
+session 2026-02-16,1
+isolation impact analysis,1
+tenant resolution flow (separate auth/tenant namespaces),1
+database layer,1
+hard rules,1
+batch goal,1
+global product constraints,1
+meeting link behavior,1
+expected: clean build with no errors,1
+expected: all tests pass including new createagentstep tests,1
+e2e tests (if implemented),1
+expected: workflow-interrupt.e2e.test passes,1
+1. inngest promise.race cleanup,1
+2. session resume mechanics,1
+3. permission mode override,1
+4. backward compatibility,1
+requirement: snapshotstore interface abstracts storage backend,1
+scenario: store method returns url,1
+scenario: delete method removes snapshot,1
+scenario: exists method checks presence,1
+requirement: localsnapshotstore writes to filesystem,1
+scenario: local store writes file,1
+scenario: local store deletes file,1
+scenario: local store handles missing file on delete,1
+requirement: s3snapshotstore uploads to s3 with correct metadata,1
+scenario: s3 upload with correct metadata,1
+scenario: s3 delete removes object,1
+requirement: provider selection via environment variable,1
+scenario: default to local store,1
+e2e tests,1
+phase 3: frontend - interactive mode,1
+phase 2: backend - api endpoints,1
+`help --json`,1
+read commands,1
+create command,1
+update command,1
+delete command,1
+output format,1
+self-documenting agent interface,1
+`capabilities`,1
+`schema event`,1
+`schema errors`,1
+error model,1
+phase 1: backend - inngest interrupt loop,1
+exit codes,1
+endpoint modeling,1
+implementation preferences,1
+open items still worth deciding,1
+inngest human-in-the-loop,1
+1. inngest interrupt loop,1
+2. backend api endpoints,1
+3. interactive agentsessionviewer,1
+modified files (6),1
+scenario: s3 store selected,1
+payment specification,1
+requirement: tool-agnostic updates,1
+8. future enhancements (post-mvp),1
+4.1 command mode flow,1
+4.2 interactive mode flow,1
+4.3 add todo flow (interactive),1
+4.4 list/filter flow,1
+4.5 complete todo flow,1
+5. acceptance criteria,1
+core functionality,1
+data persistence,1
+7. technical constraints,1
+why this exists,1
+category object (metadata),1
+methodology,1
+summary table,1
+open questions for matt,1
+proposed next step(s),1
+what this spec does not do,1
+commit strategy,1
+timeline,1
+after the diagnostic,1
+issue #4004 spec,1
+4. interaction flows,1
+todo object,1
+scenario: updating files,1
+9. compliance,1
+4. non-goals / deferred,1
+5. decisions,1
+6. architecture,1
+6.1 initialization,1
+6.2 trace tree (target shape),1
+6.3 integration points (where spans are added),1
+7. signal lineage (gdpr art. 22),1
+example lineage record (`fraud_risk`),1
+8. evaluation harness,1
+11. configuration (env vars),1
+3. data model,1
+12. acceptance criteria (testable),1
+14. setup reference,1
+todo app - requirements specification,1
+1. product overview,1
+2. core features,1
+2.1 todo management,1
+2.2 organization,1
+2.3 data persistence,1
+2.4 interface modes,1
+command design,1
+categories,1
+delta: course-structure,1
+private events,1
+6.5 resolved (cesar 2026-06-04),1
+feature: cruise control (automated workflow),1
+testing hello project,1
+brief intro/description,1
+project identity,1
+feature roadmap,1
+feature 1: basic server setup,1
+feature 2: implement unit tests,1
+feature 3: add error handling and logging,1
+feature 4: integrate continuous integration and deployment,1
+global rules,1
+service build,1
+build variants,1
+qa seed data,1
+qa email sender,1
+mise tasks,1
+dockerfile,1
+scenario: qa build includes seed data,1
+scenario: production build excludes seed data,1
+scenario: dev build proxies to vite,1
+scenario: release production task builds full binary,1
+"6.3 iter-5 -> iter-6 fix list (every item is a blocker, not polish)",1
+6.2 canonical card tokens (single source of truth),1
+out of scope (tracked elsewhere),1
+fuera de alcance,1
+requirement: module 07 canonical delivery,1
+scenario: module 07 implementation check,1
+requirement: module 07 deliverable coverage,1
+scenario: module 07 deliverable validation,1
+estado,1
+objetivo,1
+fuente de verdad,1
+estado actual confirmado,1
+alcance incluido,1
+reglas de persistencia,1
+flows,1
+spec: issue #3300 - close review #37 curriculum/meta-cognition gaps in live rl runtime,1
+ac-1 live decision spans include confidence/meta-cognition telemetry,1
+ac-2 apo capping uses curriculum weighting,1
+ac-3 learning trend state is emitted per category,1
+ac-4 review #37 no longer reports stale opentelemetry status,1
+feature specification: date-bound skip,1
+session 2026-04-24,1
+"modes data (csv-first, per project convention)",1
+reuse map (verified anchors),1
+scenario: release qa task builds binary with seed data,1
+scenario: qa build uses consolesender instead of smtpsender,1
+scenario: qa build simulates permanent failure for @example.com,1
+cli name,1
+scenario: generating slash commands for opencode,1
+scenario: generating slash commands for windsurf,1
+contracts,1
+settings data model,1
+settingsrepository,1
+navigation contract,1
+category list,1
+`m365-owa-cli` specification baseline,1
+primary design principles,1
+supported auth methods,1
+scenario: generating slash commands for claude code,1
+1. environment variable,1
+2. plaintext token files,1
+3. direct token argument,1
+4. edge browser token extraction,1
+multiple connections,1
+calendar scope,1
+time behavior,1
+event model,1
+recurring events,1
+scenario: generating slash commands for cursor,1
+requirement: slash command configuration,1
+scenario: qa build simulates timeout for @fail.com,1
+requirement: pure scheduler core,1
+scenario: qa build simulates slow delivery for @slow.com,1
+scenario: qa build requires no external email dependencies,1
+scenario: production build excludes simulated failure domains,1
+issue #4135 spec,1
+valence-hyperion-integration change spec: valence tick scheduler,1
+requirement: tick scheduler scope,1
+scenario: scheduler scope is bounded,1
+requirement: tick scheduler contract,1
+scenario: not-due work remains queued,1
+scenario: core has no implicit time,1
+scenario: prompting for ai tool selection,1
+requirement: scheduler fixture coverage,1
+scenario: empty queue drains cleanly,1
+requirement: optional scheduler wiring,1
+scenario: plugin disabled has no timer effect,1
+requirement: scheduler validation,1
+scenario: scheduler closeout is reviewable,1
+format-features specification,1
+feature spec: /sync command,1
+requirement: ai tool configuration,1
+`apps/frontend/src/routes/index.tsx`,1
+visual reference (pencil),1
+scenario: avoid online fixture fetches,1
+5.10. new dependencies,1
+scenario: time-to-clarity optimization,1
+spec: cross-chain usdc deposits via stargate,1
+1. meta information,1
+2. context,1
+3. key technical drivers,1
+4. current state,1
+4.1. receive sheet,1
+4.2. transaction types,1
+4.3. websocket subscriptions,1
+4.4. database schema,1
+5. proposed solution,1
+5.2. chain selector component,1
+5.3. stargate widget integration,1
+5.4. bridge deposit tracking,1
+a. explicit source tx hash capture,1
+b. server-side reconciler,1
+c. websocket detection (ux accelerator),1
+5.5. database schema,1
+5.6. server actions,1
+5.7. queries,1
+5.8. transaction history integration,1
+scenario: applying progressive rigor,1
+requirement: lightweight-by-default guidance,1
+scenario: routing detail to the right artifact,1
+scenario: deleted sector exposes unplaced tags,1
+scenario: list all active board concepts,1
+scenario: create a new board concept,1
+scenario: deactivate a board concept,1
+scenario: protected delete requires confirmation,1
+requirement: llm sector execution result,1
+scenario: confirm diff returns item results,1
+scenario: partial failure is visible,1
+requirement: sector action refreshes hierarchy closure,1
+scenario: new sector triggers placement opportunity,1
+docs-agent-instructions specification,1
+scenario: distinguishing spec vs implementation content,1
+requirement: quick reference placement,1
+scenario: loading templates at the top,1
+requirement: embedded templates and examples,1
+scenario: providing file templates,1
+requirement: pre-validation checklist,1
+scenario: highlighting common validation failures,1
+requirement: progressive disclosure of workflow guidance,1
+scenario: organizing beginner and advanced sections,1
+requirement: behavior-first spec authoring guidance,1
+5.9. cache keys,1
+6. component structure,1
+requirement: raw workflow tool call is suppressed,1
+7. implementation steps,1
+scenario: healthydatabase,1
+scenario: unhealthydatabase,1
+2. goals and non-goals,1
+3. personas and assumptions,1
+4. user experience (frontend),1
+5. api (backend),1
+6. validation and security,1
+7. processing and retries,1
+8. response body preview handling,1
+9. observability,1
+10. environment behavior,1
+11. non-functional requirements,1
+12. testing strategy,1
+13. risks and mitigations,1
+14. out of scope (reiterated),1
+15. implementation notes,1
+spec: <nnn-slug>,1
+nome da tool,1
+retorno,1
+feature: linkedin company page variant + playwright setup,1
+fr1: linkedin company page creation (linkedin-setup.sh),1
+requirement: healthcheck,1
+requirement: connectionpooling,1
+database specification,1
+8.1. unit tests (vitest),1
+step 1: database,1
+step 2: bridge domain scaffold,1
+step 3: stargate widget,1
+step 4: receive sheet extension,1
+step 5: server actions + queries,1
+step 6: bridge status tracking,1
+step 7: transaction history,1
+step 8: pending deposits ui,1
+8. testing strategy,1
+8.2. integration tests,1
+scenario: config.yaml has no project context,1
+8.3. manual testing,1
+universal,1
+feature-specific,1
+capability: ch1,1
+public api,1
+build configuration,1
+requirement: implementation loop executes claude per task,1
+scenario: claude receives enriched prompt,1
+scenario: config.yaml has project context,1
+requirement: board concept user crud,1
+scenario: inactive board concepts excluded from matching,1
+scenario: board concept creation,1
+requirement: board concept persistence,1
+scenario: empty polyhedra result is not a warning,1
+2. background & motivation,1
+what the executor can do without asking,1
+what requires stopping and reporting,1
+6. rollback plan,1
+7. out of scope (explicit),1
+db state (demo tenant only),1
+make state,1
+11. lessons already incorporated,1
+12. make scenario architecture (reference for executor),1
+13. test protocol,1
+test 3: duplicate detection,1
+test 4: crm reflects new data,1
+cleanup,1
+requirement: agents.md rendered with worktree context,1
+scenario: worktrees enabled with checkout_subdir strategy,1
+scenario: worktrees enabled with checkout_siblings strategy,1
+scenario: worktrees enabled with bare_control_siblings strategy,1
+scenario: worktrees disabled,1
+scenario: managed block update preserves user content,1
+specification: s3 video storage,1
+scenario: polyhedra analysis fails after successful parsing,1
+requirement: backend treats polyhedra analysis warnings as non-fatal,1
+scenario: mark polyhedron visibility dependencies,1
+scenario: mark cell-boundary-only bonds independently from one-hop images,1
+requirement: backend generates preview bonds with pymatgen,1
+scenario: generate default bonds,1
+scenario: generate bonds with a selected allowlisted algorithm,1
+scenario: reject unsupported bond algorithm identifiers,1
+requirement: backend returns one-hop bonded image data as a scene superset,1
+scenario: generate one-hop bonded images from canonical atoms,1
+scenario: generate one-hop bonded images from cell-boundary atoms,1
+scenario: stop after one hop,1
+scenario: mark image reasons,1
+requirement: backend treats bond analysis warnings as non-fatal,1
+scenario: use center color,1
+scenario: bond analysis fails after successful parsing,1
+scenario: empty bond result is not a warning,1
+requirement: backend generates crystal toolkit-compatible preview polyhedra,1
+scenario: generate default polyhedra,1
+scenario: generate polyhedra with selected connectivity,1
+scenario: suppress reverse and same-species centers,1
+scenario: skip incomplete coordination environments,1
+requirement: backend returns renderable polyhedron geometry,1
+scenario: return hull atom indices and faces,1
+specific requirements,1
+existing code to leverage,1
+feature specification: parallel ingestion with cross-source deduplication,1
+requirement: metadata retention policy,1
+scenario: full pipeline data available,1
+spec - deploy-auto-rollback-on-failure,1
+1) escopo,1
+2) requisitos funcionais (rf),1
+3) requisitos nao funcionais (nfr),1
+4) criterios de aceitacao (ca),1
+requirement: sqlite database optimization,1
+scenario: database vacuum at startup,1
+scenario: database vacuum after large deletion,1
+scenario: metadata cleanup,1
+scenario: not check-worthy claim bypass,1
+specification: knip + pre-commit enhancements,1
+decisions,1
+detection at update time,1
+explicit override,1
+filter application,1
+visibility,1
+backwards compatibility,1
+entities,1
+clarification points,1
+requirement: synthesizer reads all upstream data from pipelinestate,1
+scenario: git-ignore cache within session,1
+user story 1 - cross-source duplicate prevention (priority: p1),1
+scenario: quick refresh with git diff,1
+user story 2 - parallel source fetching (priority: p2),1
+user story 3 - multi-source attribution tracking (priority: p3),1
+user story 4 - collision metrics & monitoring (priority: p4),1
+feature specification: ros 2 educational module,1
+user story 1 - ros 2 fundamentals learning (priority: p1),1
+user story 2 - python-ros integration learning (priority: p2),1
+user story 3 - urdf structure understanding (priority: p3),1
+requirement: project context refresh,1
+scenario: full refresh on new project,1
+requirement: project question answering,1
+scenario: verdict with low confidence due to conflicting evidence,1
+scenario: ask about project,1
+requirement: offline report logging,1
+scenario: log a report,1
+requirement: decision logging,1
+scenario: log a decision,1
+requirement: llm configuration error handling,1
+scenario: no llm configured,1
+requirement: synthesizer node produces verdict with confidence and narrative,1
+scenario: verdict with high confidence,1
+fr2: content section migration,1
+fr3: linkedin company page variant (social-distribute),1
+fr4: content-publisher channel mapping,1
+api versioning strategy,1
+user story 1 - select text and view selection metadata (priority: p1),1
+user story 2 - accurate line number capture (priority: p1),1
+user story 3 - accurate character offset capture (priority: p2),1
+employee-modals specification,1
+requirement: contractmodal wraps the contract form in a dialog with token-based footer,1
+scenario: readonly form omits the save button,1
+"scenario: form fields use field and form* atoms, not legacy components",1
+requirement: extrahoursmodal wraps the extra-hours form in a dialog with token-based footer,1
+scenario: category select includes all standard categories,1
+scenario: vacation-days mode swaps amount/when for from/to,1
+scenario: submit dispatches the existing api call and triggers `on_saved`,1
+requirement: new formcheckbox atom under src/component/form/,1
+scenario: renders an input element with type=checkbox,1
+scenario: reflects the value prop,1
+scenario: disabled propagates,1
+scenario: on_change fires with the new boolean value,1
+scenario: label slot renders alongside the input,1
+requirement: new i18n keys for employees page actions,1
+scenario: all four keys translate in all locales,1
+scenario: german values match the reference design,1
+3. public api,1
+session 2026-01-10,1
+feature specification: text selection capture,1
+changelog,1
+security gate,1
+constitutional gates compliance,1
+simplicity gate,1
+library-first gate,1
+test-first gate,1
+integration-first testing gate,1
+anti-abstraction gate,1
+traceability gate,1
+performance gate,1
+accessibility gate,1
+progressive enhancement gate,1
+spec: converters-pack,1
+responsive design gate,1
+browser compatibility gate,1
+api-first gate,1
+review & acceptance checklist,1
+content quality,1
+requirement completeness,1
+constitutional compliance,1
+execution status,1
+sdd principles applied,1
+4. skill markdown format,1
+5. system-prompt assembly,1
+"operating model (from claude.md, the kit's root operating doc)",1
+skill inference delta,1
+user story 3 - see real persistent thumbnails (priority: p1),1
+user story 4 - search and filter current folder (priority: p2),1
+user story 5 - preserve existing asset workflows (priority: p1),1
+workbench multi-step research spec,1
+spec-compress-001: context compression for pipeline phase transitions,1
+`pkg/worker/compress/compressor.go`,1
+`pkg/worker/compress/budget.go`,1
+`pkg/worker/compress/summarizer.go`,1
+`pkg/worker/compress/pruner.go`,1
+current behavior,1
+user story 1 - navigate project assets like unity (priority: p1),1
+new behavior,1
+ui changes,1
+feature: readme docs,1
+wi-1283 suite path decision,1
+vault-workflow-board specification,1
+requirement: workflow run surfaces as board data,1
+scenario: manifest without workflowprogress,1
+requirement: workflow board renders two-pane with reused agent transcript,1
+scenario: selecting a board agent reuses the session-detail preview,1
+user story 2 - inspect imported assets in a thumbnail grid (priority: p1),1
+feature specification: unity asset browser parity,1
+spec hierarchy excerpts,1
+user story 1 - save playlist to tidal account (priority: p1),1
+skill instructions,1
+output contract,1
+ask for json output and validate after.,1
+7. integration points,1
+9. out of scope,1
+10. open questions,1
+feature specification: tidal playlist export,1
+session 2026-01-04,1
+user scenarios & testing _(mandatory)_,1
+user story 2 - rename playlist before saving (priority: p1),1
+scope boundaries,1
+user story 3 - cancel save operation (priority: p2),1
+user story 4 - handle save failures gracefully (priority: p2),1
+user story 5 - visual feedback during save (priority: p3),1
+requirements _(mandatory)_,1
+save button ui,1
+save modal,1
+playlist creation,1
+feedback and error handling,1
+state management,1
+api testing strategy,1
+openapi specification,1
+fr5: brand guide update,1
+api contracts,1
+get /auth/me (existing),1
+patch /users/me (new),1
+task stats (derive from get /tasks),1
+technical specifications: resilient index building,1
+1. architecture overview,1
+1.1 system context,1
+1.2 fractal build status hierarchy,1
+1.3 data flow: query execution with build status,1
+2. component specifications,1
+2.1 indexmanager (orchestrator),1
+2.2 baseindex (abstract base class),1
+"in search(), build(), update() methods:",1
+... existing logic ...,1
+2.3 standardsindex (concrete implementation),1
+conditionally add fts if enabled,1
+... existing search logic ...,1
+2.4 codeindex (concrete implementation),1
+conditionally add graph if enabled,1
+2.5 componentdescriptor (enhanced),1
+2.6 dynamic_build_status() helper,1
+2.7 progress callback system,1
+api contract reference,1
+states,1
+layout structure,1
+backend changes required,1
+tr1: playwright mcp integration,1
+tr2: sed migration safety,1
+tr3: backward compatibility,1
+tr4: error handling (content-publisher),1
+functional specifications,1
+1. profile data display,1
+2. edit profile form,1
+3. task statistics cards,1
+4. avatar upload,1
+new endpoint: `patch /users/me`,1
+ui/ux requirements,1
+request body (userupdate schema),1
+response: userresponse (existing schema),1
+new endpoint: `post /users/me/avatar`,1
+request: multipart/form-data with 'file' field,1
+response:,1
+user model update,1
+frontend implementation,1
+route addition,1
+api endpoints (rtk query),1
+... embed and index chunk ...,1
+also write to progress file,1
+3. api specifications,1
+7.1 phased implementation,1
+6.1 three-tier caching (perf-001),1
+6.2 dynamic ttl strategy (perf-002),1
+6.3 lazy progress reporting (perf-003),1
+6.4 background rebuild (perf-004),1
+6.5 atomic cache operations (perf-005),1
+bad: lock held for entire rebuild,1
+good: lock only for cache updates,1
+rebuild happens outside lock (background thread),1
+7. implementation notes,1
+7.2 testing strategy,1
+in indexmanager.__init__():,1
+7.3 backward compatibility,1
+8. traceability matrix,1
+9. approval,1
+feature specification: personalshoppingassistant,1
+primary user story,1
+acceptance scenarios,1
+database requirements,1
+technology stack requirements,1
+api specification (api-first approach),1
+6. performance strategies,1
+5.5 corruption handler injection (sec-005),1
+3.1 indexmanager.route_action(),1
+warn if max_retries is disabled,1
+3.2 baseindex.build_status(),1
+3.3 component build status check,1
+3.4 corruption handler callback,1
+3.5 telemetry callback,1
+4. data models,1
+4.1 buildstatus (pydantic model),1
+4.2 indexbuildconfig (pydantic model),1
+warn if disk space threshold is too low,1
+warn if max_retries is too high,1
+warn if ttls are too short,1
+5.4 progress file isolation (sec-004),1
+warn if resource error ttl is too long,1
+warn if backoff base is too high,1
+4.3 componentdescriptor (enhanced),1
+5. security considerations,1
+5.1 thread safety (sec-001),1
+atomic operation,1
+5.2 telemetry safety (sec-002),1
+don't propagate - telemetry is optional,1
+5.3 disk space validation (sec-003),1
+scenario: no performance regression,1
+requirement: entry-level digest computation,1
+requirement: performance and caching,1
+spec: specification reference annotation,1
+flujo sdd: /speckit.specify,1
+2. historias de usuario cubiertas,1
+3. actores,1
+4.1 pantalla pos,1
+4.2 carrito de compra,1
+4.3 descuento,1
+4.4 cliente (opcional),1
+4.7 comprobante,1
+4.8 historial de ventas,1
+capability,1
+scenario: single-token group,1
+requirement: parser shall verify version consistency between code and specification file,1
+scenario: parser loads matching specification file,1
+scenario: specification file not found,1
+scenario: version mismatch between parser and specification,1
+requirement: parser output shall include specification version in section header,1
+scenario: user views parsed output,1
+requirement: multi-token groups shall display spec section reference right-aligned,1
+scenario: group created by prefix attachment rule,1
+scenario: group created by morphology attachment rule,1
+us-5: filter panel warns when overseerr is unavailable,1
+us-4: partially available content is clearly labeled,1
+us-3: global filter toggle excludes available content,1
+us-2: availability status pre-fetched and cached,1
+ac-3 cortex bulletin refresh supports llm summarization with safe fallback,1
+ac-4 new-session prompt initialization injects latest cortex bulletin via arcswap,1
+ac-5 existing auth/session behavior remains stable,1
+ac-6 scoped verification gates pass,1
+requirement: separate overpass host,1
+scenario: host isolation,1
+scenario: host-specific configuration lives in its own directory,1
+requirement: planner-side configuration for the overpass proxy,1
+scenario: endpoint configurable,1
+scenario: missing configuration handled gracefully,1
+requirement: overpass observability,1
+scenario: service up metric,1
+scenario: replication lag metric,1
+webmcp cart integration (webmcp-cart-integration),1
+req 1: dedicated add to cart rest api,1
+req 2: browser-native tool registration,1
+spec: overseerr integration,1
+what & why,1
+us-1: admin configures overseerr connection,1
+scenario: group created by object marker rule,1
+requirement: spec reference format shall use square brackets with section number only,1
+requirement: maintained scenario dry-run coverage,1
+domain review (carry-forward),1
+scenario: unit tests pass,1
+scenario: integration test with test fixture,1
+scenario: syntax error injection resilience,1
+requirement: inline opcode routing,1
+scenario: executing a system opcode,1
+scenario: executing a user-defined opcode,1
+scenario: eval (call opcode) dispatches via re-enqueue,1
+[compliance] fix 3 violations - error handling,1
+description,1
+initialize-vite-frontend-foundation specification,1
+scenario: format validation,1
+requirement 1,1
+scenario: la spa inicia y build termina,1
+requirement 2,1
+scenario: importa phosphor icons,1
+spec #2120,1
+screens,1
+requirement: symphony project configuration,1
+scenario: operator creates a symphony project with an inline github token,1
+scenario: operator updates a symphony project without a new github token,1
+requirement: aga module validation scaffolding,1
+breaking change assessment,1
+frozen module check,1
+downstream effects,1
+requirement: parser shall extract section mappings from specification markdown file,1
+scenario: extract sections from html comment tags (preferred strategy),1
+scenario: fallback to known section numbers when tags absent,1
+scenario: mixed tagged and untagged sections,1
+requirement: system shall determine spec rule from group metadata,1
+scenario: rule priority order,1
+scenario: compound preposition,1
+scenario: brace preposition right-attach,1
+scenario: brace preposition left-attach,1
+requirement: alignment shall target column 80 with minimum 2-space gap,1
+scenario: short description line,1
+scenario: medium description line,1
+scenario: very long description line,1
+stabilization sprint: email-sequence.service,1
+hard gate,1
+pillar scores,1
+fastest path to 85%,1
+stabilization tasks,1
+task 1: resolve typescript hard gate,1
+ac-2 cortex refresh reads cross-session memory on heartbeat cadence,1
+ac-1 cortex runtime core exists with deterministic bulletin state,1
+"spec: issue #2717 - implement cortex runtime heartbeat loop, cross-session memory bulletin, and arcswap prompt injection",1
+step 1: account type selection,1
+out of scope and deferred work,1
+implementation order,1
+base branch note,1
+1. pages & routes,1
+1.1 login page,1
+components used,1
+accessibility,1
+1.2 register page,1
+multi-step wizard (4 steps),1
+step 2: personal information,1
+compatibility check,1
+step 3: address information,1
+step 4: email & password,1
+wizard controls,1
+form validation (all steps),1
+api request (step 4 submit),1
+success flow,1
+1.3 forgot password page,1
+1.4 reset password page,1
+token validation,1
+verified harness facts,1
+edge cases and failure modes,1
+install-wizard recommendation,1
+difficulty summary,1
+purpose and scope,1
+background: how `mngr usage` works today,1
+current event contract,1
+current reader aggregation semantics (important),1
+goals and non-goals,1
+layer 1: schema and reader generalization,1
+reader architecture: a hook plus shared utils,1
+wire schema additions,1
+data model additions (`data_types.py`),1
+reader cost resolution,1
+cumulative scope: process vs session,1
+layer 2: canonical pricing table,1
+table,1
+accuracy guard,1
+sharing with `apps/modal_litellm`,1
+layer 3: per-harness writer plugins,1
+"opencode (easy: reported cost, no new logic)",1
+pi (easy: reports cost natively; estimate as fallback),1
+"codex (moderate: token-derived cost, awkward injection)",1
+1.5 email verification page,1
+1.6 profile page,1
+change password modal (1.7: hidden requirement),1
+8.2 component dependencies,1
+9.1 design.md compliance,1
+9.2 tailwind v4 utilities,1
+10. api contract,1
+10.1 request/response formats,1
+10.2 endpoints summary,1
+11. ambiguities identified & resolutions,1
+11.1 open questions,1
+11.2 dependencies on backend,1
+12. success criteria,1
+12.1 functional acceptance,1
+12.2 quality gates,1
+12.3 performance targets,1
+specification end,1
+14. clarifications,1
+clarification #1: remember-me token persistence duration,1
+clarification #2: phone number input flexibility & normalization,1
+"clarification #3: avatar upload file size, format & dimensions",1
+clarification #4: post-login redirect with deep linking support,1
+clarification summary,1
+9. design system alignment,1
+8.1 file structure,1
+2. shared ui components & composables,1
+8. component architecture,1
+2.1 authcard component,1
+2.2 passwordstrength component,1
+2.3 useauthschemas composable,1
+2.4 useauth composable,1
+2.5 usepasswordtoggle composable,1
+3. pinia authentication store,1
+3.1 auth store,1
+4. i18n & rtl configuration,1
+4.1 translation keys,1
+4.2 rtl configuration,1
+5. validation & error handling,1
+5.1 form validation pattern,1
+5.2 error code registry,1
+6. accessibility requirements,1
+6.1 wcag 2.1 level aa compliance,1
+6.2 testing accessibility,1
+7. testing requirements,1
+7.1 unit tests (vitest),1
+7.2 e2e tests (playwright),1
+mc-compatibility change spec: harness dry-run coverage,1
+scenario: maintained row has executable shape coverage,1
+definition of done (stage f overall),1
+# external assumptions,1
+# requirement: req-009 audit logging for gitless behaviors,1
+# requirement: req-010 snapshot performance,1
+# requirement: req-011 audit append performance,1
+# requirement: req-012 documentation and contract alignment,1
+# key entities *(include if feature involves data)*,1
+# assumptions *(mandatory)*,1
+# user assumptions,1
+# technical assumptions,1
+# business assumptions,1
+# dependencies *(mandatory)*,1
+capability spec: claim-intake,1
+# success criteria *(mandatory)*,1
+# out of scope,1
+feature specification: ski mountaineering podcast website,1
+user story 1 - discover featured episode (priority: p1),1
+user story 2 - browse episodes list (priority: p1),1
+user story 3 - read episode details (priority: p2),1
+user story 4 - learn about the show & hosts (priority: p2),1
+user story 5 - find answers quickly (priority: p3),1
+additional measurable outcomes (reasonable defaults),1
+# requirement: req-008 multiple change folder behavior,1
+# requirement: req-007 verbose mode details,1
+# requirement: req-006 default verbosity limits,1
+# requirement: req-005 snapshot failure behavior,1
+requirement: generic skill updates must not save safety reports,1
+scenario: generic update includes a safety report,1
+requirement: dedicated safety report route remains authoritative,1
+scenario: dedicated safety report route receives oversized report content,1
+broughlike map contract spec,1
+user-visible behaviour,1
+feature: test valid spec,1
+scenario: validation passes,1
+feature specification: gitless-workflow-resilience,1
+# overview,1
+# user story 1 - run workflows without git (priority: p1),1
+# user story 2 - archive with uncommitted changes (priority: p2),1
+# user story 3 - reduce default verbosity (priority: p3),1
+# edge cases,1
+# requirements *(mandatory)*,1
+# requirement: req-001 gitless workflow execution,1
+# requirement: req-002 change id resolution without git,1
+# requirement: req-003 archive workspace snapshot,1
+# requirement: req-004 allow archive with dirty workspace,1
+mock data manifest (implementation note),1
+tool signature,1
+requirement: dry-run coverage checker,1
+user story 4 - reschedule an appointment (priority: p4),1
+requirement: sibling worktrees supported,1
+scenario: sibling worktree accessible,1
+requirement: passthrough claude flags after `--`,1
+scenario: resume mode via passthrough,1
+scenario: no flags given,1
+feature specification: appointment scheduling and retrieval,1
+user story 1 - book a patient appointment (priority: p1),1
+user story 2 - retrieve appointment details (priority: p2),1
+user story 3 - cancel an appointment (priority: p3),1
+stargate compose data minimization spec,1
+stream lifecycle,1
+technical design,1
+new contracts,1
+phase 1: core contracts,1
+phase 2: tests,1
+phase 3: deployment,1
+open questions (resolved),1
+interview notes,1
+technical details,1
+approval,1
+scenario: first dir becomes cwd,1
+requirement: first arg is initial cwd,1
+scenario: no args defaults to pwd,1
+scenario: multiple dirs mounted,1
+observation details,1
+date normalization,1
+gherkin acceptance criteria,1
+spec: career history api (user career history),1
+erd,1
+career_histories,1
+interview_sessions,1
+ai_interview_feedbacks,1
+documents,1
+document_feedbacks,1
+"gethistories(uuid memberid, int page, int size)",1
+"gethistorydetail(uuid memberid, long careerhistoryid)",1
+"getreporturl(uuid memberid, long careerhistoryid)",1
+errorcode,1
+problema / necesidad,1
+resultado esperado,1
+alcance,1
+dudas abiertas,1
+requirement: variadic workspace args,1
+web api delta spec,1
+phase 0 entry checklist,1
+phase a feedback fixtures,1
+scenario: resource responsibility has one owner,1
+property 3: structure preservation,1
+property 4: clamping safety,1
+property 5: roundtrip consistency,1
+property 6: byte order fidelity,1
+feature: cyan docs index / intro,1
+testing scenarios,1
+scenario: index page renders,1
+mc-compatibility change spec: stevenarella resource manager,1
+requirement: stevenarella resource boundaries,1
+requirement: stevenarella resource core,1
+cli / slash,1
+scenario: resource decision is testable without io,1
+requirement: stevenarella resource parity,1
+scenario: resource behavior remains stable,1
+requirement: stevenarella resource positive tests,1
+scenario: supported resource paths pass,1
+requirement: stevenarella resource negative tests,1
+scenario: invalid resource paths fail closed,1
+requirement: stevenarella resource validation,1
+scenario: reviewable validation exists,1
+property 2: crc validity,1
+property 1: uniform delta,1
+correctness properties,1
+component diagram,1
+scenario: missing dry-run metadata fails closed,1
+requirement: eligible wrapper conversion,1
+scenario: converted wrapper does not broaden evidence,1
+requirement: documentation separates evidence classes,1
+scenario: reviewer can identify evidence type,1
+requirement: dry-run coverage validation,1
+scenario: validation proves coverage policy,1
+spec: release-loop,1
+fit file time shift requirements,1
+introduction,1
+requirement 1: cli interface,1
+requirement 2: original start time discovery,1
+requirement 3: timestamp field identification,1
+requirement 4: delta application,1
+requirement 5: compressed timestamp handling,1
+requirement 6: crc recalculation,1
+requirement 7: data preservation,1
+requirement 8: user feedback,1
+diagrams,1
+ideas & approaches,1
+existing system,1
+options evaluated,1
+requirement: delegation api endpoint,1
+scenario: expired token rejected,1
+requirement: reconcile tombstone semantics,1
+scenario: extra task is reconciled,1
+requirement: reconcile fix verification,1
+scenario: fix clears drift,1
+scenario: fix cannot clear drift,1
+0. live-test evidence (2026-05-31),1
+3. success criteria,1
+4. pending daniel steps (gating),1
+5. out of scope,1
+6. expected final state,1
+injection methodology (strategy pattern),1
+crossover detection,1
+t021 `edit_and_resim_with_delta` extension (q11=a),1
+slash + kb,1
+domain vo,1
+injection strategies (abc + 4 impls),1
+use cases (`application/`),1
+graph analyzer,1
+scenario: successful delegation creation,1
+scenario: delegation cleared on system reboot,1
+recommendation,1
+scenario: delegation persists across process restarts within same boot,1
+design,1
+public api direction,1
+internal layering,1
+ownership & lifetime rules,1
+tdd implementation sequence,1
+plan,1
+raii follow-ups,1
+requirement: delegation event predicate structure,1
+scenario: delegation event created after oidc login,1
+scenario: delegation predicate contains required fields,1
+requirement: delegation is per-chain,1
+scenario: delegation scope limited to its chain,1
+requirement: delegation ttl management,1
+scenario: delegation expires after ttl,1
+scenario: custom ttl via environment variable,1
+requirement: delegation scope constrains operation types,1
+scenario: operation within scope,1
+scenario: operation outside scope,1
+requirement: delegation storage in sqlite,1
+agent usage plugins,1
+acceptance for part b,1
+scenario: exclamation negation overrides,1
+feature specification: pre-request context window compaction,1
+requirement: missing configuration errors cleanly,1
+scenario: no .shablon anywhere on the path,1
+requirement: missing templates directory errors cleanly,1
+scenario: empty .shablon directory,1
+requirement: empty templates tree is a no-op,1
+scenario: templates directory contains only `_includes/`,1
+requirement: errors halt generation,1
+scenario: jinja syntax error in second template,1
+skill discovery roots + diagnostics,1
+user story 1 - prevent context overflow before llm request (priority: p1),1
+requirement: render log files as plain text,1
+user story 2 - accurate context window configuration (priority: p2),1
+user story 3 - simple token estimation for pre-request check (priority: p3),1
+feature: shutdown-flush,1
+scenario: flushes pending events on close,1
+scenario: stops background threads after close,1
+requirement: project readme with essential information,1
+scenario: readme contains project description,1
+scenario: readme contains prerequisites,1
+scenario: readme contains build and run instructions,1
+scenario: sibling .shablon is not discovered,1
+scenario: explicit cwd,1
+scenario: run from nested subdirectory,1
+scenario: run from project root,1
+typography specification,1
+requirement: canonical type scale,1
+scenario: tailwind exposes every token as a utility class,1
+scenario: token sizes match the design handoff,1
+requirement: body baseline and mobile breakpoint,1
+scenario: default body inherits 16 px,1
+scenario: mobile body inherits 15 px,1
+requirement: no ad-hoc font-size declarations,1
+scenario: sweep finds no inline font-size declarations,1
+requirement: token-to-element binding,1
+scenario: page headline uses h1 token,1
+scenario: modal title uses lg token,1
+scenario: eyebrow label uses micro token,1
+requirement: generate subcommand,1
+scenario: invoking generate from a configured project,1
+scenario: help output,1
+requirement: bare invocation prints help,1
+scenario: no subcommand,1
+requirement: project root discovery,1
+scenario: readme contains usage overview,1
+scenario: log file with single newlines,1
+overall layout structure,1
+`mngr latchkey link-permissions`,1
+discover what links to a page,1
+"{""title"": ""duckbrain"", ""kind"": ""entity"", ""filepath"": ""..."", ...}]",1
+see what a page links to,1
+read a page with navigation context,1
+"design decision: why comma-separated, not a separate edges table",1
+`mngr latchkey` cli plugin,1
+how,1
+building a `latchkey` from the cli,1
+`mngr latchkey create-agent-env`,1
+`mngr latchkey forward`,1
+scenario: log file with separator lines,1
+concurrency,1
+common cli scaffolding,1
+spec: draft pr workflow,1
+feature specification: ruinae main ui layout,1
+session 2026-02-11,1
+user story 1 - sound designer navigates the full synth interface (priority: p1),1
+user story 2 - sound designer adjusts oscillator parameters (priority: p1),1
+user story 3 - sound designer shapes timbre and envelope (priority: p1),1
+user story 4 - sound designer programs movement and modulation (priority: p2),1
+user experience,1
+files changed,1
+wikilink graph navigation - specification,1
+epic 7: hand submission,1
+scenario: non-log files still use markdown rendering,1
+requirement: display artifact content as plain text,1
+scenario: view proposal,1
+scenario: view design,1
+scenario: view tasks,1
+scenario: view spec,1
+scenario: view implementation log,1
+feature specification: leptos web app mvp,1
+user story 1 - web application shell with styled landing page (priority: p1),1
+user story 2 - fast developer feedback loop (priority: p1),1
+user story 3 - client-side interactivity (priority: p2),1
+scope & assumptions,1
+table of contents,1
+epic 1: dealer route & preact integration,1
+epic 2: game creation flow,1
+epic 3: hand management dashboard,1
+epic 4: player grid & card capture,1
+epic 5: community card capture,1
+epic 6: detection review & correction,1
+ocds r2 document ingestion repair spec,1
+resources,1
+feature: practices collection page update,1
+scenario: root readme exists and describes layout,1
+scenario: system-level scripts stay at root,1
+scenario: tc-api scripts are in tc-api/scripts/,1
+requirement: dockerfile uses targeted copy commands,1
+scenario: dockerfile copies individual packages,1
+scenario: dockerfile workdir is tc-api,1
+requirement: docker-compose volume mounts reference tc-api subdirectory,1
+scenario: uploads volume mount uses tc-api path,1
+scenario: builds volume mount uses tc-api path,1
+requirement: root readme describes monorepo structure,1
+requirement: no dead remnants exist,1
+criterios de aceitacao,1
+scenario: no docktap pycache remnants,1
+scenario: no tlog tombstone package,1
+scenario: no stray test files at root,1
+frontend-architecture specification,1
+requirement: settings page,1
+scenario: save prompt-cache affinity ttl,1
+scenario: view sticky-session mappings,1
+scenario: purge stale prompt-cache mappings,1
+requirement: accounts page,1
+requirement: scripts are split between root and tc-api,1
+scenario: docker-compose.yml is under tc-api,1
+scenario: dockerfile is under tc-api,1
+requirement: deployment files live with tc-api while shared infra stays at root,1
+scenario: user-visible qr excludes permanent secrets,1
+scenario: firmware is provisioned,1
+requirement: device claiming,1
+scenario: user starts pairing,1
+scenario: device completes pairing,1
+scenario: pairing is attempted without physical presence,1
+requirement: authenticated sms commands,1
+scenario: device receives a valid command,1
+scenario: device receives an unauthenticated command,1
+requirement: signed acknowledgements,1
+scenario: app receives a valid acknowledgement,1
+scenario: app receives a forged acknowledgement,1
+requirement: secret storage,1
+scenario: android persists registration,1
+scenario: device is factory reset,1
+requirement: repository has a monorepo directory structure,1
+scenario: tc-api files are in tc-api/ subdirectory,1
+scenario: tlog is the only trusted-log python project at the repository root,1
+scenario: trust-service is named trust-service,1
+scenario: account selection,1
+scenario: account import,1
+scenario: oauth add account,1
+scenario: near-reset depletion is not a false alarm,1
+scenario: no valid weekly credit data hides pace,1
+requirement: account weekly trend planned line,1
+scenario: weekly trend shows planned depletion between resets,1
+scenario: weekly trend plan restarts after reset,1
+requirement: dashboard request-log list excludes deleted-account rows,1
+scenario: deleted account log hidden from recent request rows,1
+scenario: deleted account log hidden from request-log facets,1
+requirement: dashboard overview metrics keep soft-deleted request logs,1
+scenario: deleted account log still counted in overview metrics,1
+requirement: dashboard settings page exposes password session lifetime,1
+scenario: admin updates dashboard password session lifetime,1
+scenario: admin chooses a long dashboard session lifetime,1
+requirement: event log 0 shall declare a single chain owner public key,1
+scenario: baseline owner key declared at chain origin,1
+scenario: single-owner semantics are explicit,1
+scenario: owner key used for dsse envelope signing,1
+spec - whatsapp-stage-auth-acl-preflight,1
+requisitos funcionais,1
+requisitos operacionais,1
+scenario: missing weekly credit data is omitted,1
+scenario: over-plan pace shows pause needed to break even,1
+scenario: device oauth start begins polling,1
+scenario: weekly credits pace uses account reset deadlines,1
+scenario: account actions,1
+requirement: request logs display account plan tier,1
+scenario: request log entry keeps its original plan type snapshot,1
+scenario: legacy request log entry without account still renders,1
+requirement: request logs distinguish actual and requested service tiers,1
+scenario: dashboard shows upstream-selected tier and requested tier,1
+requirement: accounts list surfaces quota reset timing,1
+scenario: regular account shows both quota rows,1
+scenario: weekly-only account omits the 5h row,1
+requirement: accounts list respects compact row appearance preference,1
+scenario: default preference shows both rows,1
+scenario: 5h preference shows only the 5h row,1
+scenario: weekly preference shows only the weekly row,1
+requirement: accounts list orders by next reset,1
+scenario: earlier reset sorts first,1
+requirement: dashboard request-log filtering supports api keys,1
+scenario: apply api key request-log filter,1
+scenario: request-log api key options remain expandable,1
+requirement: dashboard weekly credits pace,1
+user story 5 - sound designer configures effects and master output (priority: p2),1
+row 1: sound source,1
+procedure,1
+scenario: enum_range on non-existent type,1
+17. recommended first slice,1
+requirement: restricted sandbox mode fails closed,1
+scenario: restricted plugin denied startup when sandbox unavailable,1
+scenario: network denied by sandbox policy,1
+scenario: writable roots are bounded,1
+scenario: vm verifies sandbox boundary or fail-closed behavior [r[process-extension-sandboxing.restricted-mode.vm-boundary]],1
+enum utility functions,1
+requirement: enum_range function,1
+scenario: enum_range returns all values,1
+scenario: enum_range with null,1
+scenario: validate accepts a compatible .so,1
+requirement: enum_first function,1
+scenario: enum_first returns first value,1
+requirement: enum_last function,1
+scenario: enum_last returns last value,1
+feature: cargo-exaudf,1
+scenario: new scaffolds a buildable udf crate,1
+scenario: new rejects an existing non-empty target,1
+scenario: build produces a fully-static musl .so,1
+scenario: build installs the musl target when missing,1
+16. acceptance criteria,1
+14. non-goals,1
+13.3 ui must communicate,1
+13.2 skill must instruct,1
+8.1 create flow,1
+8.2 refresh flow,1
+8.3 update flow,1
+9. connector strategy,1
+9.1 read-only v1,1
+9.2 execute-time enforcement,1
+9.3 credential storage,1
+9.4 initial connector candidates,1
+10. ui changes,1
+10.1 entry header connector tab,1
+10.2 new project live artifact entry,1
+10.3 artifact tree,1
+10.4 preview panel,1
+10.5 chat integration,1
+11. implementation plan,1
+11.5.1 optional mcp server design,1
+12. file-level landing plan,1
+13. security and trust model,1
+13.1 daemon must enforce,1
+scenario: build emits a schema sidecar for annotated udfs,1
+scenario: validate rejects an abi or fingerprint mismatch,1
+row 2: timbre & dynamics,1
+screen components,1
+scenario: setting up an interval-based medication,1
+requirement: dosage tracking,1
+scenario: viewing medication details,1
+feature specification: utils and infrastructure,1
+user story 1 - see the revealed icon and remaining box count (priority: p1),1
+user story 2 - open another box immediately (priority: p1),1
+user story 3 - celebrate completing the full set of 6 icons (priority: p2),1
+user story 4 - navigate back to the entry screen or previous screen (priority: p2),1
+ui/ux requirements *(from figma)*,1
+navigation flow,1
+scenario: validate rejects a .so missing any entry symbol,1
+visual requirements,1
+key entities *(from parent spec)*,1
+api dependencies,1
+status,1
+pre-flight findings (locked 2026-05-22),1
+new file,1
+audit pass,1
+acceptance for part a,1
+buttons to attach,1
+requirement: medication schedule configuration,1
+spec: feat-one-shot-4390-account-delete-sentry,1
+8. test plan,1
+5.6 changelog (required deliverable),1
+scenario: build verifies the artifact exports at least one named entry point,1
+spec: colour-theme,1
+how to fill + legal forms + ids: see ../global-spec-info.md,1
+view,1
+requirement: decisions section,1
+scenario: active decisions displayed,1
+scenario: superseded decisions summarized,1
+scenario: no decisions omits section,1
+requirement: summary includes decision count,1
+scenario: summary with decisions,1
+scenario: summary without decisions,1
+2. context & dependencies,1
+4. non-goals (explicitly out of scope),1
+5. detailed requirements,1
+5.1 review checklist (must be performed and its results recorded),1
+5.2 apply worthwhile fixes,1
+5.3 backend / api,1
+5.4 frontend / ui,1
+5.5 configuration,1
+8. runtime flows,1
+7.4.1 `html_template_v1` binding contract,1
+7.4 html document model,1
+r4: dry-run end-to-end test,1
+workflowclassifier interface,1
+piidetector interface,1
+deploy checklist,1
+deploy steps,1
+post-deploy validation,1
+depends on,1
+r1: submission format validator,1
+r2: runtime environment checker,1
+r3: size budget validator,1
+r5: pre-submission checklist,1
+7.3.1 shared bounded json constraints,1
+outcomes,1
+tdd notes,1
+2. user story,1
+3. requisitos funcionais (fr66),1
+6. schemas zod (packages/types),1
+7. itens para clarify,1
+8. estrutura de arquivos (proposta),1
+9. success criteria,1
+11. clarifications,1
+critical contracts,1
+performance requirements,1
+epic 6: integration & deploy (3-4 dias),1
+epic 5: active learning system (8-10 dias),1
+row 3: movement & modulation,1
+row 4: effects & output,1
+control palette & visual design language,1
+cross-component integration,1
+layout reference *(supplementary)*,1
+full layout wireframe,1
+row summary table,1
+section dimensions reference,1
+control palette summary,1
+control mapping to layout sections,1
+known limitations,1
+context layer - spec document,1
+us-1: routing inteligente,1
+architecture overview,1
+implementation epics,1
+epic 1: foundation library (3-5 dias),1
+epic 2: routing foundation (5-7 dias),1
+epic 3: pii detector (4-6 dias),1
+epic 4: context manager service (7-10 dias),1
+technical specification: retrieval-augmented generation (rag) chatbot,1
+1. project overview,1
+1.1. purpose,1
+1. product goal,1
+"2.1 use `skill + daemon tool endpoint`, not mcp-first",1
+"2.2 keep live artifacts distinct, but project-native",1
+3. what to migrate from monet,1
+3.1 concepts to preserve,1
+3.2 concepts to adapt,1
+3.3 monet files used as source material,1
+4. target architecture,1
+5. user-facing skill shape,1
+5.1 `skill.md` frontmatter,1
+5.2 skill body responsibilities,1
+5.3 agent-callable command surface,1
+6. daemon api design,1
+6.1 connector endpoints,1
+6.2 connector tool endpoints,1
+6.3 live artifact endpoints,1
+7. data model,1
+7.1 storage layout,1
+7.2 core types,1
+7.3 validation rules,1
+2. key decision,1
+live artifacts via agent skills,1
+1.2. intended users,1
+session 2025-12-15,1
+2. goals and objectives,1
+2.1. primary goals (functional),1
+"2.2. secondary goals (quality, safety, usability)",1
+3. system architecture,1
+3.1. high-level component diagram,1
+3.2. responsibilities of each component,1
+3.3. data flow,1
+4. technology stack,1
+5. functional requirements,1
+6. prompt & constraint enforcement,1
+7. api specification,1
+7.1. indexing endpoints,1
+7.2. query endpoint,1
+7.3. error handling,1
+8. non-functional requirements,1
+9. constraints,1
+10. testing and validation,1
+11. deliverables,1
+12. completion definition,1
+feature specification: mobile-first sentiment dashboard (powerplan),1
+demo success criteria,1
+user story 1 - tag selection & search (priority: p1),1
+requirement: bid controls and confirmation,1
+capability: bid-modal,1
+requirement: modal layout and styling,1
+scenario: displaying the modal,1
+requirement: countdown timer,1
+scenario: timer visibility,1
+requirement: product information card,1
+scenario: rendering product details,1
+requirement: status badge intersection,1
+scenario: badge positioning,1
+scenario: adjusting bid,1
+test-isolation-guard specification (delta),1
+scenario: confirming bid,1
+optitask resource orchestrator,1
+requirement: path resolution chain,1
+objetivos operacionais,1
+behavior esperado do runtime,1
+falha de rede,1
+sem opencv,1
+update,1
+observabilidade,1
+phase 4: polish (p3),1
+phase 3: page integration (p2),1
+phase 2: components (p1),1
+phase 1: foundation (p0),1
+3.1 habitat intelligence schema,1
+3.2 district biodiversity schema,1
+3.3 conservation intelligence schema,1
+4. non-functional requirements,1
+4.1 performance,1
+4.2 accessibility,1
+4.3 kashmir-only content,1
+5. data management,1
+5.1 source of truth,1
+5.2 data validation,1
+6. operational readiness,1
+6.1 observability,1
+6.2 feature flags,1
+7. risk analysis,1
+7.1 top risks,1
+8. evaluation and validation,1
+8.1 definition of done,1
+8.2 acceptance criteria,1
+9. implementation phases,1
+rollout / fallback / rollback,1
+feature specification: fix frontend tags validation,1
+implementation slices,1
+title,1
+scenario: invalidated cache,1
+requirement: native directory convention,1
+scenario: platform-specific native libraries,1
+feature specification: cross-platform todo list,1
+session 2025-10-17,1
+user story 1 - quick task capture (priority: p1),1
+user story 2 - status bar quick access (priority: p1),1
+user story 3 - task management (priority: p2),1
+user story 4 - multi-platform consistency (priority: p2),1
+the described code is on main:,1
+user story 1 - proper tags array submission (priority: p1),1
+"4433, #4437, #4537 (closed as superseded); #4559, #4571 (open as of writing).",1
+goals / non-goals,1
+proposed design,1
+0. preview artifact identity contract (added per perishcode's review),1
+1. pre-merge bake for same-repo prs (the coupling fix),1
+"2. post-merge / nightly demoted to ""uploader + fork path + backstop""",1
+3. release-cut full bake (authoritative snapshot),1
+4. single bucket + tag-union gc (the storage-bound fix),1
+alternatives considered,1
+scenario: cached build script,1
+requirement: build script caching,1
+scenario: missing artifact,1
+scenario: dll copied to output,1
+user story 2 - consistent tags handling (priority: p2),1
+user story 3 - robust tags processing (priority: p3),1
+spec delta: package build system,1
+requirement: build script detection,1
+scenario: package with build.tml,1
+scenario: package without build.tml,1
+requirement: build directive protocol,1
+scenario: parse link-lib directive,1
+scenario: parse link-search directive,1
+scenario: parse copy-artifact directive,1
+scenario: parse warning directive,1
+scenario: parse cfg directive,1
+scenario: parse rerun-if-changed directive,1
+scenario: unknown directive,1
+scenario: normal stdout output,1
+requirement: linker search path resolution,1
+scenario: link with search path and library name,1
+scenario: absolute vs relative search paths,1
+requirement: post-link artifact copying,1
+3. interfaces and api contracts,1
+2.5 district biodiversity intelligence,1
+2.4 distribution intelligence upgrade,1
+sequential spawning,1
+fleet_register,1
+fleet_reserve,1
+fleet_release,1
+fleet_progress,1
+fleet_complete,1
+fleet_blocked,1
+fleet_squawk,1
+parallel vs sequential spawning logic,1
+parallel spawning,1
+hybrid spawning,1
+2.3 conservation intelligence enhancement,1
+progress tracking,1
+specialist status states,1
+progress tracking table,1
+heartbeat mechanism,1
+blocker handling,1
+blocker categories,1
+blocker resolution flow,1
+blocker timeout,1
+review process,1
+specialist tools specification,1
+template variables,1
+example workflow,1
+quality standards,1
+read only (reference only),1
+dependencies completed,1
+communication,1
+mandatory survival checklist,1
+step 1: register with dispatch,1
+step 2: reserve your files,1
+step 3: do the work,1
+step 4: report progress,1
+at 25% - initial structure/tests,1
+at 50% - core implementation,1
+"at 75% - tests passing, cleanup",1
+step 5: handle blockers,1
+step 6: complete the sortie,1
+step 7: release file locks,1
+error recovery,1
+if registration fails,1
+if file reservation fails,1
+if tests fail,1
+if stuck > 10 minutes,1
+automatic validation,1
+review states,1
+revision request,1
+test coverage,1
+related documentation,1
+requirement: tool gateway and platform delivery capability [r[tool-gateway-platform-delivery.capability]],1
+scenario: primary path succeeds [r[tool-gateway-platform-delivery.scenario.primary-path]],1
+scenario: unsupported configuration is explicit [r[tool-gateway-platform-delivery.scenario.unsupported-config]],1
+requirement: tool gateway and platform delivery session observability [r[tool-gateway-platform-delivery.observability]],1
+scenario: session records useful metadata [r[tool-gateway-platform-delivery.scenario.session-metadata]],1
+requirement: tool gateway and platform delivery verification [r[tool-gateway-platform-delivery.verification]],1
+scenario: regression suite covers happy and failure paths [r[tool-gateway-platform-delivery.scenario.regression-suite]],1
+biodiversity module intelligence upgrade specification,1
+1. scope and dependencies,1
+1.1 in scope,1
+core module upgrades,1
+data enhancements,1
+user workflows,1
+1.2 out of scope,1
+1.3 external dependencies,1
+2. key decisions and rationale,1
+2.1 module positioning decision,1
+2.2 habitat intelligence architecture,1
+implementation timeline,1
+phase 5 complete when:,1
+events,1
+observability,1
+event types,1
+event schema,1
+event flow example,1
+specialist operations,1
+post /api/v1/specialist/register,1
+post /api/v1/specialist/reserve,1
+post /api/v1/specialist/release,1
+post /api/v1/specialist/progress,1
+post /api/v1/specialist/complete,1
+post /api/v1/specialist/blocked,1
+post /api/v1/specialist/squawk,1
+coordinator operations,1
+get /api/v1/coordinator/status,1
+get /api/v1/coordinator/specialists,1
+post /api/v1/coordinator/spawn,1
+performance,1
+reliability,1
+scalability,1
+security,1
+rollout / migration / rollback,1
+requirement: repository-tracked generated config schema artifact,1
+user story 2 - time range & historical data (priority: p1),1
+scenario: root addition prevention with glob patterns,1
+scenario: exact file match (updated),1
+scenario: detailed format with agent scoping,1
+scenario: configuration validation with agent field,1
+requirement: configuration validation,1
+scenario: valid preventrootadditions value,1
+scenario: invalid preventrootadditions value,1
+scenario: valid uneditablefiles array,1
+scenario: invalid uneditablefiles value,1
+requirement: combined file protection policies,1
+scenario: overlapping protections,1
+scenario: non-matching paths are allowed,1
+scenario: nested files with root prevention,1
+requirement: configuration default values and backward compatibility,1
+scenario: new configuration format,1
+scenario: detection of old configuration format,1
+scenario: migration example in documentation,1
+requirement: file addition prevention via glob patterns,1
+scenario: exact directory pattern blocks file creation,1
+scenario: recursive directory pattern blocks nested files,1
+scenario: file extension pattern blocks files,1
+requirement: file protection via glob patterns,1
+scenario: prevent root additions disabled,1
+scenario: allow modification of existing root files,1
+scenario: prevent root additions enabled,1
+requirement: event-level digest computation,1
+scenario: event digest from entry digests,1
+scenario: empty entries,1
+scenario: entry order sensitivity,1
+requirement: dsse predicate includes entries and entry_digests,1
+scenario: predicate structure,1
+scenario: digest consistency,1
+spec - headless-workflow-orchestration-sdk,1
+requirement: recovery on startup,1
+scenario: daemon restarts with suspended sessions,1
+scenario: client attaches to suspended session,1
+scenario: message arrives for suspended session,1
+requirement: actor rehydration from automerge,1
+scenario: rehydrated session has conversation history,1
+scenario: corrupt automerge file,1
+requirement: recovery status visibility,1
+scenario: status shows mixed states,1
+pretooluse specification,1
+requirement: root-level file addition prevention,1
+scenario: multiple patterns all enforced,1
+scenario: empty preventadditions array allows all operations,1
+scenario: build generates schema artifact,1
+scenario: invalid non-boolean value,1
+scenario: block edit operation (file modification),1
+scenario: allow glob operations,1
+scenario: allow operations on non-ignored files,1
+requirement: error reporting for blocked operations,1
+scenario: blocked operation error message,1
+scenario: error includes matching pattern,1
+scenario: error indicates setting responsible,1
+requirement: git-ignored file configuration validation,1
+scenario: valid boolean value,1
+scenario: missing field defaults to false,1
+scenario: existing files can be overwritten,1
+requirement: git-ignored combined protection policies,1
+scenario: preventupdategitignored with preventrootadditions,1
+scenario: preventupdategitignored with uneditablefiles,1
+scenario: preventupdategitignored with uneditablefiles overlap,1
+scenario: multiple protection rules enforced,1
+requirement: git-ignore semantics compliance,1
+scenario: leading slash anchors to root,1
+scenario: trailing slash matches directories only,1
+scenario: double asterisk matches nested levels,1
+scenario: block write operation (file creation),1
+scenario: block read operation,1
+requirement: file operation blocking scope,1
+scenario: comments in .gitignore,1
+requirement: write tool exclusivity for preventadditions,1
+scenario: edit tool bypasses preventadditions,1
+scenario: notebookedit tool bypasses preventadditions,1
+requirement: preventadditions error reporting,1
+scenario: error message includes all context,1
+scenario: diagnostic logging for debugging,1
+requirement: file existence check for root additions,1
+scenario: existence check prevents false positives,1
+scenario: file existence allows write,1
+scenario: non-existent file is blocked,1
+requirement: git-ignored file protection configuration,1
+scenario: preventupdategitignored enabled,1
+scenario: preventupdategitignored disabled,1
+requirement: git-ignore pattern matching,1
+scenario: simple pattern match,1
+scenario: glob pattern match,1
+scenario: directory pattern match,1
+scenario: nested .gitignore files,1
+scenario: negation patterns,1
+scenario: entry digest determinism,1
+scenario: single entry digest,1
+requirement: device provisioning,1
+scenario: character insertion,1
+scenario: escape in edit mode returns to navigation,1
+scenario: enter in edit mode also returns to navigation,1
+requirement: escape in navigation mode exits config screen,1
+scenario: escape exits config screen,1
+requirement: save shortcut works in navigation mode,1
+scenario: s saves config and exits,1
+requirement: reset defaults shortcut works in navigation mode,1
+scenario: d resets fields to defaults,1
+requirement: command field supports inline text editing in edit mode,1
+scenario: backspace deletes character before cursor,1
+session 2026-04-14,1
+scenario: cursor movement with arrow keys,1
+requirement: visual distinction between navigation and edit modes,1
+scenario: navigation mode shows no cursor in command field,1
+scenario: edit mode shows cursor in command field,1
+requirement: keybinding hints reflect current mode,1
+scenario: navigation mode hints,1
+scenario: edit mode hints,1
+requirement: endpoint `post /api/v1/tareas-practicas/generate` en academic-service,1
+scenario: docente genera borrador,1
+requirement: escape returns from edit mode to navigation mode,1
+scenario: enter on prompt field opens external editor,1
+scenario: enter on command field activates inline edit mode,1
+requirement: enter activates editing for the focused field,1
+scenario: schema artifact is committed,1
+scenario: build detects stale schema artifact,1
+transaction specification,1
+requirement: transaction history,1
+requirement: payment details,1
+imagens,1
+compose,1
+quickstart,1
+robustez e guardrails,1
+happy path,1
+guardrails,1
+security & threats,1
+rastreabilidade dbc,1
+requirement: config screen has navigation and edit modes,1
+scenario: config screen opens in navigation mode,1
+scenario: no text input in navigation mode,1
+requirement: navigation mode supports field switching,1
+scenario: tab switches from command to prompt,1
+scenario: tab switches from prompt to command,1
+scenario: estudiante intenta generar tp,1
+requirement: audit log structlog `tp_generated_by_ai`,1
+scenario: no audit log en errores antes del llm,1
+6. deliverables,1
+7. success criteria,1
+testing requirements,1
+quality gates,1
+8. implementation notes,1
+key considerations,1
+potential challenges,1
+relevant considerations,1
+ascii reminder,1
+9. testing strategy,1
+10. dependencies,1
+external libraries,1
+other sessions,1
+non-goals (explicitly out of scope),1
+users & roles (frontend ux),1
+routes (pages),1
+ui components (nuxt ui),1
+ux & i18n/rtl requirements,1
+error handling contract (frontend),1
+acceptance criteria (high level),1
+files to create,1
+design patterns,1
+scenario: tp creada desde borrador asistido,1
+5. technical approach,1
+requirement: prompt versionado para tp-gen vive en `ai-native-prompts/`,1
+scenario: bumping prompt no requiere redeploy,1
+post edit & delete,1
+api,1
+ui/ux,1
+requirement: backend-aware agent instructions are cli-first for active work,1
+scenario: active-work markdown is absent in remote mode,1
+scenario: git projections are described as scan/backup surfaces,1
+scenario: backend-aware instructions name the artifact mutation commands,1
+session specification,1
+1. session overview,1
+2. objectives,1
+3. prerequisites,1
+required sessions,1
+required tools/knowledge,1
+environment requirements,1
+4. scope,1
+in scope (mvp),1
+out of scope (deferred),1
+exclusive access (you own these),1
+file contract,1
+task,1
+requirement: close command,1
+6. rollback,1
+machine-local (not committed),1
+db state,1
+11. lessons incorporated,1
+12. pre-merge checklist,1
+spec: telegram streamed responses,1
+key files,1
+streaming strategy detection,1
+ticket lifecycle,1
+scenario: close sets completed,1
+scenario: cancel succeeds when all descendants are terminal,1
+scenario: close rejects parent with non-terminal children,1
+scenario: close succeeds when all children are terminal,1
+scenario: close rejects grandparent with non-terminal grandchild,1
+scenario: close ticket with no children,1
+scenario: close notifies when closing last non-terminal child,1
+scenario: force-close cascades to non-terminal descendants,1
+scenario: force-close leaves already-terminal descendants untouched,1
+requirement: cancel command,1
+scenario: cancel sets canceled,1
+5. stop-on-deviation triggers,1
+requires stopping,1
+can,1
+baselines,1
+scenario: service endpoints optional per subnet,1
+scenario: delegation optional per subnet,1
+requirement: standardization through tfvars patterns,1
+scenario: standard pattern via tfvars template,1
+scenario: additional subnets via tfvars extension,1
+requirement: subnet naming flexibility,1
+scenario: subnet named by map key,1
+scenario: any valid subnet name accepted,1
+feature specification: test coverage completion,1
+session 2025-12-11,1
+user story 1 - dashboard handler coverage (priority: p1),1
+user story 2 - log assertion completion (priority: p2),1
+user story 3 - sentiment model coverage verification (priority: p3),1
+feature specification: auth fixes (phase 1b),1
+user story 1 - account verification (priority: p1),1
+user story 2 - secure session management (priority: p1),1
+user story 3 - privacy-preserving audit logs (priority: p2),1
+user story 4 - accurate client ip tracking (priority: p2),1
+0. pre-authoring reality check,1
+scenario: cancel rejects parent with non-terminal children,1
+scenario: force-cancel cascades to non-terminal descendants,1
+identity,1
+recommendation block,1
+effective take rate,1
+contribution per order,1
+break-even orders,1
+required orders for target net,1
+plan-comparison thresholds,1
+required outputs,1
+kpi cards,1
+detail rows,1
+comparison table,1
+copyable summary,1
+scenario: force-cancel leaves already-terminal descendants untouched,1
+discovery wiring requirements,1
+done criteria,1
+spec: araw-araw habit tracker,1
+what we're building,1
+users and context,1
+relevant files and modules,1
+supabase schema,1
+risks and edge cases,1
+applicable standards,1
+profit math,1
+processing-rate composition,1
+extra gateway-fee exposure,1
+base values,1
+requirement: reopen command,1
+scenario: reopen from completed,1
+scenario: reopen from canceled,1
+primary user,1
+core user stories,1
+page requirements,1
+supported plans in v1,1
+public plans with published pricing,1
+out of scope for direct modeling,1
+inputs,1
+published constants to model,1
+plan cost,1
+monthly billing,1
+annual billing monthly-equivalent,1
+extra thinkific third-party gateway fee,1
+third-party gateway fee cap,1
+processor preset defaults,1
+optional thinkific payments surcharges,1
+calculation rules,1
+scenario: routing to hub is configurable per subnet,1
+scenario: address prefix specified per subnet,1
+requirement: subnet configuration options,1
+scenario: basename with parentheses and unicode mounts successfully,1
+scenario: service health is monitored,1
+requirement: rollback of failed deployments,1
+scenario: roll back from a failed production deployment,1
+pilot table,1
+integration architecture,1
+acceptance per phase,1
+out of scope t113 (backlog),1
+requirement: reject only basenames that break `docker -v` parsing,1
+scenario: basename with spaces mounts successfully,1
+scenario: basename containing `:` is rejected,1
+scenario: variable number of subnets supported,1
+scenario: empty basename is rejected,1
+delta for cli init specification,1
+requirement: non-interactive mode,1
+scenario: select all tools non-interactively,1
+scenario: select specific tools non-interactively,1
+scenario: skip tool configuration non-interactively,1
+scenario: invalid tool specification,1
+scenario: help text lists available tool ids,1
+requirement: interactive mode,1
+requirement: monitoring and health checks,1
+scenario: deploy a new version to staging,1
+requirement: environments and deployments,1
+spec documentation,1
+user story 3 - sentiment mood ring visualization (priority: p1),1
+user story 4 - real-time pulse animation (priority: p2),1
+user story 5 - trend sparklines (priority: p2),1
+user story 6 - article cards with sentiment badges (priority: p2),1
+user story 7 - micro-interactions & haptics (priority: p2),1
+user story 8 - ambient audio (priority: p3),1
+user story 9 - comparative view (priority: p2),1
+user story 10 - stats dashboard (priority: p2),1
+new api endpoints,1
+aggregate sentiment for topics,1
+trend data for sparklines,1
+historical backfill trigger,1
+dynamodb schema updates,1
+demo day checklist,1
+future enhancements,1
+spec requirements document,1
+real agent orchestration testing,1
+mock-free testing infrastructure,1
+v-model workflow validation,1
+scenario: displaying interactive menu,1
+issue #3960 spec,1
+core decoration,1
+scenario: retract settings drawer,1
+requirement: boundary atom visibility can be toggled locally,1
+scenario: show boundary atom images by default,1
+scenario: hide boundary atom images,1
+scenario: re-show boundary atom images,1
+requirement: scene response contains only mvp preview data,1
+scenario: build scene response from a parsed structure,1
+scenario: generate visual images for boundary atoms,1
+scenario: preserve canonical atom count,1
+scenario: exclude deferred scene features,1
+requirement: browser preview renders atoms and unit cell,1
+scenario: render a successful scene,1
+scenario: keep display controls in the right drawer,1
+requirement: preview layout preserves full-bleed canvas with overlay safe areas,1
+scenario: canvas remains full-window,1
+scenario: structure avoids overlay regions,1
+scenario: right drawer does not resize preview safe area,1
+scenario: legend aligns to available preview area,1
+requirement: flexible subnet definition,1
+scenario: subnets defined via variable,1
+scenario: keep future settings absent until implemented,1
+scenario: open settings drawer,1
+requirement: function decoration,1
+requirement: preview provides a right-side settings drawer,1
+scenario: basic function decoration,1
+scenario: keyword-only and variadic parameters,1
+requirement: class decoration,1
+scenario: class attribute documentation,1
+scenario: property documentation,1
+requirement: module documentation,1
+scenario: module attribute documentation,1
+scenario: visibility respect,1
+requirement: default value handling,1
+scenario: suppress default value,1
+scenario: surrogate default value,1
+requirement: decoration safety,1
+scenario: multiple decoration prevention,1
+requirement: sphinx compatibility,1
+scenario: sphinx parsing,1
+requirement: docktap runtime commits emit profile-required identity fields,1
+scenario: workload and instance identity emitted for container-scoped operation,1
+scenario: image identity emitted for image-targeted runtime operation,1
+scenario: every auditable runtime commit carries engine identity,1
+applicable references,1
+sprint order,1
+route structure,1
+hard constraints,1
+ac-2 slash-prefixed typed resume input still surfaces the resume preview,1
+ac-3 existing non-slash matching behavior does not regress,1
+key decisions,1
+api endpoint spec: <endpoint name>,1
+route,1
+request,1
+risks and questions,1
+spec-figma-021: plugin runtime dispatch integration for annotation / policy-card write targets,1
+root cause,1
+feature coverage map,1
+4. frontend types,1
+traceability matrix,1
+related specs,1
+verification (live oracle),1
+study-analytics specification,1
+event-log toast/bulletin pump freeze once the log ring fills,1
+requirement: configuration-driven arc definitions,1
+scenario: reading arc template,1
+requirement: initial arc set,1
+scenario: all initial arcs loadable,1
+ac-1 slash-prefixed typed search input still surfaces the search command,1
+spec: issue #3723 - surface slash-prefixed typed command matches in tau-tui command palette,1
+scenario: queda inactiva y visible en historial,1
+requirement: 2,1
+modified files (4),1
+phase 1: backend schema,1
+phase 2: css theme,1
+phase 3: frontend types & ui,1
+browser devtools checks,1
+check data-theme attribute,1
+"should return: ""monospace""",1
+check background color,1
+should return grayscale oklch value,1
+check font family,1
+"should include ""geist mono"" or monospace fallback",1
+"expected: successful build, no css errors",1
+1. why @theme inline for fonts?,1
+2. grayscale oklch format,1
+3. font fallback chain,1
+4. theme persistence,1
+add-biometric-station-administration specification,1
+requirement: 1,1
+scenario: ui y api lo bloquean,1
+requirement: arc template choice structure,1
+scenario: template choice validation,1
+requirement: antagonist association,1
+state monitoring,1
+delta spec: cli-commands,1
+renamed,1
+fleettools phase 5: parallel agent spawning system,1
+terminology,1
+us-501: dispatch spawns specialists for mission,1
+us-502: specialist registers with dispatch,1
+us-503: specialist reserves files via ctk,1
+us-504: specialist reports progress,1
+us-505: specialist completes sortie,1
+us-506: specialist reports blocker,1
+us-507: dispatch monitors active specialists,1
+us-508: dispatch reviews completed work,1
+dispatch orchestration algorithm,1
+spawning strategy,1
+orchestration flow,1
+dependency resolution,1
+specialist prompt template,1
+full template,1
+specialist assignment,1
+curve calculation,1
+processing,1
+scenario: antagonist definition,1
+trigger & control,1
+requirement: prevention conditions,1
+scenario: prevention defined,1
+requirement: template extensibility,1
+scenario: adding sixth arc,1
+feature specification: ui redesign,1
+user story 1 - focused main setup (priority: p1),1
+user story 2 - reveal optional details on demand (priority: p2),1
+user story 3 - access advanced settings and confirm generation summary (priority: p3),1
+constitution alignment *(mandatory)*,1
+feature specification: multistage envelope filter,1
+session 2026-01-25,1
+user story 1 - basic multi-stage filter sweep (priority: p1),1
+user story 2 - curved stage transitions (priority: p1),1
+user story 3 - envelope looping for rhythmic effects (priority: p2),1
+user story 4 - velocity-sensitive modulation (priority: p2),1
+user story 5 - release stage jump (priority: p3),1
+lifecycle & configuration,1
+loop control,1
+filter settings,1
+5. settings ui,1
+3. font mapping system,1
+ai chatbot flow,1
+requirement: display output,1
+scenario: displaying confirmation,1
+scenario: handling confirmation response,1
+scenario: user declines confirmation,1
+requirement: error conditions,1
+scenario: handling errors,1
+requirement: skip specs option,1
+scenario: skipping spec updates with flag,1
+requirement: non-blocking confirmation,1
+scenario: user declines spec update confirmation,1
+scenario: showing delta application,1
+2. css theme definition,1
+requirement: archive validation,1
+scenario: pre-archive validation,1
+scenario: force archive without validation,1
+why these decisions,1
+requirement: proxy exposes runtime observability for bridge routing decisions,1
+scenario: owner forward metrics are emitted,1
+scenario: soft locality misses are observable,1
+requirement: foreground service with mediaprojection type,1
+scenario: service starts before capture,1
+requirement: confirmation behavior,1
+scenario: conflict detection,1
+scenario: validating delta changes,1
+scenario: applying delta changes,1
+responsive breakpoints (tailwind defaults),1
+spec s6.4 -- document grading node,1
+fr-1: binary document grading via llm,1
+fr-2: grading prompt construction,1
+fr-4: parallel grading (sequential llm calls),1
+issue 1634 spec,1
+cli archive command specification,1
+command syntax,1
+requirement: change selection,1
+scenario: interactive selection,1
+scenario: direct selection,1
+requirement: task completion check,1
+scenario: incomplete tasks found,1
+scenario: all tasks complete,1
+requirement: archive process,1
+scenario: performing archive,1
+scenario: archive already exists,1
+scenario: successful archive,1
+requirement: spec update process,1
+scenario: persistent notification displayed,1
+requirement: mediarecorder output to mp4,1
+scenario: output file created,1
+tests to write first (red -> green),1
+feature specification: local outing planning and execution agent,1
+user story 1 - generate a personalized nearby outing plan (priority: p1),1
+user story 2 - validate feasibility and produce executable options (priority: p2),1
+user story 3 - confirm the plan and execute key bookings/orders (priority: p3),1
+source input preservation,1
+feature specification: device inventory management,1
+included,1
+excluded,1
+edge cases & boundaries,1
+user story 1 - maintain device records (priority: p1),1
+user story 2 - scan grouped inventory (priority: p1),1
+user story 3 - confirm physical updates (priority: p2),1
+assumptions & risks,1
+implementation signals,1
+stress-test findings,1
+compliance check,1
+instructions check report,1
+monospace theme,1
+1. backend schema,1
+coverage expectation,1
+fr-3: comprehensive test coverage,1
+scenario: recording stopped cleanly,1
+fr-2: import signalsnapshot,1
+requirement: unlimited recording duration,1
+scenario: long recording,1
+requirement: mediaprojection.callback registration,1
+scenario: system revokes projection,1
+requirement: clean resource cleanup,1
+scenario: stop releases resources,1
+**6.5 notedata**,1
+**6.7 difficultyparams**,1
+could,1
+core flows,1
+edge cases / errors,1
+feature: db-roundtrip,1
+scenario: udf error message content is surfaced without truncation,1
+spec s9.3 -- history endpoints,1
+endpoint specifications,1
+`get /api/v1/history/{ticker}`,1
+`get /api/v1/history/{ticker}/trend`,1
+`get /api/v1/history`,1
+fr-1: signal trend endpoint,1
+shell-surface estimates,1

@@ -1,0 +1,3694 @@
+heading,number_of_proposals
+1. implementation,46
+tasks,36
+implementation tasks,36
+3. verification,33
+4. verification,22
+6. verification,21
+5. verification,20
+review workload forecast,17
+4. tests,17
+2. validation,15
+definition of done (dod),14
+6. validation,13
+2. implementation,13
+dependencies,13
+2. verification,12
+7. verification,12
+4. validation,12
+3. validation,12
+definition of ready (dor),11
+3. tests,11
+3. verify,11
+5. verify,10
+5. documentation,10
+suggested work units,9
+2. tests,9
+verification,8
+5. validation,8
+8. documentation,8
+8. verification,7
+validation,7
+future work,7
+4. documentation,7
+5. tests,7
+notes,6
+6. documentation,6
+4. verify,6
+9. verification,6
+7. validation,5
+5. testing,5
+7. tests,5
+implementation,5
+branch rule,5
+summary,4
+1. spec,4
+7. documentation,4
+1. specification,4
+6. tests,4
+6. verify,4
+9. validation,4
+checks,3
+1. branch setup,3
+1. database,3
+final validation,3
+8. tests,3
+8. validation,3
+3. documentation,3
+implementation summary,3
+3. testing,3
+4. testing,3
+openspec,3
+3. unit tests,3
+red,3
+green,3
+8. verify,3
+1. project setup,3
+refactor,3
+3. docs,3
+5. acceptance gate,3
+4. unit tests,3
+5. docs,3
+1. database migration,2
+services & hooks,2
+7. testing and validation,2
+2. verify,2
+1. dependency,2
+1. constants,2
+[inline],2
+overview,2
+2. testing,2
+documentation,2
+phase 4: testing,2
+pages & components,2
+execution tasks for codex,2
+9. tests,2
+notes for implementation,2
+definition of done,2
+3. documentation and verification,2
+6. docs,2
+tests,2
+1. repository foundation,2
+1. dependencies,2
+4. verification and documentation,2
+implementation order,2
+7. build & verify,2
+1. discovery,2
+9. testing,2
+1. domain layer,2
+9. testing and validation,2
+10. documentation,2
+phase 4: validation,2
+1. setup,2
+frontend tasks,2
+dependencies between tasks,2
+1. openspec,2
+set database_url via: npx wrangler secret put database_url,2
+2. database migrations,2
+out of scope,2
+accessibility,2
+2. spec sync,2
+4. tests and verification,2
+4. cleanup and validation,2
+task breakdown,2
+10. docs,2
+6. end-to-end verification,2
+neon postgres,2
+1. configuration,2
+1. types,2
+1. domain model,2
+1. backend,2
+3. implementation,2
+4. tests and validation,2
+6. testing and validation,2
+4. settings ui,2
+3. verification and regression coverage,2
+1. model layer,2
+10. validation,2
+10. verification,2
+7. testing,2
+1. project initialization,2
+11. documentation,2
+6. cleanup,2
+2. types,2
+section 1: promote spec to openspec/specs/,2
+section 2: review existing tests against spec,2
+section 3: add missing tests,2
+section 4: update documentation references,2
+3. quality,2
+3. regression coverage,2
+1. database schema changes,2
+3. testing and verification,2
+2. documentation,2
+10. tests,2
+1. package setup,2
+spec,2
+6. components,2
+1. command implementation,2
+1. openspec artifacts,2
+5. manual verification,2
+2. `opencodestrategy` (executor),1
+3. expose job outputs,1
+2. add the fork-pr artifact fallback,1
+1. add the ghcr push to the build step,1
+phase 2c (pr2c): disclosure (warn) + rename + seeding,1
+phase 2b (pr2b): authorized channel + payment routing,1
+phase 3 (pr3): api aggregate endpoints,1
+5. port mapping string model (breaking),1
+phase 4 (pr4): console dashboards,1
+6. docs & examples,1
+8. integration and cleanup,1
+4. unsupported context guardrails,1
+phase 1 (pr1): despacho registry + detector-input schema,1
+"phase 2a (pr2a): third-party + protected population, outcome/hitl plumbing",1
+1. passthrough marker utilities,1
+2. config-time substitution hard errors,1
+3. registration,1
+oneagent install tasks,1
+1. spike: verify headless opencode behaviors (do first),1
+2. invariante de diminuto no baseline,1
+3. compose emission integration,1
+0. investigate and confirm assumptions,1
+5. post-merge closure check,1
+7. existing agent detection and update offer,1
+5. download installer + linux signature verification,1
+4. verify on a real pr before merge,1
+6. build + execute install command,1
+implementation guides,1
+14. final verification,1
+tasks: issue #7 remaining deterministic detectors + dashboards,1
+testing conventions,1
+state management update,1
+13. integration with workspace,1
+2. command palette pointer dismissal,1
+5. model filter (src/filter.ts),1
+4. model fetcher (src/fetcher.ts),1
+3. cache implementation (src/cache.ts),1
+2. type definitions (src/types.ts),1
+2. componente panelentregados,1
+tasks: free route advanced package,1
+4. agent guidance,1
+1. error boundary hardening,1
+1. gpu device resolution in eval,1
+4. final gates,1
+2. batched segment obs function,1
+3. wire into eval loop,1
+1. telegram body read error contract,1
+3. spec sync,1
+2. documentation alignment,1
+3. schema and storage,1
+4. runtime implementation,1
+4a. runtime checkpoint,1
+1. types & api layer,1
+3. read-only hardening and verification helpers,1
+4. registrar achados + docs,1
+1. storage helper semantics,1
+tasks: refactor availability to default-available,1
+12. build and package,1
+data migration,1
+1. configuration and mysql storage,1
+ui logic refactor,1
+3. adapter integration,1
+10. testing infrastructure,1
+4. manifest update,1
+2. easy profile cli,1
+2. kiosk installer and launcher behavior,1
+3. explicit launch profile cli,1
+4. projection and behavior tests,1
+9. package entry point (src/index.ts),1
+5. documentation and skills,1
+8. utility functions (src/utils.ts),1
+7. client implementation (src/client.ts),1
+6. filter chain api (src/filter.ts - continued),1
+1. deploy contract tests,1
+7. statusline,1
+2. fix extension toast for failed saves,1
+6. keymap routing,1
+1. frontend types & form,1
+1. custom cnpg image,1
+2. production object store + basins migration closure,1
+4. api client & verification,1
+3. backend sorting,1
+3. live meteorology ingestion + qc closure,1
+2. frontend modals,1
+issue #149 evidence map,1
+issue #149 selected risk packs,1
+2. test updates,1
+issue #151 selected risk packs,1
+issue #149 deferred risk packs,1
+4. staging end-to-end closure,1
+issue #150 evidence map,1
+issue #150 selected risk packs,1
+8. pre-merge,1
+issue #150 deferred risk packs,1
+7. audits & spec rollup,1
+5. national-scale mvt / performance closure,1
+issue #147 deferred risk packs,1
+2. spire cnpg deployment updates,1
+issue #147 evidence map,1
+4. build tooling fixes,1
+2. audio extraction,1
+3. prefilter integration,1
+1. fix server-side auth bypass,1
+3. dynamics summary layout,1
+4. scoring,1
+5. reporting,1
+2. table summary layout,1
+1. shared layout utilities,1
+tasks: hyprland workspaces navigation,1
+1. add hyprland library,1
+4. abschluss,1
+2. create workspaces widget,1
+2. frontend,1
+3. integrate into bar,1
+1. backend-berechnung,1
+4. style workspace buttons,1
+1. real slurm + shud workload closure,1
+issue #151 evidence map,1
+issue #151 deferred risk packs,1
+2. securities master domain and repository,1
+execution plan,1
+2. harden vercel serverless compatibility,1
+1. verify thumbnail worker has no sharp dependency,1
+4. review and update existing unit tests (mandatory),1
+5. run unit tests and verify state (mandatory),1
+7. e2e / manual verification (mandatory if applicable - agent must execute),1
+8. update technical documentation (mandatory),1
+9. quality gates,1
+tasks: comprehensive architecture and design adversarial review,1
+6. documentation and validation,1
+6. docs + governance sync,1
+3. add fallback notification for missing tab context,1
+between-task adversarial review protocol,1
+4. refresh commands and source selection,1
+2. copen open command,1
+3. tdx beijing security discovery,1
+3. buffer refresh,1
+4. entry removal (dd),1
+5. nearest directory window navigation (enter),1
+1. tests first (tdd),1
+0. setup: create feature branch (mandatory - first step),1
+3. modal webp output,1
+4. deploy and recovery,1
+6. production ops / security / runbook readiness,1
+issue #152 evidence map,1
+issue #152 selected risk packs,1
+5. ci tiers,1
+issue #152 deferred / non-goal risk packs,1
+4. playwright two-project harness,1
+3. docker e2e database + schema + seed wiring,1
+issue dependencies,1
+1. shared core extraction,1
+2. live server adaptation,1
+3. replay and harness adaptation,1
+1. db driver-switch + production guardrail,1
+3. initial property coverage,1
+2. developer and ci commands,1
+1. agent definition skill,1
+1. property test infrastructure,1
+2. agent instance skill,1
+5. query apis,1
+1. context conversion,1
+4. evidence,1
+5. replace console.log with pino loggers,1
+8. restore background starfield,1
+7. skeleton overlay (optional),1
+1. rename nhs adapter directory and project file,1
+2. rename nhs test adapter directory and project file,1
+3. rename ollama adapter directory and project file,1
+4. rename ollama test adapter directory and project file,1
+5. update namespaces in source files,1
+6. update solution file and cross-project references,1
+7. update the pending add-archunit-tests change,1
+1. baseline and golden fixtures,1
+2. canonical physical table ir,1
+"3. semantic models, decisions, and validation",1
+4. parser orchestration and region context,1
+5. provenance-aware ho-tree and artifacts,1
+6. constrained tree repair,1
+"7. regression, migration, and documentation",1
+tasks: learn skill system (skill-based),1
+2. keyword honesty fixes,1
+3. keyword count single-sourcing,1
+5. repository hygiene,1
+6. documentation regeneration & single-source,1
+7. readme & examples accuracy,1
+8. release cut,1
+tasks: summarize-specs,1
+1. matching engine migration,1
+6. simplify frontend,1
+4. new /api/constellation endpoint,1
+3. tests and documentation,1
+3. server-side catalogue loading,1
+4. popover & animation polish,1
+5. i18n audit,1
+6. visual micro-adjustments,1
+1. setup & assets,1
+2. shared format configurations,1
+3. render refactoring,1
+4. map editor upgrades,1
+1. provider configuration,1
+2. ollama adapter,1
+1. core go types,1
+2. loader metadata extraction,1
+3. builder,1
+4. config,1
+5. templates (simple),1
+6. templates (standard),1
+7. templates (advanced),1
+8. template tests,1
+9. pipeline tests and fixtures,1
+10. core package tests,1
+11. command tests,1
+12. test fixtures,1
+13. examples,1
+14. validation,1
+1. structured logging infrastructure,1
+2. move matcher to backend,1
+2. config validation and error handling,1
+1. write the new readme,1
+5. pr + review,1
+7. sync,1
+"2. confidence-gate hardened default (g1, primary fix)",1
+"4. on-hardware a/b validation (g4, acceptance gate)",1
+6. closeout,1
+tasks: add-theme-wallpapers,1
+1. test fixture,1
+2. core implementation,1
+7. validation & docs,1
+2. css migration,1
+3. result-dialog cleanup,1
+6. dev verification,1
+tasks: eval-onboarding-bench,1
+1. permission and navigation setup,1
+2. batches page permission fix,1
+3. batches dashboard refactoring (60-day default and bottom sheet filters),1
+4. courses dashboard implementation,1
+5. testing & verification,1
+8. tests et validation,1
+1. annotation svg injection (export-time),1
+2. customfiles visibility script (export-time),1
+3. wire into the export flow,1
+4. verify (this-app + artifact level),1
+6. spec sync,1
+1. backend: sharedimage width/height,1
+2. frontend: share api client,1
+3. route and page shell,1
+"1. collapse-ramp config surface (g3, zero behavior change first)",1
+6. finalization sweep,1
+2. delete absorbed source files,1
+5. link-resolution sweep & safety test gaps,1
+1. foundation & project setup,1
+2. data layer (prisma + postgresql),1
+3. security baseline,1
+4. core modules - conversation & chat,1
+5. ai integration layer & prompt orchestrator,1
+6. generator modules (black box & white box),1
+7. bug explainer & export modules,1
+8. realtime sse,1
+9. deployment readiness,1
+10. validation & ci/cd readiness,1
+1. switchboard routing registration,1
+2. contacts identity integration,1
+3. database migration,1
+7. dockerfile multi-stage build,1
+8. bridge subprocess manager (new pattern),1
+9. whatsapp module (`src/butlers/modules/whatsapp.py`),1
+10. whatsapp user client connector (`src/butlers/connectors/whatsapp_user_client.py`),1
+11. docker compose integration,1
+12. messenger butler configuration,1
+15. integration testing,1
+16. operator documentation,1
+1. archiveyconfig / extractionlimits,1
+2. password candidates and provider,1
+3. multi-source input,1
+4. memberselector collection form,1
+3. wiretoolbar polish,1
+6. chat rag and streaming,1
+5. workspace wissen,1
+tasks: refine npc ecology,1
+phase 7: testing,1
+7.1 api endpoint tests,1
+7.2 unit tests,1
+7.3 e2e tests,1
+rubric critique api endpoints,1
+run critique action,1
+critique results display,1
+critique history,1
+7.4 validation,1
+parallelization notes,1
+1. excel detail header layout,1
+1. duckdb attachment read-only default,1
+1. protocol-aligned vocabulary domain,1
+2. persistence and deterministic export,1
+3. tag manager workflow panel,1
+4. integration and regression guard,1
+tasks: add smearing zones,1
+phase 1: core data model,1
+1.1 add typescript types for smearing zones,1
+1.2 update json schema,1
+phase 2: route composition,1
+2.1 parse smearing zones from reference routes,1
+2.2 implement zone filtering logic,1
+2.3 apply anchor offset and lane offset to zones,1
+2.4 compose smearing zones in route composition,1
+phase 6: polish and ux,1
+phase 5: critique panel integration,1
+4. indexing and retrieval,1
+phase 4: core ui components,1
+6. archive + release,1
+1. crate identity,1
+2. environment variables,1
+3. resource uri scheme,1
+4. code identifiers,1
+5. build & ci,1
+8. out-of-band reminders (not blocking this repo's pr),1
+"1. accumulator module (backend, tdd)",1
+"2. watcher integration (backend, tdd)",1
+"3. lifecycle + frontend contract (backend, tdd)",1
+4. frontend panel,1
+5. verification + docs,1
+1. server http boundary,1
+2. runtime and gateway break repairs,1
+3. `houmao-srv-ctrl` command boundary,1
+1. economy foundation (phase 1),1
+2. unit knowledge base (phase 2),1
+1. command and report shape,1
+2. deep iqk evidence collection,1
+3. documentation and validation,1
+1. scope and planning confirmation,1
+tasks: add web rubric critique,1
+phase 1: api schemas,1
+phase 2: api endpoints,1
+phase 3: api client,1
+phase 3: svg generation,1
+3.1 generate hatched pattern definitions,1
+3.2 render zone rectangles,1
+3.3 render zone labels,1
+4. existing gridconvergence l1 reporting,1
+5. build and run,1
+1. pre-activation js script,1
+2. workflow template,1
+3. agent skill document,1
+4. compiled output and manifest,1
+1. pre-implementation safety and structure,1
+2. menu and state flow,1
+3. procedural floors and progression,1
+"4. player, enemies, combat, and hp bars",1
+"5. items, rewards, stairs, and next floor",1
+1. create openclawconfigmapcontroller,1
+2. create openclawdeploymentcontroller,1
+3. update main entry point,1
+4. create test files,1
+5. remove old controller,1
+6. verify and validate,1
+1. suffix registry,1
+2. parser rewrite,1
+3. query builder update,1
+"tasks: improve dateien, workspace-wissen, aufgaben, and chat rag",1
+0. foundation,1
+1. dateien data layer,1
+2. dateien api,1
+3. dateien ui,1
+3. highresl1convergence test,1
+2. high-resolution parameter files,1
+1. l1 error norm helper,1
+6.2 test url-shared configurations,1
+3.4 add `showsmearingzones` option,1
+3.5 integrate zones into svg generation,1
+phase 4: web app integration,1
+4.1 add smearing zone state to viewer store,1
+4.2 add toggle in display options,1
+4.3 pass option to svg generator,1
+phase 5: data & documentation,1
+5.1 add sample smearing zones to reference routes,1
+5.2 update type exports,1
+phase 6: backward compatibility testing,1
+6.1 test existing configurations without smearing zones,1
+6.3 test json import of legacy configurations,1
+3. behavior preservation,1
+6.4 test reference route updates,1
+6.5 verify user config schema unchanged,1
+tasks: update-doc-obsidian-plugins-obsidian-ai-agent-setup-complete,1
+2. migrate all consumer files (9 files),1
+3. sqlite migration script + cleanup,1
+1. create dialogmanager files,1
+2. refactor app.cpp to use dialogmanager,1
+3. create nodetyperegistry files,1
+5. verification and testing,1
+1. home structure,1
+2. responsive styling,1
+1. shell dismissal model,1
+3.2 duplication audit,1
+7. documentation and quality gates,1
+1. query module implementation,1
+4. api reference documentation,1
+1. plan state and invocation surfaces,1
+2. direct stage dispatch,1
+"3. retry, recovery, and verification",1
+4. documentation and compatibility,1
+5. regression coverage,1
+2. migrar authstore a zustand,1
+3. migrar cartstore a zustand,1
+4. actualizar proveedores en app.tsx,1
+phase 1: update type definitions,1
+phase 2: update validation logic,1
+phase 3: add display helper logic,1
+phase 4: update ui components,1
+phase 5: update data generation,1
+phase 6: testing and validation,1
+phase 7: documentation,1
+testing strategy,1
+rollback plan,1
+1. types and configuration,1
+2. embedding provider,1
+4. embedding at question save time,1
+5. semantic candidate selection,1
+8. connection card ui redesign,1
+9. connection essay post,1
+10. validation and cleanup,1
+2. asdf and package updates,1
+3. atualizar testes,1
+3. selecaoservice,1
+2. ajustar scrollview container,1
+2. claude.md enhancements,1
+1. analysis & alignment,1
+2. mkdocs configuration,1
+3. content & cleanup,1
+4. docstrings quality pass,1
+5. build & validate,1
+6. rollout,1
+1. env config,1
+2. llm module,1
+sync and validation,1
+1. prompt refactoring,1
+1. graph validation errors,1
+2. graph validator implementation,1
+3. mermaid generation utility,1
+1. data model (src/app/knockout-data.ts),1
+2. live feed (src/app/espn-scoreboard.ts),1
+3. ui (app + fixture list),1
+5. verify + done gate,1
+1. install dependencies,1
+2. drizzle configuration and schema,1
+3. generate and apply migrations,1
+4. server functions,1
+5. update routes,1
+1. design,1
+1. atualizar ingredientcard,1
+1. modelo de dados,1
+5. estilos,1
+6. configuration profiles,1
+task 2.1: update get /api/articles endpoint,1
+task 2.3: update post /api/articles/[id]/publish endpoint,1
+task 2.4: create post /api/articles/batch-publish endpoint,1
+phase 3: component development (3-4 days),1
+task 3.0: install dependencies,1
+task 3.1: create websiteselector component,1
+task 3.2: create articlesplitview component,1
+task 3.3: create inlinehtmleditor component,1
+task 3.4: update publishcontroldialog component,1
+task 3.5: create batchpublishdialog component,1
+phase 4: page refactoring (3-4 days),1
+task 4.1: refactor /dashboard/articles page,1
+task 4.2: simplify /dashboard/websites/[id] page,1
+task 4.3: remove /dashboard/articles/[id]/edit page,1
+task 4.4: remove /dashboard/articles/[id]/preview page,1
+phase 5: testing & polish (2-3 days),1
+task 5.1: e2e testing,1
+task 5.2: performance optimization,1
+task 5.3: accessibility audit,1
+task 5.4: ui/ux polish,1
+phase 6: documentation & deployment (1 day),1
+task 6.1: update documentation,1
+task 6.2: deploy to staging,1
+task 6.3: production deployment,1
+task 6.4: rollback plan,1
+estimated timeline,1
+task 2.2: update patch /api/articles/[id] endpoint,1
+phase 2: api updates (2-3 days),1
+file plan,1
+task 1.3: update database types,1
+1. branch + baseline guardrails,1
+2. test scaffolding (red-equivalent),1
+3. type rename (compile-driven sweep),1
+4. core resolver + validation in `provider-settings.ts`,1
+5. wire `gateway-client.ts` to resolver + new env var,1
+6. legacy schema detection in `platform-settings.ts`,1
+"7. admin ui: field, helper text, legacy banner",1
+8. test verification (green),1
+9. manual smoke (local dev),1
+11. final validation,1
+12. verify-driven fixes,1
+13. round-2 verify follow-up,1
+14. round-3 verify follow-up,1
+1. template data model (`crates/vt-codegen/`),1
+2. python code generator (`crates/vt-codegen/`),1
+3. javascript code generator (`crates/vt-codegen/`),1
+4. cli integration (`crates/vt-cli/`),1
+5. integration snapshot tests & validation (`crates/vt-codegen/`),1
+6. done condition (implementation_plan 4.8),1
+phase 1: wasmtime engine,1
+phase 2: instancepre-style caching,1
+phase 3: hot reload semantics,1
+phase 1: database migration (1-2 days),1
+task 1.1: create database migration script,1
+task 1.2: data migration,1
+1. slash command creation,1
+5. verification evidence (2026-05-20),1
+4. completion criteria,1
+phase 1: spec foundation,1
+phase 3: product-path reproduction,1
+group 1: v1 namespace infrastructure,1
+group 2: move controllers to v1,1
+group 3: routes update,1
+group 4: deprecation warning concern,1
+group 5: rate limiting,1
+group 6: configuration,1
+group 7: tests,1
+1. historical data collection,1
+2. backtesting engine core,1
+3. strategy configuration ui,1
+4. performance metrics calculation,1
+5. results display,1
+6. backtest execution,1
+7. integration with trading system,1
+8. validation & testing,1
+1. json model runtime,1
+2. engine behavior updates,1
+3. tui runtime model switching,1
+4. validation and regression,1
+1. timing instrumentation (fit/hc runners + baseline),1
+3. `ssd_analyse_cost()`,1
+4. `ssd_calibrate_cost_from_run()`,1
+5. `ssd_compare_cost()`,1
+6. read-only guarantees & tests,1
+phase 2: package fixture,1
+16. cross-change reference,1
+3. bootstrap beads hierarchy verification,1
+15. documentation,1
+4. thumbnail generation metrics,1
+1. runtime guard hardening,1
+2. regression test coverage,1
+tasks: pharmacy dashboard redesign,1
+tasks: global .nano-brainignore support,1
+implementation tasks: viking searchable index,1
+1. production dockerfile updates,1
+1. worker scaffold,1
+2. data source,1
+3. tools (read-only),1
+4. domain & discoverability,1
+1. project scaffolding,1
+2. configuration module,1
+3. shared http client,1
+4. auth dependency,1
+5. health endpoint,1
+6. auth proxy routes,1
+7. generic query proxy route,1
+8. entity crud proxy routes,1
+9. document extract proxy with multipart streaming,1
+10. fastapi app entry point,1
+11. test suite,1
+12. wire admindash into services.json and start-services.sh,1
+13. admindash frontend retargeting,1
+14. verification,1
+"7. exports, docs, vignette",1
+8. finalise,1
+9. design-level rollup (depends on `scenario-combine`; gated),1
+1. message isolation layer - messageitem extraction and precise subscription,1
+4. goal_question / goal_questionnaire execute blocks,1
+5. propose_goal_draft / propose_goal_tweak / propose_task_list / complete_goal auditor confirm,1
+6. widgets / overlays,1
+7. regression sweep,1
+8. docs / flow,1
+implementation tasks (phase 3: builds on add-zod-validation and add-change-commands),1
+2. integration,1
+tasks: add technician experience,1
+1.1 technician profile dto & validation,1
+1.2 technician listing endpoint,1
+1.3 technician dashboard stats endpoint,1
+2.1 api hooks,1
+2.2 technician selector component,1
+3.1 technician dashboard component,1
+3.2 dashboard role routing,1
+4.1 my assignments page,1
+4.2 sidebar navigation update,1
+5.1 assignment controls,1
+5.2 activity timeline,1
+phase 6: testing & polish,1
+6.1 backend testing,1
+6.2 frontend testing,1
+6.3 integration,1
+1. openspec artifact finalization,1
+2. explicit openspec-to-beads mapping rules,1
+1. shared gating helper,1
+5. manual testing,1
+4. scope form serialization to popup container,1
+5. gates,1
+2. delta throttling layer - raf batched commits,1
+3. segmented rendering layer - streaming message content splitting,1
+4. deferred code highlighting - disable syntaxhighlighter while streaming,1
+5. scroll behavior adaptation,1
+6. regression verification,1
+1. response handling,1
+tasks: fix dialog plan select overflow,1
+phase 1: fix en template,1
+1. test plan (tests-first),1
+2. producer,1
+3. relay,1
+1. removal run state split,1
+3. unique popup form ids,1
+2. create flow reset-on-entry,1
+3. integration apply summary,1
+4. playground isolation,1
+1. cloud scoring model,1
+2. override and fail-safe,1
+3. output contract,1
+5. docs and packaging,1
+1. frontend: colorcodedroute idl handling,1
+2. backend: pptx map fallback idl handling,1
+1. disable draw handler on feature creation,1
+2. single-edit mode with dedicated tracking variable,1
+parallelization opportunities,1
+risk mitigation,1
+1. checker abstraction,1
+"5. composition (tier 0/1 recompute + 5-tuple join) + traits + gating (cr-1, cr2-1, cr-4)",1
+"8. spec deltas + docs deviations (cr-12, cr-13, cr2-6)",1
+9. verification gates (pre-merge),1
+1. server status detection,1
+2. wake-up overlay,1
+3. server status indicator,1
+4. landing page integration,1
+5. lobby page integration,1
+6. reconnection hardening,1
+7. koyeb deployment,1
+1. configuration module (tdd),1
+2. config loader tests,1
+3. main wiring (cli + logging),1
+4. make runtime knobs configurable,1
+5. example config file,1
+1. core event-type + fire contract,1
+2. executor stamping,1
+3. ui trigger middleware + page,1
+4. eventstore persistence,1
+5. dashboard invocation list,1
+6. trigger-source backends: no-op forwarding,1
+8. security invariants documentation,1
+9. upgrade notes,1
+implementation tasks: inter font loading,1
+1. type definitions,1
+2. font loading hook,1
+"7. determinism + real-data validation (cr2-8, cr-9, d6, d7)",1
+"4. coi gate + calibration consumer (cr-7, cr-11, or: packaging / n-averaging)",1
+3. prepare the follow-up implementation change,1
+"3. per-track spatial chain + error handling (cr-2, cr-3, cr2-5)",1
+2. server keeper plumbing,1
+3. client settings ui,1
+1. public surface,1
+2. guards,1
+3. realignment,1
+implementation tasks: js deobfuscator core,1
+1. project setup and dependencies,1
+2. code parsing module,1
+3. code formatting module,1
+4. variable renaming module,1
+5. monaco editor integration,1
+6. dual-panel ui layout,1
+7. formatting options ui,1
+8. variable suggestions ui,1
+9. file upload/download,1
+10. state management,1
+11. error handling,1
+12. performance optimization,1
+13. testing,1
+14. accessibility,1
+15. documentation and polish,1
+16. deployment preparation,1
+tasks: add-circumnutation-tier3c-traits,1
+"1. module scaffold + foundation-test migrations (cr-10, cr2-2)",1
+"2. input-validation boundary + emission skeleton (cr-5, cr-6)",1
+3. provider integration,1
+5. storybook stories,1
+7. integration testing,1
+8. build & type checking,1
+6. coverage validation,1
+8. audit disposition record,1
+1. telemetry foundation,1
+2. auth middleware,1
+3. r2 storage instrumentation,1
+4. user usecase instrumentation,1
+5. image usecase instrumentation,1
+6. folder usecase instrumentation,1
+7. image handler instrumentation,1
+8. folder handler instrumentation,1
+9. me handler instrumentation,1
+10. main wiring,1
+11. unit tests,1
+1. setup alembic (1h),1
+2. modelos sqlmodel (1.5h),1
+3. migraciones alembic (1h),1
+5. testing (30m),1
+7. manual verification,1
+8. quality gates,1
+9. pr + spec archive,1
+1. chat command and runtime foundation,1
+2. interactive terminal ui experience,1
+3. agent automation execution flow,1
+4. tool execution controls and safety policies,1
+"5. session persistence, search, and branching",1
+5. config changes,1
+4. apply spec deltas,1
+3.6 deferred-findings record (discovered sub-proposals),1
+b.1 fix swiftembeddingsprovider,1
+9. full test suite,1
+10. documentation site,1
+11. changeset,1
+tasks: phase 3 and spec compliance,1
+phase a: cli install commands,1
+a.1 create installclaudecodecommand,1
+a.2 create installcursorcommand,1
+a.3 create installcodexcommand,1
+a.4 update cli registration,1
+a.5 gate: cli complete,1
+phase b: embedding providers fix,1
+b.2 fix mlxembeddingprovider,1
+3.5 invariant-elevation audit,1
+b.3 gate: embedding providers complete,1
+phase c: verification,1
+c.1 build and test,1
+c.2 manual testing,1
+1. confirm foundation surfaces are usable,1
+2. write `app/(main)/items/ui/components/__tests__/storefilterpopover.test.tsx` (jsdom + rtl),1
+3. audits (performed and recorded before coverage validation),1
+"3.1 assertion-substance audit (always fixed-in-place, never deferred)",1
+5. image card and download button,1
+3.3 complexity audit (on the carve-out source),1
+3.4 testability audit (on the carve-out source),1
+1. shared config,1
+2. finalize the cliff behavior requirements,1
+2. move checker bodies onto descriptors,1
+4.4 final pr and archive,1
+items deferred to qt 6.12 (see `charts-qt-6-12-polish`),1
+batch 2: bundle pipeline + sea assembly (windows native) + adr-009 + win no-node_modules smoke,1
+batch 3: linux leg via docker + node-less container smoke,1
+"batch 4: `release.yml` (trigger-guarded, unfired) + installers (sha256 fail-closed) + `asset-name` + `.nvmrc` + us-037 reconciliation + final gate",1
+apply batch grouping (one sub-agent session each),1
+dependency bottlenecks & parallelism,1
+definition of done (tied to the proposal's success criteria),1
+1. workspace naming model,1
+2. sidebar terminal metadata,1
+3. contextual shell actions,1
+4. pane chrome identity polish,1
+5. validation and documentation,1
+2. shared contracts and config,1
+3. frontend web client skeleton,1
+4. backend authoritative skeleton,1
+5. cross-platform shell boundaries,1
+"6. ci, release, and quality automation",1
+7. initial verification,1
+8. playable room slice,1
+implementation tasks: make models resilient,1
+1. observation lifecycle compatibility,1
+2. telemetry resilience,1
+3. metadata propagation compaction,1
+4. outbound request validation & e2e gate,1
+1. coverage,1
+cross-stage acceptance criteria,1
+4.3 documentation and cleanup,1
+1. lock the cliff tile grammar,1
+4.2 bridge-component retention decision,1
+3. registry rebuild,1
+4. composition root,1
+tasks: optimize access page start,1
+implementation checklist,1
+validation criteria,1
+1. dependency and startup structure,1
+2. worker initialization and failure handling,1
+3. lifecycle and verification,1
+tasks: migrate charting to qt graphs,1
+p.1 set up monitoring,1
+"p.2 quarterly gate check (or at every qt release, whichever comes first)",1
+p.3 earliest checkpoint: qt 6.11.1 release,1
+p.5 decision after stage 1 measurement (cheap-experiment gate),1
+0.1 build system,1
+0.3 bridge components,1
+0.4 performance baseline,1
+0.5 stage 0 pr,1
+1.1 migrate qml,1
+1.2 validate,1
+1.3 stage 1 pr,1
+2.1 migrate c++ model,1
+2.2 migrate qml,1
+2.3 validate,1
+2.4 stage 2 pr,1
+4.1 remove qt charts,1
+2. home scene progressive loading,1
+3. gallery detail history,1
+2. mcp tool definitions,1
+3. webmcp provider component,1
+2. apply to existing call sites,1
+2. tests (red),1
+3. implementation (green),1
+4. hig verification,1
+5. refactor (optional),1
+cloud scheduler module - implementation tasks,1
+2. core domain models,1
+3. workload module,1
+4. node module,1
+5. zone module,1
+6. scheduling core module,1
+7. gateway module,1
+8. aggregator module (kafka streams),1
+9. agent communication module,1
+10. binding lifecycle module,1
+11. zone pressure handling,1
+12. weight configuration module,1
+13. auto scaling module,1
+14. aggregate application,1
+15. recovery and reconciliation,1
+16. integration testing,1
+17. e2e testing,1
+18. documentation,1
+19. performance validation,1
+20. final verification,1
+1. json helpers,1
+2. resource schema and crud changes,1
+1. service layer changes,1
+3. delivery & ops,1
+4. layout integration,1
+1. backend: _resolve_ingredient_weight_g in shopping_service,1
+2. backend: _resolve_ingredient_weight_g in cost_summary,1
+3. backend: n+1 fix in nutrition_summary,1
+4. backend: portions=0 skippen,1
+5. backend: konsistenz-tests (test_calculation_consistency.py erweitern),1
+6. frontend: drinkstate-schema entfernen,1
+9. frontend: stepgetraenke auf rezept-auswahl umbauen,1
+12. typescript build und tests,1
+1. implementation (backend api),1
+2. implementation (admin ui),1
+4. process (context7 mcp gate),1
+6. verification & docs,1
+5. acceptance criteria,1
+2. estados visuales hover de acciones,1
+1. tag enumeration + stable filter,1
+"2. documented-version detection (deterministic, in the daemon)",1
+3. gap-fill extraction + stylist hand-off,1
+data and generation,1
+rendering and ui,1
+2. config & dependency,1
+3. oauth providers (`internal/auth/oauth`),1
+4. http handlers (`internal/handler/oauth.go`),1
+5. web (spa),1
+4. masonry grid integration,1
+1. pre-implementation gates (external dependency + library re-check),1
+6. lightbox,1
+1. dark mode toggle,1
+4. lock acquire-at-transition + auto-run chokepoint,1
+4a. auto-run chokepoint (single guard),1
+4c. user-facing message,1
+5. `/goal-focus` override flow (on the actual selector),1
+7. tests (broader),1
+tasks: add slicing algorithm,1
+1. core algorithm implementation,1
+2. utility functions,1
+3. algorithm export,1
+tasks: add yunxiao cli skill,1
+phase 1: red - baseline testing,1
+phase 2: green - write minimal skill,1
+phase 3: refactor - test and close loopholes,1
+phase 4: finalize,1
+1. metric model,1
+2. metric ui,1
+3. localization,1
+5. browser verification,1
+1. extend `_create_rental_return()` to accept a picking,1
+2. orchestrate pickings in the return wizard,1
+1. shared titlebar drag hit area,1
+2. ai assistant settings actions and persistence,1
+3. outside-click dismissal and regression coverage,1
+implementation tasks: unified runtime logging,1
+1. backend and routing,1
+3. focus resolution gate (`resolvesessionfocus`) + reason routing,1
+1b. verify pi event names + reason enum (precondition before task 2),1
+1. lock primitives (new module `extensions/goal-lock.ts`),1
+4. fastapi dependencies + new asyncsession path,1
+3. css cleanup,1
+1. pre-flight,1
+10. open-question resolution,1
+11. finalize,1
+1. spatial domain foundation,1
+2. backend spatial apis,1
+3. web admin spatial workspace,1
+4. documentation and verification,1
+1. tacticaladvisor backend module (vertex flash streaming wrapper),1
+2. context assembly + prompt builder,1
+3. locale switch + system_instruction,1
+5. ws contract: 4 new frames + router wiring,1
+7. archive,1
+6. frontend advisorpane + reducer + ws types,1
+7. wire advisorpane into detail page + retire placeholder,1
+8. i18n + agent doc + verification,1
+10. build & verify,1
+1. setup & infrastructure,1
+1. script changes,1
+2. manifest + changelog,1
+3. spec deltas,1
+4. local verification,1
+5. commit + push,1
+6. post-push smoke test,1
+2. configuration,1
+3. apis and adoption,1
+4. tests & validation,1
+4. frontend ranking reuse and correctness,1
+3. configure opencode,1
+key fix: origin header required,1
+architecture change: direct http instead of sdk,1
+files created/modified,1
+configuration added,1
+test results (2026-01-26),1
+authentication requirements,1
+known limitations,1
+1. backend safety,1
+2. backend aggregation refactor,1
+3. frontend dashboard state and layout,1
+5. frontend formatting and heatmap maintainability,1
+1. create puter provider package,1
+1. data adapter & validation,1
+2. component decomposition,1
+3. hybrid rendering implementation,1
+4. stability & polish,1
+tasks: typescript error fix,1
+phase 1: fix ci/cd lockfile issue,1
+phase 2: fix typescript type errors in src/tin.ts,1
+phase 3: verification,1
+phase 4: documentation,1
+"2. sdk event translator (pure, unit-testable)",1
+"3. process env defaults (gotcha 12, best effort)",1
+2. add models configuration,1
+model effort tracking -- tasks,1
+1. role structure,1
+1. baseline survey,1
+2. synapse configuration,1
+3. element web configuration,1
+4. stack deployment,1
+5. playbook integration,1
+tasks: add redemption request timestamp to pending cards,1
+3. quality gates,1
+2. createentrymodal component,1
+3. datetree wiring,1
+1. asset preparation,1
+1. route gating,1
+2. session flow alignment,1
+2. rewrite purpose prose in accepted specs,1
+8. backend,1
+3. update config enumerations,1
+4. validate and self-check,1
+5. commit and archive,1
+tasks: tracking-specs,1
+2. charactersheet context test,1
+3. attacklist tests,1
+4. spelllist tests,1
+5. abilitybox tests,1
+2. ofc checklists,1
+3. repository layer,1
+4. viewmodel,1
+2. quick start redesign,1
+tasks: simplify-toggle-quickstart,1
+phase 5: bldc and dc motors,1
+2. hover integration and behavior,1
+2. metadata builders,1
+3. artifact pack contract,1
+4. existing hub lookup,1
+5. learning object validation,1
+6. headless backend tests,1
+7. optional frontend helper tests,1
+8. verification and guardrails,1
+1. match-start sync trigger,1
+2. content-fingerprint reattach in savefromlive,1
+3. collection snapshot hash dedup,1
+4. final verification,1
+1. move shared contracts to dna-core,1
+2. re-home types in input-text and output-text,1
+3. grow the integration port in dna-ingest,1
+4. rewrite jira's library to pure i/o,1
+5. rewrite jira cli as composition example,1
+7. workspace verification,1
+8. hand-off,1
+phase 1: foundation & architecture,1
+phase 2: zsh completion (oh my zsh priority),1
+phase 3: cli command implementation,1
+phase 4: integration & polish,1
+phase 5: edge cases & error handling,1
+future work (not in this proposal),1
+1. design token foundation,1
+1. backend learning object contracts,1
+tasks - notification controls fix,1
+10.7 sync scheduler,1
+5. client app shell,1
+phase 7: pmsm-foc template,1
+phase 8: yaml schema,1
+phase 9: validation,1
+phase 10: docs and tutorials,1
+3. playwright dump-theme-variants,1
+4. storybook decorator,1
+7. commit + archive,1
+1. pre-flight verification,1
+2. server entry point cleanup,1
+3. server tests cleanup,1
+4. cli test cleanup,1
+6. delete dead client files,1
+10.3 profile service crud,1
+7. simplify api base helper,1
+1. data layer foundation,1
+2. sync loop prevention,1
+3. sync engine updates,1
+4. background sync updates,1
+5. ui: profile config screen,1
+6. ui: dashboard screen,1
+7. ui: sync status screen,1
+8. ui: dry run screen,1
+9. integration & cleanup,1
+10. new unit tests,1
+2. navbar brand refresh and dark mode toggle,1
+3. login page split layout,1
+4. backend: marina rollup dto and query additions,1
+4. core service logic,1
+7. management api,1
+9. wiring & docs,1
+phase 1: review schemas + store (batch 1),1
+phase 2: streamlit review console,1
+phase 3: integration tests + quality gate,1
+batch plan summary,1
+refactory map processor tasks,1
+purpose,1
+1. database entity & schema,1
+2. data transfer objects,1
+3. mailmodule,1
+5. rest controller routing,1
+5. generichttp provider,1
+6. module wiring & auth guarantees,1
+1. failing api tests,1
+2. commission listing,1
+3. import confirm fix,1
+4. analysis and report implementation,1
+"5. security, tenancy, and rbac verification",1
+migration notes,1
+1. narrative data contract,1
+2. overview ui,1
+"3. states, copy, and skeleton",1
+1. setup docs extraction pipeline,1
+6. booking pipeline,1
+4. yaml configuration & http client,1
+6. marina slips search page enhancement (step 2),1
+6. github login integration,1
+7. home page polish,1
+1. configuration and auth service infrastructure,1
+2. jwt authentication,1
+3. local role application service,1
+4. delegated user role management service,1
+5. api controllers,1
+1. git service container image,1
+2. mirror management,1
+3. git service container profile & lifecycle,1
+4. forge entrypoint changes,1
+5. accountability window,1
+7. testing & verification,1
+3. authentication stack,1
+tasks: workspace foundation,1
+phase 1: root workspace baseline,1
+phase 2: app root scaffolds,1
+phase 3: workspace command wiring and docs,1
+1. architecture documentation,1
+2. code comments,1
+1. core logic (scrollmapper),1
+2. ui integration (editor & preview),1
+3. final verification & release work,1
+1. domain & persistence,1
+2. provider abstraction & factory,1
+4. agentsession real-sdk wiring,1
+5. workspacemanager wiring,1
+1. cli argument model and validation,1
+2. cli execution wiring,1
+"3.3 unit tests: service methods (updateuser, deleteuser, toggleactive)",1
+3.4 unit tests: service findpaginated method,1
+3.5 unit tests: controller endpoints,1
+3.6 unit tests: repository methods,1
+3.7 integration tests: end-to-end endpoint behavior,1
+recommended chained pr structure,1
+task execution order,1
+1. planning & spec updates,1
+1. foundation (already complete),1
+2. interval resolution,1
+3. per-source scheduler,1
+4. integration testing,1
+1. front-end constant + helper (`app/static/canvas.js`),1
+2. incremental-merge branch in `commitcurrenttemplate`,1
+3. drift-guard test (`tests/test_canvas_constants.py`),1
+4. spec sync,1
+6. openspec finalization,1
+1. backend layer (controller/service/repository),1
+2. frontend layer (api/data/view),1
+2. backend api,1
+1. dashboard domain (backend),1
+2. dashboard metrics query,1
+3. dashboard frontend,1
+4. financial domain (backend),1
+5. financial api routes,1
+3.2 unit tests: paginationquerydto validation,1
+3.1 unit tests: updateuserdto validation,1
+phase 3: testing,1
+phase 2: implementation,1
+e2e batch (unit tests),1
+build + deploy batch,1
+regression batch,1
+7. ui tests,1
+phase 1: foundation,1
+1.1 add `deletedat` field to user entity,1
+1.2 create updateuserdto,1
+1.3 create paginationquerydto,1
+1.4 create paginateduserresponsedto,1
+1.5 add error codes 005 and 006,1
+1.6 create mock files for new dtos,1
+2.1 repository: add `existsbyemailexcludingself` and `existsbynameexcludingself`,1
+2.13 api docs: add examples for new responses,1
+2.2 repository: add `softdelete` method,1
+2.3 repository: add `findpaginated` method,1
+2.4 service: add `updateuser` method,1
+2.5 service: add `deleteuser` method,1
+2.6 service: add `toggleactive` method,1
+2.7 service: add `findpaginated` method,1
+2.8 controller: add `patch /admin/users/:id` endpoint,1
+2.9 controller: add `delete /admin/users/:id` endpoint,1
+2.10 controller: add `patch /admin/users/:id/active` endpoint,1
+2.11 controller: enhance `get /admin/users` with pagination,1
+2.12 api docs: create decorators for new endpoints,1
+6. transfer calculation logic,1
+7. bank reconciliation,1
+8. financial dal (frontend),1
+1. create skill index generator utility,1
+1. merge win.py and draw.py into game_logic.py,1
+2. split auto_players.py into a package,1
+3. split app.py into an app package,1
+4. reorganise tests to mirror source tree,1
+5. verify and regenerate snapshots,1
+6. code quality,1
+1. cache reference,1
+1. add selective auto-seed trigger to poi detail page,1
+2. remove periodic auto-seed infrastructure,1
+3. clean up osmeditservice,1
+4. verify and clean up,1
+2. update cc-tutor.md static content,1
+2. checkout ui to english (change 2),1
+3. inject index during sync (runtime),1
+4. inject index during fallback generation (build-time),1
+6. regenerate and validate,1
+2. normalize (tdd),1
+3. alerttable (tdd),1
+4. spec sync (this change),1
+1. backend: default hype change,1
+2. frontend: hype inline slider component,1
+3. frontend: my artists page redesign,1
+4. frontend: notification dialog,1
+5. frontend: signup prompt banner,1
+3. plan card autopay price emphasis (change 3),1
+3. validation and operator guidance,1
+9. financial pages,1
+5. sd/pdf intake and generation context,1
+10. testing,1
+1. internationalization (before or with ui),1
+2. frontend: layout and grouping,1
+3. frontend: review and update existing unit tests (mandatory),1
+5. backend: manual endpoint testing with curl (n/a),1
+7. update technical documentation (mandatory),1
+8. completion checklist,1
+1. data model and migration,1
+2. api schemas and serialization,1
+3. process create and update logic,1
+"4. reads, listings, and documents",1
+"6. tests, client, and verification",1
+2. ci/cd deployment verification,1
+1. spec alignment,1
+2. git ref update support,1
+3. submit/export branch initialization,1
+1. repository boundary gate,1
+repository boundary decision,1
+2. workspace and file open contract,1
+3. direct html preview routing,1
+4. markdown-only tool isolation,1
+5. user review (pre-final phase),1
+6. final verification & release work,1
+1. terraform ecs service synchronization,1
+"api batch (typescript, nexus-status source)",1
+19. labels/tags,1
+17. bandeau viewer (/p/{id}),1
+3. extend upscaler interface,1
+5. quality gate,1
+1. shared types,1
+5. app state,1
+1. runtime command extraction,1
+1. operator pane lifecycle,1
+2. persistence and regression coverage,1
+1. shuffle functionality,1
+2. playlist ui & state,1
+3. remove manual add feature,1
+1. add upscalermethod enum,1
+2. update upscalertype enum,1
+4. update backend-config spec,1
+3. module emitter,1
+5. update generatorconfighiresfixupscaler component,1
+6. update tests,1
+1. source sub-entry changes,1
+2. modrecord changes,1
+3. auto-population updates,1
+4. dialog updates,1
+5. regenerate and verify,1
+1. specification and design,1
+2. local neo4j dev environment,1
+3. seletor de tipo de ativo no ranking,1
+6. seo e metadados,1
+4. example,1
+2. ast and parser,1
+2. ci expansion,1
+1. kvm dirty page tracking,1
+3. cli tests,1
+1. openspec setup,1
+2. core archive layout support,1
+3. cli rename,1
+4. tests and real fixture,1
+5. docs and verification,1
+1. config and storage,1
+2. runtime integration,1
+3. tests and validation,1
+tasks: runner dynamic tool resolution,1
+phase 5: verification & polish,1
+2. overlay snapshot format,1
+1. runtime decorator,1
+3. incremental capture and restore,1
+4. wire incremental snapshots into controller,1
+5. wire into explorer,1
+6. parallel branch execution,1
+1. reusable nous factory,1
+2. environments,1
+3. agents,1
+4. metrics + verdict,1
+5. runner + output,1
+6. docs + tests,1
+7. verify,1
+1. release metadata,1
+3. provenance and reporting,1
+7. testing & validation,1
+c-23b: frontend setup cuatrimestre + equipos docentes,1
+1. schema,1
+2. pipeline resilience,1
+3. spec,1
+tasks: astro + infrastructure migration,1
+phase 2: backend for render (commit 2),1
+phase 3: frontend to vercel (commit 3),1
+phase 4: cold start mitigation (commit 4),1
+phase 5: ci/cd split (commit 5),1
+phase 6: testing + polish (commit 6),1
+effort estimation,1
+files affected (complete list),1
+tests (equipos),1
+7. verification and rollout readiness,1
+wizard logic,1
+tests (setup wizard),1
+4. integration & coverage,1
+5. post-implementation validation,1
+6. backend coordination,1
+1. print layout & styling,1
+2. manual print flow,1
+3. new order notifications,1
+4. batch printing,1
+5. auto-print system (option 1 - primary),1
+6. settings & configuration,1
+fix process uid/gid overflow: tasks,1
+6. railway cron reminder generation,1
+tasks: add task detail view,1
+3. custom checkbox,1
+1. webview infrastructure (first react webview),1
+2. task detail panel (extension side),1
+3. task detail ui (react),1
+4. task editing,1
+5. task actions,1
+6. navigation integration,1
+7. e2e tests,1
+1. selection state orchestration,1
+2. comparison cancellation integration,1
+1. tabs,1
+2. select-all,1
+4. pending tooltip,1
+5. cron reminder policy and settings,1
+5. column alignment,1
+6. settings secret reveal,1
+7. spacing,1
+9. i18n (en + es),1
+10. icons (font awesome / svg),1
+11. calm-at-rest rows,1
+12. mobile-first,1
+1. notification data model and server primitives,1
+2. immediate notification producers,1
+3. read apis and realtime fanout,1
+4. portal notification ui,1
+phase 6: encoder and sensor models,1
+phase 4: induction motor,1
+7. side panel,1
+3. store: restore action,1
+4. experiment detail page layout,1
+5. run deletion ui,1
+6. validation & polish,1
+2. data channel infrastructure,1
+5. exercise media display,1
+8. fab menu & session screen integration,1
+1. logging pattern update,1
+2. validation and regression,1
+3. documentation alignment,1
+implementation tasks: api key management,1
+1. database infrastructure,1
+3. admin api,1
+tasks: add /openspec-roadmap command,1
+2. openspec integration,1
+3. optional roadmap.yaml support,1
+4. error handling,1
+5. documentation & integration,1
+1. migrate :games:tictactoe to skikohost (verifiable smoke-test first),1
+2. delete :engine-compose module,1
+3. clean up version catalog,1
+4. update claude.md,1
+5. update roadmap.md,1
+6. sync openspec specs,1
+7. final acceptance gate,1
+2. dependencias,1
+3. terminal switching fix,1
+2. frontend api module,1
+1. backend implementation,1
+1. prerequisites,1
+5. backup ui: export,1
+6. backup ui: restore,1
+7. unit tests,1
+8. e2e tests,1
+1. integration events in sharedkernel,1
+2. customermanagement: masstransit setup & event publishing,1
+3. riskmanagement: customerreadmodel entity & persistence,1
+4. riskmanagement: masstransit consumers for integration events,1
+5. riskmanagement: api endpoint for customer list,1
+6. riskmanagement: initial sync on startup,1
+7. frontend: switch customer dropdown source,1
+2. analoggauge component,1
+task dependencies,1
+3. instrumentcluster rewrite,1
+4. layout & polish,1
+1. detector hardening (tdd),1
+2. defense-in-depth at rename site (tdd),1
+3. manual verification,1
+4. docs + spec sync,1
+1. tipos e estado do wizard,1
+2. componente wizardstepper (barra de progresso),1
+10. testes visuais e responsividade,1
+tasks: fix engine job cache race condition,1
+openspec tasks,1
+1. tree-sitter integration,1
+2. lucene-based symbol index refactoring,1
+3. streaming and parallelization,1
+1. data model changes,1
+2. dashboard ui,1
+3. contas a receber and contas a pagar,1
+4. preferences sub-screen + route (navigation.md route-structure rule),1
+task list: remediate react props spreading vulnerabilities,1
+phase 1: implementation,1
+phase 2: verification,1
+tasks: 2026-07-03-gemini-6-corpus-pipeline,1
+1. update filterbar component,1
+2. update feedpage wiring,1
+3. cleanup,1
+4. testing & verification,1
+2. loader changes,1
+3. wrap-up,1
+3. results output,1
+4. backfill fixture metadata,1
+2. n8n api layer,1
+3. repository,1
+4. service wiring,1
+1. gutendex client (`src/lib/gutendex.ts`),1
+2. download into library (`src/lib/storage.ts`),1
+4. icon (`src/components/icons.tsx`),1
+5. shared toast (`src/components/toast.tsx`),1
+6. add screen uses shared toast (`src/app/(tabs)/add.tsx`),1
+9. genre tagging + fixed-size download control,1
+1. setup and routing,1
+1. direction decisions,1
+4. verification and benchmarking,1
+6. unit test conventions per service,1
+1. directory restructure,1
+2. simplify noxfile.py,1
+3. update ci workflow,1
+4. align mise.toml tasks,1
+1. implementation (rust core),1
+2. api implementation (rust http),1
+1. shared test infrastructure,1
+2. itimeprovider abstraction,1
+3. integration test project,1
+4. integration test scenarios,1
+5. e2e demo validation tests,1
+7. ci pipeline configuration,1
+tasks: nextcloud as output,1
+2. test plan,1
+4. cli plumbing,1
+5. implementation,1
+7. readme + changelog,1
+8. merge + archive,1
+1. this correction (specification-only),1
+1. reproduction and diagnosis,1
+2. lifecycle finalization,1
+3. diagnostics and review packet,1
+4. codex adapter corrections,1
+5. guidance and operator runbook,1
+4. share link: clock inclusion,1
+2. backup file helpers,1
+phase 3: pmsm,1
+1. transferable preset schema,1
+3. scanner adapters,1
+4. risk gate and reporting,1
+5. workflow and documentation integration,1
+1. rebrand user-facing name to claudboard,1
+2. fix factual errors,1
+3. sync stale ui vocabulary,1
+4. reconcile entry points,1
+1. narrow the renderer interfaces,1
+2. remove provider fields + call sites,1
+3. main.go,1
+4. delete packages + composition module,1
+5. verify + validation gates,1
+tasks: mobile-fcm-token-registration,1
+2. presigned url duration metrics,1
+2. dependencies (gradle/libs.versions.toml + docs/09),1
+3. the fcmtokenprovider seam (commonmain interface + platform actuals),1
+4. fcmtokenapiclient (data layer),1
+5. fcmtokenregistrar (orchestration),1
+"6. session-active trigger wiring (single convergent hook, no behavior change)",1
+7. deferrals (tracked as follow-up issues),1
+1. leakage power schema,1
+2. leakage energy accounting,1
+3. reporting and assumptions,1
+1. music theory helper,1
+3. css,1
+2. cross-project detection,1
+1. skill foundation,1
+requirement mapping,1
+3.1 epf dashboard tool,1
+10. card selection outline and download button position,1
+11. fix theme lock and force real file downloads,1
+phase 1: project setup & cli wrapper,1
+1.1 package scaffold,1
+1.2 cli wrapper,1
+phase 2: guardrails (event hooks),1
+2.1 commit guard,1
+2.2 session idle health check,1
+2.3 file edit watcher,1
+2.4 diagnostic aggregation,1
+phase 3: dashboard tools,1
+3.2 coverage tool,1
+tasks: add-security-review-skill,1
+3.3 roadmap status tool,1
+phase 4: documentation & distribution,1
+4.1 package documentation,1
+4.2 integration documentation,1
+4.3 distribution,1
+1. modificar modelrankingservice,1
+2. actualizar tests,1
+1. frontend - remove namespace field from configurationform,1
+2. backend - add environment variable configuration,1
+3. deployment and documentation,1
+4. testing and validation,1
+4. blues preset,1
+1. shell detection utilities (unix),1
+2. path addition in unix install script,1
+[x] 2.1 system user setup + scaffold the new function,1
+7. integration tests,1
+1. banner component,1
+2. cli entry point,1
+6. docs + close-out,1
+1. menu action contract,1
+2. shell hook redraw handling,1
+3. verification and documentation,1
+tasks: structured job plans (job-plan-structured),1
+design decisions (resolved),1
+phase 1: schema migration,1
+phase 2: pm engine extension,1
+[x] 2.2 add labor estimate cloning block (step c),1
+5. fix max tokens schema & frontend bounds,1
+[x] 2.3 add safety requirement cloning block (step d),1
+[x] 2.4 add checklist template attachment block (step e),1
+[x] 2.5 add cost calculation and `work_orders` update block (step f),1
+[x] 2.6 add pm schedule advancement (step g),1
+phase 3: tests,1
+total artifacts,1
+edge cases handled,1
+3. rollout,1
+1. update region-selection spec,1
+2. update xmfa-viewer spec,1
+3. validate and archive,1
+6. unit tests,1
+4. frontend: fragment-scoped polling query flow,1
+3. path removal in unix uninstall script,1
+1. script template (`scripts/jira-add-labels.sh`),1
+4. windows powershell install path automation,1
+5. windows powershell uninstall path cleanup,1
+1. add drag time indicator,1
+2. always show weektimeline,1
+1. remove forks flag,1
+2. flexible approval prompt,1
+3. unify dry-run flags,1
+4. per-module help,1
+verify,1
+tasks: voice input + ai tool-calling,1
+tanda 6 expanded scope (folded-in items),1
+2. jira-agent template (`agents/jira-agent.md.template`),1
+3. backend: background task execution logic,1
+3. config template (`config.json.template`),1
+4. tracker config prompts (`tracker-config-prompts.md`),1
+5. spec delta validation,1
+6. manual verification,1
+2. homepage integration,1
+4. typecheck + dev smoke,1
+6. archive,1
+1. add failing test,1
+2. update implementation,1
+1. backend: taskmanager service,1
+2. backend: task query api endpoints,1
+10. verify,1
+0. instrumentation & reproduction,1
+1. plugin readiness & registration robustness (`reader-src/src/composables/useplugins.ts`),1
+2. `usechapternav` content commit invariant (`reader-src/src/composables/usechapternav.ts`),1
+3. api: `/api/me`,1
+4. web: auth configuration,1
+5. web: provider + auth gate,1
+6. web: topbar & avatar wiring,1
+7. web: profile page + api fetch helper,1
+1. shared utility module (q1),1
+7. tests & verification,1
+2. escape de fila indiana (tracado-safe-lane-change),1
+5. entrega,1
+1. structured decision dossier,1
+2. push on park (approval_request notify intent),1
+3. one-tap telegram decisions,1
+4. decision memory writeback,1
+5. fingerprint v2,1
+tasks: launch open source geo,1
+2. readme geo-optimized,1
+3. documentation enhancement,1
+4. github discoverability,1
+5. launch preparation,1
+6. quality assurance,1
+7. post-launch monitoring,1
+1. spec & planning,1
+"total: 19 tasks, ~2 weeks for this change (phases 0-1). features 1-4 are separate openspec changes.",1
+tasks: pre-commit hook,1
+1. extension lifecycle cleanup,1
+2. api: config + auth module,1
+1. dependencies & env files,1
+rollback instructions,1
+5. ui enhancements,1
+5. write unit tests,1
+6. update existing tests,1
+1. incremental delta refresh in the service,1
+2. pure refresh-decision helper,1
+3. recurring + reconnect refresh wiring,1
+2. cli helpers,1
+3. injection points,1
+1. setup & schema updates (tdd),1
+2. ui implementation (tdd/verification),1
+3. core logic implementation (tdd),1
+4. final verification & cleanup,1
+tasks: cloud deployment of api + database,1
+verification summary,1
+required reading,1
+phase 1: wrangler config,1
+kv_namespaces = [,1
+"{ binding = ""feedback_store"", id = ""<your-namespace-id>"" }",1
+],1
+phase 2: cors fix,1
+phase 3: makefile,1
+phase 4: frontend config,1
+phase 5: manual deploy steps,1
+paste the staging neon connection string,1
+paste the allowed origin (or leave empty to allow all),1
+2. desktop live state cleanup,1
+phase 1: project scaffolding & types,1
+phase 2: auth infrastructure,1
+3.3 update serializer for latex,1
+1.3 implement display math detection,1
+1.4 implement bracket notation detection,1
+1.5 implement environment detection,1
+1.6 implement inline math detection,1
+2.1 implement latex content extraction,1
+2.2 implement unified latex extraction,1
+2.3 add invalidlatex handling,1
+2.4 implement content type filtering,1
+2.5 create unified extract function,1
+3.1 add extract command to cli,1
+3.2 implement extract command handler,1
+3.4 ensure backward compatibility,1
+1.1 add latexblock model,1
+3.5 add type validation and error messages,1
+4.1 create latex example files,1
+4.2 add comprehensive latex tests,1
+4.3 add cli integration tests,1
+4.4 update readme documentation,1
+4.5 add inline documentation,1
+total task count,1
+1. database configuration,1
+gates & definition of done,1
+phase 1: mechanical primitives,1
+phase 2: frame transformations,1
+1.2 implement fenced block detection,1
+tasks: add latex extraction,1
+phase 3: layout & navigation,1
+3. pipeline coverage,1
+phase 4: config pages & server actions,1
+phase 5: testing,1
+tasks: fix railway logging,1
+1. api boundary hardening,1
+2. validation severity and output root handling,1
+3. safe generation result shape,1
+4. session backup reuse determinism,1
+5. ui and qa coverage,1
+6. validation and documentation,1
+1. vision encoder multi-camera support,1
+2. unit tests (vision encoder),1
+4. docs / examples,1
+tasks: user authentication,1
+1. create env validation module,1
+2. create .env.example,1
+3. update main.tsx for env validation and msw,1
+4. update api client to use vite_api_base_url,1
+5. update .env file,1
+1. geo tools (osint/geo.yaml),1
+2. transport tools (osint/transport.yaml),1
+3. urlscan.io tools (extend osint/infosec.yaml),1
+4. environment tools (osint/environment.yaml),1
+5. opensecrets tools (extend osint/gov.yaml),1
+6. api key plumbing,1
+4. refactor writehead to merge headers,1
+3. add res.clearcookie to #decorateresponse,1
+2. add res.cookie to #decorateresponse,1
+3. project_import tool,1
+14. documentation & traces,1
+1. code edits,1
+2. smoke + ship,1
+1. investigate srf url patterns,1
+2. add srf category filters,1
+4. e2e test,1
+5. quality gates,1
+1. msbuild wiring,1
+10. exit gate verification (m4),1
+1. formiofetch text response support,1
+2. project_export tool,1
+1. types (summit-types),1
+12. inference container logging,1
+1. profile and spec,1
+2. core metadata,1
+3. unification and refinement,1
+4. clause elaboration,1
+5. coverage,1
+1. payload audit and runtime boundaries,1
+2. runtime build changes,1
+3. desktop runtime ux,1
+2. contracts and harness,1
+4. corrective governance hardening,1
+database,1
+13. testing & validation,1
+11. git service container logging,1
+structural / safety tests,1
+8. end-to-end verification,1
+3. `chaptercontent.vue` edit-save and render dependencies,1
+4. `contentarea.vue` gating and sidebar relocation,1
+5. `app.vue` boot ordering review,1
+7a. v-html remount key (added after manual repro),1
+1. database and domain foundation,1
+2. comment repository and domain service,1
+3. admin finalized judgement domain service,1
+4. application layer,1
+5. api controller,1
+6. frontend admin panel,1
+7. candidate visibility and email,1
+2. chezmoi-external archive entries,1
+10. forge container logging,1
+5. wave 10 migration script,1
+6. ignore + docs,1
+1. build metrics data structure,1
+2. instrumentation of containerfile,1
+3. metrics collection during build,1
+4. metrics emission,1
+5. optimization suggestion engine,1
+6. diagnostics flag: runner integration,1
+7. diagnostics flag: container discovery,1
+8. diagnostics flag: log streaming,1
+9. proxy container logging,1
+htmx wiring,1
+release,1
+1. write cookie serialization,1
+task 3: route integration,1
+2. create clean mode index page,1
+4. edge cases and polish,1
+1. cache contracts,1
+2. redis infrastructure,1
+3. customer exists flow,1
+4. local configuration,1
+1. traceexpression (encoders module),1
+2. trace() function (fhirpath module),1
+integrate-asana: tasks,1
+task 1: asana client,1
+task 2: asana ai tool,1
+task 4: system prompt,1
+4. fail-closed outcome,1
+task 5: ui integration,1
+1. engine layer (`src/native/engine/`),1
+"2. tests (behavioural, no corpus)",1
+4. docs + archive,1
+1. package integration,1
+2. muscle-video mapping system,1
+3. dynamic video player widget,1
+4. integration with assessment flow,1
+5. error handling and fallbacks,1
+6. performance optimization,1
+8. documentation and cleanup,1
+1. create clean mode layout route,1
+3. issue-lane contract-change check,1
+tasks: add contact context menu,1
+3. backend api integration,1
+1. create reusable components,1
+2. update managecontactsmodal,1
+3. add i18n translations,1
+2. domain tests,1
+3. edit form ui,1
+4. match type toggle,1
+5. stability fix,1
+1. manifest and bridge behavior,1
+2. regression tests,1
+1. backend registry and data model,1
+2. backend service and validation,1
+4. consumer behavior integration,1
+2. self-heal resolutions and re-routing,1
+5. backend tests,1
+6. frontend api and server state,1
+7. admin configuration ui,1
+8. public configuration frontend usage,1
+9. documentation and verification,1
+1. remove redundant tra primary cta,1
+2. verify visual parity,1
+3. validate change artifacts,1
+2. review gate adoption,1
+3. follow-up implementation,1
+1. invoke the [in]/[canon] checks from the audit write-loop,1
+3. upload completion count metric,1
+1. core data structures,1
+1. http metrics middleware,1
+2. container boundary and responsive behavior,1
+5. watchlist ui,1
+6. realtime sync,1
+7. i18n + states,1
+8. end-to-end,1
+9. validation & verification,1
+1. clean up existing workflows,1
+2. unify the test workflow,1
+3. implement sequential test steps,1
+4. test reporting and artifacts,1
+1. shared interactive guard,1
+1. module scroll path,1
+3. validation and regression checks,1
+3. tmdb search,1
+validation notes,1
+3. publicar spec y archivar,1
+5. final validation,1
+1. context and parity,1
+2. members table ownership,1
+3. projects table ownership,1
+6. stricter members table boundary,1
+7. all admin table boundary audit,1
+enhance store profile ux/ui - tasks,1
+status: completed (phases 1-2),1
+validation & feedback,1
+4. movies schema + watchlist data,1
+2. auth gate,1
+time pickers,1
+3. korean translation files,1
+7. documentation + deployment,1
+8. issue tracking,1
+1. project setup (uv),1
+2. schemas (data models),1
+3. adapter layer,1
+4. session manager,1
+5. rule engine,1
+6. api endpoints,1
+7. app wiring & entry point,1
+1. i18n configuration,1
+2. languageswitcher component,1
+1. repository metadata,1
+1. scaffold + foundation integration,1
+2. local peer sync,1
+3. head-aware modeling freshness,1
+4. collaborative authored document semantics,1
+5. merge validation diagnostics,1
+1. sub-graph executor infrastructure,1
+2. control-flow operators,1
+3. generative and normalization operators,1
+4. real int8 gemm kernel,1
+5. inventory updates,1
+handoff,1
+4. cleanup (mandatory; run before claiming completion),1
+character counter,1
+business hours redesign,1
+5. reply cross-reference,1
+3. domain cutover via cloudflare (verify-first; vercel stays live),1
+1. message protocol,1
+2. renderer,1
+3. display bootstrap,1
+4. control panel,1
+1. agent model,1
+2. store (with serialize/deserialize),1
+3. module,1
+4. boot + config,1
+5. faithfulrenderer templates,1
+1. repo prep (safe to ship while still on vercel),1
+2. railway setup,1
+4. decommission & docs,1
+5. built-in health checks,1
+1. author the dev kube-dns-autoscaler override,1
+2. validate the manifest locally,1
+3. open and merge the pr,1
+4. verify post-merge behavior,1
+5. archive prep (post-soak),1
+7. hitl api,1
+1. tests first,1
+3. schema and docs,1
+tasks: streaming tool-call execution,1
+phase a: streaming contract foundation,1
+phase b: per-call streaming watchdog,1
+6. runtime and profiler integration,1
+4. health context,1
+sticky action bar - deferred,1
+1. revert lavender-town-map,1
+image upload - deferred (phase 2 scope),1
+manual testing,1
+browser testing,1
+files created,1
+files modified,1
+features delivered,1
+test results,1
+tasks: fix parallel conversation runtime residuals 2026-06,1
+1. perf flags,1
+2. settings reset entry,1
+3. claude child process diagnostics and drop,1
+0. preparation,1
+3. health contracts and builder,1
+1. capability and entry consistency,1
+2. resize behavior fix,1
+3. persistence and restore,1
+4. guardrails,1
+6. manual smoke,1
+1. diagnostics,1
+2. backend recovery,1
+3. client resilience,1
+2. mock store de roles,1
+1. lifecycle contracts,1
+2. lifecycle controller,1
+6. skill output report,1
+4. markdown link generation + placement,1
+phase d: spawn_agent as a streaming tool,1
+3. voice recording implementation,1
+5. update callers of suggestionresult,1
+6. summary screen,1
+1. fsm centralization,1
+2. table actions refactor,1
+1. build configuration,1
+7. cffi bindings,1
+8. clos wrapper functions,1
+9. package exports,1
+11. compile and verify,1
+1. data model extensions,1
+2. media storage infrastructure,1
+4. photo capture and selection,1
+3. re-routing ai function,1
+5. ui components development,1
+6. chatviewmodel extensions,1
+7. llm service integration,1
+8. permission management,1
+9. testing implementation,1
+10. error handling and edge cases,1
+11. performance optimization,1
+12. documentation and configuration,1
+tasks: implement video player ui & logic,1
+2. schema,1
+3. converter,1
+4. re-routing logic in suggestion engine,1
+2. re-routing prompt,1
+tasks: fix docker install,1
+1. data sources,1
+9. verify,1
+1. badge styling on the candidate card,1
+2. remove the redundant per-row topic tag,1
+4. docs & spec sync,1
+1. baseline drift cleanup,1
+2. modal handler extraction,1
+3. substitution flags and repeat commands,1
+4. ex register operands,1
+5. cursor-aware ex command-line editing,1
+6. workbench row reservation config,1
+7. docs and runtime help sync,1
+2. ribbon component,1
+1. extend types,1
+3. navigation,1
+4. presentation & toggle,1
+tasks: simplify-and-parallelize-opsx-workflow,1
+1. page structure and tab navigation,1
+2. deep-dive content model and rendering,1
+3. accuracy alignment with backend flow,1
+4. test coverage,1
+5. documentation and final validation,1
+1. legacy scorer thread confinement,1
+2. fuzzy flow integration and compatibility,1
+1. specs,1
+tasks: update-doc-docs-implementation-results,1
+phase 2: model foundation,1
+3. attachment download loop,1
+2. logger core,1
+1. api client,1
+2. platform detection,1
+3. process exec,1
+4. cli pipeline,1
+5. build & coverage,1
+6. integration verification,1
+1. core implementation,1
+2. error handling,1
+3. build verification,1
+4. manual testing (user),1
+1. audit & decisions,1
+3. preferences & configuration wiring,1
+3. tests (both gwt scenarios),1
+4. options ui (user switch),1
+5. refactor call sites,1
+6. tests & guardrails,1
+1. create lua module,1
+2. update callers to use lua,1
+4. cleanup,1
+2. primitivas de seguridad (backend/app/core/security.py),1
+3. schemas pydantic (backend/app/auth/schemas.py),1
+1. add `all` recipe,1
+1. skill structure + config parsing,1
+2. routing classifier,1
+4. verify + close,1
+2. publishproduct slice,1
+phase 4: view,1
+1. typescript type system,1
+phase 5: verify,1
+1. enable sdk partial messages,1
+2. translate stream_event deltas,1
+3. fix assistant message dedup,1
+5. integration test (ce-1),1
+6. end-to-end tests,1
+1. live repro capture,1
+2. final geometry settling,1
+3. minimap threshold coverage,1
+4. pixel evidence reporting,1
+5. documentation and policy,1
+2. provider registry,1
+1. catalog service skeleton,1
+3. settings store refactor,1
+5. ipc layer updates,1
+6. i18n updates,1
+7. rust: provider trait and implementations,1
+8. rust: models update,1
+9. rust: commands refactor,1
+1. parser implementation,1
+2. integration and updates,1
+1. pre-flight (depends on `refresh-manual-catalog` merged),1
+2. run the pipeline,1
+4. bundle and smoke test,1
+phase c: revert processingwatchdog to llm-only,1
+phase e: recursion and approval cleanup,1
+8. enhanced existing tool responses (issue #8),1
+4. frontend: student ui,1
+5. rollout,1
+1. boundary preflight,1
+2. factory circuit tests and tuning,1
+3. evidence and gates,1
+1. engine: grounded selection value,1
+2. server: supply reach probabilities,1
+5. spec sync,1
+tasks: ai summary implementation,1
+1. backend: api and queue setup,1
+2. backend: worker implementation,1
+3. frontend: organizer ui,1
+1. design tokens foundation,1
+3. controllers & routes,1
+2. typography system,1
+3. glass surfaces,1
+4. micro-interactions,1
+5. hero enhancement,1
+6. final polish & verification,1
+1. spec authoring,1
+2. per-butler implementation checklists (owned by sub-beads under bu-iuol4),1
+4. reconciliation,1
+1. verify mermaid support,1
+2. replace architecture.md diagrams,1
+3. replace scheduling.md diagrams,1
+4. tests & observability,1
+2. service & gateway,1
+5. validation and testing,1
+5. move integration adapters and their cli,1
+5. stem separation,1
+6. transcoding & streaming,1
+7. music library & basic playback ui,1
+12. verification,1
+2. shared sectioncard,1
+3. phase 3 (schedule) unification,1
+4. confirmation confetti + celebratory redesign,1
+1. scaffold the merged package,1
+2. land the isolation contract before any adapter code,1
+3. move input adapters,1
+4. move output adapters,1
+6. update `dna-ingest`,1
+1. configuration & security,1
+7. subpath import smoke test,1
+8. documentation sweep,1
+9. extraction dry-run (forcing function for decision 3),1
+10. release readiness,1
+1. filter parsing helper,1
+2. scheduler primitive,1
+3. autorun action / poll loop,1
+4. cli wiring,1
+5. tests for `autorun.ts`,1
+6. integration test,1
+7. docs,1
+4. replace storage-tradeoffs.md diagram,1
+6. final checks,1
+3. job queue & task monitoring,1
+2. shared managed drawer,1
+implementation tasks for init command,1
+1. core infrastructure,1
+2. template files,1
+3. ai tool configurators,1
+4. init command implementation,1
+5. user experience,1
+6. testing and documentation,1
+2. chatscreen,1
+3. networkmapscreen,1
+4. giverenergyscreen,1
+5. current user identity,1
+3. acp chat,1
+4. copilot engine tests (`src/bun/test/copilot-events.test.ts`),1
+4. acp skills,1
+5. skillrunner,1
+1. openspec contract,1
+2. suite source,1
+3. renderer and generated packages,1
+1. memory client extensions,1
+2. memory status tool (issue #10),1
+3. memory discoverability in agent instructions (issue #10),1
+4. graph query tool (issue #9),1
+5. object similarity tool (issue #9),1
+6. quality audit tool (issue #8),1
+5. playwright test (`e2e/ui/stream-reactivity.spec.ts`),1
+3. opencode event tests (`src/bun/test/opencode-events.test.ts`),1
+tasks for improve-location-search-ux,1
+4. export,1
+1. update locationsearch component width styling,1
+2. update component restrictions to include ireland,1
+3. enhance theme css variables integration,1
+4. improve dark mode widget customization,1
+5. test on multiple devices and browsers,1
+6. verify no regressions,1
+testing & validation,1
+manual testing checklist,1
+automated testing,1
+1. point class implementation,1
+2. point helper function,1
+1. config wiring,1
+2. claude engine tests (`src/bun/test/claude-events.test.ts`),1
+2. justify layout logic in build_wide,1
+3. divider column adjustment,1
+5. visual verification,1
+1. shared query-shape foundation,1
+2. domain adapter migration,1
+4. verification and cleanup,1
+harden-e2e-validation-evidence - tasks,1
+1. review and planning,1
+2. gap hunt,1
+4. regenerate and validate,1
+1. shared display utilities (`src/bun/engine/__tests__/tool-display.test.ts`),1
+"4. scanning, indexing & detection",1
+2. database & core domain,1
+phase f: opt-in streaming tools,1
+3.7 missing try/catch - gamesession,1
+2.5 usecinematicintro raf cancellation,1
+2.6 gameview timeout cleanup,1
+2.7 usestatistics mounted check,1
+2.8 auth store subscription cleanup,1
+3. error infrastructure,1
+3.1 global error handler,1
+3.2 api error transformation,1
+3.3 user feedback - gameactive,1
+3.4 user feedback - homeview,1
+3.5 user feedback - placeview,1
+3.6 user feedback - gamesubmission,1
+3.8 missing try/catch - onmounted calls,1
+2.3 gameplacesearch cleanup,1
+3.9 missing .catch - useautorotation,1
+4. type completeness,1
+4.1 composable return types,1
+4.2 store function return types,1
+4.3 view function return types,1
+4.4 component function return types,1
+4.5 non-null assertion fixes,1
+5. store hardening,1
+5.1 auth store error state,1
+5.2 gamesearch store state,1
+5.3 cross-store dependencies,1
+2.4 usetheme system preference listener,1
+2.2 placeslayer cleanup,1
+6. accessibility,1
+"5. track: verification (depends: reconnect-replay, viewport-scroll, input-cleanliness, stale-bridge-input)",1
+"phase g: tests, docs, eval",1
+phase h: liveness consolidation (#1472 / pr #1481),1
+1. factoryroute.resetfortesting() e modugo integration,1
+2. mensagem de erro de aliasroute,1
+5. aliasroute em withinjectedguards,1
+6. guards em shellmoduleroute,1
+7. testes,1
+1. track: reconnect-replay (depends: none),1
+2. track: viewport-scroll (depends: reconnect-replay),1
+3. track: input-cleanliness (depends: none),1
+4. track: stale-bridge-input (depends: none),1
+1. site-wide voice alignment,1
+2.1 usemapcamera cleanup,1
+2. home page alignment,1
+3. research page alignment,1
+4. publications page alignment,1
+tasks: redesign web-ng settings navigation as a declarative catalog,1
+tasks: harden frontend quality,1
+1. foundation types,1
+1.1 geojson types,1
+1.2 nominatim types,1
+1.3 database view types,1
+1.4 json column types,1
+2. memory safety,1
+5.4 tech debt cleanup,1
+6.1 keyboard navigation - floatingnavbar,1
+1. project scaffolding & deployment,1
+5. package wiring,1
+5. tests (tier 1 + 2.5),1
+6. close out,1
+1. contact-search engine (spec: contact-search [new]),1
+2. contact modeling (spec: contact),1
+3. heat transfer (spec: heat-transfer-analysis),1
+5. model change (spec: model-change),1
+"6. materials, results, parser, bindings, validation",1
+5. toggle switch,1
+2. gradfn base class and `_autograd.py`,1
+3. autograd fields on tensor,1
+4. `tensor.backward()` and `tensor.detach()`,1
+7. docs and project tracking,1
+3. narration,1
+tasks: enhance-signal-pipeline,1
+1. crypto-only market filter (n8n workflow),1
+2. ai cross-check node (n8n workflow),1
+3. feedback loop (n8n workflow),1
+4. spec validation,1
+tasks: bookshelf neon redesign,1
+[x] task 1: add 9 new books to data file,1
+[x] task 2: bookshelf desktop layout with css grid,1
+[x] task 3: book hover and click interaction,1
+[x] task 4: book detail card (below shelf),1
+[x] task 5: mobile carousel styling with neon theme,1
+4. rendering,1
+2. `hint()` / plan,1
+6.2 keyboard navigation - map markers,1
+8.2 type regeneration,1
+6.3 aria labels - interactive elements,1
+6.4 form labels,1
+6.5 screen reader text,1
+6.6 focus management,1
+7. i18n completion,1
+7.1 hardcoded strings - auth,1
+7.2 hardcoded strings - ui,1
+7.3 pluralization format,1
+7.4 language names,1
+8. api schema alignment,1
+8.1 supabase client configuration,1
+9.1 type check,1
+1. solver recording mode,1
+9.2 lint check,1
+9.3 memory leak check,1
+9.4 accessibility check,1
+9.5 i18n check,1
+9.6 error handling check,1
+1. pre-flight: types and audit,1
+"2. submit form: ""i own this project"" checkbox",1
+3. my-projects page: suggested section,1
+4. project detail title banner,1
+5. project detail credit line,1
+6. sweep `project.owner` references,1
+8. cli integration,1
+7. pipeline integration,1
+6. status model updates,1
+1.1 create d1 database schema,1
+4. backend tests,1
+1. world state extensions,1
+2. character inbox,1
+10. scenario and config updates,1
+1. origin detection and override,1
+1. shared authority contracts,1
+2. runtime and public surface,1
+3. quality gates and documentation,1
+1. template change,1
+tasks: implement projects feature,1
+phase 1: api backend & database,1
+1.2 implement projects api endpoints,1
+2. study session domain,1
+1.3 add projects to openapi spec,1
+phase 2: cli management (xtask),1
+2.1 add project management commands,1
+2.2 add url and tag management,1
+phase 3: frontend (deno fresh),1
+3.1 scaffold deno fresh application,1
+3.2 implement projects listing page,1
+3.3 implement project detail page,1
+3.4 add shared styling,1
+phase 4: deployment & integration,1
+4.1 deploy api changes,1
+3. study session endpoints,1
+2. mali bifrost v7 driver loading override,1
+4.3 update main site links,1
+phase 5: cleanup,1
+0. pre-factoring,1
+1. enums and audit constants,1
+2. pydantic schemas,1
+3. orm models,1
+4. alembic migration,1
+5. repository,1
+6. service,1
+7. router and api,1
+8. wire router,1
+2. api schema / service / router,1
+tasks: gga powershell support,1
+tasks: wire m0 player attack resolution,1
+1. cpu name detection fallback,1
+1. contracts (m0contracts),1
+2. input routing (input assembly),1
+3. combat core validation (combat assembly),1
+4. combat core resolution (combat assembly),1
+5. combat state snapshot (combat assembly),1
+6. di composition (bootstrap/gameplay),1
+7. input action asset setup,1
+8. editmode tests,1
+9. manual verification,1
+10. scope exclusions verification,1
+11. documentation & handoff,1
+4.2 deploy fresh frontend,1
+phase 5: documentation & testing,1
+32. documentation,1
+1. foundation: scope data model and parser,1
+1. api contract,1
+2. admin ui,1
+1. audit & inventory,1
+2. acronym expansion,1
+3. glossary mechanism,1
+4. plain language pass,1
+1. cli behavior and help,1
+2. core list logic,1
+3. specs and conventions,1
+4. tests and docs,1
+"5. follow-ups (optional, not in this change)",1
+2. manifest schema and validation wiring,1
+parallelizable work,1
+3. linker cache,1
+4. scoped linker builder,1
+5. storedata and per-interface scoped closures,1
+"6. counters, logs, and denial reporting",1
+7. integration tests (host side),1
+8. migration default and ratchet,1
+9. documentation,1
+10. pre-merge validation,1
+feedback,1
+1. legacy repository inventory,1
+2. export and runtime cutover,1
+1. etapa 1: auditoria arquitetural (auditar),1
+6. deployment preparation,1
+5.1 add documentation,1
+1. repositorio y consulta,1
+5.2 add initial projects,1
+1. component master table (hu-ep10-001),1
+2. component assignment in product edit (hu-ep10-002),1
+3. component assignment in product creation (hu-ep10-003),1
+4. price sync from master (hu-ep10-004),1
+5. price deviation warning (hu-ep10-005),1
+6. component templates (hu-ep10-006),1
+7. margin report (hu-ep10-007),1
+8. products without components report (hu-ep10-008),1
+1. backend clustered topology projection,1
+2. expansion and layer behavior,1
+2. controladores de listado admin,1
+4. testing & validation,1
+4. openspec,1
+1. perplexity client,1
+2. tavily client,1
+3. query derivation,1
+4. research orchestrator,1
+5. module exports,1
+6. pipeline integration,1
+7. deep-dive upgrade,1
+8. configuration,1
+2. model training pipeline,1
+3. web interface,1
+33. deployment & monitoring,1
+31. testing & validation,1
+5. recorders,1
+10. validation & polish,1
+5. admin theme handlers,1
+6. admin session handlers,1
+7. admin system handlers,1
+8. gin router registration,1
+2. typescript types,1
+3. static data,1
+4. server api endpoints,1
+5. composables,1
+7. pages,1
+8. pwa configuration,1
+9. navigation & layout,1
+1. frontend helper + analytics gate,1
+3. github client,1
+"2. build-time variable wiring (next_public_*, four places)",1
+1. session registry (session.py),1
+2. notification plumbing (server.py),1
+3. handler logic (server.py),1
+1. shared ui package setup,1
+2. shared ui components,1
+7. admin-web ux improvements,1
+8. checkin-pwa ux improvements,1
+9. student-web ux improvements,1
+11. verification & integration,1
+1. expand processable elements configuration,1
+4. admin authentication,1
+2. catalog setup,1
+3. add search behavior for element selection,1
+2. data and storage,1
+1. module scaffolding (10 modules),1
+2. editor ai wiring,1
+3. cli ai tool configs,1
+"4. shell, terminal, cli bundle",1
+5. distrobox templates,1
+6. mcp dev servers (blocked on phase 4),1
+7. aipc doctor extensions,1
+9. local build verification,1
+10. ai pc hardware verification,1
+11. archive change,1
+1. gallery import flow,1
+3. export metadata upgrade,1
+1. db migration & sqlc,1
+4. ux and i18n,1
+tasks: update-doc-docs-clarification,1
+1. dependency upgrade and baseline,1
+2. provider model construction,1
+3. chat options and structured output,1
+4. tool calling runtime,1
+5. tool schema metadata,1
+6. embedding runtime,1
+7. reasoning runtime,1
+8. public sdk and documentation,1
+1. tests first (fitness),1
+2. replace options ui with searchable multi-select,1
+4. verify and harden behavior,1
+30. social data caching,1
+17. referentiel automation - data sources,1
+6. social features - groups api routes,1
+7. social features - groups ui components,1
+8. social features - leaderboard system,1
+9. social features - leaderboard api & ui,1
+10. social features - annual wrapped,1
+11. social features - annual wrapped ui,1
+12. ai integration - configuration,1
+13. ai integration - chat & analysis,1
+14. ai integration - enhanced ocr,1
+15. ai integration - api routes,1
+16. ai integration - ui components,1
+18. referentiel automation - pipeline,1
+4. social features - friends ui components,1
+19. referentiel automation - admin review,1
+20. referentiel automation - api routes,1
+21. admin interface - core,1
+22. admin interface - system monitoring,1
+23. admin interface - user management,1
+24. admin interface - analytics,1
+25. admin interface - ui,1
+26. modified capabilities - document upload,1
+27. modified capabilities - discovery mode,1
+28. modified capabilities - smart notifications,1
+29. feature flags & environment,1
+5. social features - groups system,1
+3. social features - friends api routes,1
+1. schema and model,1
+3. agent instruction improvements,1
+2. tdx intraday import,1
+3. marketd cli,1
+4. querier api,1
+5. infinity cli,1
+6. documentation and verification,1
+9. portal pages,1
+10. middleware & routing,1
+11. visual design alignment,1
+12. cleanup & documentation,1
+1. search tool improvements,1
+2. rag indexing quality,1
+4. prompt suggestions,1
+2. social features - friends system (core),1
+5. model configuration,1
+2. usersmodule,1
+3. authservice e dtos,1
+4. jwt strategy e guard,1
+5. authcontroller,1
+"1. one-time key generation (manual, done once by maintainer)",1
+2. project configuration,1
+3. appdelegate wiring,1
+5. release workflow,1
+6. initial appcast bootstrap,1
+1. database schema & migrations,1
+3. regression tests,1
+1. api client and watermark,1
+2. fetch and normalize,1
+1. foundation,1
+3. langsmith tracing (p1.5),1
+1. hub settings and ui,1
+2. windows agent,1
+tasks: fix simple gaps,1
+1. main.c,1
+2. index.js,1
+3. config.html,1
+5. documentation clean-up,1
+1. demo engine control input,1
+2. demo pack workflow,1
+3. coverage and validation,1
+2. semantic kernel (spec: semantic-kernel),1
+1. resiliencia del specialist (p1.6),1
+3. ralph autoresearch loop (spec: autoresearch-loop),1
+4. compiler (spec: app-compiler),1
+5. runtime adapters (spec: runtime-adapters),1
+6. verification harness (spec: verification-harness),1
+7. startup agent team (spec: startup-agent-team),1
+8. first demonstration,1
+1. generator trait & structure,1
+2. v2ray/xray config generation,1
+3. sing-box config generation,1
+4. config file management,1
+tasks: fix transaction category warnings,1
+2. latencia de modelos de razonamiento,1
+5. review,1
+1. java version validation,1
+5. composer and statuspanel live slice closure,1
+2. backend: progress semantics,1
+3. web ui: progress panel,1
+5. commits,1
+1. phase opening,1
+1. approval and baseline,1
+2. backend contract,1
+3. zed project/lsp data source,1
+4. symbol browser ui,1
+1. spec and boundary setup,1
+2. active canvas external store,1
+3. layout and canvas migration,1
+tasks: add vitest + react testing library testing setup,1
+3. dashboard recent entries ui,1
+phase 1: configuration & setup,1
+phase 2: test migration & refactoring,1
+phase 3: example tests (best practices),1
+phase 4: documentation & integration,1
+validation checklist,1
+1. backend openapi snapshot,1
+2. frontend type generation,1
+3. adopt generated types in ml engine services,1
+4. tooling + ci enforcement,1
+1. requirements and design alignment,1
+2. dashboard data and action wiring,1
+validation & ship gate,1
+2. agent jar download,1
+3. helm and values,1
+4.4 fee category management,1
+2.4 fee category routes,1
+2.5 scheduled payment routes,1
+phase 3: scheduling engine,1
+3.1 payment scheduler service,1
+3.2 recurrence utilities,1
+3.3 cron integration,1
+3.4 concurrency & safety tests,1
+phase 4: frontend,1
+4.1 api client,1
+4.2 school profile pages,1
+4.3 child management,1
+4.5 scheduled payments,1
+2.2 school profile routes,1
+4.6 dashboard enhancements,1
+phase 5: hardening & quality,1
+5.1 error handling,1
+5.2 rate limiting,1
+5.3 testing,1
+5.4 documentation,1
+10. verification + archive prep,1
+tasks: add-ci-skills-tests,1
+1. add skills test job to ci,1
+3. context keys,1
+4. instrumentedclient,1
+2.3 children routes,1
+2.1 validation middleware,1
+3. java entrypoint detection,1
+1. cli parsing,1
+4. java process detection,1
+5. full installoteljava automated flow,1
+6. cobra command updates,1
+7. unit tests for full flow,1
+8. cross-platform wrapper support,1
+automated (run on both platforms),1
+10. multi-module project detection and instrumentation,1
+11. entrypoint resolution before preview,1
+12. unit tests for multi-module detection,1
+13. extend `uninstall otel` with java cleanup,1
+14. remove dtwiz_all_runtimes gate,1
+2. app anchor plumbing,1
+1.6 dependencies,1
+3. replace `utc::now()` call sites,1
+4. update tests,1
+1. dispatcher safety check,1
+2. orchestrator tool removal,1
+3. test updates,1
+tasks: independent school wallet setup,1
+1.1 schoolprofile model,1
+1.2 child model,1
+1.3 feecategory model,1
+1.4 scheduledpayment model,1
+1.5 migration script,1
+tasks: v0.23.0 katana-chat-ui v0.0.1 intake,1
+6. quality and tests,1
+5. docker,1
+4. segment extraction with vertical crop,1
+5. per-contact session management,1
+6. live message streaming,1
+7. tool call visibility,1
+8. slash commands,1
+9. error handling,1
+tasks: pipeline result detail polish,1
+1. package metadata,1
+2. readme,1
+1. config & dependencies,1
+2. highlight scoring,1
+3. segment selection,1
+5. clip stitching,1
+3. chatclient connection,1
+6. refactor extract_clip,1
+1. tests first (red),1
+2. implement (green),1
+1. database and shared types,1
+2. vercel queue infrastructure,1
+3. queue consumers,1
+4. trpc speeches api,1
+5. cms ui,1
+6. storage utilities,1
+1. inline getopfsroot in @project/fs,1
+2. expand useappstore with project record crud,1
+4. bot profile configuration,1
+2. simplex cli lifecycle,1
+4. frontend nav bar,1
+1. workflow file,1
+4. examples and verification,1
+1. math utilities (minidsp_core.c),1
+2. kaiser window (minidsp_core.c),1
+3. lowpass fir design (minidsp_fir.c),1
+5. header declarations (include/minidsp.h),1
+6. build system,1
+10. finalize,1
+1. rewrite command reference,1
+2. update skill.md reference,1
+tasks: improve admin workflows,1
+1. order approval workflow,1
+4. uygulama,1
+3. finalization,1
+1. corpus scaffolding,1
+2. harness implementation,1
+3. seed corpus,1
+4. regression workflow and documentation,1
+1. backfill `## purpose` in existing baseline specs,1
+2. verify each purpose meets `spec-format-conventions`,1
+3. validate the change as a whole,1
+4. capture the new convention in the project's spec index,1
+tasks: baseline architecture documentation,1
+1. documentation setup,1
+2. spec definition,1
+3. export projectrecord from @project/state,1
+4. update web consumers,1
+5. remove @project/storage package,1
+phase 4: documentation & validation,1
+1. server: non-blocking config read,1
+2. service worker: pass /api/* through,1
+3. client: resilient profile load,1
+4. verify end-to-end,1
+tasks: update-doc-claude,1
+1. openspec and governance updates,1
+2. revision rewrite and runtime support,1
+"3. check command, ci, and verification",1
+phase 1: infrastructure,1
+phase 2: core implementation,1
+phase 3: systemd units,1
+1. dependencies and setup,1
+6. remove obsolete specs,1
+2. configuration package refactoring,1
+3. cobra command structure,1
+4. cobra prerun hook,1
+5. main.go refactoring,1
+6. environment variable compatibility,1
+7. configuration file support,1
+8. precedence testing,1
+11. build and integration testing,1
+12. cleanup and finalization,1
+2. package version fix,1
+3. backend version endpoint,1
+"3. test case dialog: add ""run test"" button",1
+2. test agent dialog: save-then-test on create,1
+1. connection dialog: save-then-test on create,1
+12. manual validation,1
+0. dependency,1
+1. remove duplicate page tracking,1
+2. console buffer tracking,1
+1. reconciler type & main wiring,1
+2. reconcile package emission sites,1
+3. test fixtures,1
+2. copy logic,1
+3. key handling,1
+4. visual feedback,1
+5. error handling,1
+1. extract selector seam without behavior change,1
+2. model changes for the two-bucket shape,1
+3. path normalization and reference parser scaffolding,1
+4. per-source reference parsers,1
+5. jar + loose java string extraction,1
+6. referencedassetsselector,1
+6b. referencedassetsselectorconfig + selectedasset attribution field,1
+6a. profiling via fimber (guarded by showperformance),1
+7. settings plumbing,1
+8. manager caching,1
+9. ui: selector dropdown + two-bucket display + debug panel,1
+10. explanation dialog,1
+11. non-ui callers,1
+7. per-feature enrichment suggestion tool (issue #8),1
+9. tool registration and descriptions,1
+5. completion,1
+7. editmode tests,1
+1. openspec baseline,1
+3. types,1
+4. services,1
+5. hook,1
+9. commit and pull request,1
+1. server refresh trigger,1
+2. frontend version status flow,1
+3. versions header ux,1
+4. localization and verification,1
+2. relation protocol bodysource grant,1
+3. gameplay tag abstraction and relation body adapter,1
+1. type definitions and interfaces,1
+2. clean eunomai's own docs,1
+2. openspec detection utility,1
+3. plugin entry point updates,1
+4. context integration,1
+5. state tracking updates,1
+7. documentation and examples,1
+1. command and state scaffolding,1
+2. unified mode-cycling behavior,1
+1. investigation,1
+2. remove grant content,1
+3. mark dormant defs,1
+4. test rework (synthetic-fixture),1
+3. sync spec + verify the gate,1
+1. standard + skill: the single-source principle,1
+6. verification & sign-off,1
+1. live markdown stabilization,1
+phase 3: frontend data and routing,1
+phase 4: frontend pages,1
+phase 5: verification,1
+1. parser and normalization updates,1
+2. regression and sql behavior coverage,1
+2. cli (`cli/main.py`),1
+1. cross-project worktree lookup (wt-loop),1
+2. non-blocking on_focus failure feedback (gui),1
+3. clean worker shutdown (gui),1
+5. test & verifikation,1
+phase 2: ingestion logic (slice/pr 2),1
+2. upstream merge and normalize safety,1
+2. update click handler in index.html,1
+3. final parity regression coverage,1
+2. backend,1
+3. mobile grouped read behavior,1
+4. mobile bulk actions,1
+tasks: retrieval-aggregation-v2,1
+out of scope (tracked separately),1
+2. store,1
+3. editor context,1
+4. codeeditorview,1
+6. cleanup & verification,1
+1. update reflectstate in index.html,1
+5. record deferred direction,1
+required for this change,1
+phase 1: backend contracts and persistence,1
+3. navigator async logic & wait,1
+1. shared limits,1
+2. request and field limits,1
+3. database constraints,1
+4. error handling and edge cases,1
+1. backend alignment plan,1
+1. schema generator,1
+2. wire into the pipeline,1
+3. tests (hermetic),1
+4. verify + land,1
+1. store & state management update,1
+2. loading indicator component,1
+4. preload implementation,1
+3. pipeline service refactor,1
+5. verification & cleanup,1
+acceptance #1 failure follow-up,1
+1. data model updates,1
+2. softswitch state interface updates,1
+3. handler logic updates,1
+1. types e schemas,1
+2. patch /api/store/[id]/brand-profile,1
+3. text-only inference (post /api/store/[id]/brand-profile/infer),1
+4. realinhamento backend,1
+9. logo upload,1
+11. visual signature approval,1
+5. cleanup,1
+2. config & wiring,1
+1. fail-closed chat transport lifecycle (kernel),1
+8. tooling & sample files,1
+2. timed-gap chat regression boot image,1
+3. development test runner wiring,1
+4. verification evidence (apply-complete),1
+explicitly deferred,1
+1. workspace and app foundation,1
+2. domain and data modeling,1
+3. google drive library and full-track playback,1
+4. loop workflows and early ui alignment,1
+5. native playback integration and validation,1
+4. guard mechanism,1
+5. ipc extensions,1
+3. api endpoint and di registration,1
+1. backend abstraction,1
+1. ghostty module,1
+2. ssh module,1
+3. resources module,1
+4. templates module,1
+5. issues module,1
+6. bitwarden module,1
+7. integration,1
+1. model and schema,1
+2. read callback,1
+3. envelope wiring,1
+4. provider registration,1
+phase 2: backend order and payment behavior,1
+tasks: customer order tracking,1
+2. runtime specifications,1
+1.1 add source-mode helper module,1
+15. add evaluation summary hook,1
+16. update documentation,1
+17. preserve existing flows,1
+18. run targeted validation,1
+19. run openspec validation,1
+20. confirm non-goals before merge,1
+"1. harness core (importable, pure)",1
+2. run / score orchestration,1
+3. wiring + docs,1
+0. research inputs,1
+1. cache source mode contract,1
+1.2 export module from crate root,1
+13. add unit tests for training loop and reports,1
+2. table function validation,1
+2.1 reject unsupported legacy source-selector options,1
+2.2 resolve cache source mode from schema metadata,1
+3. annotateprovider source mode wiring,1
+3.1 store source mode on provider,1
+3.2 remove boolean merged reads,1
+3.3 validate context source metadata,1
+4. source-specific transcript filtering,1
+4.1 replace `is_vep_transcript`,1
+4.2 update transcript filtering call sites,1
+4.3 add transcript filter tests,1
+14. add smoke test with dataset builder,1
+12. add unit tests for model and loss,1
+5.1 gate source by source mode,1
+2. provider-model validation function,1
+1. core types: thinking block & forward compatibility,1
+2. api types: cache control & thinking request,1
+3. token counting: usage-based estimation,1
+4. queryloop: thinking & caching integration,1
+5. queryloop: max tokens recovery,1
+6. cli: new parameters,1
+7. tui: thinking display & cache info,1
+8. compaction integration & auto-compact,1
+9. end-to-end verification,1
+1. <!-- task group -->,1
+2. <!-- task group -->,1
+3. startup config validation,1
+11. add example report,1
+4. runtime provider guards,1
+1. review existing dataset builder and training pipeline,1
+2. define tiny real acoustic training config,1
+3. define tiny training report schema,1
+4. implement tiny baseline model,1
+5. implement mask-aware loss,1
+6. implement minimal optimization loop,1
+7. verify loss decrease,1
+8. add boundary flags and report text,1
+9. add cli or script entry point,1
+10. add default config,1
+5. csq source output,1
+6. refseq hydration,1
+3. project skills note,1
+contact,1
+pre-implementation audit,1
+wagtail page types,1
+templates,1
+home,1
+about,1
+program,1
+speakers,1
+submissions,1
+registration,1
+sponsorship,1
+previous editions,1
+page model gaps,1
+3. neuanlage-pfad verifizieren,1
+home/about data source cleanup,1
+committee/team data,1
+navigation and seo,1
+tests and validation,1
+pr checklist,1
+1. environment configuration,1
+3. eloquent models update,1
+1. extend internal/pubsub,1
+2. add cli commands,1
+tasks: pinax backend provider cli,1
+1. onboarding copy,1
+tasks: add public site pages mvp,1
+2. backfill-command,1
+6.1 extend hydration eligibility,1
+1. auto-collect datasets and tools,1
+6.2 update hydration call sites,1
+7. integration and regression tests,1
+7.1 update existing memtable fixtures,1
+7.2 add source-mode integration tests,1
+7.3 add gated real-cache validation,1
+8.1 local checks,1
+8.2 cross-repo validation,1
+2. validator,1
+3. watcher,1
+1. public product surface,1
+2. acceptance,1
+2. make the seed load-bearing,1
+6. readme update,1
+3. full config snapshot,1
+4. honor config precedence in cli and web,1
+5. add `aforge verify`,1
+6. reconcile,1
+1. data model and storage,1
+2. finalization flow,1
+3. history ui,1
+4. integration and verification,1
+2. cffi binding,1
+4. package exports,1
+5. smoke tests,1
+1. openspec proposal and design,1
+3. deployment artifacts,1
+10. integration testing,1
+5. configuration,1
+2. edit draft session seam,1
+3. memo editor close flow,1
+4. draft box routing and presentation,1
+1. filter improvements (frontend/src/components/myhistoryfilters.tsx),1
+2. state & url synchronization (frontend/src/pages/myhistory.tsx),1
+"3. layout, summary stats, empty state, day collapse",1
+"4. detail modal, accessibility, and verification",1
+implementation tasks: family collaboration features,1
+2. histogram computation,1
+3. deduplication pass,1
+4. pipeline integration,1
+6. reporting,1
+3. provider registration,1
+1. remove uno button ui and wiring,1
+2. preserve board behavior without uno button,1
+3. test and documentation cleanup,1
+1. modelo y repositorio,1
+2. inbox principal de /admin,1
+3. pantalla de archivadas,1
+1. scaffolding,1
+2. frontmatter validator,1
+3. workflow: top-level shape,1
+4. workflow: lint job,1
+5. workflow: docker-build job,1
+1. draft data model and persistence,1
+2. service layer,1
+2. provider request and prompt,1
+1. extract shared process function,1
+4. ui wiring (decoupled & reactive),1
+tasks: setup playwright e2e,1
+1. spec and design,1
+2. database (migrations),1
+3. core (ash + jobs),1
+4. srql (flows),1
+5. web-ng ui,1
+1. groundwork & reconciliation,1
+2. causaloid layer,1
+3. graph-reasoning engine,1
+"5. removed from scope (2026-07-10, user ruling)",1
+2. add token and error tracking,1
+1. resource implementation,1
+3. add memory tracking,1
+4. expand stats struct,1
+5. update server handlers,1
+1. guard life + shared death path,1
+2. shot-vs-guard hit test,1
+3. headless checks,1
+4. coverage + docs,1
+1. catalog `density` field (backend domain),1
+3. wire conversion into the matched-row builder,1
+4. build tooling + prompts (optional density on generated entries),1
+5. seed data,1
+6. pin all actions by commit sha,1
+2. progress detection,1
+2. shared meta & persistence (single-record db),1
+work units,1
+2. core: os-specific override files for install,1
+3. linux package compatibility,1
+4. archlinux.sh: migrate from yay to paru,1
+5. remove inconsistent package manager references,1
+6. final verification,1
+1. baseline and observability,1
+2. fused fastscan api,1
+3. rabitq and clusterprober integration,1
+4. correctness tests,1
+5. performance validation,1
+tasks: polymorphic validation + value objects,1
+pr 1: domain infrastructure (~350 lines),1
+4. locale quality gate,1
+pr 2: integration (~350 lines),1
+pr 3: srp split (~280 lines),1
+1. types & data model,1
+2. file versioning,1
+3. write queue,1
+4. rewrite filecontentstore,1
+5. rewrite usefilecontent hook,1
+6. consumer updates,1
+1. proposal validation,1
+3. contract tests,1
+4. manual review,1
+1. config: add paru support variables,1
+3. plural candidate selection,1
+3. step execution,1
+3. add cli flags,1
+4. wizard flow,1
+5. cli registration,1
+4. ship to production,1
+1. serialization module,1
+2. nix evaluation tests,1
+3. dashboard builders,1
+4. dashboard serving module,1
+5. dashboard html,1
+1. git & environment,1
+1. update data structures,1
+2. update filename generation,1
+4. implement collision handling,1
+2. formatter adapter,1
+"1. intro slides (title, audience, agenda)",1
+4. chapters 3-6,1
+5. chapters 7-9,1
+6. chapters 10-12 + outro,1
+1. extend formatdescriptor for llm metadata,1
+2. iterable.catalog module,1
+3. llm context utilities,1
+4. ci artifact and doc generation,1
+5. cursor skill and documentation,1
+6. openspec format-registry delta,1
+1. runtime fallback,1
+3. userprovider implementation (the brain),1
+1. auth & session refactor,1
+4. agent integration artifacts,1
+1. cli i18n core module,1
+9. end-to-end validation,1
+implementation tasks: infrastructure repository setup,1
+1. directory structure creation,1
+2. configuration files,1
+3. readme and documentation,1
+4. python placeholder files,1
+5. git configuration and first commit,1
+6. verification and cleanup,1
+7. documentation of conventions,1
+completion criteria,1
+estimated time,1
+2. cli command localization,1
+6. tui widget,1
+3. cli service localization,1
+4. web dashboard i18n core module,1
+5. web component localization,1
+6. web dashboard presentation and seo,1
+7. donation page localization,1
+8. bilingual readme,1
+9. npm package discoverability,1
+10. documentation and claude.md update,1
+11. verification,1
+1. refactor forms (formid pattern),1
+2. entity profile preview,1
+7. test-fixture updates,1
+5. server passthrough,1
+4. app layout switch,1
+f-rev-04: build filter & sort,1
+1. goals as epic-type beads,1
+2. goal status directory infrastructure,1
+3. goal orchestrator writes to scoped path,1
+4. codebase scouts,1
+5. delivery roll-up at project orchestrator,1
+6. upstream notification,1
+7. status dashboard,1
+provider reviews (full) tasks,1
+f-rev-01: build reviews page,1
+f-rev-02: build rating overview,1
+f-rev-03: build metrics row,1
+f-rev-05: build review card component,1
+4. context window resolution,1
+f-rev-06: build reply system,1
+f-rev-07: review highlighting,1
+backend tasks,1
+b-rev-01: get reviews with filters,1
+b-rev-02: review metrics,1
+b-rev-03: reply to review,1
+b-rev-04: mark review as helpful (customer-facing),1
+b-rev-05: provider ranking badge,1
+1. types and event variant,1
+2. persistence,1
+3. agent loop integration,1
+3. signature preview,1
+5. setup layout module,1
+tasks: task-p2-1-cleanup-whitelist,1
+5. routing (rootrouterscreen branch + 404 swap),1
+9b. word-counter e2e on kind (dev),1
+9c. sep-tracker e2e on prod,1
+9d. negative e2e tests,1
+1. add test,1
+2. highlightgenerator class,1
+1. compute selected datetime in render_timezone_row,1
+2. update build_info_line call,1
+1. setup & pre-flight,1
+2. strings (`:shared:resources`),1
+3. agegatescreen ui (commonmain),1
+4. authrepository signup orchestration + dto,1
+6. outcome / error mapping,1
+9. e2e testing,1
+7. tests (commontest),1
+"8. lint + verification (local, before push)",1
+9. follow_ups.md bookkeeping,1
+11. archive,1
+1. update citation completion insertion logic,1
+2. add regression coverage for explicit-label bibliography keys,1
+3. validate the change,1
+4. ci,1
+1. landing page component,1
+2. post-authentication routing,1
+3. route configuration,1
+9a. infrastructure setup,1
+8. testing: unit and integration,1
+1. cli wiring,1
+tasks: approval module frontend,1
+2. workflow generation,1
+3. update support,1
+1. search core (configurationfiles.ts),1
+2. tool wiring (listconfigfiles.ts),1
+1. scheduler catch-up logic,1
+2. deterministic regression tests,1
+1. bump minidsp version,1
+2. cffi build updates,1
+3. constants,1
+9. exports,1
+13. build verification,1
+setup,1
+7. skill integration and agent workflow changes,1
+components,1
+route,1
+integration,1
+1. contract schema and parser (go),1
+2. engine: ctx.dependency() api (typescript),1
+3. runtime-tracing drift detection,1
+4. networkpolicy generation (go),1
+5. visualization and planning artifacts,1
+6. example workflow updates,1
+6a. word-counter (no external deps),1
+6b. sep-tracker (full external deps),1
+12. future-proofing and extensibility,1
+11. quality assurance,1
+10. documentation and migration guide,1
+4. embedding and opensearch index lifecycle,1
+1. planning and harness,1
+2. tdd implementation,1
+3. verification and review,1
+4. closeout,1
+tasks: whisperx migration,1
+3. memory ui,1
+8. integration & cleanup,1
+task breakdown: 2025-10-20-consolidation-documentation,1
+1. persistence stores (implement p0-frozen abcs),1
+2. ingestion and tagging services,1
+3. card and node-index builders,1
+5. processtableusecase and route,1
+2. extraction implementation,1
+6. qa_readiness gating,1
+7. pa-pipeline-ready validation (independent of pb/pc),1
+8. entry conditions and gated corpus backfill (pa-corpus-backfilled),1
+1. shared types & poller,1
+9. verification & regression,1
+phase 1: database foundation,1
+phase 2: frontend role layer,1
+phase 3: subscription schema (stripe-ready),1
+1. mission control empty-state hardening,1
+1. rename interfaces,1
+2. repair consumers,1
+3. writer & validation,1
+1. setup & data preparation,1
+3. import and playback behavior,1
+1. spikes / inventory (before any deletion),1
+2. editor surface,1
+3. mentions & backlinks,1
+4. ai assist,1
+5. quick capture & integration,1
+1. new filesystem tool module,1
+2. wire up module exports,1
+3. register tools in cli,1
+1. add config values,1
+2. add bulk-delete crud methods,1
+3. create cleanup service,1
+4. wire up endpoint,1
+5. validation + close-out,1
+12. telemetry,1
+1. log type classification engine,1
+2. per-type schema management,1
+3. dynamodb persistence,1
+4. discovery mode,1
+5. volume tracking,1
+6. new log type detection and alerting,1
+7. source pipeline integration,1
+8. schema drift detection integration,1
+9. iceberg destination integration,1
+10. rest api,1
+11. liveview ui,1
+2. save and upload semantics,1
+4. migration alignment,1
+file inventory,1
+5. verification hardening,1
+2. apply text scaling globally,1
+4. fix layout overflows,1
+1. backend api,1
+2. frontend - api integration,1
+3. frontend - modal & form,1
+4. frontend - success flow,1
+5. testing & validation,1
+1. domain + persistence,1
+2. service + dto mapping,1
+3. controller + api,1
+4. validation + packaging,1
+1. core data models and storage,1
+2. workbench,1
+2. git context capture,1
+3. system information capture,1
+4. experiment metadata capture,1
+5. experiment storage and retrieval,1
+6. experiment comparison,1
+7. benchmark categorization,1
+8. benchmark validation,1
+9. benchmark submission workflow,1
+10. leaderboard generation,1
+11. experiment query cli,1
+12. benchmark management cli,1
+1. expose text scale provider,1
+1. retrieval filters,1
+1. identity diagnosis and verification helpers,1
+1. ux fix,1
+2. development desktop entry coexistence,1
+3. flatpak permission review and documentation,1
+4. files and links regression coverage,1
+5. end-to-end packaging validation,1
+1. ks_resource env var override in resource(),1
+2. sidecar types in internal/resurrect,1
+3. proc helpers in internal/resurrect,1
+4. tmux pane listing helper in internal/resurrect,1
+5. ks save command,1
+6. ks restore command,1
+tasks: add video navigation,1
+2. docs and spec sync,1
+4. align specs and validate the change,1
+1. file-backed mission runtime,1
+2. zellij mission transport,1
+3. provider and verification,1
+1. module structure,1
+2. config layer,1
+3. internal layer,1
+4. package layer,1
+5. remove external dependency,1
+1. extend boundarycontrol configuration,1
+2. implement export-contract enforcement,1
+3. rebuild coverage for export contracts,1
+1. store & backend,1
+dependency graph,1
+8. code cleanup and optimization,1
+1. detection module hardening,1
+7. governance & operations,1
+1. docs and spec sync,1
+1. preparation and baseline (red),1
+9. active spec updates (redis name ripple),1
+14. documentation and changelog,1
+15. final verification,1
+16. relocate the cross-backend bench out of src/core/,1
+17. relocate the shared cachestorage conformance suite out of src/core/,1
+3. about page markup,1
+4. copy button styles,1
+tasks: implement heartbeat reflection,1
+2. detail page islands,1
+5. cre (`apps/cre-workflows`),1
+3. provider-aware guide,1
+4. auth placement and suspense hygiene,1
+1. shared component updates,1
+2. static documentation pages,1
+3. navigation & ux polish,1
+4. access control (public access),1
+5. ui refinements (installation page),1
+6. style refinements (user feedback),1
+3. services,1
+4. hooks,1
+5. components,1
+6. bff & frontend,1
+4. user service (`services/user-service`),1
+8. commit,1
+5. publication signing,1
+1. cmplog enrichment,1
+2. colorization stage,1
+3. redqueen mutation stage,1
+4. stage pipeline integration,1
+5. auto-detection,1
+6. typescript integration,1
+tasks: pgp signing with bouncy castle,1
+1. bouncy castle setup,1
+2. key loading,1
+3. bouncycastlesigner implementation,1
+4. signature generation,1
+6. security considerations,1
+3. model selection & configuration parameters,1
+1. extract the shared auto-init helper,1
+2. restore the response field,1
+3. add the ensure-account handler,1
+4. wire the route,1
+1. slug builder,1
+2. schema and db access,1
+3. read serialization,1
+4. slug-based routing,1
+5. spa,1
+1. ai library updates (j-lawyer-fax),1
+2. client-side updates (j-lawyer-client + j-lawyer-server),1
+6. type check,1
+1. lock srgb color space assumption in _load_frame,1
+tdd cycle evidence table,1
+3. frontend updates,1
+tasks: fix foundation sync & query performance,1
+"phase 1: core sync fixes (a1, a2, a3, a4)",1
+phase 2: data integrity (a5),1
+"phase 3: query optimization (h1, b1)",1
+"phase 4: ui performance (h2, h3)",1
+phase 5: integration & verification,1
+1. kanidm baseline service bring-up,1
+2. declarative oidc provisioning and cutover,1
+"3. host unixd, pam, and ssh integration",1
+4. spec and repo cleanup,1
+2. game logic function updates,1
+4. database tests,1
+5. integration init,1
+1.5 auth api,1
+2.1 dashboard,1
+2.2 alert,1
+2.3 device,1
+1. clusterconfig template,1
+2. makefile targets,1
+3. validation and cluster creation,1
+1. host the dmn draw action in the homepage card's dmn stage,1
+2. remove the top-nav dmn button,1
+tasks: cloud autosync restoration,1
+5.3 validation gate,1
+6. ui strings,1
+4. nostr client,1
+2. create to_dng_linear_srgb wrapper in dng_utils.py,1
+1. backend - admin api endpoints,1
+3. update stacking.py export_stacked_dng to use the wrapper,1
+4. validate the fix,1
+1. snapshot diagnostics,1
+2. overlay integration,1
+3. status badge colors,1
+4. accent & typography pass,1
+7. spec sync,1
+1. openspec_propose auto-creates directory,1
+2. openspec_read_change tool,1
+3. reviewer prompt enhancement,1
+tasks: equity benchmark v1,1
+2. frontend - i18n infrastructure,1
+3. config flow - channel edit,1
+3. frontend - template i18n attributes,1
+4. frontend - problems page source tabs,1
+5. frontend - problem detail modal,1
+6. frontend - error handling,1
+7. frontend - loading states,1
+8. frontend - accessibility,1
+9. testing & validation,1
+10. documentation & cleanup,1
+"tasks: mvp insights, monthly comparison, weekly budget",1
+1. constants and configuration,1
+2. config flow - channel creation,1
+13. integration with run_simulation.py,1
+14. documentation updates,1
+15. testing,1
+tasks: add archive support,1
+4. `voice_response` tool,1
+5. flutter packages and api client,1
+8. integration and polish,1
+tasks: knowledge impact report (vs-061),1
+1. backend: rest-types & service-interface,1
+2. backend: service-implementierung,1
+3. backend: rest-endpoint,1
+4. frontend: api-funktion,1
+5. frontend: wiederverwendbares formular,1
+6. frontend: edit-button in detailansicht,1
+1. registry schema + resolver,1
+tasks: add-autonomous-maintenance,1
+2. audiostore and web ui state,1
+1. spezifikation und architektur,1
+2. core- und sdk-vertrag,1
+3. host-ui und shell,1
+4. plugin-operations und migration,1
+5. tests und verifikation,1
+1. font system setup,1
+2. button component enhancement,1
+3. component migration - submissions,1
+4. component migration - dashboard,1
+5. component migration - other pages,1
+1. specification updates,1
+3. server endpoints (rust),1
+1. tts infrastructure (assistant-transcription + assistant-core),1
+1. workspace toolchain detection,1
+5. yearly member issues,1
+7. performance guardrails,1
+8. integration with existing modules,1
+9. final validation,1
+tasks: linkedin channel avatar support,1
+phase 1: database migration (blocking for rollout),1
+phase 2: backend core (blocking for rollout),1
+phase 3: frontend,1
+phase 4: tests,1
+phase 5: observability & rollout,1
+retroactive implementation,1
+openspec backfill,1
+tasks: <change-name>,1
+development,1
+1. vectorize core functions,1
+3. update ppo training,1
+4. update ppo eval,1
+5. update tests,1
+1. modelo y compatibilidad de fuentes,1
+2. validacion y flujo de admin,1
+3. metadata del dispositivo e informe,1
+1. cli init support,1
+2. cli update support,1
+3. templates and tests,1
+tasks: optimize fine-grained recognition,1
+2. implementation updates,1
+2. evidence gate grading by workspace type,1
+16. validation and quality assurance,1
+4. documentation & testing,1
+4. compiler,1
+5. vm: dispatch and registry plumbing,1
+6. runtime: method registry and global cleanup,1
+7. examples: new coverage and migration of existing tests,1
+8. documentation and roadmap,1
+9. quality gate,1
+2. agent - offline storage module modularization,1
+tasks: add critical reading workflow,1
+1. area annotation support (zotero plugin + client),1
+2. mcp server crate,1
+3. slash command configuration,1
+tasks: bootstrap-phase-1,1
+2. foundations: errors and the bound-native value kind,1
+1. openspec foundation,1
+2. validate planning model,1
+3. prepare first execution change,1
+4. working agreement,1
+1. infrastructure setup,1
+2. base command implementation,1
+3. helper functions development,1
+4. configuration commands migration (low risk),1
+5. core commands migration - phase 1 (medium risk),1
+6. core commands migration - phase 2 (high risk),1
+7. integration and main module refactoring,1
+3. grammar and ast,1
+"1. strict missing-access (ship first; smaller, self-contained)",1
+3. report_task_result terminal event,1
+phase 8: end-to-end smoke,1
+4. failed command prefix recovery,1
+5. dispatch.retry event,1
+6. frontend retry indicator,1
+7. integration verification,1
+phase 1: openspec scaffolding,1
+phase 2: integration inbox,1
+phase 3: capability-gated connectors,1
+phase 4: plan and prepare chain,1
+"phase 5: scheduler, worker and checker proof",1
+phase 6: learning closure,1
+phase 7: mission control,1
+1. core type + discovery layer,1
+5. chat view updates,1
+2. web api json shape,1
+3. web client call-site migration,1
+4. server-side route hardening (idempotent escape hatches),1
+5. cli parity (d4),1
+7. manual verification per `claude.md` ui protocol,1
+8. verification commands (typecheck + unit),1
+tasks: add small group chats (nip-17),1
+1. database schema and repository,1
+2. messaging core logic,1
+3. group chat creation ui,1
+4. chat list and navigation,1
+6. reflection insights and correlation,1
+5. error and empty state quality,1
+4. journaling templates and structured data,1
+7. downstream,1
+tasks: scaffold swift project structure,1
+1. package configuration,1
+2. source directory structure,1
+3. test directory structure,1
+4. resources,1
+5. code quality,1
+2. ent schema,1
+3. actionlog store,1
+4. action registry and executor,1
+5. service integration,1
+6. wiring and callers,1
+1. create conftest.py with fixtures and helpers,1
+corrective pass: design-implementation alignment (post-apply),1
+2. refactor test files to use fixtures,1
+1. core default change,1
+2. config & ui defaults,1
+3. test coverage,1
+tasks: agent runtime mission layer,1
+phase 1: foundation and gating,1
+phase 2: mission lifecycle execution (tdd),1
+phase 3: governance and security parity (tdd),1
+"phase 4: telemetry, compatibility, and verification",1
+1. sortorderpicker component,1
+2. friendslist integration,1
+post-verify corrective pass: warning/bullets to accepted only,1
+tasks: ai opportunity evaluation,1
+3. storage resilience and recovery,1
+7. sandbox and postman verification,1
+1. baseline and test shape,1
+2. adaptive layout template,1
+3. window adapter refactor,1
+4. robust regression coverage,1
+5. architecture and verification,1
+1. baseline and configuration,1
+2. provider contract and initiation input,1
+3. vnpay gateway adapter,1
+4. vnpay return and ipn verification,1
+5. payment and order lifecycle,1
+6. automated tests,1
+1. baseline contract inventory,1
+4. validation and regression coverage,1
+2. http semantics standardization,1
+3. authorization contract enforcement,1
+4. unified response and error contract,1
+5. documentation and verification,1
+1. author the openspec integration content,1
+2. wire the topic and detection into `primecommand`,1
+4. manual verification,1
+5. follow-up hygiene,1
+1. package identity migration,1
+2. creation workflow,1
+3. point formatting and grading precision,1
+3. waveshub integration,1
+4. cleanup & verification,1
+1. backend: database & models,1
+12. ai review and strategy feedback,1
+5. cross-cutting,1
+2. data model and migrations,1
+3. built-in strategy template library,1
+4. market universe and source registry,1
+5. strategy instance management,1
+6. formula dsl adapter,1
+7. backtest and analytics lab,1
+8. strategy composition and signal fusion,1
+"9. risk, policy, and execution boundaries",1
+10. admin apis and operations,1
+11. frontend strategy workbench,1
+"13. documentation, deployment, and readiness",1
+2. backend: api endpoints,1
+14. tests and validation,1
+1. authentication & tenant sync,1
+2. menu management (sprint 1),1
+3. qr & client experience (sprint 2),1
+4. operational control,1
+2. directory structure setup,1
+added requirements,1
+requirement: remove dead prerender/ssr flags from event detail route,1
+completed requirements,1
+1. reflection crud consistency across surfaces,1
+2. accessibility and keyboard support,1
+8. edge case handling,1
+7. performance optimization,1
+6. integration with quick match,1
+5. main scoring function,1
+3. backend: analysis engine,1
+4. frontend: setup & components,1
+5. frontend: assessment form implementation,1
+6. frontend: results & analysis display,1
+7. frontend: routing & navigation,1
+8. frontend: user experience & styling,1
+10. integration & deployment,1
+11. documentation & follow-up,1
+1. cost model contract,1
+2. documentation implementation,1
+4. handoff,1
+1. token kind updates,1
+2. lexer: operator dispatch,1
+3. lexer: literal extensions,1
+4. lexer: trivia side channel,1
+5. cross-cutting: rename arrow references,1
+6. test suite,1
+7. example file,1
+3. imagepreviewmodal,1
+1. key parsing and pitch class utilities,1
+2. distance calculation function,1
+3. section-level key scoring,1
+4. full-song key fallback logic,1
+6. frontend: onboarding flow updates,1

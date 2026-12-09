@@ -1,0 +1,641 @@
+heading,number_of_proposals
+goal,144
+constraints,143
+scope,142
+validation,67
+non-goals,65
+finding,61
+done-when,54
+deliverables,50
+task shape,49
+goals,49
+task specification,47
+final validation command,45
+environment,44
+acceptance criteria,42
+risk assessment,38
+boundaries,30
+requirements,28
+background,24
+ambiguity report,21
+interview log,21
+demo flow (optional),20
+out of scope,17
+acceptance,15
+overview,12
+non-functional requirements,11
+functional requirements,11
+objective,8
+file template,7
+phase spec template,7
+validation gates,6
+batch focus,6
+e.g.: npm run build && npm test && npm run lint,6
+evidence,5
+boundary,5
+in scope,5
+open questions,4
+child task specification,4
+decision log,3
+edge coverage,3
+context,3
+spec,3
+assumptions,3
+task list,3
+prohibitions (must-not),3
+user approval,2
+quick reference,2
+architecture,2
+technical debt,2
+requirements summary,2
+demo flow,2
+edge cases,2
+decision,2
+operations,2
+decision & work log,2
+evidence and validation sources,2
+problem,2
+autonomous loop objective,2
+edge cases and failure states,2
+artifact lint notes,2
+purpose,2
+user value,2
+feature spec: <feature name>,2
+decisions,2
+as-002 tests,1
+completed phases,1
+action log,1
+as-004 tests,1
+specs,1
+batch 95 - tt-sync conflict list item validation,1
+remove frontend template screens,1
+real proxy flow validation,1
+groups and api tokens,1
+as-003 tests,1
+current phase,1
+as-001 tasks,1
+as-006 tests,1
+continuous audit batch 118,1
+continuous audit batch 121,1
+as-005 tests,1
+req crate expansion,1
+batch 84 - data migration job state validation,1
+specification: backend migration handler refactor,1
+continuous audit batch 31,1
+continuous audit batch 40,1
+system settings auto cleanup,1
+added requirements,1
+batch 57 - validate persisted plan kind on commit,1
+request record token display,1
+modified requirements,1
+continuous audit batch 137,1
+business semantics,1
+user story,1
+batch 85 - tt-sync account session payload validation,1
+batch 86 - tt-sync account pairing payload validation,1
+as-005: concurrency limiter,1
+as-003 tasks,1
+as-004: route parameter validation,1
+as-003: child environment utility,1
+as-004 tasks,1
+as-006 tasks,1
+as-001: error masking architecture,1
+design notes,1
+as-005: concurrency limiter for subprocess spawning (req-005),1
+as-006: zod body validation audit on post endpoints (req-004),1
+as-005 tasks,1
+test plan,1
+as-001 tests,1
+as-004: route parameter validation middleware (req-004),1
+as-003: minimal env allowlist for child processes (req-003),1
+as-002: payload size guard and dos prevention (req-002),1
+as-001: mask internal error messages in api responses (req-001),1
+key codebase observations,1
+cross-repo security hardening from ai-eng-dashboard,1
+continuous audit batch 34,1
+testing expectations,1
+auth and permissions,1
+ui states,1
+api and data contracts,1
+user flow,1
+as-002 tasks,1
+spec: {{title}},1
+as-002: payload size guard,1
+ac4: phase worktree lifecycle,1
+batch 114 - storage record plan path validation,1
+alt a: user overrides agent recommendation,1
+1.1 goal,1
+1.2 in-scope,1
+1.3 out-of-scope,1
+1.4 constraints,1
+2. user & ux flows,1
+2.1 happy paths,1
+2.2 alternate paths,1
+alt b: user changes mind mid-epic,1
+3. agent behavior expectations,1
+alt c: phase fails after 3 retries,1
+2.3 edge/error paths,1
+edge 1: worktree creation fails,1
+edge 2: merge conflict khi merge phase branch,1
+edge 3: phase dependency not met,1
+edge 4: worktree already exists,1
+edge 5: git branch name collision,1
+1. business context,1
+spec: plan_lp_pipeline_v3,1
+backend schema startup,1
+continuous audit batch 2,1
+core workflow,1
+output shape,1
+important rules,1
+operations modules,1
+/spec,1
+2026-05-13 real route scheduler flow,1
+batch 75 - webdav queue manifest key validation,1
+non-stream terminal guard,1
+auth credential constraints,1
+selected rules,1
+research notes,1
+batch 102 - tt-sync diff summary object validation,1
+token cleanup worker,1
+continuous audit batch 120,1
+phase {{phase_number}}: {{phase_name}},1
+edge 6: .worktrees/ not in .gitignore,1
+3.0 execution model summary,1
+module name decode error,1
+ac12: final integration qa,1
+ac5: phase notes updated,1
+ac6: phase merge + cleanup,1
+ac7: phase context propagation,1
+ac8: v3 runtime coordination compatibility,1
+ac9: cross-reference consistency,1
+ac10: merge conflict handling + resume hook,1
+ac11: epic partial cancel,1
+ac13: resume after `waiting_user`,1
+3.1 complexity assessment output,1
+ac14: baseline verification command resolution,1
+ac15: baseline verification failure handling,1
+ac16: rollout success metrics for v3,1
+ac17: mode decision audit trail,1
+6. affected components,1
+batch 46 - validate account record array fields,1
+provider header rules fix,1
+renamed requirements,1
+ac3: epic plan template,1
+ac2: complexity assessment visible,1
+5. acceptance criteria (given/when/then),1
+complexity assessment,1
+3.2 phase notes update behavior,1
+pipeline progress,1
+decisions log,1
+notes for later phases,1
+3.3 phase report generation,1
+phase report: phase-01-jwt,1
+summary,1
+key decisions,1
+notes for next phases,1
+3.4 worktree lifecycle,1
+4. rules & validation,1
+4.1 business rules,1
+4.2 validation rules,1
+4.3 rule precedence,1
+removed requirements,1
+pattern 3: template reading,1
+reference,1
+9. risks & open questions,1
+11. references,1
+batch 106 - pairing uri endpoint validation,1
+source coverage,1
+file responsibility map,1
+implementation slices,1
+slice 2: ...,1
+verification plan,1
+blockers / clarifications,1
+superpowers handoff,1
+salary calculator implementation,1
+netflix mail access code worker,1
+delivery boundary,1
+parameter limit enforcement,1
+targets,1
+continuous audit batch 6,1
+10. definition of done,1
+8. api contract,1
+continuous audit batch 133,1
+7. data contract,1
+task list: [task name],1
+phase 1: [feature name],1
+phase 2: [feature name],1
+[5/5] completion and implementation start,1
+display summary,1
+next action,1
+important notes,1
+must rules,1
+hook wallet,1
+1. intent (one sentence),1
+2. context,1
+3. non-goals,1
+4. users & flows,1
+5. functional requirements,1
+6. non-functional requirements,1
+scheduling snapshot ttl,1
+trace candidate compaction,1
+zip metadata verifier false positive,1
+auth layout and profile access,1
+json for programmatic use,1
+cli reference,1
+output files,1
+hero gateway copy,1
+account url error context,1
+runtime token billing group visibility,1
+token usage metrics,1
+incremental cloud sync task,1
+repository boundary,1
+account spki pin validation,1
+affiliate referrer selector,1
+affiliate relation change tab,1
+aether user stats,1
+batch 100 - tt-sync progress regressing snapshot guard,1
+user groups billing visibility,1
+get path for dynamic loading,1
+research context,1
+read from file,1
+claude and gemini client endpoints,1
+admin i18n backend resources,1
+frontend module consistency cleanup,1
+initial targets,1
+request record filter all options,1
+continuous audit batch 15,1
+continuous audit batch 22,1
+specification - internal communication refactor & database streamlining,1
+recent research context,1
+1. explicit data models,1
+2. streamlined `databasemanager`,1
+3. legacy database adapter,1
+last30days skill specification,1
+embedding in other skills,1
+inline context injection,1
+task decomposition,1
+[4/5] generate todo.md,1
+update specifications,1
+what is not spec,1
+key refactoring patterns,1
+pattern 1: function split (build vs create),1
+pattern 2: inject dependencies instead of process.cwd(),1
+performance monitoring aether refactor,1
+pattern 4: css compilation,1
+important constraints,1
+what not to do,1
+step-by-step for codex,1
+step 1: create packages/girk-sdk/,1
+step 2: create packages/girk-runner/,1
+step 3: update packages/girk/,1
+step 4: run tests,1
+prism spec,1
+the five tiers,1
+tier detail,1
+implementation strategy,1
+girk (umbrella) gets:,1
+girk-runner gets:,1
+repository layout,1
+storage atomic cleanup,1
+user update optional password,1
+done when,1
+batch 110 - plan response entry path validation,1
+05 audit terminal,1
+homepage ai gateway copy refresh,1
+what each package does,1
+girk-sdk gets (from packages/girk/src/):,1
+"girk-sdk (new, `packages/girk-sdk/`)",1
+"girk-runner (new, `packages/girk-runner/`)",1
+"girk (existing, becomes umbrella)",1
+girkbuildinput (sdk types),1
+girkbuildresult (sdk output),1
+file mapping: what goes where,1
+promotion pathways,1
+adjacent artifacts,1
+conduct interview,1
+per-user preferences,1
+batch 108 - progress sse error message normalization,1
+performance monitoring range tabs,1
+batch 87 - tt-sync account list text validation,1
+/spec - interactive planning command,1
+usage,1
+[1/5] task description preparation,1
+get task description,1
+check existing documents,1
+[2/5] generate design.md,1
+codebase analysis,1
+create design.md,1
+design document: [task name],1
+technology choices,1
+impact scope,1
+[3/5] deep-dive interview,1
+continuous audit batch 7,1
+batch 42 - validate storage record summary arrays,1
+request record live duration color,1
+validation surface,1
+architectural decision records,1
+fix image stream upstream semantics,1
+storage json error context,1
+batch 81 - webdav url endpoint diagnostics,1
+real aether billing flow,1
+required environment,1
+continuous audit batch 20,1
+req crate extract,1
+cache hit rate token semantics,1
+batch 91 - tt-sync command payload shape boundary,1
+aether token and password compatibility,1
+continuous audit batch 9,1
+request billing and currency,1
+external source decision,1
+spec phase,1
+api surface (conceptual),1
+request record active refresh,1
+as-004: selective codex copy,1
+/spec - feature specification generator,1
+anti-hallucination rules,1
+step 0: clarification gate (upfront hitl),1
+parse user input,1
+detect ambiguity signals,1
+count ambiguity score,1
+after receiving answers,1
+use enriched_input when calling cli,1
+step 1: invoke python cli,1
+step 2: fill specification artifacts,1
+step 3: generate quality checklist,1
+requirements quality checklist,1
+completeness,1
+clarity,1
+testability,1
+affiliate operator fk fix,1
+provider quick import sync blocking fix,1
+technical constraints,1
+provider quick import sync,1
+additional considerations,1
+testing,1
+unit tests,1
+integration tests,1
+test mapping,1
+workstream reflection,1
+wallet center layout,1
+security considerations,1
+provider cooldown status ranges,1
+continuous audit batch 138,1
+ai-native engineering dashboard,1
+design overview,1
+component architecture,1
+sequence diagram: agent task dispatch,1
+feasibility,1
+step 4: confirmation gate (before commit hitl),1
+count requirements,1
+spec workflow,1
+batch 89 - tt-sync account endpoint url validation,1
+storage scheduler clean build,1
+token cost currency display,1
+continuous audit batch 16,1
+continuous audit batch 130,1
+provider model costs,1
+what to do,1
+file structure,1
+compatibility rule,1
+ticket refresh,1
+2026-05-12 real proxy cache flow,1
+ticket email notification toggle,1
+model status dispatch completion,1
+provider cost display fix,1
+stream latency observability,1
+common patterns,1
+count blocking clarifications,1
+create branch,1
+calculate checklist completion,1
+determine readiness,1
+check for --yes flag (skip confirmation),1
+show timeout if not --interactive,1
+"10-second timeout, default to yes",1
+step 5: commit specification,1
+stage files,1
+decision tree states,1
+create commit,1
+step 6: decision tree (post-commit hitl),1
+determine state,1
+calculate percentage: completed / (completed + incomplete),1
+automation flags,1
+clarification behavior,1
+security,1
+as-003: cdk freshness,1
+batch 77 - webdav transport helper split,1
+as-002: correlation context,1
+risks and prerequisites,1
+llm proxy aether parity,1
+spec: <task-name>,1
+functional,1
+non-functional,1
+technical decisions,1
+file structure (proposed),1
+fix logo landing loader flash,1
+stream conversion timing alignment,1
+auth route cleanup,1
+continuous audit batch 11,1
+continuous audit batch 126,1
+track specification: id-based reactive migration refactor,1
+1. legacy import update (stage 1),1
+2. api: single model import (`post /api/migration/import_a_model`),1
+global acceptance criteria,1
+vertical slice strategy,1
+constraints and non-goals,1
+dashboard icons and runtime reduce error,1
+specification: dynamic tab rendering and navigation in hikazemanagerlayout,1
+provider key endpoint formats,1
+2026-05-17 scope,1
+continuous audit batch 8,1
+replace lucide-react with internal iconify,1
+admin email settings,1
+current task,1
+technical context,1
+task type,1
+likely files involved,1
+risks / watchouts,1
+docker readme deployment,1
+continuous audit batch 24,1
+user-visible outcome,1
+3. api: get sample images (`post /api/images/get_sample_imgs`),1
+4. api: serve image (`get /api/images/{filename}`),1
+5. core logic: image processor,1
+core flows,1
+batch 66 - validate config secret presence flags,1
+raw dashboard breadcrumbs,1
+command verifier zip split,1
+batch 53 - validate account panel list payloads,1
+cross-repo infrastructure improvements,1
+goals / non-goals,1
+flow 1: structured logging with pii redaction,1
+encoded path validation,1
+flow 2: correlation context propagation,1
+flow 3: stale artifact detection during deploy,1
+flow 4: selective .codex/ copy for worktrees,1
+sequence diagram(s),1
+interfaces & data model,1
+as-001: structured logger,1
+continuous audit batch 136,1
+continuous audit batch 135,1
+continuous audit batch 10,1
+path traversal,1
+key format decoupling,1
+affiliate referrer filter,1
+token column in records,1
+custom agent: security input validator - full specification,1
+validation patterns,1
+command injection,1
+sql injection,1
+replace format conversion,1
+integration,1
+github actions,1
+pre-commit,1
+rollout plan,1
+success metrics,1
+continuous audit batch 125,1
+2026-05-14 billing and access real flow,1
+batch 69 - tt-sync server list payload validation,1
+stream response body recording,1
+batch 47 - validate namespace device arrays,1
+continuous audit batch 18,1
+batch 104 - tt-sync server display alias validation,1
+auth unauthorized redirect,1
+continuous audit batch 123,1
+continuous audit batch 25,1
+continuous audit batch 26,1
+batch 105 - account pairing endpoint url safety,1
+batch 58 - ignore client-injected opposite plan arrays,1
+codex hook guard specification,1
+ears requirements,1
+bdd traceability,1
+test traceability,1
+"specification: model data fetching, local caching, and reactive previews",1
+backend: model retrieval api,1
+backend: tag retrieval api,1
+move authenticated base apis to config,1
+provider cooldown real flow,1
+3. integration hook (`__init__.py`),1
+track specification: core data foundation & legacy migration engine,1
+intersection,1
+symmetric difference,1
+complement,1
+difference,1
+iteration,1
+formatting,1
+1. database schema (v3),1
+2. frontend application (`model_manager_frontend/`),1
+2. database manager class,1
+3. legacy migration service (async & resumable),1
+testing strategy,1
+cooldown policy form validation,1
+track specification: web server & frontend entrypoint,1
+1. backend server (`backend/server.py`),1
+frontend: data management & persistent-session cache,1
+frontend: image preview system,1
+real billing details verification,1
+3. frontend - interactive tag chips component,1
+deliverable,1
+continuous audit batch 128,1
+provider quick import sync controls,1
+specification - model details implementation & image management,1
+1. api corrections & backend updates,1
+2. frontend - image gallery component,1
+4. frontend - details form & integration,1
+batch 112 - plan response kind validation,1
+5. model library card refactor,1
+batch 96 - tt-sync conflict entry validation,1
+continuous audit batch 21,1
+provider cooldown,1
+single task spec,1
+recharge package display fix,1
+dashboard stats,1
+continuous audit batch 35,1
+specification: project codebase audit and design documentation update,1
+data & state management,1
+debug/test server specification,1
+purpose & scope,1
+high-level architecture,1
+repository lifecycle,1
+session workflow,1
+remote debugging & tooling,1
+security & isolation,1
+evidence needed,1
+observability,1
+failure recovery,1
+implementation roadmap & architecture decisions,1
+quick import upstream key warning,1
+grouped menu items table,1
+dashboard aether metrics,1
+union,1
+truncate,1
+all,1
+rules,1
+"spec: {{ args[0] | default: ""unnamed feature"" }}",1
+step 0: setup,1
+step 1: understand the problem,1
+step 2: fill the template,1
+step 3: run gate 1,1
+step 4: save and confirm,1
+batch 93 - tt-sync server text field validation,1
+provider key management ui,1
+specification - comprehensive codebase & design audit (2025-12-30),1
+react bits tsx migration,1
+spec: <capability name> (cap-<cap-slug>-001),1
+status: draft | in_review | approved | retired,1
+business goal,1
+capability owner,1
+admin menu and token labels,1
+fix model catalog currency display,1
+target platform,1
+request provider flags,1
+batch 90 - tt-sync account response boundary validation,1
+"quick import recovery, model associations, and append import",1
+non-stream request timeout,1
+continuous audit batch 4,1
+continuous audit batch 3,1
+fixed usd accounting and display,1
+continuous audit batch 33,1
+batch 109 - plan progress staged entry filtering,1
+smoke http json error,1
+continuous audit batch 140,1
+batch 74 - webdav download queue item validation,1
+continuous audit batch 27,1
+continuous audit batch 134,1
+batch 83 - data migration job id validation,1
+source system,1
+business rules,1
+empty,1
+single-bit flag,1
+bits value,1
+equality,1
+flag,1
+named flag,1
+unnamed flag,1
+zero-bit flag,1
+multi-bit flag,1
+definitions,1
+flags type,1
+known bit,1
+unknown bit,1
+flags value,1
+contains,1
+intersects,1
+bits type,1
+bitflags,1
+observed behaviors,1
+traceability summary,1
+modernization decisions,1
+data model,1
+entity: <name>,1
+process flow,1
+inputs / outputs / exceptions,1
+ac-<cap-slug>-001 (validates br-<cap-slug>-001),1
+sme sign-off,1
+batch 76 - webdav queue key consistency validation,1
+token unit display,1
+release packaging,1
+blockchain auth provider settings,1
+refresh deploy hook redgreen spec,1
+password ui template migration,1
+ouonnki ui refresh,1
+backend rbac implementation,1

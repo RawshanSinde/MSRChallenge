@@ -1,0 +1,21 @@
+line,number_of_proposals,number_of_repositories
+unit goal likely pr notes,8,8
+decision needed before apply no,8,8
+chained prs recommended yes,8,8
+chained prs recommended no,7,7
+400 line budget risk high,7,7
+decision needed before apply yes,7,7
+delivery strategy single pr,6,6
+400 line budget risk low,5,5
+delivery strategy ask on risk,5,5
+suggested split single pr,4,4
+chain strategy size exception,3,3
+chain strategy stacked to main,3,3
+chain strategy feature branch chain,2,2
+proposal md proposal md,2,2
+design md design md,2,2
+400 line budget risk medium,2,2
+x 6 1 单元测试,2,2
+x 6 3 手动测试,2,2
+x 6 2 集成测试,2,2
+dependencies 1 1 1 3,2,2

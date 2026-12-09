@@ -1,0 +1,652 @@
+heading,number_of_proposals
+why,231
+impact,229
+what changes,229
+added requirements,209
+modified requirements,171
+removed requirements,117
+scenario: success case,36
+open questions,36
+overview,35
+constraints,35
+functional requirements,34
+non-goals (out of scope),34
+background & context,34
+acceptance criteria,34
+non-functional requirements,34
+assumptions,34
+goals,34
+scope,3
+requirements,3
+technical,2
+runtime contract,2
+goal,2
+technical architecture,2
+implementation details,2
+dependencies,2
+business,2
+maintenance notes,2
+known limitations,2
+evaluation,2
+reference architecture,2
+source and evidence model,2
+root cause analysis,2
+users and trigger context,2
+intent,2
+status,2
+validation,2
+- scheduler.py,2
+scenario: view 15-minute task,1
+scenario: user hovers over disabled d button,1
+vertical infinite carousel (inside panel),1
+requirement: disabled cursor feedback,1
+disabled cursor fix spec,1
+requirement: candidate drop target calculation,1
+requirement: drag offset calculation,1
+scenario: drop candidate with day start at 8:00,1
+requirement: note editor (bottom),1
+requirement: candidate drop alignment with custom day start,1
+scenario: drag 15-minute task,1
+requirement: short task title visibility,1
+requirement: short task drag support,1
+"fix short task drag, title display, and candidate drop alignment spec",1
+pi-mini execution framework spec,1
+requirement: mobileapp integration,1
+design implementation details (strict compliance),1
+requirement: button styling,1
+src/knowledge/,1
+ui and icon enhancements spec,1
+pr writer specification,1
+- uploads.py,1
+requirement: chat-panel.tsx handlesend,1
+- thread_data.py,1
+4. data structures (mock),1
+- clarification.py,1
+- view_image.py,1
+- memory.py,1
+- title.py,1
+- todo_list.py,1
+- summarization.py,1
+3.2 backend (spring boot),1
+4.1 service product,1
+improve declarative lint rule spec,1
+4.2 team profile (mock),1
+remove content search feature spec,1
+requirement: content search,1
+src/browser/recorder.py,1
+src/browser/skills/,1
+src/browser/dom_parser.py,1
+src/execution/middlewares/,1
+src/llm/gateway/,1
+- router.py,1
+- key_manager.py,1
+3.1 frontend (vue.js),1
+requirement: universal widget detection,1
+scenario: custom widget in argument,1
+requirement: parameter-based naming,1
+scenario: arbitrary parameter,1
+requirement: return type inference,1
+scenario: specific widget type,1
+ipc store whitelist and validation spec,1
+achievement detail page optimization specification,1
+1. overview,1
+2. requirements,1
+- cost_tracker.py,1
+2.1 remove knowledge graph,1
+2.2 enhance content display,1
+2.3 ai-recommended services,1
+3. technical implementation,1
+fix stream truncation and timeout spec,1
+scenario: order_by + limit,1
+layout,1
+quest (`app/models/quest.py`),1
+3. memorymanager (`app/systems/memory.py`),1
+4. relationshipmanager (`app/systems/relationship.py`),1
+5. questmanager (`app/systems/quest.py`),1
+6. worldstate (`app/systems/world_state.py`),1
+7. llmadapter (`app/engine/llm_adapter.py`),1
+npc (`app/models/npc.py`),1
+location (`app/models/location.py`),1
+memory (`app/models/memory.py`),1
+1. gameengine (`app/engine/game_engine.py`),1
+relationship (`app/models/relationship.py`),1
+worldstate (`app/models/game_state.py`),1
+api schemas (`app/models/api_schemas.py`),1
+post /game/start,1
+post /game/input,1
+get /game/state,1
+get /game/locations,1
+2. npcagent (`app/agents/npc_agent.py`),1
+"fix settings persistence, sync task resumption, and ci release",1
+fix partner team member permissions spec,1
+ac-10: admin dashboard,1
+ac-3: event detail page,1
+ac-4: calendar view,1
+ac-5: petitions section,1
+ac-6: petition detail page,1
+ac-7: new petition submission,1
+ac-8: clubs directory,1
+ac-9: sponsors section,1
+ac-11: admin event management,1
+requirement 4,1
+ac-12: admin petition moderation,1
+ac-13: admin finance management,1
+ac-14: admin clubs/sponsors management,1
+plugin process isolation,1
+requirement 1,1
+requirement 2,1
+requirement 3,1
+get /game/quests,1
+requirement: team member access to partner profile,1
+requirement: category selector (middle),1
+scenario: write engine selection,1
+requirement: configurable menu list,1
+requirement: secure logout,1
+xl/data engine adapter + sqlcel integration spec,1
+requirement: xl pandas engine adapter,1
+scenario: default engine unchanged,1
+scenario: switch engine to openpyxl,1
+scenario: custom engine registration,1
+requirement: data table sql-style query api,1
+polish mobile mine page spec,1
+scenario: select + where,1
+scenario: group_by + agg,1
+- manager.py,1
+requirement: sqlcel function reference,1
+scenario: lookup sqlcel equivalent,1
+requirement: pandas header default,1
+requirement: ai diagnosis panel (top),1
+requirement: dynamic user profile,1
+requirement: website features remain stable,1
+scenario: team member creating application,1
+scenario: shoot,1
+tiny titan playable prototype spec,1
+requirement: prototype entry point (in current website),1
+scenario: launch and exit,1
+requirement: third-person character controller,1
+scenario: basic movement,1
+scenario: camera orbit (roblox-like),1
+requirement: bubble blaster combat,1
+scenario: hit enemy,1
+scenario: quality fallback,1
+requirement: enemies (cute + hostile),1
+scenario: enemy pursuit,1
+scenario: player damage,1
+requirement: hud and controls,1
+scenario: accessibility escape hatch,1
+requirement: performance and demo smoothness,1
+scenario: frame pacing,1
+- lpmm.py,1
+- character_card.py,1
+src/dream/,1
+requirement: level 3 limit,1
+ac-1: core modules type hints,1
+ac-2: middleware modules type hints,1
+ac-3: cache and session modules type hints,1
+ac-4: request and server modules type hints,1
+ac-5: utility functions type hints,1
+ac-6: mypy compatibility,1
+refine structure and logging spec,1
+requirement: short title extraction,1
+neurips advanced experiments and rigor spec,1
+requirement: enhanced logging,1
+requirement: summarization logic,1
+requirement: tree structure output,1
+improve city road scene spec,1
+stabilize backend (compilation + auth security) spec,1
+requirement: transactionservice constructor compatibility,1
+requirement: transaction sanitization module,1
+litefs - type hints implementation prd,1
+performance requirements,1
+requirement: ota install calls vendor wrapper,1
+requirement: ruff target-version,1
+requirement: flow scripts pass,1
+scenario: vehicle simulator flow,1
+scenario: digital key flow,1
+requirement: source snapshot,1
+scenario: snapshot export,1
+requirement: qt build status truthful report,1
+scenario: qt sdk not available,1
+support mock raw event in kook consumer worker spec,1
+implementation phases,1
+requirement: mock raw event api,1
+requirement: send mock raw event ui,1
+requirement: message to event api,1
+scenario: backwards compatibility,1
+scenario: webcodecs api,1
+config/video.yaml,1
+replace frontend with 3d digital twin console spec,1
+requirement: missing transaction methods,1
+requirement: proper jwt access tokens,1
+requirement: password hashing,1
+requirement: lazy + jit chart,1
+mcp tool streaming support research spec,1
+control room console v1 spec,1
+decisions (locked),1
+requirement: single-component console shell,1
+requirement: webgl hero (progressive enhancement),1
+requirement: flipper-style language dial,1
+requirement: animated-svg section nav,1
+requirement: audio (muted by default),1
+requirement: login endpoint,1
+requirement: cv-derived stats,1
+out of scope (phase b / c),1
+phase 2 dod,1
+deepen ai technology foundation spec,1
+requirement: full-spectrum rag analysis,1
+scenario: investment advice,1
+requirement: dynamic resource graph,1
+out of scope,1
+behavior,1
+launcher managed air app lifecycle,1
+requirement: referee controller settings,1
+requirement: refresh token flow,1
+requirement: bearer authentication middleware,1
+requirement: rate limiting untuk otp,1
+requirement: cors baseline,1
+requirement: replace dummy jwt,1
+requirement: secure apple jwt validation,1
+requirement: plain text password storage,1
+requirement: dummy token format,1
+security hardening spec,1
+persist goal enforcer spec,1
+requirement: hybrid config persistence,1
+scenario: config.yaml,1
+scenario: .env.example,1
+ui updates and layout fixes spec,1
+requirement: scoreboard defaults & style,1
+scenario: ota install with valid gateway decision,1
+scenario: write undefined signal,1
+- agent.py,1
+- azure_provider.py,1
+- scratchpad.py,1
+- logger.py,1
+src/video/,1
+- preview.py,1
+- multitrack.py,1
+- export.py,1
+src/voice/,1
+- streaming.py,1
+- validator.py,1
+- multilingual.py,1
+src/document/,1
+- converter.py,1
+- versioning.py,1
+src/evolution/,1
+- learner.py,1
+- improver.py,1
+src/debug/,1
+- planner.py,1
+requirement: undefined vss signal rejection,1
+ac-1: home page,1
+src/ubuntu/,1
+- environment.py,1
+- package_manager.py,1
+src/workflow/,1
+- engine.py,1
+- triggers.py,1
+src/persona/,1
+- persona_manager.py,1
+src/research/,1
+src/local_model/,1
+- mnn_backend.py,1
+- llama_backend.py,1
+src/views/,1
+- kanban.py,1
+- table.py,1
+- filters.py,1
+src/im/,1
+- unified_handler.py,1
+src/pdf/,1
+scenario: recognition result is invalid,1
+forbidden scope,1
+machine-verifiable acceptance,1
+runtime acceptance,1
+add-7 audit strategy,1
+requirement: regear image recognition consumer,1
+scenario: image message (type=2),1
+scenario: card message (type=10),1
+scenario: recognition result is valid,1
+- table_extractor.py,1
+requirement: internal api auth for regear apply,1
+scenario: internal auth success,1
+scenario: internal auth failure,1
+requirement: existing kook consumer dispatch,1
+runtime vendor flow verification spec,1
+requirement: vss json runtime loading,1
+scenario: vss signals from json on state endpoint,1
+chunkid contract,1
+file-level change matrix,1
+scenario: thinkinglevel fallback,1
+route behavior contract,1
+- ocr.py,1
+3.3 pre-commit hooks,1
+background,1
+non-goals,1
+core loop,1
+layer mapping,1
+deliverables,1
+risks,1
+rollback or adjustment,1
+next step,1
+scenario: workpackage dryrun,1
+requirement: cta + footer,1
+agent memory skill system spec,1
+skill writer specification,1
+final type contract,1
+ac-2: events section,1
+requirement: review result summary and details,1
+marianopolis student union (msu) platform - product requirement document,1
+requirement: play store compliance pack,1
+finalize mvp spec,1
+requirement: async params handling,1
+scenario: navigate to faq,1
+requirement: admin page,1
+requirement: legal pages,1
+persiapan upload ke play store spec,1
+requirement: android release build (aab),1
+requirement: api base url production (mobile),1
+fr-4: keyboarddispatcher,1
+requirement: debuggable webview di production,1
+requirement: latest release data,1
+requirement: page d'historique des versions,1
+"requirement: navigation ""versions""",1
+fix alert toggle switch spec,1
+referee name validation ux spec,1
+requirement: conditional visual validation,1
+fr-5: mousedispatcher,1
+fr-3: mousedata @dataclass,1
+requirement: mcp server,1
+boundaries,1
+verification,1
+fix copy diagnostics button spec,1
+requirement: copy button interactivity,1
+scenario: click copy button,1
+technical design,1
+"modelpath: ""file:/opt/desensitizer/nlp-model/""",1
+"modelpath: ""file:/etc/desensitizer/nlp-model/""",1
+velopack update integration (deprecated),1
+fr-2: keydata @dataclass,1
+deprecation reason,1
+migration note,1
+admin inbox page analysis spec,1
+requirement: comprehensive report,1
+move alert trigger to main process spec,1
+document structure debug script spec,1
+requirement: debug script,1
+performance ui and cloud sync spec,1
+requirement: cloud drive file management,1
+requirement: mixed file/folder visibility in picker,1
+requirement: hierarchy recognition,1
+override: use-dot-to-access-property,1
+override: no-throw-literal,1
+override: no-implied-eval,1
+override: use-default-statement,1
+polish mobile ios aesthetics spec,1
+requirement: strict ios ui consistency,1
+refine contract structure spec,1
+requirement: conditional summarization,1
+requirement: benchmark hardware acceleration,1
+requirement: document extraction,1
+requirement: tree output,1
+commit and retrospective spec,1
+requirement: project retrospective document,1
+requirement: git commit,1
+requirement: layer 1 debug trace,1
+engineering refactoring (p0/p1) spec,1
+override: require-await,1
+override: no-export-static-container,1
+override: no-empty,1
+override: comma-dangle,1
+requirement: sync engine performance & correctness,1
+show csca status in admin tables spec,1
+requirement: csca visibility in admin tables,1
+scenario: admin viewing programs,1
+scenario: admin viewing universities,1
+requirement: program/university table columns,1
+ident = 1;,1
+override: no-unused-var,1
+override: use-single-quote,1
+override: no-magic-number,1
+override: no-extra-semi,1
+override: no-dupe-class-member,1
+override: no-useless-constructor,1
+override: use-default-param-at-last,1
+override: no-loss-of-precision,1
+spec: refine winner popup,1
+05-project-decomposition spec,1
+move alert enabled toggle spec,1
+ac-3: ai reasoning visualization,1
+requirement: frontend transcode status display,1
+scenario: video is transcoding,1
+scenario: video has multi-bitrate available,1
+chat output mode toggle spec,1
+debate engine - version and demo improvements,1
+ac-1: version number display,1
+ac-2: preset inputs,1
+ac-4: llm provider fix,1
+requirement: video transcode status tracking,1
+ac-5: sync to main branch,1
+push to github and docs enhancement spec,1
+parallel extraction spec,1
+requirement: batch task identification,1
+requirement: parallel worker execution,1
+requirement: result aggregation,1
+requirement: concurrency limit,1
+scenario: transcode completes,1
+add video transcode status spec,1
+requirement: score button legibility,1
+requirement: qwen3 embedding support,1
+pnpm-workspace.yaml,1
+current status,1
+changes:,1
+data model,1
+security rules,1
+live model test spec,1
+requirement: model configuration,1
+requirement: live test script,1
+requirement: configuration management,1
+requirement: verification points,1
+enhance container tabs functionality spec,1
+requirement: compose management,1
+requirement: network management,1
+requirement: volume management,1
+requirement: repository management,1
+requirement: template management,1
+revised architecture:,1
+fix chunk loading error spec,1
+requirement: automatic chunk retry,1
+requirement: onboarding flow,1
+scenario: single pool sampling,1
+requirement: pca plot font scaling,1
+plugin loader and di spec,1
+browser qa dev loop spec,1
+requirement: interactive browser qa loop,1
+commerce insight bot mvp frontend spec,1
+requirement: global layout,1
+requirement: header & knowledge base entry,1
+requirement: optimized build config,1
+requirement: priority actions (todo list),1
+requirement: key metrics dashboard,1
+requirement: strategy review,1
+requirement: subscription modal,1
+requirement: footer,1
+referee controller layout & button fixes spec,1
+requirement: vertical layout,1
+requirement: conditional multi-pool summary plot,1
+collection pca visualization spec,1
+requirement: resource details,1
+requirement: ai chatbot,1
+neurips review revisions spec,1
+requirement: procedural memory retrieval,1
+requirement: benchmark expansion,1
+requirement: human-eval correlation,1
+requirement: paper manuscript,1
+appendix: simulated neurips review content,1
+get /api/admin/ai-usage/stats,1
+get /api/admin/ai-usage/trends,1
+get /api/admin/ai-usage/model-distribution,1
+get /api/admin/ai-usage/queue-status,1
+get /api/admin/ai-usage/export,1
+scoreboard player row background spec,1
+requirement: player row styling,1
+enhance ui and ai features spec,1
+requirement: homepage visuals,1
+requirement: short-lived contexts,1
+scenario: high concurrency,1
+requirement: frontend initialization,1
+project documentation specifications,1
+requirement: deepseek integration,1
+requirement: detail view reliability,1
+update documentation status spec,1
+requirement: accurate status reporting,1
+scenario: stakeholder reviews progress,1
+requirement: existing documentation,1
+scenario: papermirror-app actions,1
+core documentation files,1
+frontend,1
+for new ai agents,1
+for feature development,1
+1. ai_agent_onboarding.md,1
+2. ai_agent_workflow.md,1
+3. code_review_standards.md,1
+4. adr_template.md,1
+5. prd_template.md,1
+requirement: targeted data generation,1
+backend,1
+requirement: database models,1
+partner team member permissions spec,1
+requirement: unmatched symbol identification,1
+scenario: user adds an invalid or wrongly-cased us stock,1
+implement system mcp tools spec,1
+tech debt cleanup spec,1
+4. viewmodel,1
+5. view,1
+requirement: test_predictor.py,1
+requirement: application visibility,1
+data expansion & detail view fix spec,1
+requirement: application deletion,1
+requirement: partner applications table,1
+fix monitor loading stuck spec,1
+requirement: strict api case sensitivity handling,1
+fix public data issues spec,1
+requirement: robust csv loading,1
+requirement: public platform detail action,1
+6. tasks.md,1
+7. progress/implementation.md,1
+8. adr_001_initial_architecture.md,1
+scenario: query review job status,1
+scenario: fetch current review rules,1
+requirement: single supplier package registration,1
+scenario: register a supplier package,1
+requirement: supplier file list query,1
+scenario: query supplier file list,1
+requirement: single supplier ai review job,1
+scenario: start single supplier review,1
+scenario: query review summary,1
+creation process,1
+scenario: query review details,1
+scenario: query raw review result,1
+requirement: ai bid workflow integration,1
+scenario: business api hides skill-level details,1
+requirement: editable review rules,1
+requirement: manual scoring and workbench,1
+requirement: html rendering delivery,1
+requirement: read-only review rules,1
+scenario: query tender parsing job status,1
+scenario: start tender parsing for a project,1
+requirement: tender parsing job,1
+maintenance guidelines,1
+status management,1
+documentation standards,1
+quality assurance,1
+integration with development,1
+task tracking workflow,1
+contact information,1
+contributing to documentation,1
+ai bid minimal backend spec,1
+requirement: ai bid business module,1
+scenario: business module is isolated from qwenpaw core,1
+requirement: default built-in ai bid agents,1
+scenario: default agents are ensured before first business execution,1
+requirement: project creation,1
+scenario: create project successfully,1
+requirement: us stock case compliance,1
+fix us stocks case sensitivity and invalid symbol display spec,1
+requirement: match settings scroll,1
+ac-4: performance,1
+requirement: mixed mode clustering jobs,1
+scripts/dev-openlist-web.sh,1
+referee controller scroll & overflow fix spec,1
+phigros plugin image output - product requirement document,1
+ac-1: all commands generate images,1
+ac-2: image design consistency,1
+ac-3: image quality and readability,1
+ac-5: error handling,1
+requirement: perlin noise orb widget,1
+reorganize project structure spec,1
+requirement: project structure,1
+scenario: developer navigation,1
+[shebang](byted-python-style-shebang),1
+[lambda](byted-python-language-lambda),1
+[properties](byted-python-language-properties),1
+fix model comparison data structure spec,1
+s3 topic clustering mvp spec,1
+investigation results,1
+requirement: cloud sync progress entry point,1
+requirement: real-time cloud sync task tracking,1
+requirement: chat request protocol,1
+scenario: app.tsx,1
+scenario: announcementbanner.tsx / broadcastpopup.tsx,1
+scenario: nodeeditor.tsx / relationeditor.tsx,1
+scenario: historypanel.tsx / unreadbadge.tsx / searchpanel.tsx / addmodelmodal.tsx / usekeyboardshortcuts.ts / pushservice.ts,1
+requirement: author thread deletion,1
+scenario: author deletes own thread,1
+scenario: non-author deletion rejected,1
+requirement: counter recycle on deletion,1
+scenario: recycle board counters after successful deletion,1
+scenario: prevent negative counters,1
+requirement: idempotent deletion,1
+scenario: duplicate delete request,1
+requirement: thread visibility contract,1
+fix sync dashboard ui and logic spec,1
+requirement: match frontend data structure,1
+refactor and organize code spec,1
+match settings and scoreboard layout fixes spec,1
+requirement: one feature/file has its own test file,1
+scenario: high concurrency doc reflects code pass,1
+requirement: getkeygrant priority,1
+requirement: gateway profile digital key source,1
+requirement: direct sql state promotion in production,1
+light test harness spec (php 7.4),1
+requirement: minimum php support,1
+requirement: lightweight test harness (no framework),1
+requirement: dependency-aware skips,1
+requirement: code organization,1
+requirement: tests as how-to/usage examples,1
+requirement: minimal dependency policy (testing),1
+fix quiz generator & app functionality spec,1
+requirement: fungsionalitas penuh (no mocks),1
+requirement: reading quiz generation,1
+requirement: skill routing,1
+requirement: strict production limits (temporary),1
+requirement: document status accuracy,1
+scenario: final compose config valid,1
+requirement: docker final compose single entry,1
+scenario: commandspoll returns planned,1
+requirement: comments,1
+dev webpage redesign spec,1
+requirement: developer aesthetic,1
+scenario: viewing the hero section,1
+requirement: footer branding,1
+scenario: viewing the footer,1
+requirement: scripts classification & direct sql guard,1
+scenario: direct sql script in production path,1
+scenario: direct sql script execution,1
+requirement: ota access grant new table primary path,1
+scenario: createaccessgrant writes new table,1
+scenario: legacy dual-write failure audited,1
+requirement: digital key worker new table primary path,1
+scenario: expired authorization processed,1
+requirement: command module honest planned,1
+requirement: enhanced intent recognition,1

@@ -1,0 +1,206 @@
+line,number_of_proposals,number_of_repositories
+action required define measurable success criteria,3,3
+these must be technology agnostic and measurable,3,3
+created 2026 05 11,2,2
+email user example com,2,2
+date 2026 04 22,2,2
+created 2026 05 08,2,2
+name text not null,2,2
+content text not null,2,2
+demonstrated to users independently,2,2
+think of each story as a standalone slice of functionality that can be,2,2
+each user story journey must be independently testable meaning if you implement just one of them,2,2
+important user stories should be prioritized as user journeys ordered by importance,2,2
+fill them out with the right functional requirements,2,2
+assign priorities p1 p2 p3 etc to each story where p1 is the most critical,2,2
+action required the content in this section represents placeholders,2,2
+you should still have a viable mvp minimum viable product that delivers value,2,2
+id text primary key,2,2
+status ready for implementation,2,2
+created 2026 01 04,2,2
+created 2025 12 29,2,2
+version 1 0 0,2,2
+case ac tier input expected,4,1
+all items must be checked before claiming completion,3,1
+relevant existing components that may be reused or extended,3,1
+not met requirement not satisfied spec is not complete,3,1
+gate must identify before speckit plan to prevent odr violations,3,1
+deferred explicitly moved to future work with user approval,3,1
+brand_survival_threshold single user incident,3,1
+unrelated runtime product features,3,1
+c 03 verify ac 3 with deterministic pass fail evidence,3,1
+milestone r27 43 shell loc maintainability and shell to rust ratio sustainment governance,3,1
+issue defined implementation slice and deterministic behavior contracts,3,1
+conformance and regression checks mapped to acceptance criteria,3,1
+required tests pass with deterministic markers and stable reason taxonomy outputs,3,1
+c 01 verify ac 1 with deterministic pass fail evidence,3,1
+shell surface governance markers where script workflow surface changes,3,1
+non deterministic policy behavior,3,1
+c 02 verify ac 2 with deterministic pass fail evidence,3,1
+script surface impact is measurable reduction or bounded containment for this issue scope,3,1
+created 2026 02 14,2,1
+x no test thresholds relaxed from spec requirements,2,1
+potential shared components preliminary refined in plan md,2,1
+sibling features at same layer if known,2,1
+x user would not feel cheated by this completion claim,2,1
+then the system shall return whether authorization is ready for docker backed work on that chain,2,1
+when an agent oriented caller uses the readiness capability,2,1
+when a caller requests readiness for a chain that does not have an active delegation satisfying the current service policy,2,1
+then the returned summary shall contain enough information for the wrapper to decide whether to launch the workload or surface the next required operator action,2,1
+then the returned summary shall contain enough information for the caller to continue docker backed work without separately querying raw delegation state,2,1
+when a caller starts docker backed work without first ensuring docktap authorization readiness and the required authorization is absent,2,1
+when an agent skill wrapper or fixed code launch path requests docktap authorization readiness for a target chain,2,1
+when callers still rely on older runtime triggered authorization flows,2,1
+then the system shall report authorization as ready without requiring the caller to create a second delegation first,2,1
+the system shall preserve docktap runtime authorization challenge behavior when callers do not use the readiness flow or arrive through older paths,2,1
+the system shall expose a high level docktap authorization readiness capability that external callers can use before docker backed work begins the readiness capability shall represent authorization state for a target chain without requiring callers to treat raw delegation creation as the primary integration concept,2,1
+the system shall provide a readiness flow that can reuse an existing active delegation when it already satisfies policy for the target chain or create delegation when required and return a stable readiness summary to the caller,2,1
+then the system shall preserve enforcement and recovery behavior through docktap challenge handling,2,1
+when a caller requests docktap authorization readiness,2,1
+when a caller requests readiness for a chain that already has an active delegation satisfying the current service policy,2,1
+then docktap shall continue to block the runtime operation and return an authorization challenge response,2,1
+then the system shall create or complete the required authorization path before reporting readiness success,2,1
+when a non agent script or wrapper uses the readiness capability,2,1
+then the system shall evaluate docktap authorization state and shall not require the caller to interpret full docker daemon or registry health as part of that readiness contract,2,1
+the readiness capability shall return a stable summary that callers can consume without needing to understand raw delegation internals the summary shall identify the target chain whether authorization is ready the effective scope and the authorization expiry when readiness is satisfied,2,1
+plan plan md plan md,2,1
+and declaration does not interfere with content parsing,2,1
+when toyaml is called,2,1
+and readability is improved,2,1
+and content is parsed into structured data,2,1
+when yamltojson parses a yaml document,2,1
+when xmltojson parses xml with attributes,2,1
+then metadata is included as yaml frontmatter delimited by,2,1
+and frontmatter appears before content,2,1
+and formatting improves visual structure,2,1
+then declaration is parsed and can be included in output,2,1
+the system shall support markdown specific serialization features,2,1
+and the map represents the object s data structure,2,1
+when tomarkdown includemetadata true is called,2,1
+then null values are excluded from yaml output,2,1
+the system shall support yaml specific serialization features,2,1
+and yaml is properly formatted with indentation,2,1
+and empty maps and arrays are preserved,2,1
+and nested structures are properly indented,2,1
+and converts yaml specific features to json equivalents,2,1
+and nested elements follow the same transformation,2,1
+then keys become headers with appropriate levels level 2 level 3 level 4,2,1
+and structure is maintained in json representation,2,1
+and if not specified defaults to class name runtimetype,2,1
+and deeper nesting uses bold formatting key,2,1
+when xmltojson parses xml with cdata sections,2,1
+the system shall support json specific serialization features,2,1
+when tomarkdown prettyprint true is called default,2,1
+then spacing is added between sections for readability,2,1
+then it returns map string dynamic,2,1
+then it returns string containing yaml representation,2,1
+then keys are converted to title case,2,1
+the system shall support xml specific serialization features,2,1
+and empty collections are preserved,2,1
+when xmltojson parses xml with mixed text and element content,2,1
+then yaml is formatted with consistent indentation,2,1
+then frontmatter is extracted and placed under _meta key,2,1
+and metadata is merged with main data,2,1
+when xmltojson parses xml with declaration xml,2,1
+when keys are converted to markdown headers,2,1
+then element names are transformed according to the specified case style,2,1
+when tojson includemetadata true is called,2,1
+when tojson is called,2,1
+when markdowntojson parses markdown with frontmatter,2,1
+when toyaml prettyprint true is called default,2,1
+then null values are filtered from the output map,2,1
+when toxml casestyle casestyle pascalcase is called,2,1
+then it handles yaml anchors aliases and multi document streams,2,1
+then the root element uses the specified name,2,1
+then attributes are included in the json map,2,1
+and cdata markers are removed,2,1
+and nested elements are properly indented,2,1
+then text content is preserved,2,1
+then cdata content is preserved as text content,2,1
+then xml is formatted with indentation,2,1
+when tojson includenulls false is called default,2,1
+when toxml rootelementname custom is called,2,1
+and attribute names are preserved or prefixed appropriately,2,1
+when toyaml includenulls false is called default,2,1
+when toxml prettyprint true is called default,2,1
+then metadata is included under _meta key,2,1
+when tomarkdown is called,2,1
+this subtask delivers a focused implementation slice required to satisfy its parent task acceptance criteria,2,1
+ac 3 unit functional integration and regression tests are present and passing or justified n a,2,1
+ac 4 unit functional integration and regression tests are present and passing,2,1
+cargo clippy d warnings,2,1
+execute these commands to verify the feature works correctly,2,1
+phase tasks total points avg complexity max task,2,1
+1 start application pnpm dev,2,1
+important execute every step in order top to bottom,2,1
+met requirement fully satisfied with test evidence,2,1
+fill this table when claiming completion do not claim completion if any requirement is not met without explicit user approval,2,1
+initial codebase search for key terms,2,1
+partial partially met with documented gap,2,1
+归档时 agent 会将这些变更合并到主 spec 中,2,1
+1 tenant_agent_config enabled burst_limit window_seconds llm_model kill_switch per tenant,2,1
+all 5 tables accessible correct row counts,2,1
+0 prizma handoff phrases,2,1
+5 agent_pending_approvals intent to buy queue with sla countdown,2,1
+demo enabled prizma disabled,2,1
+demo enabled true burst_limit 5 3 handoff phrases,2,1
+3 gender neutral phrases present,2,1
+5 new tables tenant_agent_config 3 demo handoff phrases demo prizma config seeds,2,1
+prizma enabled false stays off until daniel flips,2,1
+depends on m1_m16_display_mode_shoppable_add closed,2,1
+4 agent_conversation_log full message log with llm metrics for v2 training,2,1
+3 agent_rate_limit_log per phone burst tracking with decision_id,2,1
+authored by opticup strategic foreman 2026 05 27 night run,2,1
+2 agent_handoff_phrases gender neutral phrases per tenant iron rule 19,2,1
+when multiple toolusagevalidation rules are configured,2,1
+when evaluating tool usage rules with agent fields,2,1
+and the error shall indicate which agent pattern triggered the block,2,1
+given a subagent session is active with subagent_type coder,2,1
+when a tool usage rule includes a commandpattern e g regex,2,1
+then the rule shall be skipped not applied,2,1
+then the error message shall include the current agent name,2,1
+and the first matching rule shall take precedence,2,1
+then the operation shall be blocked with the custom message,2,1
+and match mode exact regex glob shall determine matching behavior,2,1
+and the user shall understand why the operation was blocked,2,1
+then the system shall read the current agent from the session file,2,1
+then the rule shall apply to all agents,2,1
+and the permission boundary shall be enforced,2,1
+and use main if no session file exists orchestrator context,2,1
+when multiple rules could apply to the same tool and file pattern,2,1
+when pretooluse toolusagevalidation contains a rule allowing write only on src ts,2,1
+given configuration contains a rule without an agent field,2,1
+when an agent scoped tool usage rule blocks an operation,2,1
+when a tool usage rule blocks an operation,2,1
+then rules shall be evaluated in order,2,1
+when any agent attempts an operation matching the rule,2,1
+then the rule shall apply regardless of agent type,2,1
+then claude shall not be allowed to use write tool on files outside the src typescript directory,2,1
+then the rule shall match against the specific command parameters passed to the tool,2,1
+when any agent orchestrator or subagent attempts an operation matching the rule,2,1
+given configuration contains a rule with agent coder,2,1
+when the tester subagent attempts an operation that would otherwise match the rule,2,1
+the system shall enforce per tool restrictions defined in toolusagevalidation to control which tools can operate on which files optionally scoped to specific agents,2,1
+then all applicable rules shall be evaluated,2,1
+and the first matched rule shall determine the action block allow,2,1
+then the error message shall include the tool name file pattern and custom message if provided,2,1
+then claude shall not be allowed to execute bash commands on markdown files,2,1
+given configuration contains a rule with agent test,2,1
+then the rule shall apply to both agents,2,1
+message coder agent cannot push to git,2,1
+and the orchestrator main shall still be allowed to run git push commands,2,1
+when a subagent named tester or test runner attempts an operation matching the rule,2,1
+when the coder subagent attempts to run git push origin main,2,1
+and subsequent rules shall continue to be evaluated,2,1
+given configuration contains a rule with agent,2,1
+and any attempt shall result in an error message referencing the tool usage rule,2,1
+and behavior shall be equivalent to specifying agent,2,1
+and agents not matching the pattern e g coder shall not be affected,2,1
+when pretooluse toolusagevalidation contains a rule blocking bash on md files,2,1
+new experiments not directly required by a science severity item above,2,1
+after the implementer applies this revision the project returns to,2,1
+paper_review and the per specialist re review protocol confirms,2,1
+address the following reviewer raised action items,2,1
+refactors cleanups not required by an action item,2,1
+case ac tier given when then,2,1
+glenn gore https github com stormer78,2,1

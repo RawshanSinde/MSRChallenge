@@ -1,0 +1,1154 @@
+heading,number_of_proposals
+acceptance criteria,166
+overview,160
+functional requirements,136
+out of scope,121
+non-functional requirements,104
+goal,30
+requirements,26
+scope,23
+goals,22
+success criteria,21
+1. overview,20
+dependencies,18
+2. functional requirements,12
+background,12
+problem,12
+user stories,10
+objectives,10
+technical details,10
+technical requirements,9
+context,9
+technical constraints,9
+4. acceptance criteria,9
+1. goal,8
+3. non-functional requirements,7
+objective,7
+summary,7
+technical considerations,7
+non-goals,6
+5. out of scope,5
+pragma once,5
+1. objective,4
+3. acceptance criteria,4
+nfr-1: performance,4
+problem statement,4
+open questions,4
+2. scope,4
+2. requirements,3
+version 430 core,3
+features,3
+safety,3
+include <cstdint>,3
+4. out of scope,3
+solution,3
+3. technical requirements,3
+track type,3
+in scope,3
+deliverables,3
+3. requirements,3
+description,3
+unit tests,3
+5. acceptance criteria,3
+testing,3
+technical notes,3
+what exists,2
+logic,2
+user story,2
+config,2
+2. goals,2
+database,2
+"include ""engine/render/resources/framebufferhandle.hpp""",2
+specification,2
+references,2
+what is missing,2
+delivery discipline,2
+3. success criteria,2
+backend,2
+mcp tools,2
+4. non-functional requirements,2
+implementation strategy,2
+zenodo requirement,2
+owned paths,2
+status,2
+blocked paths,2
+primary subagent,2
+acceptance,2
+mission,2
+release implications,2
+github issue,2
+risks,2
+4. success criteria,2
+motivation,2
+integration tests,2
+system design,2
+core (`assets/scripts/core/`),2
+constraints,2
+components,2
+evidence required,2
+quality gates,2
+2. context,2
+3. style and standards,1
+specification: profile & contract management,1
+track specification: git dashboard pane,1
+fr-1: replace supabase auth with sanic did auth,1
+specification: local metadata caching and sqlite/duckdb cataloging,1
+spec: cross-language conformance fixtures,1
+specification: supabase removal & feature migration,1
+specification: mcp tool consolidation and local vector store,1
+files touched,1
+specification: anz brand transition,1
+evidence sources,1
+required outcomes,1
+canonical surface policy,1
+compatibility window policy,1
+target naming,1
+position,1
+nfr3: searchability,1
+track specification: setup & calculator-first ui (p0),1
+nfr2: non-intrusive,1
+nfr1: decision quality,1
+fr6: workflow template update,1
+fr5: enhanced git notes,1
+fr4: decision recording flow,1
+fr3: decision capture protocol,1
+follow-on execution,1
+3.1 dependencies,1
+tdd deviation,1
+1. sync: repo -> linear (progress updates),1
+"approach: instrument first, then minimal targeted fix",1
+root-cause status: unconfirmed,1
+spec: fix satellite map webview blank white render,1
+sync workflow (jules/local agent),1
+3. sprint planning (weekly),1
+2. sync: linear -> repo (new work),1
+workflows,1
+3.2 data model (room),1
+strict linking policy (no untracked work),1
+local developer requirements,1
+mapping mechanism,1
+core principles,1
+specification: conductor-linear integration,1
+3.3 ui components,1
+data model mapping,1
+specification: mysealium web foundation,1
+fr-2: create sanic json api endpoints,1
+fr-3: create react api client,1
+week 1-2: core infrastructure,1
+week 3-4: vlan security,1
+week 5-6: parental dashboard,1
+week 7-8: public space deployment,1
+**vault-con* + vault-*-compliance ecosystem**,1
+**vault-con* crates = applications (messaging platforms)**,1
+**vault-*-compliance crates = compliance engines**,1
+**integration architecture**,1
+**example: healthcare implementation**,1
+**future cloud integration path**,1
+**phase 1: cloud migration**,1
+**phase 2: anonymous communications testing**,1
+**phase 3: enterprise rollout**,1
+**architecture story: applications + compliance engines**,1
+chaos testing,1
+biometric security,1
+network security,1
+child protection,1
+home router deployment,1
+public space deployment,1
+specification: github actions ci/cd pipeline & documentation,1
+specification: web control plane v0,1
+design decisions,1
+specification: ui redesign - vt100 theme,1
+1. general layout,1
+2. top bar (hardware bezel),1
+3. adaptive statistics panel,1
+3. child protection triggers,1
+2. continuous monitoring,1
+1. device connection flow,1
+4. key components,1
+fr-4: remove drizzle orm and direct db access,1
+fr-5: remove unused dependencies,1
+fr-6: migrate governance dashboard to react,1
+fr-7: migrate ai chat to react,1
+nfr-2: security,1
+nfr-3: backward compatibility,1
+us-1: member authentication,1
+us-2: governance overview,1
+us-3: agreement management,1
+us-4: ai governance chat,1
+fr1: decision log template,1
+3. design tokens,1
+5. success criteria,1
+network security integration,1
+specification: verification & bug fixing,1
+specification: recommendation chatbot edge case testing (llm + rag),1
+specification: architecture visualization & documentation (track: architecture_viz_20260309),1
+astro 7 documentation site scaffold,1
+biometric family security hub implementation,1
+1. router biometric hub (`vault-router-biometric-hub`),1
+2. vlan security manager (`vault-router-vlan-security`),1
+3. parental control dashboard (`vault-parental-dashboard`),1
+4. public space integration (`vault-public-space-security`),1
+existing child protection systems,1
+leverage existing k8s deployments,1
+biometric authentication flow,1
+fr2: track structure enhancement,1
+track specification: build core stock viewing application,1
+specification: decision logging,1
+"include ""engine/render/graph/renderpass.hpp""",1
+1. dynamic synths tab,1
+specification: studio asset management revision,1
+5.5 vignette,1
+5.4 fxaa 3.11,1
+5.3 tone mapping: aces filmic,1
+include <vector>,1
+cli first integration,1
+3. left dock logic fixes,1
+source evidence,1
+specification: nhcdc cost report ingestion,1
+spec: refactor architecture - extract logic to services,1
+teknik detaylar,1
+gereksinimler,1
+kapsam,1
+"2. unified folder scanning (""add folder"")",1
+track specification: dynamic home screen data fetching (`fetch_home_data`),1
+ecosystem module incubation,1
+3. triggers,1
+p3 - low priority enhancements,1
+p2 - medium priority,1
+p1 - high priority,1
+p0 - critical bug fixes,1
+specification: code review fixes,1
+specification: halaman daftar tim publik (/teams),1
+2. frontend (react + pwa),1
+specification: coupon/voucher system,1
+1. backend (fastify),1
+proposed changes,1
+specification: push notification system,1
+3. order & payment integration,1
+2. coupon application (user/booking flow),1
+1. coupon management (admin panel),1
+ecosystem roles,1
+track: venture studio foundation,1
+performance,1
+1. seo & rich snippets,1
+data source,1
+specification: conductor workflow status second line,1
+track spec: cli tool,1
+4. mobile ux & conversion,1
+3. smart logistics (header/announcement),1
+2. menu overhaul (2025 pricing),1
+track spec: final production deployment (december 2025 update),1
+specification: visual toggle ('d') and smart tree grouping,1
+kann der vorschlag kes aus mehreren lp-lbs adressieren?,1
+strukturelles-phaenomen-anker,1
+lebenswelt-relevanz,1
+klafki-exemplaritaet (aus themenbereich-klafki-anker oder plugin-heuristik),1
+interessen-match,1
+schattenschuelerschaft-match,1
+segments (left-to-right),1
+specification: stabilize and refine core functionality,1
+ui/ux requirements,1
+specification: project profitability dashboard,1
+edge cases,1
+financial calculations,1
+data requirements,1
+us-3: quick financial overview,1
+us-2: configure hourly rate,1
+us-1: view project financials,1
+4. visual design,1
+2. objectives,1
+"3. ""projects"" collapsible folder",1
+"2. ""dashboard"" menu item",1
+1. navigation menu reordering,1
+specification: sidebar navigation enhancement,1
+specification for ci/cd setup,1
+3. scope,1
+security,1
+solution overview,1
+track specification: pipeline reliability and global symbol support,1
+branch protection and required-check governance,1
+3. user stories (mvp),1
+1. introduction,1
+us-1: monthly calendar overview,1
+specification: background audio stability fix,1
+specification: mem0 mlx bge daily-use latency probe,1
+specification - configuration file support,1
+3. design guidelines,1
+5. non-functional requirements,1
+2.3. technical requirements,1
+2.2. the experience (scroll journey),1
+2.1. infrastructure,1
+track specification: foundapack rebirth,1
+specification: auto-create .gitignore for new tracks,1
+grasses & ground cover,1
+4. functional requirements,1
+6. out of scope for this track,1
+ornamental trees,1
+visual reference,1
+spec: osf optional mirror policy,1
+<filename.md>,1
+specification: automated ai proofreading of course content,1
+specification: implement advanced split logic and enhanced category management,1
+user profile,1
+authentication,1
+specification: user authentication & profile,1
+purpose,1
+specification: configurable fonts (palatino & times new roman),1
+d4 `submission.md`,1
+d3 conformance in foi-o ci,1
+d2 typed invocation interface,1
+d1 `rules/` module for foi-o,1
+target rules (statutory calculations to extract),1
+flowers & flowering shrubs,1
+roses & shrubs,1
+`.github/workflows/ci.yml` (replace existing),1
+"include ""engine/render/renderconstants.hpp""",1
+specification: enhanced keyboard entry management,1
+"include ""engine/render/gpuutils.hpp""",1
+"include ""core/logging/logger.hpp""",1
+"include ""glfw/glfw3.h""",1
+"include ""rlgl.h""",1
+"include ""raylib.h""",1
+2. core requirements,1
+test case 1: deletion and focus up,1
+specification: implement 5-slot equipment inventory,1
+risks / open issues,1
+package metadata,1
+verification dry-run,1
+`.github/workflows/images.yml` (new),1
+`.github/workflows/release.yml` (replace existing),1
+acceptance criteria & test cases,1
+test case 2: delete first item,1
+checklist content,1
+specification: sidebar proximity controls,1
+specification - add permanent landscape plants checklist,1
+health target,1
+cross-runtime proof matrix execution,1
+"settings, tagging and seo policy",1
+covering note schedule policy,1
+publication visual workflows,1
+2.2 landing page,1
+test case 3: space addition (selection),1
+2.1 core simulation page,1
+specification: mobile compatibility overhaul,1
+track spec: integrate real chrome prompt api,1
+test case 6: right arrow creation,1
+test case 5: space in edit mode,1
+test case 4: space addition (no selection),1
+specification: calendar view,1
+3. programs section cards (interactive),1
+us-2: daily items list,1
+track: semantic knowledge base (rag-lite),1
+track specification: rendering and audio expansion,1
+specification - implement pdf export functionality,1
+2.3 knowledge maintenance,1
+2.2 semantic search (`!kb`),1
+2.1 indexing,1
+2. specification,1
+specification - dx14: config soft merge improvement,1
+new admin pages,1
+page skeleton structure,1
+target verticals & page slugs,1
+specification: seo pillar pages vertical expansion,1
+track specification: hpsf curation readiness,1
+relationship to foundation layer i,1
+interleaving strategy,1
+comprehensive testing specification,1
+test environment,1
+tools to test,1
+admin user management & analytics dashboard - specification,1
+relationship to existing tracks,1
+available data (no schema changes required initially),1
+per-user activity (derivable from existing tables),1
+platform-wide metrics (derivable from existing tables),1
+optional schema additions (phase 7),1
+fr1: user directory (browse & search),1
+fr2: user detail / profile view,1
+fr3: user role & status management,1
+fr4: contact users,1
+fr5: platform overview dashboard,1
+fr6: user engagement insights,1
+fr7: export & reporting,1
+new api endpoints,1
+lifecycle,1
+metadata,1
+wrapped artifact (type-agnostic),1
+nfr-1: modularity,1
+2. rtmpose api enhancements,1
+3. smart parameter logic (via `rtmposeparameterderiver`),1
+4. configuration injection,1
+specification: memory & traceability layer (layer ix),1
+track id,1
+why memory & traceability is priority 3,1
+design patterns (from research),1
+anti-patterns to guard against,1
+omnione specifics,1
+fr-1: decision record (`decision-record`),1
+fr-2: precedent search (`precedent-search`),1
+fr-3: semantic tagging (`semantic-tagging`),1
+fr-4: agreement versioning (`agreement-versioning`),1
+fr-5: precedent challenge (`precedent-challenge`),1
+nfr-2: line limit,1
+envelope (universal),1
+nfr-3: portability,1
+nfr-4: no hidden authority,1
+nfr-5: open access,1
+nfr-6: immutability,1
+nfr-7: validation,1
+us-1: ai agent finds relevant precedent,1
+us-2: facilitator records a decision,1
+us-3: participant traces agreement history,1
+us-4: steward challenges an outdated precedent,1
+us-5: new member understands governance history,1
+us-6: ecosystem detects decision patterns,1
+file structure,1
+yaml frontmatter schema,1
+generic wrapper design,1
+existing endpoints to reuse,1
+ui approach,1
+us-3: visual indicators,1
+diagnosticsstore api (bevy 0.18),1
+2.3 module specification structure (5-point standard),1
+2.2 ideation & facilitation,1
+2.1 refined module categories,1
+specification: system blueprint & roadmap,1
+testing strategy,1
+rbac role for node status,1
+egui transient state,1
+auth pattern,1
+surrealdb query patterns,1
+ecs system ordering,1
+refresh interval,1
+channel architecture,1
+fr-10: peer manager panel,1
+fr-9: active petal selector,1
+specification - live test: search & filtering,1
+target instance,1
+specification: model querying streamlit ui,1
+specification: nz government archive - newsletter and email ingestion automation,1
+specification: visual feedback refinement,1
+spec: apte practical sanskrit-english dictionary from cologne source,1
+source data,1
+dictionary identity,1
+1. auto-download (`apte_helpers.py`),1
+2. data loading (`apte_helpers.py`),1
+3. rendering (`apte_renderer.py`),1
+4. entry assembly (`apte_helpers.py`),1
+5. css (`apte.css`),1
+6. export (`apte_from_cologne.py`),1
+7. integration points (all required),1
+8. files to create,1
+specification: track - manufacturing loop agent (supply chain balancer),1
+fr-8: sessions panel,1
+fr-7: node status panel,1
+fr-6: role editor panel,1
+3. contraintes techniques,1
+performance considerations,1
+phase 2: parser engine specification,1
+2. prerequisites,1
+3.1 architecture (adr-0002),1
+3.2 parser core package (`packages/parser-core`),1
+3.3 python plugin (`plugins/python-parser`),1
+3.4 integration,1
+4. definition of done (dod),1
+track spec: universal chat interface (the orchestrator),1
+2.1 the orchestrator agent,1
+2.2 primary chat ui (/chat),1
+2.3 session management,1
+specification: initialisation et coeur des missions,1
+1. objectif,1
+specification: real-time card preview,1
+fr-5: asset browser panel,1
+external acceptance completion,1
+required operational cadence,1
+specification: support multiple harnesses (gemini cli and claude code),1
+track spec: enable batching for phi-2,1
+track specification: har (http archive) import support,1
+r3: ui/ux,1
+3. technical strategy,1
+4. security & constraints,1
+track specification: optimize slicer for ecmwf aifs open data & parquet export,1
+5. proposed solution,1
+fr-1: dbcommand / dbresult extensions,1
+fr-2: bevy state resources,1
+fr-3: polling and refresh systems,1
+fr-4: petals panel,1
+1. schema updates (`userconfig`),1
+specification: rtmpose training parameter expansion,1
+45 astro/starlight docs platform and polyglot experience - spec.md,1
+mobile,1
+claim boundary,1
+contract,1
+libreoffice extension packaging spec,1
+e2e tests (playwright),1
+test requirements,1
+architecture constraints,1
+accessibility,1
+3. action items,1
+closing the lightbox,1
+lightbox appearance,1
+opening the lightbox,1
+ux requirements,1
+image lightbox specification,1
+4. validation & error handling,1
+specification: add_i18n_support_20260210,1
+academic providers spec,1
+boundaries,1
+specification: fullscreen subtitle overlay fix,1
+specification: multi-agent support for parallel track execution,1
+courtlistener legal provider spec,1
+specification: recipe admonition extraction (tips & notes),1
+specification: scene graph bridge -- db entity / bevy ecs synchronization,1
+fr-1: scene entity marker components,1
+fr-2: scene loading system,1
+fr-3: scene sync system (ecs to db),1
+fr-4: scene sync system (db to ecs),1
+fr-5: asset resolution,1
+fr-6: entity lifecycle management,1
+fr-7: room boundary visualization,1
+nfr-2: thread safety,1
+nfr-3: data integrity,1
+3. fallback mechanism,1
+2. multi-layered inference strategy (priority order),1
+1. reproduction command inference service,1
+specification - persona metadata integration,1
+us-4: quick add from calendar,1
+data sources,1
+styling,1
+specification: refine library management and collection persistence,1
+specification: frontend type error resolution,1
+problem description,1
+track: multi-instance publish,1
+satisfies,1
+specification: qwen3.5 2b mlx smoke,1
+specification: open source readiness and full npm publishing,1
+specification: persistence layer,1
+specification: v2 ghost edge,1
+1. ghost mode networking,1
+2. local multimodal ai (vision),1
+spec: manifest/texttrack/mse subtitle access (tiers 2/4/3),1
+specification: robust reproduction command inference,1
+integration,1
+specification: corporate page theming and interaction update,1
+1. hero section theming,1
+"2. ""trusted by..."" label",1
+afb-konsistenz,1
+4. testimonials section theming,1
+5. contact form section,1
+6. submit button styling,1
+specification: effects & generators update (track 1),1
+1. effects enhancements,1
+2. generator enhancements,1
+specification: agentic scenario & benchmark validator,1
+core scenarios (showcase pipelines),1
+the agentic loop & benchmarking,1
+nfr-4: observability,1
+us-1: loading a petal scene,1
+us-2: editing a transform,1
+manual verification,1
+3.2 redux-style reducer,1
+action types,1
+reducer interface,1
+serialization,1
+phase 4: lattice-based graph & blackboard,1
+4.1 blackboard architecture,1
+blackboard node interface,1
+blackboard class,1
+data channels,1
+phase 5: gmail identity integration,1
+5.1 identity binding,1
+identity resolution,1
+route protection,1
+verification checkpoints,1
+frontend,1
+append-only log,1
+existing code,1
+external apis,1
+nested comment system specification (task 16.2),1
+2. api contracts,1
+2.1 `get /api/articles/{articleid}/comments`,1
+2.2 `post /api/comments`,1
+3. data models,1
+3.1 c# domain entity (`comment`),1
+3.2 c# cqrs models,1
+3.3 typescript interfaces,1
+4. architecture design & patterns,1
+4.1 backend (clean architecture),1
+4.2 frontend (meupessoal-web),1
+specification: comprehensive tech stack inventory & personal stack,1
+storage structure,1
+3.1 write-ahead log extension,1
+us-3: seeing external changes,1
+specification: nacha account management system,1
+us-4: asset not yet available,1
+us-5: room boundaries,1
+transform serialization format,1
+relationship to bloom stage,1
+placeholder cube strategy,1
+debounce implementation,1
+[derive(component)],1
+polling vs. live queries,1
+ninety-percent coverage gate policy,1
+track specification: polish world & core interactive engagements,1
+spec: add qoder cli predefined tool,1
+fr-1: add qoder cli tool definition,1
+fr-2: suggested config files,1
+fr-3: update both frontend and backend,1
+phase 1: core account table navigation,1
+phase 3: gcs wal + redux timeseries,1
+1.1 account table component,1
+mobile-first table ui,1
+keyboard navigation,1
+navigation state,1
+1.2 ledger store integration,1
+phase 2: nacha file generation service,1
+2.1 nacha record types,1
+file format,1
+record specifications,1
+2.2 validation & export,1
+routing number validation,1
+field validation,1
+sec code compliance,1
+export functionality,1
+konkretisierungs-eignung,1
+spec: custom theme builder & context-aware translation,1
+operator-match,1
+web implementation plan,1
+data model,1
+watchconnectivity message contracts,1
+shared schemas,1
+api contracts,1
+unified health dashboard,1
+watch app implementation plan,1
+directory structure,1
+watch views,1
+watchsyncmanager (shared logic),1
+backend implementation plan,1
+1. device type extension,1
+2. event source extension,1
+3. health dashboard endpoint,1
+4. health source attribution,1
+1. api client extension,1
+ios,1
+2. heartratesummarycard component,1
+3. connecteddevicescard component,1
+4. healthsourcescard component,1
+5. metricspage integration,1
+xcode project configuration,1
+"validation, privacy, and policy",1
+track specification: hospital supply-side integration,1
+unit of analysis (key design decision),1
+data,1
+variable scope,1
+supply-side outcomes (hospital-year),1
+provider-heterogeneity moderators (hospital-year / hospital-level),1
+geography / keys,1
+specification: final modular consolidation,1
+web,1
+reverse-engineered reuse paths,1
+gameplay (`assets/scripts/gameplay/`),1
+lessons / principles,1
+2. interface and boundary definitions,1
+3. parallelization & guardrails,1
+specification: error prioritization hierarchy,1
+track specification: binding registry live verification,1
+what the old pipeline was,1
+what changed on 2026-06-03,1
+why the pivot happened,1
+as-built architecture (authoritative as of 2026-06-10),1
+attribute surface,1
+pocos,1
+generator,1
+cli,1
+acceptance gate,1
+packages remaining in the tree,1
+tier,1
+architecture overview,1
+blade ascendant vfx validation gate (v3) - specification,1
+1. goals,1
+2. dod,1
+track specification: wraith-redops gap remediation & polish,1
+1. mesh cryptography upgrade (p3-new-1),1
+2. module testing (p3-new-2),1
+"3. networking enhancements (p4-si-1, p4-si-4)",1
+"4. tradecraft & polish (p4-si-2, p4-si-3, p4-si-5)",1
+"5. documentation & frontend (p4-si-7, p4-si-8, p4-oc-1)",1
+specification: fix build problem (invalid git configuration nesting),1
+specification: r bindings over the functional kernel,1
+specification: project initialization,1
+specification: rust core summary and diagnostics migration,1
+track specification: instance management tools (instance_management_20260322),1
+final folder structure (post-migration),1
+namespace policy,1
+spec: v0.3.0 public-facing polish release,1
+2. response thinning (summary vs. detail),1
+2. whisper service,1
+3. api endpoints,1
+4. cloudflare tunnel,1
+"spec - nz government archive - provenance, fixity, and reproducible research packaging",1
+required outputs,1
+specification - batch count feature,1
+ui controls,1
+generation logic,1
+specification: gamification engine & real-time updates,1
+backend (server),1
+frontend (client),1
+track 40: dependency automation & supply chain security,1
+specification: mcp optimization & polymorphic tools,1
+1. tool consolidation (polymorphism),1
+3. schema & description optimization,1
+technical components,1
+4. documentation & test alignment,1
+parallel-safe with,1
+inputs,1
+outputs,1
+publishing scope,1
+items (by priority),1
+high,1
+medium,1
+specification: vertical slice implementation: agent automation studio,1
+non-provider pipeline plugins spec,1
+specification: returns & refunds,1
+1. return request ui (`/return/:orderid`),1
+2. return submission,1
+3. backend logic (phase h.2),1
+1. python environment (fastapi),1
+specification - backend infrastructure,1
+spec: admin view,1
+specification: production readiness & robustness,1
+specification: mobile seat selection and checkout fixes,1
+1. seat selection ui/ux fixes,1
+2. realtime seathold & socket integration,1
+3. checkout screen repair,1
+track specification: administrator dashboard and user management,1
+specification - multi-git and multi-archive mirroring,1
+specification: html syntax highlighting integration,1
+specification: store verification & data enrichment workflow,1
+3.1 input,1
+"3.2 process (the ""enrichment engine"")",1
+3.3 output,1
+4. technical considerations,1
+specification: custom application icon for dpd gui2,1
+specification: schedule a viewing screen,1
+3. technical standards,1
+track specification: frontend - testing & evolution,1
+3.1 exception policy,1
+3.2 readability: guard clauses,1
+specification: dockerization,1
+1. docker containerization,1
+2. orchestration (docker compose),1
+3. automated builds (ci/cd),1
+track: offline pwa with client-side ocr,1
+1. pwa foundation,1
+2. client-side ocr pipeline,1
+3. data management,1
+4. user interface,1
+public validation source evidence,1
+spec: hero card visual refinement,1
+track specification: detailed sync status (get_sync_status_20260321),1
+1. requirements & objectives,1
+specification: track 1 environment setup & quality tooling,1
+specification - implement github sync for trmnl plugin,1
+ui requirements,1
+track: add claude code generator support,1
+1. agent selection,1
+2. generator architecture refactor,1
+3. claude code generator implementation,1
+4. opencode generator migration,1
+specification: display resolution & refresh rate simulation,1
+specification - help page and shortcut reference,1
+categories & tags specification,1
+1. categories,1
+2. tags,1
+specification: json chat import,1
+watchlist functionality specification,1
+database schema,1
+api specification,1
+specification: `output_persistence_per_novel_20260212`,1
+specification: sortable and optimized grammar dictionary,1
+mobile optimization specification,1
+fr1: mobile-specific ui adaptation,1
+fr2: ios performance optimization,1
+fr3: touch & gesture implementation,1
+fr4: ios-specific features & integration,1
+fr5: mobile security & privacy,1
+fr6: mobile development & deployment,1
+4. mobile architecture design,1
+4.1 mobile-specific components,1
+4.2 mobile optimization architecture,1
+4.3 mobile development workflow,1
+5. quality gates,1
+5.1 mobile ui requirements,1
+5.2 performance requirements,1
+track 073 - independent public validation source expansion,1
+remove tracks.md: replace with directory-scan approach,1
+specification: docling integration for pdf extraction,1
+model switching,1
+execution order,1
+phase 1: tool consolidation,1
+1.1 consolidated tool structure,1
+1.2 removed tools,1
+1.3 breaking changes,1
+phase 2: local vector store implementation,1
+2.1 embedding model support,1
+2.2 faiss index implementation,1
+2.3 code chunking strategy,1
+2.4 backend integration,1
+2.5 performance targets,1
+2.6 quality metrics,1
+migration strategy,1
+fresh start approach,1
+installation changes,1
+3. tech stack,1
+"phase 3: search integration, optimization, and production readiness",1
+3.1 multi-backend search result merging,1
+3.2 performance optimization suite,1
+3.3 quality metrics and monitoring,1
+"3.4 production features: progress, retry, and resilience",1
+3.5 database migration (alembic),1
+3.6 cli enhancements,1
+3.7 performance targets,1
+3.8 quality metrics,1
+integration with elasticsearch indexing track,1
+why,1
+approach,1
+track specification: external data injection,1
+2. core features,1
+5.3 ios integration requirements,1
+6. integration points,1
+6.1 mobile ui integration,1
+track specification: ui_visual_revamp_20260308,1
+nfr-3: accessibility,1
+track specification: improve character sprite quality and animations,1
+track specification: implement restic restore for docker services,1
+0073-cargoless-smoke-suite: cargoless smoke suite aggregator,1
+capability,1
+intent,1
+specification: product versioning & audit hardening,1
+2.1 explicit product versioning,1
+2.2 client contact normalization,1
+2.3 system-wide audit hardening,1
+specification: http fallback with https clipboard banner,1
+specification: family member data model and directory search,1
+data model: `familymember`,1
+components to implement/update,1
+specification: audit log ux and filter improvements,1
+6.2 ios platform integration,1
+1. human-readable audit details,1
+2. functional advanced filters,1
+specification: refactor installation logic into generators,1
+1. generator architecture,1
+2. specific generators,1
+3. integration,1
+track specification: refine and validate core scheduler constraints,1
+key files,1
+detailed requirements,1
+1. constraint verification,1
+2. ui integration,1
+3. testing,1
+specification: project optimization & security audit,1
+specification: qwen3 v4 peft modal scorecard,1
+nfr-2: offline-first,1
+fr-6: integration points,1
+fr-5: equipment list views,1
+fr-4: maintenance tracking,1
+6.3 development integration,1
+7. mobile-specific features,1
+7.1 touch & gesture features,1
+7.2 ios ecosystem features,1
+7.3 mobile optimization features,1
+8. acceptance criteria,1
+9. out of scope,1
+openssf scorecard and dependency-review workflow scaffold,1
+parliament video ongoing archive,1
+track specification: integrate moj tribunals,1
+2. source,1
+3. data format,1
+4. pipeline integration,1
+specification: isolated preview window,1
+cargoless rust static linter,1
+track specification: optimize readme content,1
+2. mechanisms,1
+4. risks,1
+specification: seed de categorias e nomeados do oscar 2026,1
+spec: sota metadata packages,1
+track specification: core bunshin mvp,1
+"spec - legal, citation, and dataset wording",1
+evidence to record,1
+evidence recorded,1
+blocked items,1
+specification: equipment tracking,1
+fr-1: equipment records,1
+fr-2: equipment categories,1
+fr-3: equipment assignment,1
+specification: 9-grid display & calibration,1
+fr-1: 9-grid component,1
+fr-1.1: grid visualization,1
+apfs format governance and refusal model,1
+specification: matlab interoperability,1
+track specification: fix duplicate keys and auto-delete,1
+issues,1
+specification: evaluation pipeline & ragas integration,1
+2.1 evaluation pipeline class,1
+2.2 tiered benchmarking (ablation matrix),1
+2.3 ragas integration,1
+2.4 benchmark execution,1
+2.5 token & usage monitoring,1
+2.6 reporting,1
+3. specialized test scenarios,1
+spec: security hardening: xss & input sanitization,1
+parliament video full metadata archive,1
+specification: get user conversations,1
+spec: real-time generation previews,1
+could have,1
+specification: cross runtime lane expansion,1
+health check,1
+spec: survey grid overlay,1
+fr-1: grid rendering,1
+fr-2: grid alignment,1
+fr-3: no grid labels,1
+fr-4: ui toggle,1
+fr-5: grid is always axis-aligned,1
+track specification: implement baseline model comparison,1
+1. data preparation,1
+2. random forest implementation,1
+3. evaluation framework,1
+4. analysis & reporting,1
+specification: red & green zone visualization,1
+won't have,1
+should have,1
+1. vitepress setup,1
+4. favorites list,1
+section 1: introduction,1
+section 2: features,1
+section 3: guides,1
+3. content strategy,1
+specification - first class covalues,1
+1. surface syntax extensions,1
+2. type system support,1
+3. translation to ir,1
+paleta de colores,1
+servicios core,1
+pantallas del proyecto,1
+1. home & discover screen,1
+2. property details & navigation,1
+3. search filters,1
+5. social login & registration,1
+must have,1
+6. user profile,1
+7. property management dashboard,1
+8. add/edit property form,1
+9. admin user directory,1
+10. schedule visit,1
+requisitos generales,1
+search functionality specification,1
+1. search management,1
+2. search plugins (optional/future),1
+data models,1
+searchjob,1
+searchresult,1
+specification: repository maintenance and validation enhancements (`maintenance_improvements_20260621`),1
+moscow prioritization,1
+track specification: refactor `xcf_reader` to native htslib,1
+3.1 functional requirements,1
+3.2 non-functional requirements,1
+session,1
+fr-1.4: css implementation,1
+fr-1.5: themepreview integration,1
+fr-1.6: reset to default,1
+fr-2: context-aware translation (page topic detection),1
+fr-2.1: page context extraction,1
+fr-2.2: system prompt enrichment,1
+fr-2.3: category auto-detection (optional),1
+fr-2.4: settings toggle,1
+fr-2.5: message protocol update,1
+specification: expand data model (session & game),1
+data models (based on blueprint.md),1
+user,1
+gamerules,1
+game,1
+files,1
+4. verification plan,1
+specification: import refactor & jsdoc audit,1
+specification: mission priority management,1
+1. data model,1
+2. priority selection & management,1
+3. user interface & visualization,1
+specification: hathitrust-nz multi-source archive (hathitrust_nz_multi_source_archive_20260702),1
+1. summary,1
+2. source model,1
+3. seed collection inventory,1
+4. rights and access rules,1
+5. acquisition modes,1
+6. pipeline requirements,1
+7. test plan,1
+8. planning sources,1
+fr-1.3: settings data model,1
+fr-1.2: custom theme editor panel,1
+fr-1.1: custom theme card in gallery,1
+fr-1: custom theme builder,1
+5.1 `salvagesystem` api,1
+track specification: core api client,1
+user stories / requirements,1
+specification: qwen3 v4 peft colab full scorecard,1
+specification: assa smart reflex (introspective evolution),1
+specification: unique wi-fi ap name,1
+firmware (c++),1
+host (rust),1
+product specification: jarvis agent ecosystem 3.0,1
+1. core philosophy,1
+2. agent inventory & gap analysis,1
+"3. workflow & ""the flow""",1
+4. implementation plan,1
+"phase 1: the ""dj"" upgrade (media queue)",1
+"phase 2: the ""navigator"" upgrade (browser integration)",1
+"phase 3: the ""strategist"" upgrade (planner)",1
+specification: variable scopes visualization,1
+1. environment quick look panel,1
+specification: data persistence layer for oi and funding rates (timescaledb),1
+track spec: firestore data migration,1
+specification: granite 4.1 3b prompt repair completion,1
+track spec: phi-2 correctness parity,1
+known issues,1
+track 61: unstructured ingestion adapter evaluation,1
+solution options,1
+fix 2: backend circuit breaker for external apis,1
+fix 3: scope `git add` in ci auto-format,1
+specification: package buildability and publish readiness,1
+track specification: advanced voi methods,1
+2. information architecture,1
+specification: documentation site (vitepress),1
+fr-1.2: position marker,1
+"imagination canvas extraction: 08 - connections, clusters, and spatial organization",1
+specification: comprehensive codebase refactor and standardization,1
+track specification: did frontier-methods robustness,1
+environment,1
+docs-site cargoless validation and ci workflow,1
+specification: enhance seo and social sharing metadata,1
+specification: frontend data structure refactor & unification,1
+process & verification,1
+track specification: rust core performance and profiling,1
+execution notes,1
+specification: refactor infrastructure into api and update eks deployment,1
+track: launch & socialization,1
+specification: fix historical interactive question rendering,1
+spec: exaone 4.0 1.2b runtime smoke,1
+specification: adk observability + cloud run (track: adk_observability_cloud_run_20260603),1
+track: rss feed monitoring,1
+specification: coordinate system unification,1
+specification - fix: image gallery sizing,1
+spec: multiple bookings support,1
+scraping,1
+email,1
+imessage config updates,1
+track specification: refactor functions for token efficiency,1
+specification: publishing and discoverability (`uogto_publishing_discoverability_20260622`),1
+required configuration and planning files,1
+track specification: core valentine's card flow,1
+specification: service crud module,1
+track specification: opencl backend support,1
+spec: monthly dynamic archive publication,1
+specification: runtime-normalized tool-call report,1
+specification: cli argument integration,1
+specification: http mode integration testing,1
+6. out of scope,1
+spec: email delivery & one-time-code sign-in,1
+fr-5: api endpoints,1
+fr-1.3: veto indicator,1
+fr-2: manager scoring view integration,1
+fr-2.1: 9-grid section,1
+fr-2.2: score binding,1
+fr-3: team dashboard 9-grid,1
+fr-3.1: team overview grid,1
+fr-3.2: employee interaction,1
+fr-3.3: distribution statistics,1
+fr-4: hr calibration sessions,1
+fr-4.1: session management,1
+fr-4.2: session status workflow,1
+fr-4.3: calibration 9-grid view,1
+fr-4.4: score adjustment,1
+fr-4.5: calibration notes,1
+fr-5.1: calibration session endpoints,1
+3. functional requirements,1
+fr-5.2: calibration review endpoints,1
+fr-5.3: team dashboard endpoints,1
+nfr-2: accessibility,1
+nfr-3: responsive design,1
+nfr-4: security,1
+ac-1: 9-grid component,1
+ac-2: manager scoring view,1
+ac-3: team dashboard,1
+ac-4: calibration sessions,1
+track specification: spectral visualization engine (obsidian aesthetic),1
+2. architecture & technical approach,1
+2.1 offloaded rendering pipeline,1
+2.2 visual integration & lighting,1
+2.3 synchronization,1
+specification - feature request: implement workspace-based agent installation (track: workspace_agent_installation_20260616),1
+2. description,1
+proposed solution,1
+skill injection method,1
+5.2 multi-tenant architecture,1
+5.3 compliance & security,1
+technology stack,1
+quality assurance,1
+deployment strategy,1
+success metrics,1
+specification: gap-aware video controller and ai optimization,1
+1. gap-aware videocontroller,1
+2. autonomous aimanager,1
+3. app component cleanup,1
+specification: agent studio ui fix,1
+core requirements,1
+h6 run: kilo code (injected skill),1
+condition details,1
+output locations,1
+key features,1
+specification: cross-language training api bindings,1
+dependency notes,1
+specification: dynamic 'cat' alias for gemini cli compatibility,1
+spec: dependency extras policy,1
+moscow requirements,1
+must,1
+should,1
+could,1
+won't,1
+vehicle category extraction,1
+best-per-type reduction,1
+delta (change column),1
+holding price summary,1
+email table,1
+5.1 audit logging system,1
+phase 5: enterprise features & compliance (weeks 12-14),1
+4.3 administrative controls,1
+4.2 api management console,1
+implementation notes,1
+benefits,1
+specification: coding-set version registry,1
+track: handler_r_20260513,1
+"fulfills: req-r-001, req-r-002",1
+context / problem statement,1
+technical approach,1
+files to create/modify,1
+specification: strict tool-call v6 free-text copy setup,1
+track: standardize icon usage with lucide icons,1
+specification - separate historical hugging face corpus,1
+completion evidence,1
+track specification: coworking space reservations,1
+mcp financial ground truth system - complete enhancement implementation plan,1
+phase 1: complete data module ecosystem (weeks 1-3),1
+1.1 xbrl module completion,1
+1.2 marketdata module completion,1
+1.3 privatecompany module completion,1
+1.4 industrybenchmark module completion,1
+phase 2: advanced analytics & ai enrichment (weeks 4-6),1
+2.1 sentiment analysis engine,1
+2.2 predictive modeling,1
+2.3 automated insights generation,1
+phase 3: real-time data streaming (weeks 7-8),1
+3.1 websocket infrastructure,1
+3.2 webhook system,1
+3.3 event-driven architecture,1
+phase 4: web dashboard & api management (weeks 9-11),1
+4.1 react dashboard development,1
+specification for track: finish pt study os (active),1

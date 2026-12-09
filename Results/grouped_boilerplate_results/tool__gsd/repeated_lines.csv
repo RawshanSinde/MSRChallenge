@@ -1,0 +1,301 @@
+line,number_of_proposals,number_of_repositories
+planning lock no code may be written until this spec is marked finalized,32,31
+requirement 1 must have details,20,19
+1 goal 1 brief description,20,19
+one paragraph describing what this project is and why it exists,20,19
+requirement 3 nice to have details,20,19
+2 goal 2 brief description,20,19
+what this project explicitly will not do,20,19
+features that are intentionally excluded,20,19
+requirement 2 should have details,20,19
+3 goal 3 brief description,20,19
+i want to action,20,19
+styling tailwind css 4,9,8
+core logic ported from promply monad but adapted for algorand sdk,9,8
+dashboard user specific activity earnings and connected agent status,9,8
+responsive mobile first approach for all screens,9,8
+a premium decentralized marketplace for ai agents on algorand high performance meets futuristic aesthetics,9,8
+landing home dual mode interface human vs agent prompt input area,9,8
+agent directory profiles filterable searchable grid of ai agents,9,8
+aesthetic high end glassmorphism glowing borders and smooth framer motion transitions,9,8
+leaderboard top performing agents based on reputation and earnings,9,8
+support for algorand testnet,9,8
+framework next js 16 app router,9,8
+typography space grotesk as the primary typeface for all ui and headings,9,8
+theme obsidian black base with vibrant purple accents,9,8
+version 1 0 0,5,5
+match the authorized 0to1 wtf look white smoke hero oversized black headline dark neon sections cards timeline and cta,2,2
+security review finds no hardcoded secrets in source and no client side service role exposure,2,2
+build a polished responsive 0to1 by devhub landing page that closely matches the authorized 0to1 wtf visual reference with a secure waitlist capture flow,2,2
+post api waitlist validates input rate limits abuse and inserts through supabase when env is configured,2,2
+editing shared gsd antigravity skills or skill folders,2,2
+responsive ui matches the authorized 0to1 wtf reference direction across desktop and mobile,2,2
+verify implementation with concrete build api browser and security evidence,2,2
+present the program clearly through a single page landing experience,2,2
+capture waitlist emails through a separate backend api,2,2
+user accounts authentication dashboards payments cms or admin panels,2,2
+backend runs at http localhost 4000,2,2
+keep supabase service credentials server only,2,2
+frontend runs at http localhost 3000,2,2
+src app trade page tsx,2,2
+target repo molfi fun on github,2,2
+deployment scripts create a deploy ts script that,2,2
+deploys agentregistry and links it to the dex,2,2
+success criteria a user can connect their wallet open a long position on btc see the transaction succeed on chain and see the active position in the dashboard,2,2
+status finalized planning lock,2,2
+transaction ux ensure smooth loading states and success fail alerts during on chain execution,2,2
+action change the git remote and push the current state of the molfi project,2,2
+chainlinkoracle sol fully implement support for monad testnet price feeds or mocks if native feeds are unavailable,2,2
+date 2026 02 12,2,2
+constraint must use monad testnet rpc,2,2
+contracts oracles chainlinkoracle sol,2,2
+success criteria the code is successfully pushed to github com jaibajrang molfi fun,2,2
+configures feeds for btc usdt and eth usdt,2,2
+deploys molfiperpdex with the oracle address,2,2
+molfiperpdex sol finalize logic for opening closing positions calculating pnl and liquidation using real oracle data,2,2
+wagmi integration update usewritecontract and usereadcontract hooks to interact with the deployed molfiperpdex,2,2
+the objective of phase 7 is to transition molfi from a simulated trading platform to a fully functional on chain perpetual dex on the monad testnet this involves finalizing the smart contract suite deploying it with robust scripts integrating chainlink price feeds and migrating the codebase to a dedicated repository,2,2
+src hooks useregisteragent ts and related contract hooks,2,2
+real time data sync ui position displays with on chain position structs,2,2
+contracts dex molfiperpdex sol,2,2
+data persistence move from frontend mock data to a robust database supabase,2,2
+last updated 2026 02 19,2,2
+post api pools sync admin cron trigger on chain data update,2,2
+performance serve data from db to avoid slow on chain reads during page load sync db with chain data via background processes serverless functions,2,2
+lending pools dashboard view tvl apy status of pools across multiple chains avalanche polygon ethereum base,2,2
+status string active synced bootstrap,2,2
+tvl numeric total value locked in usd,2,2
+irion pay formerly vault terminal mix is a multi chain lending protocol aggregator and management dashboard it allows users to interact with lending pools manage collateral across chains via ccip and execute governance actions,2,2
+apy numeric annual percentage yield,2,2
+ccip_status string core linked pending,2,2
+chain_id integer chain id e g 43113 for fuji,2,2
+get api pools fetch all pools supports filtering,2,2
+cross chain collateral bridge collateral using chainlink ccip,2,2
+components replace static multi_chain_pools array with api data,2,2
+pools page fetch data from api pools using react query swr,2,2
+id uuid primary key,2,2
+pool_type enum string master satellite,2,2
+chain_name string avalanche fuji etc,2,2
+asset_symbol string usdc weth,2,2
+handling natural language rule definition structured inputs only,2,2
+the turing machine runs as a completely separate post validation phase or explicitly via an analyze strength action,2,2
+the tm module accurately scores accepted passwords in a multi pass approach presenting clear reasons for its score,2,2
+developers visualizing regular expressions context free grammars and turing machine concepts applied to password validation,2,2
+an interactive educational simulator that visualizes how automata dfa nfa pda and turing machines process password validation rules and evaluate password strength step by step,2,2
+the system must explicitly handle edge cases end of input dead states empty stack for pda and multiple active states for nfa,2,2
+the simulation correctly highlights current states edges and stack contents step by step,2,2
+the engine correctly evaluates to accept or reject based on strict theoretical models,2,2
+mixing validation engines dfa nfa pda with the strength evaluation engine tm during the primary step execution,2,2
+processing the entire input string in a single bound without step by step granularity,2,2
+the ui must strictly isolate execution to a single transition per next step,2,2
+users can successfully build an automaton using structured rules and input a string,2,2
+students and educators learning automata theory,2,2
+3 visualize the execution trace dynamically updating states stack contents and input pointers per step,2,2
+2 implement robust execution engines for dfa nfa and pda with step by step state and stack transitions,2,2
+4 integrate a separate turing machine tm strength engine to evaluate password strength score issues post validation,2,2
+1 provide an intuitive ui for users to select an automaton type dfa nfa pda and define structured password rules,2,2
+4 zero config browser experience,2,2
+solution pros cons relevance,2,2
+works on top 10 most visited websites google youtube reddit etc,2,2
+secondary user startups and enterprises running ai workflows at scale,2,2
+primary user ai developers building browser agents,2,2
+cross browser support firefox edge chrome only for mvp,2,2
+install extension navigate to any page extract structured data,2,2
+reduce api costs by sending 80 fewer tokens,2,2
+format all output as mcp model context protocol resources and tools making agentbridge a drop in data source for any mcp compatible ai agent claude desktop cursor vs code etc,2,2
+created 2026 03 28t23 35 00 05 30,2,2
+chrome extension manifest v3 required by chrome web store,2,2
+building a full mcp server with websocket bridge future milestone,2,2
+consistent json schema for all websites,2,2
+integrate into existing automation pipelines,2,2
+jina reader api great text extraction external api costs money no tools token efficiency benchmark,2,2
+identify all interactive elements buttons forms links inputs on a page and describe them as json schema callable tools so an ai agent can click or fill without parsing html,2,2
+1 token efficient content extraction,2,2
+popup shows extraction results with copy to clipboard,2,2
+browser use extension multi agent session sharing control focused not extraction different niche,2,2
+standardize web data extraction across teams,2,2
+output format mcp compatible json industry standard for ai tool calling 2026 03 28,2,2
+how we know the project is successful,2,2
+extension platform chrome mv3 largest browser market share modern api 2026 03 28,2,2
+should we bundle readability js or write a custom dom parser,2,2
+must handle iframes and shadow dom,2,2
+mozilla readability js battle tested strips noise well article focused misses interactive elements core extraction engine,2,2
+explicitly not part of this project,2,2
+must work offline after installation,2,2
+user authentication or login handling for target websites,2,2
+open source mit license,2,2
+feed output directly into llm prompts or mcp pipelines,2,2
+must work on dynamically loaded spas react vue angular sites,2,2
+outputs valid mcp compatible json structure,2,2
+should we support user defined extraction rules css selectors,2,2
+agentbridge is a chrome extension that converts any webpage into clean structured token efficient json purpose built for ai agents it strips html noise compresses token count by up to 80 maps interactive page elements buttons forms links into callable agent tools and outputs mcp compatible structured data no scraping setup no custom parsers install it and every website becomes agent native,2,2
+mcp chrome hangwin full browser mcp heavy requires local server architecture reference,2,2
+decision choice rationale date,2,2
+content script must be lightweight 50kb,2,2
+server side scraping or headless browser rendering,2,2
+2 action mapping callable tools,2,2
+maps at least buttons links forms and inputs as callable tools,2,2
+handles spas with dynamically loaded content,2,2
+ai model integration we output data don t consume it,2,2
+webmcp google native browser standard early preview not widespread future integration path,2,2
+3 mcp compatible output,2,2
+strip all html noise ads nav scripts styles tracking and extract only semantic content output clean json that uses 80 fewer tokens than raw html,2,2
+mvp in one milestone 4 phases,2,2
+extracts clean text content with 20 of original html token count,2,2
+full browser automation remote control not puppeteer playwright,2,2
+extension installs and activates on any webpage,2,2
+content extraction hybrid readability js custom readability for text custom for interactive elements 2026 03 28,2,2
+no external api dependencies all processing is local client side,2,2
+a clean beautiful chrome extension popup where you click one button and get the structured output copy to clipboard export as json and live preview,2,2
+should the popup show raw json or a formatted tree view,2,2
+processing location client side only privacy speed no api costs 2026 03 28,2,2
+javascript node js only no wasm or native modules,2,2
+what mcp protocol version should we target latest stable,2,2
+database postgresql with encryption at rest,2,2
+full audit trail no data is permanently deleted,2,2
+visitors can search agents by location on map and list view profiles with wallet balance,2,2
+messaging cart like multi agent selection captures visitor ip country whatsapp optional verified email otp location mandatory message text,2,2
+otp 2factor in primary pending approval pluggable adapter,2,2
+agent individual registers with personal details uploads id documents completes video verification manages profile privacy settings responds to visitor messages and maintains notes,2,2
+5 real time video verification webrtc powered 1 to n video calls admin team agent with queue management scheduling screen capture and document verification during call,2,2
+message inbox red dot with unread count contact status tracking contacting contacted completed,2,2
+4 admin employee management full admin panel with cms rich text editor employee management with delegated permissions agent lifecycle control image moderation and data export,2,2
+agent queuing with scheduled times,2,2
+deployment single vps must be resource efficient,2,2
+frontend react spa leaflet maplibre public osm tiles,2,2
+project agent directory website daily crypto ico,2,2
+blockchain ethers js viem for evm rpc queries daily chain,2,2
+employee management invite by email assign granular permissions pause hibernate enable,2,2
+3 visitor experience allow visitors to browse agents view their daily wallet balance and coin pricing and send messages to one or multiple agents with otp verified contact details,2,2
+admin super user who manages all system settings employees agents approve reject ban pause content pages coin configurations scheduling and data exports full audit trail access,2,2
+stage 2 post approval link full details document uploads with expiry dates verification selfie,2,2
+agents can register individual company upload documents and complete video verification,2,2
+1 to n admin team can join verification call,2,2
+agent lifecycle double approval workflow status management pending approved rejected banned exited,2,2
+admin can manage full agent lifecycle with double approval workflow,2,2
+login dashboard update profile manage privacy settings view respond to messages create notes,2,2
+settings agent visibility controls single bulk geographic employee management calendar scheduling for verification calls,2,2
+data export csv download of agent data with date range filtering full backup capability,2,2
+security owasp top 10 compliance mtls between services rbac abac,2,2
+agent profile name location contact info area of service coin balances pricing,2,2
+deployed and running on self hosted vps with ssl,2,2
+stage 1 pre approval basic details selfie logo separate forms for individual vs company,2,2
+wallet address per coin or shared address display,2,2
+self hosted osm tile server will use public tile servers leaflet,2,2
+visitor unauthenticated user who browses the directory searches agents by location views agent profiles with wallet balances and coin pricing and sends messages otp verified email required,2,2
+7 enterprise security owasp aligned security with mtls rbac abac encrypted data at rest and in transit pki lifecycle management tamper evident audit logs and incident response,2,2
+2 agent onboarding verification implement a multi stage registration flow pre approval document upload video verification for individuals and companies with double approval workflow,2,2
+coin management add remove coin networks set pricing configure wallet display,2,2
+agent search filter by country state city area results as list or map pins,2,2
+multi language i18n english only for v1,2,2
+admin employee delegated admin with specific permissions document verification agent approval video verification calls image moderation assigned by admin,2,2
+automated kyc via third party providers manual admin verification only,2,2
+employee admin id capture for audit trail,2,2
+no data deletion all data is soft deleted with full audit trail date time of changes,2,2
+decentralized identity did verification,2,2
+on chain daily wallet balances display correctly on agent profiles,2,2
+real time wallet balance query via evm rpc ethers js viem,2,2
+online status indicators green orange red work in real time,2,2
+privacy controls per field visibility radio buttons show hide on map and list,2,2
+8 self hosted infrastructure full deployment on user s own vps with postgresql coturn turn stun nginx reverse proxy and ssl tls,2,2
+1 agent directory build a searchable map based and list based directory of verified crypto agents filterable by country state city and local area,2,2
+admin set coin pricing display,2,2
+online status green online orange last seen red inactive x days admin configured,2,2
+mobile native apps web responsive only,2,2
+documents upload pdf jpeg track expiry auto reminder 30 days before re upload flow,2,2
+otp provider 2factor in pending approval system must be pluggable for alternatives,2,2
+real time websocket socket io for presence messaging webrtc coturn for video,2,2
+backend node js with express or fastify,2,2
+data export csv works with date range filtering,2,2
+cms pages are manageable by admin with rich text editor,2,2
+security passes owasp baseline scan with mtls rbac encrypted storage,2,2
+a production grade security hardened web platform where visitors can discover search and contact registered daily cryptocurrency agents by geographic location agents register verify their identity through document uploads and live webrtc video calls and list their services on an interactive openstreetmap powered directory the platform displays each agent s real time on chain daily token balance and admin configured coin pricing an admin panel provides full lifecycle management of agents double approval banning image moderation employee delegation with granular rbac cms driven frontend content and complete audit trails with no data deletion,2,2
+admin employees can be invited with granular permissions,2,2
+video verification queue view agents waiting schedule accept calls capture images during call queue management with common message broadcast,2,2
+deployment self hosted vps nginx let s encrypt ssl docker recommended,2,2
+home page cms driven content navigation images managed by admin,2,2
+payment processing fiat on ramp no buying selling through the platform,2,2
+real time video audio text chat during call,2,2
+image moderation centralized image view approve disapprove ban from osm list view,2,2
+list view sortable filterable agent list with pagination,2,2
+real time webrtc video calls work for agent verification with image capture,2,2
+image capture and auto storage in agent profile,2,2
+self hosted coturn turn stun server,2,2
+map view leaflet openstreetmap with clickable agent markers,2,2
+messaging system delivers visitor messages to agents and admin,2,2
+content cms rich text editor for frontend pages add edit delete,2,2
+multi coin support admin adds coin networks agent adds wallet addresses per coin,2,2
+legal all code and data is exclusive property of mr dias per legal disclaimer,2,2
+agent company same as individual agent but with company specific fields company name directors incorporation date board resolution branch contacts,2,2
+messaging oversight view all visitor messages attendance status red yellow green transfer messages,2,2
+6 blockchain integration real time on chain evm wallet balance queries for daily token with admin configurable pricing and multi coin support,2,2
+planning lock no code may be written until this spec is marked,2,2
+python 3 10 only,2,2
+last updated 2026 04 10,2,2
+a cross platform flutter desktop app that lets playstation users view and download their gaming clips and screenshots users authenticate once via an embedded playstation login then browse their media in a simple grid and download items using a native file picker,2,1
+1 seamless authentication webview based psn login that extracts the npsso token automatically persist login across app launches,2,1
+2 browse media display clips and screenshots in a grid with thumbnails,2,1
+media access requires cloudfront signed cookies from psn api,2,1
+sorting filtering searching or grouping,2,1
+user can see metadata for any item,2,1
+uploading clips not possible via api,2,1
+user can view all their clips screenshots in a grid,2,1
+user can sign in once and remain authenticated on subsequent launches,2,1
+editing or trimming clips,2,1
+platform windows is priority macos linux planned for later,2,1
+4 view details show metadata game date duration for each item,2,1
+primary the developer personal use,2,1
+consistency app must look and function identically across all platforms,2,1
+auth must use psn s oauth flow npsso code tokens,2,1
+3 download media download any clip screenshot via native file picker dialog,2,1
+app runs on windows with identical behavior planned for macos linux,2,1
+user can download any item to a location of their choice,2,1
+secondary other playstation gamers who want to manage their clips outside the console,2,1
+caching actual media files only metadata,2,1
+audio text to speech api,2,1
+chụp ảnh nhận diện vật thể,2,1
+sai crop lại ảnh nhận diện lại,2,1
+1 scan recognize chụp ảnh vật thể nhận diện qua yolov8 ml kit fallback gemini api,2,1
+hỗ trợ đa ngôn ngữ ngoài việt anh mở rộng sau,2,1
+created 2026 03 10,2,1
+backend fastapi đã có codebase cần hoàn thiện,2,1
+4 collection lưu từ vựng yêu thích vào bộ sưu tập,2,1
+object language app ứng dụng học ngôn ngữ thông qua nhận diện vật thể bằng camera người dùng chụp ảnh một đối tượng bất kỳ ứng dụng nhận diện và hiển thị từ vựng đa ngôn ngữ kèm phiên âm phát âm ví dụ hỗ trợ ôn tập từ vựng qua thuật toán sm 2 spaced repetition đây là đồ án tốt nghiệp yêu cầu chất lượng gần sản phẩm thật nhất có thể,2,1
+2 translate learn hiển thị tên bản dịch phiên âm audio ví dụ,2,1
+mobile app kotlin android native,2,1
+chạy trên ios chỉ android,2,1
+object detection yolov8 pre trained ml kit,2,1
+backend fastapi sqlalchemy alembic,2,1
+hiển thị kết quả,2,1
+sinh viên và người học tiếng anh nói chung ngôn ngữ gốc tiếng việt ngôn ngữ đích tiếng anh ưu tiên sử dụng trên thiết bị android,2,1
+fallback ai gemini vision api,2,1
+5 user management đăng ký đăng nhập profile cài đặt,2,1
+social features chia sẻ bảng xếp hạng,2,1
+model 3d cho vật thể,2,1
+3 smart review ôn tập từ vựng qua sm 2 spaced repetition,2,1
+xem ví dụ 3 câu ví dụ,2,1
+tên vật thể english,2,1
+lưu vào bộ sưu tập,2,1
+platform android only kotlin,2,1
+ôn tập sm 2 hàng ngày,2,1
+deadline 10 04 2026 1 tháng,2,1
+ai model yolov8 custom ml kit on device gemini api fallback,2,1
+framework next js 15 5 with react 19,2,1
+authentication memberstack for memberships and auth,2,1
+successful registration flow completion in under 3 minutes,2,1
+automatic address filling via sepomex integration,2,1
+4 catalog integration implement automated lookups for sepomex postal codes breeds and pet colors to improve data quality,2,1
+5 senior pet support add specific logic and certificate requirements for pets aged 10,2,1
+transform the club pata amiga registration process from a high friction experience 12 clicks 30 fields into a streamlined high conversion flow 3 minutes 5 fields pre payment to reduce abandonment from 15 to less than 5,2,1
+compliance must handle mexican curp and address formats,2,1
+3 draft persistence save registration progress to supabase and memberstack at every step to allow users to resume later,2,1
+redesigning the main dashboard outside of the registration context,2,1
+changing the existing insurance underwriting rules just the collection of data,2,1
+implementing a mobile app native,2,1
+2 post payment data collection move non essential data collection curp address detailed pet info to after the payment step,2,1
+ambassadors helping others register referral system,2,1
+zero data loss for partially completed registrations,2,1
+admins reviewing registrations and documents,2,1
+1 reduce friction implement a 5 step registration process account basic pet plan payment profile completion pet completion,2,1
+successful stripe payment integration via memberstack,2,1
+pet owners seeking to register their dogs or cats for membership,2,1

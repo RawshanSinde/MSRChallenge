@@ -1,0 +1,884 @@
+heading,number_of_proposals
+why,870
+what changes,862
+impact,844
+capabilities,681
+modified capabilities,662
+new capabilities,645
+out of scope,75
+non-goals,75
+scope,64
+success criteria,54
+dependencies,49
+intent,45
+risks,45
+in scope,42
+affected areas,38
+rollback plan,35
+approach,34
+summary,23
+problem,21
+context,19
+motivation,18
+goals,18
+proposed solution,16
+acceptance criteria,16
+[test],16
+stakeholders,12
+solution,10
+problem / context,8
+open questions,7
+explicit completion conditions,7
+problem statement,7
+alternatives considered,7
+success metrics,6
+affected specs,6
+risks and mitigations,6
+root cause,4
+implementation approach,4
+proposed changes,4
+premise / context,4
+backend,4
+source,4
+verification,4
+benefits,4
+proposal,4
+change id,4
+requirements,4
+frontend,3
+validation,3
+files to modify,3
+notes,3
+sequence,3
+change proposal: update-doc-docs-project-clarification,3
+references,3
+rollback,3
+what,3
+objective,3
+risk assessment,3
+timeline,3
+selected approach,3
+approaches considered,3
+modified files,3
+breaking changes,3
+conclusion,2
+requested artifact,2
+metadata,2
+files affected,2
+integration,2
+risks & mitigation,2
+affected files,2
+impacto,2
+affected code,2
+deliverables,2
+2. proposed solution,2
+1. problem statement,2
+reuse strategy,2
+why now,2
+status,2
+constitutional alignment,2
+overview,2
+architecture,2
+objectives,2
+phase,2
+migration,2
+goals / non-goals,2
+prerequisites,2
+modified,2
+changes,2
+behavior,2
+new files,2
+constraints,2
+expected outcome,2
+steering,2
+fix-file-mime-detection,1
+users & scenarios,1
+code structure,1
+functional,1
+non-functional,1
+non-changes,1
+apis,1
+proposal: add cinematic startup animation,1
+accessibility,1
+proposal: add formatter target,1
+ux acceptance criteria,1
+add custom prompts,1
+proposal: address security vulnerabilities detected in dependencies,1
+impact analysis,1
+version manifest (kubeli.kubeli.yaml),1
+distribution strategy,1
+visual reference,1
+2. update makefile,1
+or after approval:,1
+manifest structure,1
+1. delete `scripts/release.py`,1
+installer manifest (kubeli.kubeli.installer.yaml),1
+proposal: mvp core flow,1
+change: add windows package manager (winget) distribution,1
+3. remove empty scripts directory,1
+locale manifest (kubeli.kubeli.locale.en-us.yaml),1
+alternative: chocolatey / scoop,1
+verification plan,1
+not in scope,1
+winget community repository,1
+persistence options,1
+files to delete,1
+change: [35] add mobile user provider templates,1
+contexto,1
+security features,1
+cambios propuestos,1
+tests de multiplicidad (requeridos),1
+lecciones aplicadas de `cierre-periodo`,1
+preguntas abiertas,1
+dependencias,1
+next phase,1
+change: add category descriptions,1
+proposal: split gallery version tree owner,1
+affected ia,1
+add agents-list skill resync,1
+"title: smart deployment pipeline: bundling, server-side resolution, and interactive feedback",1
+proposal: opt-in shadow traffic proxy,1
+testlandia qa content,1
+proposal: limit entity density,1
+change: update encoding detection to charset_normalizer,1
+mob density,1
+item drop density,1
+3. scope,1
+resumen,1
+change: add code intelligence tools (lsp/ast),1
+3. create settings container,1
+2. update setup flow container,1
+change: add resumable streaming for durable agent execution,1
+research summary,1
+approach: vercel ai sdk native resumable streams,1
+proposal: remove redundant release script,1
+architecture pattern (from vercel ai sdk docs + examples),1
+4. dependencies,1
+definition of done,1
+key references,1
+integration with mastra,1
+key decisions,1
+billing safety,1
+core proposition,1
+componentes,1
+folder structure,1
+change: add s03 impact shot visuals,1
+3. success criteria,1
+4. non-goals,1
+change: add memory config slider to settings modal,1
+1. refactor memory components to accept props,1
+defectos a resolver,1
+3. remove double refresh after auto-group,1
+database infrastructure,1
+new frontend ui (vanilla javascript + vite),1
+proposal: enhance statistics data collection,1
+problems,1
+dashboard registers all primitives at startup,1
+flows-plugin migrates from direct imports to registry lookups,1
+tests + lints,1
+documentation,1
+specs not modified,1
+code,1
+migration risk,1
+change: add runs workspace and run-detail handoff,1
+mapgen studio dev-watch deploy isolation,1
+target authority refs,1
+verification gates,1
+proposal: fix chat ux issues,1
+status: draft,1
+requirement: cc_profiles shall track every observed claude profile,1
+requirement: agent shall refresh tokens proactively,1
+requirement: agent shall swap profiles on rate-limit,1
+requirement: schema drift shall be detected and surfaced,1
+scenario: rate-limit triggers swap,1
+proposal: room reservation management system,1
+vault client fail-closed security hardening,1
+scope / impact,1
+normalize model training diagnostics,1
+agent-assisted features (optional),1
+reference: proposal and spec guidance,1
+alternative 2: separate workflow files per lane,1
+2. execute with docs lane,1
+3. verify timing <5 minutes,1
+4. verify correct stages skipped,1
+quality assurance plan,1
+evaluation plan and success metrics,1
+budget and resources,1
+timeline and milestones,1
+detailed milestones,1
+alternatives and trade-offs analysis,1
+"alternative 1: keep current workflow, manual step selection",1
+alternative 3: make all stages parallel,1
+glossary and definitions,1
+alternative 4: current approach (lane parameter with intelligent mapping),1
+related resources,1
+document metadata,1
+appendices,1
+appendix a: lane-to-stage mapping table,1
+appendix b: quality gate thresholds,1
+appendix c: pre-step validation hooks,1
+appendix d: agent-assisted features (optional),1
+appendix e: conventional commits format,1
+appendix f: example workflow execution,1
+retroactive note,1
+change: add agent skill media model selectors,1
+proposal: enhance ui and add new components,1
+agent/skill import support (epf-cli),1
+evaluation,1
+"proposal: ios mechanical polish (accentcolor, structured logging, dynamic type)",1
+fix waves screen freeze on navigation,1
+double refresh after auto-group,1
+1. make handlerefresh async and await operations,1
+2. add guard to prevent concurrent handlerefresh calls,1
+estimated complexity,1
+change: migrate canonical content to agents & skills format,1
+content migration (canonical-epf),1
+embedded pipeline (epf-cli),1
+proposal: implement gate action api,1
+taxonomy types,1
+affected layer,1
+authority sensitivity,1
+decision-log check,1
+proposal: organize property and admin settings,1
+change proposal: update-doc-security-hardening,1
+guardrails,1
+reference,1
+change: add script editor visual options,1
+database metadata configuration tool,1
+new backend api (express + typescript),1
+what does not change,1
+mitigation,1
+visual enhancements,1
+change: add channel generate config (pool size + theme),1
+new components,1
+power semiconductors,1
+analog components,1
+protection & switching,1
+control blocks,1
+measurement,1
+magnetic,1
+passive networks,1
+change: refactor component managers by interface type,1
+proposal: formalize ledger priority and outcome reveal,1
+"copy (tarea, sin spec)",1
+use cases,1
+lo que no cambia,1
+the spec-revision executor holds the per-repo busy marker so status reflects it,1
+proposal: codex agents.md adapter (vs-065),1
+principle,1
+limits / out of scope,1
+"[derive(debug, clone, serialize, deserialize)]",1
+"[serde(rename_all = ""camelcase"")]",1
+verifyotp vs exchangecodeforsession,1
+change proposal: replace attribute badges with icons,1
+extract all seduta documents,1
+1. storage & data model,1
+add-codex-usage-api-key-compat,1
+2. settings ui,1
+connections are already shown by show_status() before each prompt,1
+rollback strategy,1
+feature flag,1
+change proposal: update-doc-docs-enterprise-summary,1
+"proposal: pack ""adjuntos a comprobantes""",1
+emit openspec pending spinner from the poll path,1
+safety: non-openspec projects never spin,1
+change: add ai text detection capability,1
+change: add exclude-tag filtering,1
+change: add cloudflare access jwt auth to master-service,1
+fix-list-command-display,1
+expected behavior,1
+"multi-forge task delivery: land sandbox edits as a pr/mr (github, gitee, gitlab)",1
+proposal: sync downloads branch into desktop,1
+git state,1
+merge strategy,1
+what gets removed (post-merge),1
+cljs build & config (7 files),1
+nativewind stack (5 files),1
+theme bridge (1 file),1
+lib cleanup,1
+css tokens,1
+npm deps to remove,1
+migration plan,1
+"what ""done"" looks like",1
+3. popup ui (split button),1
+additional context,1
+extract gen-eval into a reusable package,1
+scenarios,1
+free group invitations,1
+proposal: business & cognitive canary orchestration,1
+fix resolve wait progress while other changes apply,1
+inferred request,1
+fix-anthropic-tools-format-compat,1
+verification ux & hardening,1
+change: store skill.md content in skills db for full-text search,1
+change: build guandan game platform,1
+key features,1
+sequencing,1
+approval required,1
+proposal: add-narration-reading-field,1
+schema changes,1
+design principles,1
+related,1
+proposal: claude code adapter + 7-stage install pipeline,1
+why this change exists,1
+what this sdd ships,1
+ratified design locks,1
+cross-cutting invariants,1
+what stays from desktop,1
+what comes from downloads,1
+what gets added new,1
+out of scope (deferred),1
+proposal: use paradedb on railway and langfuse as default observability,1
+paradedb on railway,1
+langfuse as default observability,1
+profile updates (all profiles),1
+what doesn't change,1
+"approach a: config-first, then infrastructure (recommended)",1
+"approach b: infrastructure-first, then config",1
+approach c: parallel implementation,1
+why a residual axiom is unavoidable (and where the real proof content is),1
+scope guardrails,1
+proposal: stock por sucursal,1
+post-merge architecture,1
+new,1
+ui,1
+effort,1
+proposal: h5-visual-design-pipeline,1
+compatibility decisions,1
+server dockerfile (deploy/docker/dockerfile.server),1
+agent dockerfile (deploy/docker/dockerfile.agent),1
+change proposal: generalize-platform,1
+what does not change (non-goals),1
+rollout / sequencing,1
+"change: paginated, windowed task list with a mobile-first refresh",1
+change proposal: update-doc-docs-security-specification,1
+artifacts,1
+proposal: migrate to vite and pnpm,1
+new backend endpoints,1
+domain + i18n,1
+frontend (`packages/web`),1
+backend (`packages/backend`),1
+auth gateway (`packages/auth`),1
+tests,1
+out of scope (explicitly),1
+"suggested slicing (auto-chain, ~400-line budget each)",1
+verify synthesis layer zotero runtime smoke,1
+change: deep habitat effect source check scan root normalization,1
+add the coauthor role,1
+change: add cross-section melodic continuity constraint,1
+polish inventory ui,1
+block integration e2e smoke failures,1
+record queries and add a history overlay,1
+proposal: ember burning ground upgrade,1
+1. hazard system support,1
+2. burning ground hazard,1
+3. ember weapon update,1
+change: clarify new module definition and patch publish requirements,1
+proposal: search rate limit fallback semantics,1
+fix manual resolve refresh regression,1
+change: add ontology layer,1
+change: add-shift-up-third,1
+proposal: make deploy/install.sh environment-aware,1
+out of scope (slice 1 non-goals),1
+"slice 2 (follow-up change, not this one)",1
+change: refactor completion system with strategy pattern,1
+change: instanzbezogene modulzuweisung mit iam-baseline-seeding einfuehren,1
+change: fix-scrub-isolation-and-script-paths,1
+branch isolation for fix-scrub,1
+script path discoverability,1
+code touchpoints,1
+change: add repo lifecycle management commands,1
+refine cluster-family fan-out: endpoint-backed pruning + unknown-family fallback,1
+requirement: macos install shall build and install the swift app,1
+schema and rpc surface (unchanged from initial),1
+requirement: linux install shall build agent + systemd unit (unchanged),1
+requirement: install.sh shall exit non-zero with clear message on unsupported platform,1
+scenario: fresh mac install,1
+proposal: add-delivery-intelligence-pm,1
+surfaces,1
+non-goals (future changes),1
+modified capabilities (additive deltas),1
+change: add cortex class,1
+proposal: user-action-logs-admin-reporting,1
+change status,1
+"proposal: multimodal agent input (images now, documents next)",1
+manual validation,1
+proposal: pdf email delivery,1
+approach c: separate issues table,1
+4. background logic,1
+pipeline change,1
+scoping decision,1
+adhd/neurodiversity consideration,1
+item kebab menu everywhere + remove from list,1
+proposal: reassign project on existing task,1
+high-level approach,1
+"frontend implications (touch points only, no design)",1
+offene entscheidungen,1
+proposal: add code quality gates,1
+change: systematic bug finding and fixing system,1
+risk tier,1
+proposal: sentinel-orphan-cleanup,1
+change: add zod runtime validation,1
+non-goals (optional),1
+change: implement soundtouch extended device control features,1
+change: build game wechat article langgraph system,1
+proposal: refine advanced settings hero transition,1
+replace beads with built-in coordinator issue tracker,1
+approach a: in-table extension (recommended),1
+approach b: issue service layer,1
+compatibility,1
+null-safety and recovery (added post-merge),1
+configuration persistence,1
+msw handler updates (`frontend/src/test/handlers.ts`),1
+timeline & resources,1
+change: refactor mcp status tool to call handlers directly,1
+change: fix desktop layout alignment & interactive element polish,1
+change: add extract range filtering,1
+change: fix sss level db constraint violations on backfill and persist,1
+proposal: add config versions,1
+change,1
+proposal: frontend-rutas-abm,1
+success looks like,1
+api types fix (`frontend/src/api/rutas.ts`),1
+approach rationale,1
+evitar codigos duplicados de mutuales,1
+change: add pure-frontend human captcha modal,1
+api sketch (proposal),1
+change: bound the pre-deploy backup with a deadline and a self-exclusion invariant,1
+"312, which modifies this same requirement): narrowing the backup to config-only",1
+change: improve ado backlog refine error logging and user-facing error ux,1
+source tracking,1
+change: add collection management tools,1
+validation functions (guide-101),1
+collection management tools (guide-102),1
+integration testing (guide-108),1
+out scope,1
+proposal: android fase 2 - feature parity,1
+repurpose `omegon` npm package as rust binary platform wrapper,1
+attention-driven foveation for screen perception,1
+por que,1
+que cambia,1
+change: legacy-package `@sva/auth` sicher entfernen,1
+the ecosystem triangle,1
+architecture: third adapter for memorystorage,1
+api endpoint mapping,1
+schema mapping,1
+graceful degradation,1
+what this enables,1
+precedent,1
+proposal: port fifteen to typescript,1
+why fifteen,1
+proposal: fix-debt-calculation-discrepancy,1
+reference & target look,1
+port newserv item parameter table,1
+proposal: template-driven cluster and nodepool create,1
+behaviour,1
+new flag,1
+static default templates (embedded in binary),1
+capabilities added,1
+testing scope,1
+1. create real docs-only change,1
+good-to-have,1
+integration tests (each lane),1
+proposal: package shared markdown pricing for frontend,1
+scope clarification,1
+change proposal: zero-copy openxr & amediacodec render bridge,1
+description,1
+user goals,1
+change proposal: add-quiz-screen-timer-and-round-display,1
+round number display,1
+per-question timer,1
+change: add debug payload for usage endpoints,1
+proposal: issue #193 handler transaction boundary proof,1
+acceptance criteria mapping to github issue #193,1
+analysis,1
+depends on,1
+implementation steps,1
+harden git sync worktree isolation,1
+change: add branding options,1
+proposal: payload config cleanup,1
+change: enforce markdown link checks in ci,1
+current state,1
+why this is the first proposal,1
+trade-offs,1
+add synthesis sync recovery,1
+change: add task retry policy,1
+windows-oneclick-installer,1
+baseline deviations (called out per convention),1
+proposal: protected and public route wrappers,1
+req-4: build step documented,1
+investigation thread,1
+architectural references,1
+guard 1: `ipc-handler-validation-gate.ts`,1
+guard 2: `service-stub-detector-gate.ts`,1
+proposal: timeline-iteration-blocks,1
+proposal: module-07-auth-users,1
+rlf-258: guardrail: per-file loc budget with grandfather baseline,1
+guardrail: per-file loc budget with a grandfather baseline,1
+plan,1
+additional instructions,1
+proposal: implement recruiter site,1
+add scaling to redeploy snapshot,1
+proposal: route builtin-provider user-facing strings through the i18n catalogue,1
+contract change,1
+add diff command to openspec cli,1
+proposal: migrate bun tooling to pnpm,1
+proposal: css design system,1
+proposal: deploy dashboard to homelab via traefik,1
+req-1: nexus-dashboard systemd service,1
+req-2: traefik dynamic config for nexus.leonardoacosta.dev,1
+req-3: install.sh updated for dashboard,1
+out of scope (creep guard),1
+proposal: extract-fetch-hooks,1
+proposal: enhance sync and cleanup settings,1
+proposal: add firebase backend,1
+affected specifications,1
+implementation scope,1
+proposal: front auth reset password i18n,1
+proposal: mejorar rendimiento de la app,1
+change: fix proxy stops serving after macos sleep/wake,1
+pinax multi-channel release packaging,1
+change: add gallery sidebar for drawing management,1
+removed capability,1
+spec home decision,1
+source references,1
+resumen ejecutivo,1
+estado actual,1
+resultado deseado,1
+alcance del cambio,1
+in-scope,1
+decisiones de producto confirmadas (locked),1
+plan de entrega (chained prs),1
+cierre del slice,1
+estrategia de branching,1
+riesgos y mitigaciones,1
+dependencias externas,1
+current behavior,1
+fix,1
+issue 1: no control over sync history depth,1
+additional issue found: api route error,1
+issue 2: cleanup doesn't delete notes,1
+affected components,1
+related changes,1
+alternative 1: single unified retention setting,1
+alternative 2: automatic cleanup on sync,1
+alternative 3: separate cleanup buttons,1
+operational gates,1
+provider appointment claiming assignment,1
+mobile,1
+data and contracts,1
+proposal: optimize title bar with overlay style,1
+proposal: fix chatbot submit button not working,1
+investigation summary,1
+what works,1
+what doesn't work,1
+root cause analysis,1
+fix options,1
+option a: remove value/onchange props (recommended),1
+option b: use simple form instead of promptinput,1
+option c: use promptinputprovider,1
+recommended fix (option a),1
+empirical evidence,1
+user-visible consequences,1
+propuesta: notificaciones en tiempo real (websockets),1
+change: add planner-defined chunked plan execution and iterative planning review (mas-277),1
+change: add settings page with language & usage,1
+non-goals (out of scope),1
+goal,1
+add safety check toggle,1
+change proposal: fix-shell-wrapper-exec-handoff,1
+decisions,1
+implementation breakdown hint (validates scope; full breakdown is sdd-tasks's job),1
+support responsive landscape orientation,1
+rlf-82: conflict-fix flow: move push inside the ai iteration; post-task only verifies,1
+acceptance,1
+planning artifact contract,1
+cross-package impact,1
+planning review and iteration ux (tui),1
+execution model,1
+"progress, stop, and resume",1
+tui execute ux,1
+explicitly out of scope,1
+change: [47] add ipv6-aware packaged system-tunnel path,1
+change: add returns management (ep5),1
+key design decisions,1
+fix summary calculation and endpoint normalization,1
+testing,1
+user experience improvement,1
+change: harden-invite-eval-platform,1
+profiles reference,1
+global config schema extension,1
+add update command,1
+proposal: cleanup-small,1
+change 6: remove unused assets,1
+change 7: descriptive alt texts in proyectossection,1
+change 10: google fonts optimization,1
+risk,1
+proposal: move es_removible from pivot to ingrediente model + admin profile,1
+proposal: add flat random explorer,1
+change: add layout modes and table view to the jobs workspace (ops-first),1
+change: add service-oriented plugin monitoring,1
+proposal: mobile-project-type,1
+"modernize meta gauntlet: format-scoped weighting, search-strength opponents, meta-weighted self-play, warm-start lineage",1
+1. smart defaults init,1
+2. tool detection behavior,1
+3. fix tool selection ux,1
+4. introduce profiles,1
+5. improved propose ux,1
+6. introduce delivery config,1
+7. new cli commands,1
+profile configuration (interactive picker for delivery + workflows),1
+8. backwards compatibility & migration,1
+risks/considerations,1
+add bundled config presets and effective config resolution,1
+change proposal: update-doc-docs-constitution,1
+removed capabilities,1
+i. autonomous collaboration,1
+ii. composability first,1
+iii. observable quality,1
+iv. testability,1
+v. security by default,1
+proposal: add release smoke test for real cerebro server startup,1
+change: split service layer into focused sub-services,1
+spec units,1
+new spec units,1
+modified spec units,1
+naming,1
+change: add navigation graph as a strategy-layer artifact,1
+admin product detail page proposal,1
+proposal: add error reporting with conversation trace,1
+add agent sessions and team-level model selection,1
+architectural principle (load-bearing for everything below),1
+capabilities affected (spec deltas in this proposal),1
+backwards compatibility,1
+out of scope (deliberately deferred),1
+affected code (new files),1
+affected code (existing files modified),1
+constitution alignment,1
+timeline estimate,1
+change: full choice-based shrinking migration,1
+technical approach,1
+potential benefits of full migration,1
+potential costs of full migration,1
+decision criteria,1
+what changes (if proceeded),1
+make choice shrinking the default,1
+deprecate manual shrink() methods,1
+remove metadata preservation requirement,1
+simplify arbitrary interface,1
+add choice debugging tools,1
+complexity estimate,1
+decision points,1
+go/no-go criteria for phase 3,1
+related work,1
+appendix: migration guide (draft),1
+for arbitrary authors,1
+for test authors,1
+end-to-end-diagnostics-cli change proposal,1
+change: optionally inline footnote bodies in read_file,1
+safe-docx (mcp),1
+enhance next.js demo mock domain model,1
+change summary,1
+proposal: flujos de estado de torneo,1
+problema,1
+unit tests,1
+this is the cli check response,1
+internal tracking,1
+retrytask logic,1
+only retry when queue is idle,1
+requeue unacknowledged instructions,1
+taskmanager methods,1
+check for duplicate,1
+create tracked instruction,1
+give up,1
+requeue with urgency prefix,1
+task correlation,1
+process the response,1
+proposal: align chat support product experience,1
+implementation notes,1
+idempotency required,1
+good: idempotent,1
+bad: not idempotent,1
+retry limits,1
+failed instruction handling,1
+can query failed instructions,1
+migration path,1
+1. timeout-based retry,1
+2. status query api,1
+deduplication,1
+acknowledge receipt - prevents retry,1
+"later, when task receives the expected response",1
+task stores id locally,1
+change: 2026-06-29-bonneagar-v4-canonical-and-stack-migration,1
+4. delete the 35 duplicate stacks from `cianfhoghlaim/stacks/`,1
+5. delete the v4-canonical `infrastructure/` dir,1
+6. hoist the iac `package.json` to the root of `bonneagar/`,1
+7. document all 88 stacks in `cianfhoghlaim/docs/stacks/`,1
+8. update openspec,1
+affected specs (5 total),1
+deleted files,1
+affected agent skills,1
+affected ci,1
+constitution compliance,1
+real-pixel tile sampling,1
+capabilities gained,1
+"keyed-concurrent entity ingest for graph-ingest (gh#480, adr-072)",1
+proposal: llm-text-test,1
+change: acceptance failure tail lines,1
+instruction retry with acknowledgement,1
+design,1
+retry mechanism,1
+new api,1
+task queues instruction with acknowledgement tracking,1
+3. id propagation to agent,1
+4. guaranteed delivery,1
+change proposal: update-doc-claude-commands-openspec-apply,1
+backend (this repo),1
+scope out (deferred to change 6),1
+capability,1
+approach (numbered),1
+frontend coordination,1
+"proposal: workflow improvements (fast lanes, parallelization, validation hooks)",1
+table of contents,1
+front matter,1
+project foundation,1
+technical requirements,1
+business case,1
+abstract,1
+executive summary,1
+introduction and background,1
+statement of work,1
+methodology and approach,1
+"scan proposal.md, spec.md, tasks.md for code-related keywords",1
+sort results deterministically before writing to ensure consistent output,1
+scripts/quality_gates.py,1
+evaluate thresholds,1
+write metrics,1
+testing strategy,1
+frontend (sibling repo),1
+scope in,1
+proposal: installation state detector,1
+change: refactor mcp deploy tool to compute plan in-process,1
+proposal: add anthropic api endpoint,1
+request flow,1
+interface,1
+implementations,1
+format conversion,1
+directory structure,1
+bootstrap wiring,1
+`domain-purity` import-linter contract,1
+fix-cli-output-completeness,1
+proposal: adopt the shared package-dispatcher abstraction in real providers,1
+subject-scoped field-encryption keys,1
+required,1
+add mesh quality metrics and reporting,1
+why shape refinement is not in this change (with evidence),1
+the headline: a falsification test that would disprove ai-first,1
+the pluggable inference contract (the interface),1
+the engines (prove the contract with more than one),1
+hard invariants,1
+locked decisions (approved),1
+remaining open questions (leans in design.md),1
+amm liquidity pool implementation,1
+boundary,1
+proposal: add-promotion-tools,1
+arquitectura,1
+5. redux & selectores,1
+proposal: vector search + entry diff,1
+add ocr-inspired file filtering,1
+absorb the consumer-worker teardown race,1
+change: add settings ui & source management,1
+cli plugin marketplace with security analysis and safe zone,1
+"change: setup: project infrastructure (supabase, drizzle)",1
+proposal: add ai nutrition advisor,1
+"proposal: activar estado ""repuestos"" en flujo principal de reparaciones",1
+2. transiciones permitidas,1
+3. campos adicionales opcionales,1
+related systems,1
+default global model directory seed text,1
+blocking issues,1
+risks & mitigations,1
+"1. crear un nuevo estado ""esperandorepuestos""",1
+"2. usar campo booleano `esperandorepuestos` en estado ""aceptado""",1
+"3. subtipo de estado (ej: ""aceptado.repuestos"")",1
+"4. mantener como legacy y usar ""aceptado"" + notas",1
+implementation strategy,1
+next steps,1
+proposal: batch-3-borrower-widget,1
+canonical sources and dependencies,1
+change: remove match category selection screen,1
+documentation and specs,1
+"out of scope (p1/p2, tracked as follow-ups)",1
+in scope (p0),1
+plan de rollback,1
+change: [24] refactor mobile gui into workflow-first navigation,1
+fix-nx-yyy62-flaky-agent-test,1
+ci: gate flake-resilience + capture (the deterministic relief),1
+"test hardening (root-cause, where identifiable)",1
+verify,1
+migrate server to nestjs,1
+migration strategy,1
+enforce token authorization uniformly across the mcp tool surface,1
+agentic bridge,1
+contract direction,1
+change: implement core graph visualization using bubbletea,1
+change: add pdf.js viewer iframe mode and dual-pane split view for db serve,1
+sweep specification,1
+sampling strategies,1
+parallel execution backends,1
+metric library,1
+result aggregation,1
+sensitivity & optimization (stretch),1
+telemetry,1
+change: harden backend runtime guardrails,1
+proposed behavior at a high level,1
+testing and tdd expectations,1
+memory / artifact policy,1
+other language detection,1
+accessibility permissions,1
+review fixes applied,1
+issue 7 detail (double-check review),1
+out of scope (deferred to future changes),1
+restore birdeye scaling and strict overlap resolution,1
+proposal: add area field,1
+178).,1
+defer general data save,1
+proposal: tester-clean-demo-recording,1
+proposal: add-anonymous-token,1
+change proposal: update-doc-docs-audit-plugin,1
+change: add rtsps support for camera wasm streaming,1
+change: update ux + error disclosure surface (ui polish + safe errors),1
+proposal: production runtime integration certification,1
+core decisions,1
+change: add homepage filters and summary template indicators to db serve list,1
+change: fix ci binary build performance and compatibility issues,1
+performance fix,1
+macos architecture fix,1
+seed default global model directory,1
+assumption / clarification needed,1
+modifier key tracking,1
+keyboard layout compatibility,1
+change: add bigwig and bigbed read/scan support,1
+hotkey support,1
+proposal: add architecture documentation suite,1
+added documentation structure,1
+added templates,1
+added dual language support,1
+updated documentation,1
+documentation files (en),1
+documentation files (pt-br),1
+templates,1
+metrics of success,1
+proposal: [change title],1
+affected capabilities,1
+correctness risk level,1
+verification strategy,1
+typed contract decision,1
+existing concepts to reuse,1
+new concepts to introduce,1
+change: complete event handling implementation,1
+status: implemented (with review fixes),1
+core event handling,1
+text injection,1
+application compatibility,1
+system laws affected,1

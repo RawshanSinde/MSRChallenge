@@ -1,0 +1,12 @@
+metric,value
+source_rows,71705.0
+sample_size,2000.0
+repositories_in_sample,1191.0
+duplicate_content_rows,9.0
+unique_content_rows,1991.0
+repeated_lines,658.0
+cross_repository_lines,0.0
+common_headings,6.0
+detected_boilerplate_terms,7.0
+mean_boilerplate_percentage,2.4058767017179497
+median_boilerplate_percentage,2.2415974987903375

@@ -1,0 +1,935 @@
+heading,number_of_proposals
+prerequisites,25
+troubleshooting,11
+setup,9
+validation scenarios,9
+overview,8
+success criteria,7
+common issues,6
+[tokio::test],5
+},5
+next steps,5
+performance validation,4
+usage examples,4
+basic usage,4
+"assert: ""metadata"": null",4
+installation,4
+validate:,3
+{,3
+tags:,3
+install dependencies,3
+verification,3
+verify installation,3
+expected output:,3
+summary:,3
+support,3
+error handling,3
+expected behavior:,2
+"""metadata"": {",2
+validation,2
+common patterns,2
+1) validate baseline,2
+full validation,2
+- artificial intelligence,2
+from repository root,2
+test configuration,2
+- machine learning,2
+- technology applications,2
+unit tests,2
+process items,2
+model configuration,2
+batch processing,2
+...,2
+debug mode,2
+process multiple images,2
+output formats,2
+clone repository,2
+verification checklist,2
+testing,2
+run all tests,2
+test scenarios,2
+"[derive(clone, debug)]",2
+get pdf information,1
+generate no-throw client output (stage 2),1
+1. build the project,1
+2. run unit tests for `deep_causality_rand`,1
+you may need a tool like `grcov` or `tarpaulin` to check branch coverage,1
+"cargo tarpaulin --workspace --features ""os-random"" --ignore-tests --output-dir target/tarpaulin --out html",1
+3. verify `deep_causality_rand` constraints,1
+4. run tests for `deep_causality_uncertain`,1
+5. test `os-random` feature flag (optional),1
+expected outcome,1
+use non-json transport variant with no-throw envelope,1
+call generated safe endpoint and pattern-match failures,1
+quickstart guide: replace rng,1
+stage 2 naming (current behavior),1
+quickstart: execution envelope validation,1
+scenario 1: envelope type compilation,1
+scenario 2: envelope construction,1
+scenario 3: context construction from envelope,1
+scenario 4: runtime integration,1
+scenario 5: serialization round-trip,1
+scenario 6: no infrastructure,1
+quickstart: service sdk,1
+verification steps,1
+environment requirements,1
+with nix (recommended),1
+project layout,1
+"expected: exit code 1, file not found error",1
+programmatic api usage,1
+what rebuilds when core-types changes?,1
+see the full coupling report,1
+13. python api,1
+simple usage,1
+summary: machine learning enables computers to learn from data using techniques like deep learning and natural language processing.,1
+"tags: machine learning, artificial intelligence, deep learning",1
+word count: 34,1
+14. custom llm client,1
+"create custom client (e.g., different model)",1
+quickstart: media-type method variants,1
+generate client from your openapi spec,1
+with strict unknown-media rejection:,1
+install,1
+use --unknown-media lenient to emit withrawbody/asrawresponse fallbacks instead.,1
+quickstart-to-e2e mapping,1
+build,1
+run the rootsite snapshot suite,1
+run the timing suite,1
+snapshot files and regeneration,1
+timing baselines,1
+trace diagnostics,1
+without nix,1
+scenario 2: implement and register a service,1
+scenarios,1
+core concept,1
+scenario 5: rebuild,1
+scenario 6: multi-tag fan-out,1
+scenario 6: zero-event query,1
+scenario 7: failure handling,1
+scenario 8: readsidestore fetch semantics,1
+scenario 9: runtime state machine transitions,1
+scenario 10: progressreporter callbacks,1
+scenario 11: backpressure,1
+test patterns,1
+quickstart: using maybeuncertain<t>,1
+example: processing potentially missing clinical data,1
+scenario 3: offset-based resume,1
+why this is valuable,1
+quickstart: core-006 persistent entity runtime,1
+scenario 1: define and run a counter entity,1
+scenario 3: single-flight activation under concurrency,1
+scenario 4: replay == live execution,1
+scenario 6: concurrency budget enforcement,1
+scenario 9: passivation and reactivation,1
+quickstart: audio-to-text transcription module,1
+ensure you're on the feature branch,1
+test data setup,1
+scenario 4: replay,1
+scenario 2: deduplication,1
+scenario 1: declare a service contract,1
+end-to-end smoke test,1
+"expected: exit code 1, error message about encoding",1
+scenario 3: resolve with version constraints,1
+scenario 4: dependency validation,1
+scenario 5: invocation interceptors,1
+scenario 6: servicecontext propagation,1
+scenario 7: tenant isolation enforcement,1
+scenario 8: deadline propagation,1
+scenario 9: multi-module composition,1
+scenario 10: transport agnosticism verification,1
+expected: no output,1
+"generate from a local file (single module, default settings)",1
+scenario 1: basic batch delivery,1
+error: url source is not implemented in this change,1
+split output by tag,1
+split output by path group,1
+use deterministic disambiguation for symbol collisions,1
+what these scenarios validate,1
+idempotent regeneration (no changes detected),1
+error: unsupported openapi version,1
+running all validation tests,1
+error: duplicate operation ids,1
+quickstart: read side projections,1
+12. file not found,1
+"expected: exit code 1, error message about empty input",1
+create file with invalid utf-8 (binary data),1
+expected output (json format):,1
+processing speed test,1
+measure processing time,1
+success criteria validation,1
+quickstart: text summarizer module,1
+install dependencies (if not already installed),1
+extract with progress tracking,1
+ensure llm client module is available,1
+1. summarize a simple text,1
+create a test file,1
+summarize it,1
+"""summary"": ""ai technologies including machine learning, deep learning, nlp, and computer vision are transforming industries like healthcare, finance, and autonomous vehicles by processing data and recognizing patterns."",",1
+memory usage test,1
+"""tags"": [""artificial intelligence"", ""machine learning"", ""technology applications""],",1
+extract text from a small pdf,1
+"""input_length"": 68,",1
+"""chunked"": false,",1
+"""chunk_count"": null,",1
+"""detected_language"": ""en"",",1
+"""processing_time"": 1.23",1
+2. plain text output format,1
+command line interface,1
+"ai technologies including machine learning, deep learning, nlp, and",1
+monitor memory usage with large file,1
+error handling test,1
+"computer vision are transforming industries like healthcare, finance,",1
+expected: structured json output with metadata,1
+programmatic api,1
+basic text extraction,1
+streaming extraction with progress,1
+scenario 1: small pdf processing,1
+expected: fast processing without streaming,1
+scenario 2: large pdf with streaming,1
+test with a large pdf (> 20 pages),1
+expected: page-by-page processing with progress updates,1
+scenario 3: json output format,1
+test json output format,1
+scenario 4: error handling,1
+configuration test,1
+test with non-existent file,1
+"expected: exit code 1, clear error message",1
+stream processing for large files,1
+test with corrupted pdf,1
+"expected: exit code 2, corruption error message",1
+test with password-protected pdf,1
+"expected: exit code 3, password protection message",1
+scenario 5: api integration test,1
+test programmatic integration,1
+basic extraction,1
+quickstart guide: pdf text extraction module,1
+understanding the scores,1
+11. invalid utf-8,1
+"in medicine, finance, and transportation.",1
+what's the critical path?,1
+"""input_length"": ~16000,",1
+"""chunked"": true,",1
+"""chunk_count"": 2,",1
+5. non-english text (multilingual),1
+spanish text,1
+how heavy is api-server to depend on?,1
+expected output (in english):,1
+artificial intelligence is transforming the world through machine,1
+"learning algorithms that process large amounts of data, with applications",1
+6. output to file,1
+expected output includes:,1
+verify file created,1
+should contain json output,1
+verify it's valid json,1
+integration with other modules,1
+assuming pdf_extractor module exists,1
+assuming audio_processor module exists,1
+assuming image_processor module exists,1
+why does app depend on core-types?,1
+10. empty input,1
+get json output,1
+create test data directory,1
+summarize large text,1
+and autonomous vehicles by processing data and recognizing patterns.,1
+3. read from stdin,1
+example,1
+quickstart: using mrmr with feature scores,1
+pipe-friendly (auto no-color),1
+generate html report for jenkins,1
+metadata:,1
+get json for scripting,1
+input length: 68 words,1
+chunked: no,1
+how did coupling evolve over time?,1
+processing time: 1.23s,1
+"climate change, driven primarily by fossil fuel consumption, causes",1
+"repeat to exceed 10,000 words",1
+"rising temperatures, extreme weather, and sea level rise, with renewable",1
+energy as a key solution.,1
+compare two releases,1
+- climate change,1
+what changed in this pr?,1
+- environmental issues,1
+find coupling bottlenecks,1
+- renewable energy,1
+4. large text with chunking,1
+generate a large text file (simulate with repeated content),1
+core-007 quickstart: validation guide,1
+specify language hint,1
+sample files needed:,1
+transcribe with specific model,1
+summarize text file,1
+summarize from stdin,1
+python api usage,1
+import modules,1
+pdf processing example,1
+image processing example,1
+audio transcription example,1
+text summarization example,1
+pipeline examples,1
+audio to summary pipeline,1
+pdf to summary pipeline,1
+model setup,1
+ml model installation,1
+for image processing (vlm models),1
+for audio transcription (whisper models),1
+for text summarization (llm client),1
+set vision model for image processing,1
+configure llm provider for text summarization,1
+validation steps,1
+check package installation,1
+test cli commands,1
+test module functionality,1
+test with sample files,1
+getting help,1
+check package version,1
+text summarization,1
+transcribe audio file,1
+- sample-data/audio/speech.mp3 (normal speech audio),1
+audio transcription,1
+error handling test cases,1
+vlm configuration errors,1
+vlm processing errors,1
+backward compatibility,1
+expected performance,1
+performance tests,1
+time single image processing,1
+monitor memory during batch processing,1
+rollback plan,1
+quick start: anything_to_ai package,1
+install core package,1
+install with specific modules,1
+pdf processing only,1
+image processing only,1
+audio transcription only,1
+text summarization only,1
+all modules,1
+install for development,1
+quick usage examples,1
+pdf text extraction,1
+extract text from pdf,1
+extract with streaming for large files,1
+image processing,1
+process images with ai description,1
+batch process multiple images,1
+get help for specific commands,1
+quickstart: persistence spi,1
+1. verify spi trait compilation,1
+2. inmemory backend contract tests,1
+phase 2: service layer implementation (week 2-3),1
+step 2.1: service template pattern,1
+step 2.2: create all 9 services,1
+phase 3: validation schemas (week 3),1
+phase 4: api routes (week 4-5),1
+pattern: thin http adapters,1
+phase 5: ui components (week 6-7),1
+component pattern: server components by default,1
+phase 6: testing (week 8),1
+run specific test file,1
+run with ui,1
+phase 7: documentation & deployment (week 9-10),1
+update claude.md,1
+implemented services,1
+production deployment,1
+pattern 1: service-layer api route,1
+pattern 2: form with validation,1
+pattern 3: real-time notifications,1
+migration fails,1
+typescript type errors,1
+rls policy blocks access,1
+real-time not working,1
+checklist,1
+pre-implementation,1
+implementation,1
+verify types/supabase.ts updated with new tables,1
+generate types from database schema,1
+step 1.4: generate typescript types,1
+server runs on http://localhost:3000,1
+3. postgresql backend contract tests,1
+requires running postgresql instance with database_url configured,1
+4. correlation id propagation,1
+5. multi-tenancy toggle verification,1
+contract references,1
+quickstart: missing core features implementation,1
+development environment,1
+project setup,1
+setup environment variables,1
+edit .env.local with supabase credentials,1
+start development server,1
+database access,1
+run sql query from migration file,1
+implementation workflow,1
+phase 1: database migration (week 1),1
+step 1.1: create migration file,1
+create new migration,1
+file created at: supabase/migrations/yyyymmddhhmmss_add_missing_core_features.sql,1
+step 1.2: add ddl from data-model.md,1
+step 1.3: deploy migration,1
+reset local database (destroys data),1
+apply migrations,1
+deploy to production (supabase dashboard),1
+go to https://app.supabase.com/project/wgdmgvonqysflwdiiols/editor,1
+"verify: same interface, enhanced results",1
+old configuration code (unchanged),1
+test: existing code continues to work,1
+quickstart: implementing spec 016,1
+invalid batch size,1
+acceptance criteria validation,1
+scenario 1: default settings (from spec),1
+"verify: success=true, text present, confidence_score present, model_used=""medium"", quantization=""4bit""",1
+scenario 2: batch processing (from spec),1
+"verify: total_files matches count, each result has success boolean",1
+scenario 3: error handling (from spec),1
+"verify: error message, exit code 1, no crash",1
+scenario 4: progress updates (from spec),1
+verify: progress messages during processing,1
+scenario 5: json output (from spec),1
+"verify: valid json, all required fields present",1
+scenario 6: plain text output (from spec),1
+"verify: human-readable format, text present",1
+performance validation (fr-013),1
+monitor system during processing,1
+check that mlx framework is used (should be fast),1
+expected: significantly faster than cpu-based whisper,1
+manually download model if auto-download fails,1
+models cached in ~/.cache/huggingface/,1
+use smaller model or higher quantization,1
+increase batch size (if sufficient memory),1
+quickstart: causal discovery dsl,1
+primary user story,1
+acceptance scenarios (integration test scenarios),1
+invalid model,1
+"15. configuration validation (fr-012, fr-020)",1
+14. supported formats query (fr-002),1
+scenario 4: version conflict,1
+- sample-data/audio/silence.wav (silent audio file),1
+- sample-data/audio/spanish.m4a (spanish speech for language detection),1
+"- sample-data/audio/long.mp3 (longer audio file, ~5 minutes)",1
+quick validation steps,1
+"1. basic transcription (fr-003, fr-004)",1
+"2. json output format (fr-004, fr-015)",1
+"3. model selection (fr-012, fr-016)",1
+tiny model for speed,1
+large model for accuracy,1
+4. language detection (fr-022),1
+auto-detect (should detect spanish),1
+5. batch processing (fr-008),1
+13. progress callbacks (fr-009),1
+6. error handling: no speech detected (fr-010),1
+"7. error handling: unsupported format (fr-002, fr-010)",1
+"8. error handling: file not found (fr-001, fr-010)",1
+9. duration limit (fr-023),1
+assuming long-audio.mp3 is >2 hours,1
+10. output file specification (fr-017),1
+11. audio metadata extraction (fr-014),1
+"12. programmatic api (fr-019, fr-020)",1
+create configuration,1
+process single audio,1
+process batch,1
+contract tests (placeholder),1
+2) add failing tests first,1
+7. module api compatibility,1
+3) implement minimal code changes,1
+testing scenarios,1
+1. basic vlm processing,1
+test: vlm model loads and processes image,1
+expected: real ai description in json output,1
+"verify: description field contains actual ai analysis, not mock text",1
+2. model configuration validation,1
+test: error when no model configured,1
+expected: clear error message about vision_model requirement,1
+verify: exit code 1 with helpful error message,1
+3. invalid model handling,1
+test: error for unavailable model,1
+expected: model not found error with available models list,1
+verify: clear error message and graceful failure,1
+4. timeout behavior,1
+test: configurable timeout behavior,1
+expected: timeout error after 5 seconds,1
+verify: processing stops and reports timeout,1
+5. batch processing with cleanup,1
+test: memory cleanup after batch,1
+"expected: processes all images, cleans up model memory",1
+"verify: no memory leaks, successful batch completion",1
+6. backward compatibility,1
+test: all existing cli arguments work,1
+"expected: same behavior as before, with real vlm descriptions",1
+"verify: csv output format unchanged, descriptions enhanced",1
+vlm-enhanced results structure,1
+enhanced results,1
+proceed with processing,1
+install vlm dependencies,1
+4) run quality gates,1
+5) cli smoke checks,1
+runtime budget evidence,1
+6) documentation sync,1
+quickstart: mrmr feature selection,1
+1. setup,1
+2. run feature selection,1
+3. test scenario (for validation),1
+quickstart: real vlm integration,1
+set vlm model (required),1
+optional vlm configuration,1
+existing dependencies (preserved),1
+validate model before use,1
+basic usage (unchanged interface),1
+cli usage,1
+"single image (same as before, now with real vlm)",1
+multiple images with json output,1
+batch processing with style preference,1
+module usage (enhanced but compatible),1
+create configuration (same interface),1
+"process images (same interface, enhanced results)",1
+results now include real vlm descriptions + technical metadata,1
+new vlm features,1
+check available models,1
+scenario 5: passivation and reactivation,1
+reinstall hooks,1
+scenario 3: recovery after restart,1
+"scenario 2: send command, verify result",1
+initial assessment,1
+test cleanup process,1
+step 1: identify failing tests,1
+step 2: fix import issues,1
+step 3: address test failures,1
+step 4: handle flaky tests,1
+identify flaky tests,1
+quarantine identified flaky tests,1
+add @pytest.mark.flaky to test functions,1
+run stable tests only,1
+quality assurance process,1
+step 1: run quality checks,1
+step 2: fix quality violations,1
+auto-fix simple issues,1
+manually fix complex issues,1
+focus on complexity and maintainability metrics,1
+step 3: validate atomic fixes,1
+"after each fix, ensure no new issues introduced",1
+coverage improvement,1
+step 1: identify uncovered code,1
+open htmlcov/index.html to see detailed coverage,1
+step 2: add missing tests,1
+step 3: validate coverage target,1
+continuous validation,1
+pre-commit hooks,1
+quickstart: test cleanup and quality assurance,1
+3. (conceptual) use with updated `mrmrfeatureselector`,1
+2. clean data with `optionnonedatacleaner`,1
+memory management,1
+configuration options,1
+description styles,1
+model sizes,1
+common errors,1
+graceful batch processing,1
+integration examples,1
+with pdf processor,1
+extract pdf text,1
+process associated images,1
+progress integration,1
+performance guidelines,1
+optimization tips,1
+1. prepare data with missing values,1
+optimize for speed,1
+optimize for quality,1
+now all processing will show debug information,1
+quickstart: effect api validation,1
+scenario 1: effect type compilation,1
+scenario 2: reply effect,1
+scenario 3: event emission effect,1
+scenario 4: composition,1
+scenario 5: no infrastructure,1
+handler validation pattern,1
+quickstart: implement data cleaner and update feature selector for option<f64>,1
+ci/cd pipeline,1
+quickstart: metadata dictionary for result models,1
+quick test commands,1
+scenario 2: image with exif data,1
+assert metadata.configuration:,1
+"""user_provided"": {""model"": ""medium"", ""language"": ""en""},",1
+"""effective"": {""model"": ""medium"", ""language"": ""en"", ""quantization"": ""none"", ...}",1
+test metadata in different output formats,1
+assert:,1
+- json: nested metadata object,1
+- markdown: yaml frontmatter or metadata section,1
+- csv: flattened metadata columns,1
+integration test scenarios,1
+scenario 1: pdf with full metadata,1
+process pdf with all metadata fields available,1
+process jpeg with exif,1
+"expected format: ""2025-10-25t14:30:00+00:00""",1
+validate exif extraction,1
+scenario 3: audio language confidence,1
+transcribe audio with language detection,1
+validate language confidence,1
+scenario 4: text summarizer backward compatibility,1
+verify existing metadata fields preserved,1
+validate backward compatibility,1
+existing fields must be present,1
+new fields added,1
+pipeline testing,1
+extract and summarize with metadata preservation,1
+run with specific flags,1
+check all outputs have iso 8601 timestamps,1
+1. pdf extractor with metadata,1
+audio without metadata,1
+create test pdf (or use existing),1
+extract with metadata,1
+2. image processor with metadata,1
+process image with exif data,1
+3. audio processor with metadata,1
+transcribe audio with metadata,1
+4. text summarizer with metadata,1
+summarize text with metadata (default enabled),1
+validation checklist,1
+pdf without metadata,1
+image without metadata,1
+text without metadata,1
+"assert: source.file_path = ""unavailable""",1
+all modules with --include-metadata,1
+assert each output contains:,1
+- metadata.processing.timestamp (iso 8601),1
+- metadata.processing.model_version,1
+- metadata.configuration (user_provided + effective),1
+- metadata.source (type-specific fields),1
+test with file missing metadata,1
+"assert: creation_date = ""unavailable"" if not in pdf metadata",1
+test with image without exif,1
+assert: exif = {} (empty dict),1
+test with stdin input,1
+plain text to stdout,1
+csv format for spreadsheet import,1
+json output to file,1
+verify tests pass,1
+4. create useconfig() wrapper hook (new file),1
+5. export useconfig,1
+6. update component,1
+run specific tests,1
+type check,1
+scenario 1: first-time user,1
+scenario 2: returning user,1
+scenario 3: empty config (edge case),1
+quickstart: markdown output format,1
+ensure you're on the correct branch,1
+install/update dependencies (if any were added),1
+test sequence,1
+2. add api method,1
+1. pdf markdown output,1
+create a test pdf if needed,1
+extract pdf as markdown,1
+verify output structure,1
+pdf document: test.pdf,1
+page 1,1
+2. image markdown output,1
+set vlm environment variable (if not already set),1
+process image as markdown,1
+image descriptions,1
+test_image.jpg,1
+3. add query hook,1
+1. add types,1
+transcribe audio as markdown,1
+invariant verification,1
+scenario 1: event consumption,1
+scenario 2: deterministic projection,1
+scenario 3: roundrobin policy,1
+scenario 4: policy determinism,1
+scenario 5: gap detection,1
+scenario 6: backpressure (block),1
+scenario 7: backpressure (dropnewest),1
+scenario 8: core-006 unchanged,1
+scenario 9: replay buffer diagnostic only,1
+running all validation,1
+key contracts,1
+verified by design + compile-time check (no import of ego-scheduler in core-006 crates),1
+implementation steps,1
+quickstart: event bus output system,1
+for cli users,1
+for mcp consumers,1
+for redis subscribers,1
+1. set the environment variable,1
+2. start a redis subscriber,1
+3. run any easy-db-lab command,1
+graceful degradation,1
+for developers adding new events,1
+quickstart: backend configuration store,1
+key files to create/modify,1
+3. audio markdown output,1
+check first few lines,1
+batch processing with progress,1
+acceptance scenarios,1
+ensure branch is clean,1
+quickstart: activation ordering model validation,1
+scenario 1: single-flight activation,1
+scenario 2: recovery barrier,1
+scenario 3: registry visibility timing,1
+scenario 4: first command during recovery,1
+scenario 5: panic recovery,1
+running tests,1
+full workspace (check no regressions),1
+design documents,1
+quickstart: hkt integration for uncertain and maybeuncertain types,1
+quickstart guide: image vlm text description module,1
+cleanup,1
+installation requirements,1
+install project dependencies,1
+verify mlx framework is available (macos required),1
+single image processing,1
+basic processing with defaults,1
+custom configuration,1
+progress tracking,1
+command line usage,1
+basic commands,1
+process single image,1
+process multiple images with custom style,1
+remove temporary test files,1
+check file lengths,1
+transcription: test.mp3,1
+test with empty input,1
+[00:00:00] speaker 1,1
+4. text summary markdown output,1
+summarize a text file as markdown,1
+test stdin pipeline,1
+summary,1
+tags,1
+5. pipeline integration,1
+verify markdown is valid (using basic check),1
+6. edge cases,1
+test with file containing markdown special characters,1
+test with non-existent file (should error gracefully),1
+automated tests,1
+issue: file length violations,1
+run all markdown contract tests,1
+run integration tests,1
+check coverage,1
+manual validation,1
+save markdown output to file,1
+"view in markdown renderer (e.g., cat, less, or open in editor)",1
+feed markdown to llm via text_summarizer,1
+issue: vlm model not found,1
+issue: markdown output has escaped backslashes,1
+"issue: tests fail with ""module not found""",1
+or,1
+- pdf metadata extracted (source.file_path available),1
+"- summary metadata shows stdin source (file_path = ""unavailable"")",1
+transcribe and summarize,1
+throttling (default behavior),1
+mark parent complete,1
+indeterminate progress (unknown total),1
+create with total=none for indeterminate,1
+can't call complete() with indeterminate progress,1
+"instead, discover total and update",1
+dynamic total updates,1
+discover more files during processing,1
+module integration pattern,1
+output results to stdout (progress was on stderr),1
+testing your integration,1
+performance tips,1
+automatic throttling - only 10 updates/sec reach consumers,1
+phase 1: extract text (40% of work),1
+force updates (override throttling),1
+force critical updates,1
+these are always forced (no need to specify):,1
+custom throttle interval,1
+more aggressive throttling (5 hz = 200ms),1
+less throttling (20 hz = 50ms),1
+pattern 1: cli with quiet mode,1
+pattern 2: multiple consumers,1
+console progress bar,1
+log progress every 5 seconds,1
+pattern 3: nested loops,1
+phase 2: process images (60% of work),1
+create parent emitter,1
+migrating from legacy apis,1
+disable timestamps (existing behavior - default),1
+"check for warning: ""timestamp data unavailable""",1
+"if warning appears, this is expected behavior (graceful degradation)",1
+issue: timestamp precision seems off,1
+use a test audio file with known timing,1
+verify segment timestamps align with expected values,1
+issue: tests failing after implementation,1
+run tests with verbose output,1
+check error messages for contract violations,1
+ensure transcriptionsegment and transcriptionresult match contracts,1
+feature toggle,1
+enable timestamps (new behavior),1
+"no flag needed, timestamps off by default",1
+hierarchical progress (multi-phase),1
+performance notes,1
+quickstart guide: unified progress tracking,1
+install progress_tracker module (once implemented),1
+or for development,1
+basic usage (cli progress bar),1
+create emitter with known total,1
+add cli consumer for visual feedback,1
+mark complete,1
+programmatic usage (callback),1
+async streaming,1
+start monitoring in background,1
+create child for this batch,1
+from pdf_extractor.progressinfo,1
+issue: timestamps not appearing in output,1
+hooks take too long,1
+hooks fail with manual fixes required,1
+view the error details,1
+fix the issues in your editor,1
+re-stage and commit,1
+when to bypass hooks,1
+bypass specific hook,1
+skip ruff check only,1
+coverage testing,1
+run tests with coverage,1
+generate html coverage report,1
+"""hook not found"" error",1
+pre-commit caches hook environments,1
+re-stage the fixed files,1
+"first run is slow, subsequent runs are fast",1
+wait for cache to build (2-3 minutes first time),1
+python version mismatch,1
+additional resources,1
+quickstart: persistent entity runtime,1
+from workspace root,1
+scenario 1: define a counter entity,1
+"[derive(clone, debug, partialeq)]",1
+[async_trait],1
+"[derive(debug, thiserror::error)]",1
+"[error(""counter cannot go negative"")]",1
+try committing again,1
+hooks fail with auto-fixable issues,1
+from image_processor.progresstracker,1
+8) documentation sync,1
+progress bar not appearing,1
+percentage not updating,1
+complete() raises valueerror,1
+memory leak with many updates,1
+quickstart: implementing spec 017,1
+2) add failing tests first (phase a),1
+3) implement phase a (no behavior change),1
+4) run phase a gates,1
+5) migrate modules in phase b order,1
+6) complete phase c retirement,1
+7) run full quality gates,1
+verification outcomes (2026-02-13),1
+run specific hook,1
+pre-commit hooks quickstart guide,1
+setup (one-time),1
+1. install development dependencies,1
+2. install pre-commit hooks,1
+3. verify installation,1
+usage,1
+automatic execution,1
+make changes to your code,1
+stage and commit (hooks run automatically),1
+manual execution,1
+run all hooks on all files,1
+verify flag is present,1
+open analysis.csv in excel/google sheets for segment analysis,1
+- audio metadata extracted,1
+processing image 2/2... success,1
+limit images per page,1
+1. json output with image data,1
+expected json structure:,1
+2. csv output with image summary,1
+expected csv columns:,1
+"page_number,text,images_found,images_processed,processing_time",1
+streaming processing,1
+1. progress monitoring,1
+expected progress output:,1
+processing page 1/10... (2 images found),1
+processing image 1/2... success,1
+page 1 complete (2.3s),1
+3. customized image processing,1
+2. batch processing configuration,1
+process images in smaller batches (memory constrained environments),1
+process with maximum time limits,1
+error scenarios,1
+1. missing vision model configuration,1
+unset vision_model,1
+expected error:,1
+error: vision_model environment variable required for image processing,1
+exit code: 1,1
+2. corrupted pdf with images,1
+- pdf extraction fails with clear error message,1
+custom image style and fallback text,1
+"example: ""the document discusses... [image 1: a chart showing sales data] ...the quarterly results""",1
+- exit code: 2,1
+test with corrupted file,1
+- transcription text passed to summarizer,1
+- summary metadata shows stdin source,1
+metadata overhead test,1
+run with metadata disabled (baseline),1
+run with metadata enabled,1
+expected: metadata extraction adds <1% overhead,1
+error handling tests,1
+missing file with metadata,1
+test error handling with metadata enabled,1
+expected: error message + attempt to extract available metadata,1
+corrupted file with metadata,1
+"expected: error + partial metadata (file_size available, dimensions ""unavailable"")",1
+expected output: text content with inline image descriptions,1
+manual verification,1
+visual check: markdown output,1
+generate markdown with metadata for human review,1
+visual check: csv output,1
+generate csv with flattened metadata,1
+quickstart: enhanced pdf extraction with image description,1
+1. text-only extraction (existing functionality),1
+should work exactly as before,1
+"expected output: text content only, no image processing",1
+2. enhanced extraction with image descriptions,1
+enable image processing,1
+- no partial results returned,1
+3. pdf with unprocessable images,1
+get timestamp data in csv format,1
+run all tests to ensure no regressions,1
+quick test: basic timestamp usage,1
+1. transcribe with timestamps (markdown output),1
+2. transcribe with timestamps (json output),1
+3. transcribe without timestamps (existing behavior),1
+validation tests,1
+contract tests,1
+run timestamp-specific contract tests,1
+integration tests,1
+run end-to-end timestamp integration tests,1
+run timestamp formatting unit tests,1
+full test suite,1
+common use cases,1
+quickstart: timestamp support for audio transcription,1
+use case 1: generate video subtitles,1
+get timestamped transcription in json,1
+process subtitles.json to create srt or vtt format (separate tool),1
+use case 2: podcast chapter markers,1
+get timestamped segments in markdown for manual review,1
+review chapters.txt and create chapter markers at segment timestamps,1
+use case 3: time-indexed search,1
+get structured timestamp data,1
+import transcript.json into search/analysis tool,1
+"search returns: ""keyword found at 01:23:45""",1
+use case 4: csv export for spreadsheet analysis,1
+install dependencies (already done),1
+validate pdf structure,1
+- text extraction succeeds,1
+"text-only: <5s, enhanced: <30s for 10-page document with 20 images",1
+"- failed images show fallback text: ""[image: processing failed]""",1
+- processing completes successfully,1
+- exit code: 0,1
+1. backward compatibility check,1
+test that existing functionality works unchanged,1
+install enhanced version,1
+expected: no differences (identical output),1
+2. performance baseline,1
+measure text-only extraction time,1
+measure enhanced extraction time,1
+expected: enhanced processing takes longer but remains reasonable,1
+3. memory usage validation,1
+test image processing isolation,1
+monitor memory usage during processing,1
+expected: memory usage stays under 1gb throughout processing,1
+integration testing,1
+1. module interface validation,1
+test programmatic api,1
+2. streaming interface validation,1
+test streaming api,1
+expected test results,1
+failure indicators,1
+debug commands,1
+check vlm configuration,1
+deployment,1

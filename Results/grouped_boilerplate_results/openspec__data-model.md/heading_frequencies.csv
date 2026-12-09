@@ -1,0 +1,517 @@
+heading,number_of_proposals
+overview,11
+relationships,10
+state transitions,9
+core entities,9
+entities,9
+"[derive(debug, clone)]",6
+entity relationships,5
+invariants,5
+domain types,4
+validation boundaries,4
+precision summary,4
+[async_trait],4
+validation rules,4
+data flow,4
+core types,3
+"[derive(hash, eq, partialeq, clone, debug)]",2
+cross-references,2
+"[derive(debug, clone, copy, partialeq, eq)]",2
+processingresult,2
+type relationships,2
+relationship diagram,2
+analyzeconfig,2
+processing flow,2
+4. complete,2
+entitytriple,2
+validation strategy,2
+backward compatibility,2
+error types,2
+data model: execution envelope,1
+operationvariantset (media_type_method_variants-fr-004),1
+variantmethodname (media_type_method_variants-fr-001),1
+headerdefaults (declaration_driven_headers-fr-002),1
+declaredmediamatrix (media_type_method_variants-fr-001),1
+responsetransportplan (native_non_json_transport-fr-003),1
+requesttransportplan (native_non_json_transport-fr-001),1
+unknownmediamode (native_non_json_transport-fr-006),1
+mediaclass (native_non_json_transport-fr-001),1
+mediatypetoken (declaration_driven_headers-fr-001),1
+executioncontext construction,1
+schemaref (native_non_json_transport-fr-005),1
+summary,1
+migration from legacy apis,1
+performance characteristics,1
+serialization,1
+progressemitter validation,1
+progressstate validation,1
+discover more items,1
+dynamic total updates,1
+executionenvelope\<p\> (struct),1
+featureselector,1
+identity and correlation types,1
+mrmrconfig,1
+aggregate,1
+data model: persistence spi,1
+unknownmediamode (`native_non_json_transport-fr-006`),1
+"headervaluetoken + headerdefaultprofile (`shared_api_runtime_module-fr-003`, `shared_api_runtime_module-sc-004`, `shared_api_runtime_module-nfr-001`)",1
+"executewithresult hof (`shared_api_runtime_module-fr-002`, `shared_api_runtime_module-sc-003`, `generated_no_throw_result_api-fr-002`)",1
+"factoryexportmode (`generated_no_throw_result_api-fr-001`, `generated_no_throw_result_api-qa-002`)",1
+"apiresult<'ok> (`generated_no_throw_result_api-fr-001`, `generated_no_throw_result_api-fr-003`, `generated_no_throw_result_api-nfr-001`)",1
+"apierror (`generated_no_throw_result_api-fr-002`, `generated_no_throw_result_api-edge-001`)",1
+error types (as defined in spec.md),1
+parquetconfig,1
+csvconfig,1
+surdconfig,1
+causaloid collection,1
+data model: causal discovery dsl,1
+causaloid,1
+causaloidgraph,1
+causaltensor,1
+processformattedresult,1
+processresultformatter,1
+processanalysis,1
+processresultanalyzer,1
+causaldiscovery,1
+2. update without known total,1
+processdataloader,1
+cqd (causal qualities discovery),1
+key entities,1
+3. discover total mid-stream,1
+data model: mrmr feature score,1
+1. create with total=none,1
+indeterminate progress,1
+build command,1
+usage examples,1
+transformersummary,1
+transformerror,1
+unhandledtraiterror,1
+unmatchedcomponenterror,1
+rendererror interface,1
+matchplan,1
+modulemetadata,1
+resource,1
+renderresult,1
+renderoptions,1
+pipeline,1
+data model: render pipeline interface,1
+"error types (graph_construction-edge-003, blast_radius-edge-003, delta_mode-edge-001)",1
+lintviolation (output_modes-fr-006),1
+"lintconfig (output_modes-fr-006, output_modes-fr-007)",1
+"colormode (output_modes-fr-001, output_modes-fr-002)",1
+"outputformat (output_modes-fr-001, output_modes-fr-003, output_modes-fr-004)",1
+"evolutionpoint (evolution_mode-fr-004, evolution_mode-fr-005)",1
+evolutionrange (evolution_mode-fr-001),1
+deltaannotation (delta_mode-fr-005),1
+"delta (delta_mode-fr-001, delta_mode-fr-005)",1
+"deltarange (delta_mode-fr-002, delta_mode-fr-003, delta_mode-fr-004)",1
+"ripplereportresult (ripple_report-fr-001, ripple_report-fr-002)",1
+"ripplescoreresult (ripple_score-fr-001, ripple_score-fr-002)",1
+ripplescore (ripple_score-fr-001),1
+apply command,1
+diff command,1
+data model: pdf text extraction module,1
+3. progressemitter,1
+4. children complete,1
+3. children update independently,1
+2. create children with weights,1
+1. create parent,1
+hierarchical progress,1
+event,1
+2. register consumers,1
+1. create emitter,1
+single-level progress,1
+state lifecycle,1
+hierarchical progress model,1
+4. progressconsumer (protocol),1
+2. progressupdate,1
+pdfdocument,1
+1. progressstate,1
+data model: unified progress tracking,1
+processinginterruptederror,1
+pdfnotexterror,1
+pdfpasswordprotectederror,1
+pdfcorruptederror,1
+pdfnotfounderror,1
+error conditions,1
+extractionresult,1
+processingsession,1
+progressinfo,1
+textcontent,1
+3. process items,1
+key relationships,1
+storedevent,1
+tenant,1
+1.2. uncertainerror::presenceerror,1
+1.1. maybeuncertain<t>,1
+1. key entities,1
+data model: maybeuncertain<t>,1
+error handling,1
+storage,1
+data constraints summary,1
+4. textchunk,1
+3. summarymetadata,1
+2. summaryresult,1
+utf-8 validation happens automatically via pydantic str type,1
+1. summaryrequest,1
+data model: text summarizer module,1
+8. lifecycle state transitions,1
+7. state relationships,1
+`snapshotstrategy`,1
+`eventpublisher`,1
+6. spi traits (implementation contracts),1
+"[error(""runtime error: {0}"")]",1
+"[error(""handler error: {0}"")]",1
+"[error(""reentrancy not allowed"")]",1
+"[error(""mailbox at capacity ({0})"")]",1
+"[error(""entity is passivating, retry later"")]",1
+"[error(""version conflict: expected {expected}, current {current}"")]",1
+"[error(""entity not found: {0}"")]",1
+"[derive(debug, thiserror::error)]",1
+`entityerror`,1
+5. error types,1
+`entitytriple`,1
+data model: shared output formatter unification,1
+entity: formatterprofile,1
+entity: formatterpayload,1
+data model: test cleanup and quality assurance,1
+event hierarchy,1
+eventbus,1
+eventlistener (interface),1
+eventenvelope,1
+eventcontext,1
+design rule: data-only constructors,1
+event (sealed interface),1
+data model: event bus output system,1
+coverage data entity,1
+test result entity,1
+quality violation entity,1
+quality report entity,1
+test suite entity,1
+modelregistry,1
+entity: normalizedmetadata,1
+technicalmetadata,1
+enhancedresult,1
+loadedmodel,1
+modelconfiguration,1
+data model: real vlm integration,1
+rngerror enum,1
+deep_causality_uncertain crate,1
+rng trait,1
+deep_causality_rand crate,1
+data model: replace rng,1
+entity: migrationcheckpoint,1
+entity: audiotimestampsegment,1
+entity: outputcontract,1
+`passivationregistry`,1
+`commandenvelope<c>`,1
+`entitymailbox`,1
+interceptor,1
+"clientruntimeconfig (`rescript_bridge_generation-fr-003`, `rescript_bridge_generation-fr-004`, `module_splitting-fr-004`)",1
+"outputtopology (`module_splitting-fr-001`, `module_splitting-fr-002`, `module_splitting-qa-002`, `rescript_bridge_generation-fr-004`)",1
+"normalizedapi (`openapi_ingestion-fr-003`, `openapi_ingestion-nfr-001`)",1
+"normalizedoperation (`openapi_ingestion-fr-002`, `openapi_ingestion-fr-003`)",1
+"schemaref and resolvedschemaref (`openapi_ingestion-fr-002`, `openapi_ingestion-fr-003`)",1
+paramlocation (`openapi_ingestion-fr-002`),1
+"operationid (`openapi_ingestion-fr-002`, `openapi_ingestion-edge-002`)",1
+"sourceselection (`openapi_ingestion-fr-001`, `openapi_ingestion-qa-002`)",1
+runtime-managed component lifecycle,1
+service invocation lifecycle,1
+registry lifecycle,1
+runtimemanagedcomponent,1
+domainerror (trait),1
+servicecontext,1
+"adtencodingprofile (`adt_schema_bridge-fr-004`, `adt_schema_bridge-qa-001`, `adt_schema_bridge-qa-002`)",1
+serviceref<t>,1
+servicebundle,1
+registryentry,1
+serviceregistry,1
+contractversion,1
+fielddescriptor,1
+contractdescriptor,1
+operationdescriptor,1
+servicecontract,1
+data model: service sdk,1
+"depthresult (depth-fr-001, depth-fr-002)",1
+stream,1
+snapshot,1
+collisionpolicy (`rescript_bridge_generation-edge-001`),1
+"fieldcardinality (`adt_schema_bridge-fr-002`, `adt_schema_bridge-nfr-002`)",1
+"[derive(debug, clone, partialeq)]",1
+data model for implement data cleaner and update feature selector for option<f64>,1
+`lifecyclestate`,1
+4. internal types,1
+`entityruntimebuilder`,1
+`entityruntime`,1
+3. runtime types,1
+"`commandresult<e, s>`",1
+"`entityref<c, e, s>`",1
+"[derive(clone, debug)]",1
+`commandcontext`,1
+"`persistententity<c, e, s>` trait",1
+2. public api types,1
+1. entity identity (reuse from `ego-domain`),1
+data model: persistent entity runtime,1
+batch execution,1
+"variantbridge (`adt_schema_bridge-fr-001`, `adt_schema_bridge-fr-002`, `adt_schema_bridge-fr-003`)",1
+tag stream lifecycle,1
+runtime (projection lifecycle),1
+readsidesession,1
+readsidestore,1
+projectionerror,1
+readsideconfig,1
+progressreporter,1
+offset,1
+eventtag,1
+eventstreamelement,1
+data model: read side projections,1
+"codegenerror (`openapi_ingestion-nfr-002`, `rescript_bridge_generation-edge-002`, `adt_schema_bridge-nfr-001`, `codegen_verification_suite-edge-001`, `codegen_verification_suite-edge-002`)",1
+"generationsummary (`rescript_bridge_generation-fr-001`, `rescript_bridge_generation-fr-003`, `rescript_bridge_generation-nfr-002`)",1
+"hubscoreresult (hub_score-fr-001, hub_score-fr-002)",1
+entityactor internal state,1
+"depweightresult (dep_weight-fr-001, dep_weight-fr-002)",1
+render scenario,1
+3. rankedfeatures (output),1
+2. mrmrerror (new),1
+1. causaltensor (existing),1
+data model for mrmr feature,1
+next steps,1
+schema summary,1
+validation queries,1
+type generation,1
+migration file: `20251022_add_missing_core_features.sql`,1
+migration order,1
+update_updated_at_column(),1
+database functions,1
+10. audit_logs,1
+9. feedback_categories,1
+8. feedback_comments,1
+7. feedback_posts,1
+6. disciplinary_actions_log,1
+5. disciplinary_actions,1
+4. tasks,1
+3. flight_requests,1
+2. pilot_notifications,1
+1. pilot_registrations,1
+table definitions,1
+schema diagram,1
+data model: missing core features,1
+useconfig() return type,1
+state separation,1
+data model (migrated from speckit 001),1
+render snapshot,1
+hook architecture,1
+benchmark run,1
+pipeline implementation,1
+internal types,1
+data model: cli build implementation,1
+result errors,1
+processing errors,1
+validation errors,1
+error handling integration,1
+output validation,1
+processing validation,1
+input validation,1
+validation patterns,1
+configuration dependencies,1
+aggregation hierarchy,1
+data relationships,1
+processingconfig,1
+descriptionresult,1
+imagedocument,1
+data model: image vlm text description module,1
+handler return type,1
+generic type parameters,1
+"effect\<e, r, s\> (enum)",1
+ownership boundaries,1
+data model: effect api,1
+contributor,1
+analysis summary,1
+trace event,1
+benchmark result,1
+two-layer pattern,1
+typescript definitions,1
+"whydependsresult (why_depends-fr-001, why_depends-fr-002)",1
+enhancedextractionconfig,1
+naming constraints,1
+dependency constraints,1
+file size constraints,1
+constraints,1
+transition triggers,1
+package states,1
+entry point validation,1
+dependency validation,1
+version validation,1
+package name validation,1
+tool configurations,1
+build system,1
+build configuration entity,1
+package data files,1
+directory layout,1
+package structure entity,1
+entry point mapping,1
+cli entry points entity,1
+development dependencies,1
+module extras,1
+optional dependencies entity,1
+project urls object,1
+author object,1
+core attributes,1
+package metadata entity,1
+data model: prepare repository for python packaging,1
+featurescorepair,1
+data model: enhanced pdf extraction with image description,1
+image processing settings,1
+upscaler,1
+error handling settings,1
+backendconfig,1
+data model: backend configuration store,1
+data model: hkt integration for uncertain and maybeuncertain types,1
+processing optimization,1
+memory management,1
+performance considerations,1
+error state validation,1
+result validation,1
+configuration validation,1
+validation schema,1
+error flow,1
+input flow,1
+vlmcircuitbreaker,1
+pdfimageprocessor,1
+integration entities,1
+enhanced content,1
+image processing summary,1
+"inherited from extractionresult: pages, total_pages, metadata",1
+enhancedextractionresult,1
+image-specific additions,1
+"inherited from pageresult: page_number, text, metadata",1
+enhancedpageresult,1
+processing results,1
+image properties,1
+position information,1
+imagecontext,1
+performance settings,1
+moduleloader,1
+releasebuilder,1
+provider loader,1
+schedulereventenvelope,1
+"[derive(debug, clone, hash, eq, partialeq)]",1
+data model: core-007 reactive scheduler,1
+design decisions,1
+image with metadata (json),1
+pdf with metadata (json),1
+examples,1
+validation rules summary,1
+metadata lifecycle,1
+new: add universal metadata fields,1
+existing fields,1
+5. summaryresult (text),1
+4. transcriptionresult (audio),1
+"note: metadata is per-image in results list, not at batch level",1
+3. processingresult (image - batch),1
+2. descriptionresult (image - single),1
+1. extractionresult (pdf),1
+model extensions,1
+universal metadata structure,1
+complete metadata schema,1
+7. textsourcemetadata (extends sourcemetadata),1
+6. audiosourcemetadata (extends sourcemetadata),1
+5. imagesourcemetadata (extends sourcemetadata),1
+4. pdfsourcemetadata (extends sourcemetadata),1
+3. sourcemetadata (base),1
+2. configurationmetadata,1
+1. processingmetadata,1
+data model: metadata dictionary for result models,1
+schedulerevent,1
+"[derive(debug, clone, partialeq, eq)]",1
+matcher,1
+schedulerstate,1
+"blastradiusresult (blast_radius-fr-001, blast_radius-fr-002)",1
+"depgraph (graph_construction-fr-005, blast_radius-fr-001, dep_weight-fr-001, depth-fr-001, hub_score-fr-001, ripple_score-fr-001)",1
+"packageinfo (graph_construction-fr-003, graph_construction-fr-004, graph_construction-fr-006)",1
+"modulecount (graph_construction-fr-006, dep_weight-fr-001, ripple_score-fr-001)",1
+"packagename (graph_construction-fr-003, graph_construction-fr-005)",1
+"commitsha (evolution_mode-fr-002, evolution_mode-fr-005)",1
+"rev (graph_construction-fr-001, graph_construction-fr-002, delta_mode-fr-001)",1
+entity types,1
+scheduler internal state,1
+entity state & versioning,1
+lifecycle states,1
+schedulingpolicy,1
+executionbackend,1
+domainevent,1
+persistententity,1
+trait definitions,1
+commandcontext,1
+commandenvelope,1
+executionkey,1
+"[derive(hash, eq, partialeq, clone)]",1
+entityid,1
+data model: core-006 persistent entity runtime,1
+relation diagram,1
+busitem,1
+gapinfo,1
+droppolicy,1
+suggestion,1
+registry maps,1
+entity: `passivationentry`,1
+entity: `actorhandle`,1
+entity: `sharedactivation`,1
+implementation notes,1
+headinglevel,1
+escapedtext,1
+shared utility types,1
+summarysection,1
+summaryhierarchy,1
+text summarizer models,1
+transcriptionmetadata,1
+transcriptsegment,1
+audio processor models,1
+imagebatch,1
+markdownimagereference,1
+image processor models,1
+paragraph,1
+listitem,1
+heading,1
+documentstructure,1
+pdf extractor models,1
+markdownsection,1
+markdowncontent,1
+shared models,1
+data model: markdown output format support,1
+data flow through types,1
+resource ordering,1
+output types,1
+transformercontext,1
+executor,1
+no new model classes required,1
+type hints,1
+validation,1
+data model: timestamp support for audio transcription,1
+entity: `lifecyclestatemachine`,1
+entity: `entitytriple`,1
+data model: activation ordering,1
+size estimates,1
+storage considerations,1
+timestamp extraction flow,1
+... other config ...,1
+transcriptionconfig (modified),1
+... other fields ...,1
+transcriptionresult (modified),1
+transcriptionsegment,1
+entity definitions,1
+design consistency,1
+data model: markitdown bridge contracts,1
+error states,1
+data validation summary,1
+progresscallback,1
+supporting types,1
+transcriptionconfig,1
+transcriptionresult,1
+audiodocument,1
+data model: audio-to-text transcription module,1
+entity: conversionerrorcontract,1
+entity: conversionresultcontract,1
+entity: conversionroute,1
+entity: sourceinput,1
+serialization wire format,1
