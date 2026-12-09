@@ -55,7 +55,7 @@ any row can be re-fetched or joined to external sources.
 ## Quick start
 
 ```bash
-pip install pandas pyarrow            # duckdb optional
+pip install pandas pyarrow scikit-learn langdetect  # duckdb optional
 ```
 
 ```python
@@ -78,6 +78,93 @@ FROM 'data/pull_requests.parquet'
 WHERE touches_code = 1
 GROUP BY tool ORDER BY cochange_prs DESC;
 ```
+
+Sample TF-IDF analysis of the first 50 `spec_files` rows:
+
+```bash
+python scripts/tfidf_spec_files.py --limit 50 --top-n 20
+```
+
+The script reads metadata from `data/spec_files.parquet`, joins the matching
+Markdown from `specs.jsonl.gz`, and writes the top terms for each document to
+`tfidf_spec_files_top_terms.csv`.
+
+To analyze rows 150 through 300, inclusive:
+
+```bash
+python scripts/tfidf_spec_files.py \
+  --start-row 150 \
+  --end-row 300 \
+  --output tfidf_spec_files_rows_150_300.csv
+```
+
+To take a reproducible random sample from the full table:
+
+```bash
+python scripts/tfidf_spec_files.py \
+  --random-sample 150 \
+  --random-state 42 \
+  --language en \
+  --output tfidf_spec_files_random_150.csv
+```
+
+To take a larger proportional sample across all `spec_tool` groups:
+
+```bash
+python scripts/tfidf_spec_files.py \
+  --stratified-sample 600 \
+  --random-state 42 \
+  --language en \
+  --output tfidf_spec_files_stratified_600.csv
+```
+
+TF-IDF removes English stopwords plus common specification boilerplate and
+file-format tokens such as `shall`, `must`, `md`, `ts`, and `json`. With
+`--language en`, it also requires a minimum 0.85 Latin-letter ratio and limits
+TF-IDF terms to ASCII/Latin tokens to prevent non-English terms from leaking
+into the result.
+
+To compare the saved row-range runs:
+
+```bash
+python scripts/compare_tfidf_runs.py \
+  tfidf_spec_files_150.csv \
+  tfidf_spec_files_english_rows_150_300.csv \
+  tfidf_spec_files_english_rows_300_600.csv \
+  --output tfidf_range_comparison.csv
+```
+
+For Parquet files that already contain a `content` column:
+
+```bash
+python scripts/tfidf_content_parquet.py \
+  --input english_proposals-2.parquet \
+  --sample-size 600 \
+  --sample-mode random \
+  --language en \
+  --output tfidf_english_proposals_2.csv
+
+python scripts/tfidf_content_parquet.py \
+  --input openspec_artifact_files.parquet \
+  --sample-size 600 \
+  --sample-mode stratified \
+  --group-column kind \
+  --language en \
+  --output tfidf_openspec_artifacts.csv
+```
+
+To keep only confidently detected English documents in the sample:
+
+```bash
+python scripts/tfidf_spec_files.py \
+  --limit 50 \
+  --language en \
+  --min-language-probability 0.80
+```
+
+Language filtering applies to the selected sample and does not modify the raw
+Parquet or JSONL files. The output includes the detected language and its
+confidence score.
 
 Spec text joins to `spec_files` on `file_url_sha16`:
 
