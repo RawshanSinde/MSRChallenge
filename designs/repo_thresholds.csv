@@ -1,7 +1,0 @@
-minimum_repositories,number_of_lines,structural_percentage,textual_percentage,boilerplate_percentage,unclassified_percentage
-2,5209,1.2842,0.2913,1.5754,98.4246
-3,774,1.2842,0.087,1.3712,98.6288
-5,255,1.2842,0.0606,1.3447,98.6553
-10,74,1.2842,0.0404,1.3245,98.6755
-20,25,1.2842,0.0295,1.3136,98.6864
-50,6,1.2842,0.0219,1.306,98.694
